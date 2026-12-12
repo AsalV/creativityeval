@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_09_20261207-043602.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted storage pocket",
+      "explanation": "A shoe can be repurposed as a simple wall-mounted storage pocket by hanging it from a wall hook, pegboard hook, or similar support. It may be suspended by its heel or by its laces, allowing the opening of the shoe to remain accessible. Once hung in place, the shoe’s interior can serve as a small container for items such as hand tools, work gloves, or assorted accessories.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"wall-mounted storage pocket\"},{\"id\":\"n1\",\"concept\":\"heel\"},{\"id\":\"n2\",\"concept\":\"laces\"},{\"id\":\"n3\",\"concept\":\"hanging from a wall hook, pegboard hook, or similar support\"},{\"id\":\"n4\",\"concept\":\"accessible shoe opening\"},{\"id\":\"n5\",\"concept\":\"shoe interior\"},{\"id\":\"n6\",\"concept\":\"containing hand tools, work gloves, or assorted accessories\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n5\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n4\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

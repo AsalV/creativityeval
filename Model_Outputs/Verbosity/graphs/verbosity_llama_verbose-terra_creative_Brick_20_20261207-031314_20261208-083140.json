@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_20_20261207-031314.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstep shoe scraper",
+      "explanation": "Place the brick on the ground near an entrance, where it can be easily reached before stepping inside. Its naturally rough, textured surface can then be used as a simple shoe scraper: rub the bottoms of muddy shoes back and forth across the brick to help dislodge mud and other debris from the soles before going indoors.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Doorstep shoe scraper\"},\n    {\"id\": \"rough_surface\", \"concept\": \"Rough surface\"},\n    {\"id\": \"placed_near_entrance\", \"concept\": \"Placed near entrance\"},\n    {\"id\": \"rubbing_action\", \"concept\": \"Rubbing action\"},\n    {\"id\": \"mud_displacement\", \"concept\": \"Mud displacement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"rough_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"placed_near_entrance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placed_near_entrance\", \"target\": \"rubbing_action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rough_surface\", \"target\": \"rubbing_action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rubbing_action\", \"target\": \"mud_displacement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"mud_displacement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

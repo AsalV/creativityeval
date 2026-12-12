@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_29_20261207-025939.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Air Purifier",
+      "explanation": "Some candles, particularly those made from certain kinds of wax such as beeswax, may release negative ions while they are burning. These negative ions can contribute to the purification of the surrounding air by attracting pollutants present in it and helping to trap them, thereby assisting in the removal of those pollutants from the air.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"candle\"},{\"id\":\"use\",\"concept\":\"air purification\"},{\"id\":\"n1\",\"concept\":\"beeswax composition\"},{\"id\":\"n2\",\"concept\":\"burning\"},{\"id\":\"n3\",\"concept\":\"release of negative ions\"},{\"id\":\"n4\",\"concept\":\"attraction of pollutants\"},{\"id\":\"n5\",\"concept\":\"trapping of pollutants\"},{\"id\":\"n6\",\"concept\":\"removal of pollutants from surrounding air\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

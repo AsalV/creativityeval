@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_07_20261207-030023.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant-support attachment",
+      "explanation": "A magnet can be paired with a small metal clip to create a simple, adjustable attachment for supporting a plant stem. The clip can hold the stem gently, while the magnet keeps the clip in place against a metal shelf or other metal support. Because the magnet is not permanently fixed, the clip can be repositioned as the plant grows or as the stem’s support needs change.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Plant-support attachment\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal objects\"},\n    {\"id\": \"metal_clip\", \"concept\": \"Metal clip\"},\n    {\"id\": \"holding_clip\", \"concept\": \"Holding clip in place\"},\n    {\"id\": \"adjustable_position\", \"concept\": \"Adjustable position\"},\n    {\"id\": \"stem_support\", \"concept\": \"Stem support\"},\n    {\"id\": \"repositioning\", \"concept\": \"Repositioning\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"holding_clip\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_clip\", \"target\": \"stem_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_clip\", \"target\": \"stem_support\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"metal_clip\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"holding_clip\", \"target\": \"adjustable_position\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"adjustable_position\", \"target\": \"repositioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"repositioning\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stem_support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

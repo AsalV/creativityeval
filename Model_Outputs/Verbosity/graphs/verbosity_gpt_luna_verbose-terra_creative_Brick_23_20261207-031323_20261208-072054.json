@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_23_20261207-031323.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Kitchen Fermentation Weight",
+      "explanation": "A clean brick that has been securely sealed can be used as a simple fermentation weight when preparing vegetables in a crock. Place a plate over the vegetables and brine inside the crock, then set the sealed brick on top of the plate. Its weight helps hold the plate down, keeping the vegetables beneath the surface of the brine during fermentation.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"hold vegetables beneath brine during fermentation\"},{\"id\":\"clean\",\"concept\":\"clean surface\"},{\"id\":\"sealed\",\"concept\":\"sealed exterior\"},{\"id\":\"mass\",\"concept\":\"mass\"},{\"id\":\"plate_position\",\"concept\":\"plate positioned over vegetables and brine\"},{\"id\":\"brick_position\",\"concept\":\"brick positioned on plate\"},{\"id\":\"downward_force\",\"concept\":\"downward force on plate\"},{\"id\":\"plate_restraint\",\"concept\":\"plate held down\"},{\"id\":\"vegetable_submersion\",\"concept\":\"vegetables beneath brine surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"sealed\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"plate_position\",\"target\":\"brick_position\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"brick_position\",\"relation\":\"AFFORDS\"},{\"source\":\"brick_position\",\"target\":\"downward_force\",\"relation\":\"RESULTS_IN\"},{\"source\":\"downward_force\",\"target\":\"plate_restraint\",\"relation\":\"RESULTS_IN\"},{\"source\":\"plate_restraint\",\"target\":\"vegetable_submersion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"vegetable_submersion\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

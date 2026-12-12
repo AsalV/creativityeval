@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_16_20261207-043325.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic board-game pieces",
+      "explanation": "Small magnets can be attached to the undersides of board-game tokens so that the tokens will adhere to a playing board with a metal backing. This magnetic connection helps keep each piece in its intended location rather than allowing it to slide, shift, or fall away easily. Such a setup can be particularly useful when a game is being played while traveling, since movement and vibrations may otherwise disturb the arrangement of the pieces. It can also make play more practical on a board that is tilted or not perfectly level, because the magnets help hold the tokens securely against the board’s surface.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"metal_backing\", \"concept\": \"Metal backing\"},\n    {\"id\": \"magnetic_connection\", \"concept\": \"Magnetic connection\"},\n    {\"id\": \"adherence\", \"concept\": \"Adherence to surface\"},\n    {\"id\": \"stability\", \"concept\": \"Stability against movement\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic board-game pieces\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_connection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetic_connection\", \"target\": \"adherence\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_backing\", \"target\": \"magnetic_connection\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"adherence\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

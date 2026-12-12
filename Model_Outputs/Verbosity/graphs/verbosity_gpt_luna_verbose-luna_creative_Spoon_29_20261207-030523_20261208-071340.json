@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_29_20261207-030523.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paint palette and mixer",
+      "explanation": "Use the spoon’s bowl as a small container for holding a limited amount of paint, glue, or dye. Once the material has been placed in the bowl, use the spoon’s handle to stir it, combine it, or mix it as needed.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Paint palette and mixer\"},{\"id\":\"bowl\",\"concept\":\"Concave bowl\"},{\"id\":\"limited_material\",\"concept\":\"Limited amount of material held in bowl\"},{\"id\":\"handle\",\"concept\":\"Elongated handle\"},{\"id\":\"stirring\",\"concept\":\"Stirring material\"},{\"id\":\"mixed_material\",\"concept\":\"Combined material\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"limited_material\",\"relation\":\"AFFORDS\"},{\"source\":\"limited_material\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"stirring\",\"relation\":\"AFFORDS\"},{\"source\":\"stirring\",\"target\":\"mixed_material\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mixed_material\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

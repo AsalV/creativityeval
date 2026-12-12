@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_08_20261207-140053.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Jewelry holder",
+      "explanation": "A spoon can be repurposed as a small, convenient jewelry holder while getting ready. Earrings, rings, or bracelets can be hung from or draped over the handle, keeping them visible and within easy reach. The bowl of the spoon can also serve as a shallow resting place for smaller jewelry pieces, helping prevent them from being misplaced while they are temporarily taken off or waiting to be put on.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"holding jewelry while getting ready\"},{\"id\":\"handle\",\"concept\":\"handle\"},{\"id\":\"bowl\",\"concept\":\"shallow bowl\"},{\"id\":\"hang_action\",\"concept\":\"hanging jewelry from the handle\"},{\"id\":\"drape_action\",\"concept\":\"draping jewelry over the handle\"},{\"id\":\"rest_action\",\"concept\":\"resting smaller jewelry pieces in the bowl\"},{\"id\":\"visible_state\",\"concept\":\"jewelry remaining visible\"},{\"id\":\"reachable_state\",\"concept\":\"jewelry remaining within easy reach\"},{\"id\":\"held_state\",\"concept\":\"jewelry remaining in place temporarily\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"hang_action\",\"relation\":\"AFFORDS\"},{\"source\":\"handle\",\"target\":\"drape_action\",\"relation\":\"AFFORDS\"},{\"source\":\"bowl\",\"target\":\"rest_action\",\"relation\":\"AFFORDS\"},{\"source\":\"hang_action\",\"target\":\"visible_state\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hang_action\",\"target\":\"reachable_state\",\"relation\":\"RESULTS_IN\"},{\"source\":\"drape_action\",\"target\":\"visible_state\",\"relation\":\"RESULTS_IN\"},{\"source\":\"drape_action\",\"target\":\"reachable_state\",\"relation\":\"RESULTS_IN\"},{\"source\":\"rest_action\",\"target\":\"held_state\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hang_action\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"drape_action\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"rest_action\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

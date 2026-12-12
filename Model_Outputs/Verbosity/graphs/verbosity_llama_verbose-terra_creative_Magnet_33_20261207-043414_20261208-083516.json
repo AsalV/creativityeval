@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_33_20261207-043414.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency flashlight holder",
+      "explanation": "A magnet can be attached either directly to a flashlight or to a separate holder designed to support the flashlight. This allows the flashlight or its holder to be secured to a metal surface when needed. In an emergency situation, the magnetic attachment can hold the flashlight in place on a suitable metal object or structure, helping keep it positioned where it can be used without needing to be held continuously.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Emergency flashlight holder\"},\n    {\"id\": \"magnetic_property\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"attachment_to_flashlight\", \"concept\": \"Attachment to flashlight\"},\n    {\"id\": \"attachment_to_metal\", \"concept\": \"Attachment to metal surface\"},\n    {\"id\": \"holding_in_place\", \"concept\": \"Holding in place\"},\n    {\"id\": \"metal_surface\", \"concept\": \"Metal surface\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_property\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_property\", \"target\": \"attachment_to_metal\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attachment_to_flashlight\", \"target\": \"attachment_to_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment_to_metal\", \"target\": \"holding_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_in_place\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"attachment_to_flashlight\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"metal_surface\", \"target\": \"attachment_to_metal\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

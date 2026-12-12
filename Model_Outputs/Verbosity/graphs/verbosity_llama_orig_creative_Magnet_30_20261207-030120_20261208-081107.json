@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_30_20261207-030120.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY photo display",
+      "explanation": "Magnets can be used to hang photos on a metal surface like a fridge or a metal board, creating a unique and easy-to-change display.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"DIY photo display\"},\n    {\"id\": \"magnetic_property\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal objects\"},\n    {\"id\": \"hangs_photos\", \"concept\": \"Hangs objects\"},\n    {\"id\": \"metal_surface\", \"concept\": \"Metal surface\"},\n    {\"id\": \"unique_display\", \"concept\": \"Unique display\"},\n    {\"id\": \"easy_to_change\", \"concept\": \"Easy to change\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_property\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_property\", \"target\": \"attracts_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attracts_metal\", \"target\": \"hangs_photos\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hangs_photos\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_surface\", \"target\": \"hangs_photos\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"hangs_photos\", \"target\": \"unique_display\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hangs_photos\", \"target\": \"easy_to_change\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_25_20261207-025927.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Squeaky hinge treatment",
+      "explanation": "Rub candle wax directly onto a hinge pin or moving metal contact point. The wax can temporarily reduce friction and quiet mild squeaks.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"friction_reduction\", \"concept\": \"Friction reduction\"},\n    {\"id\": \"quiet_squeak\", \"concept\": \"Quiet squeak\"},\n    {\"id\": \"rubbing\", \"concept\": \"Rubbing\"},\n    {\"id\": \"use\", \"concept\": \"Squeaky hinge treatment\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"rubbing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rubbing\", \"target\": \"friction_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"friction_reduction\", \"target\": \"quiet_squeak\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"quiet_squeak\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

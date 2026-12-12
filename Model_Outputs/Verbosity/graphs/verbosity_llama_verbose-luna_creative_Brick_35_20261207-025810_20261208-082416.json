@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_35_20261207-025810.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pathway marker",
+      "explanation": "Bricks can be used in a garden or yard to mark the course of a pathway or to create a visible guide indicating where the path runs. When positioned for this purpose, they provide a clear and easily recognizable way to distinguish the pathway within the surrounding area. Their durable nature also allows them to serve as a lasting indicator of the path.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Pathway marker\"},\n    {\"id\": \"durability\", \"concept\": \"Durable nature\"},\n    {\"id\": \"visibility\", \"concept\": \"Visible guide\"},\n    {\"id\": \"recognizability\", \"concept\": \"Easily recognizable\"},\n    {\"id\": \"positioning\", \"concept\": \"Positioned\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"durability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"durability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"positioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioning\", \"target\": \"visibility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visibility\", \"target\": \"recognizability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"recognizability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

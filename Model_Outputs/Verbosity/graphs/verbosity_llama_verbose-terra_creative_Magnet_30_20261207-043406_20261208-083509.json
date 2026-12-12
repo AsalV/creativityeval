@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_30_20261207-043406.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY photo display",
+      "explanation": "Magnets can be used to create a simple, flexible photo display by attaching photographs to a metal surface, such as the door of a refrigerator or a metal display board. By placing a magnet over part of each photo, the image can be held securely in place without the need for tape, pins, or other permanent fasteners. This makes it easy to arrange several photos together in a personalized layout and to change the display whenever desired. Photos can be moved, replaced, added, or rearranged quickly, allowing the display to remain unique and adaptable over time.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"DIY photo display\"},\n    {\"id\": \"magnetic_force\", \"concept\": \"magnetic force\"},\n    {\"id\": \"metal_surface\", \"concept\": \"metal surface\"},\n    {\"id\": \"attaching_to_metal\", \"concept\": \"attaching to metal\"},\n    {\"id\": \"holding_photo\", \"concept\": \"holding photo in place\"},\n    {\"id\": \"rearranging_photos\", \"concept\": \"rearranging photos\"},\n    {\"id\": \"flexible_display\", \"concept\": \"flexible display\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_force\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_force\", \"target\": \"attaching_to_metal\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attaching_to_metal\", \"target\": \"holding_photo\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_surface\", \"target\": \"attaching_to_metal\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"holding_photo\", \"target\": \"rearranging_photos\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rearranging_photos\", \"target\": \"flexible_display\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flexible_display\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

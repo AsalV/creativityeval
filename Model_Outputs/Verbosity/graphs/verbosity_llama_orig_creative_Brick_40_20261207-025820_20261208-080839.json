@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_40_20261207-025820.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Fire pit component",
+      "explanation": "Bricks can be used to build a fire pit by arranging them in a circle and using them to contain the fire.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"arranged_in_circle\", \"concept\": \"arranged in a circle\"},\n    {\"id\": \"containment\", \"concept\": \"containment\"},\n    {\"id\": \"fire\", \"concept\": \"fire\"},\n    {\"id\": \"use\", \"concept\": \"fire pit component\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arranged_in_circle\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"arranged_in_circle\", \"target\": \"containment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"containment\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"containment\", \"target\": \"fire\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

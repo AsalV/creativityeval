@@ -1,0 +1,57 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Candle_09_20261119-030859.json",
+  "object": "Candle",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Providing light",
+      "explanation": "A wick draws melted wax upward by capillary action. The wax vaporizes near the flame and burns, producing light that can illuminate a small area.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"n1\",\"concept\":\"wick\"},{\"id\":\"n2\",\"concept\":\"capillary action\"},{\"id\":\"n3\",\"concept\":\"upward movement of melted wax\"},{\"id\":\"n4\",\"concept\":\"wax vaporization\"},{\"id\":\"n5\",\"concept\":\"wax vapor\"},{\"id\":\"n6\",\"concept\":\"flame\"},{\"id\":\"n7\",\"concept\":\"burning\"},{\"id\":\"n8\",\"concept\":\"light\"},{\"id\":\"use\",\"concept\":\"Providing light\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n7\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"AFFORDS\"},{\"source\":\"n7\",\"target\":\"n8\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n8\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Creating ambiance",
+      "explanation": "The warm glow and flickering flame create a relaxing or decorative atmosphere in homes, restaurants, ceremonies, and events.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Creating ambiance\"},{\"id\":\"n1\",\"concept\":\"Warm glow\"},{\"id\":\"n2\",\"concept\":\"Flickering flame\"},{\"id\":\"n3\",\"concept\":\"Relaxing atmosphere\"},{\"id\":\"n4\",\"concept\":\"Decorative atmosphere\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scenting a room",
+      "explanation": "Scented candles contain fragrance oils that are released into the air as the wax is warmed and vaporized during burning.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Scenting a room\"},{\"id\":\"fragrance_oil_content\",\"concept\":\"Fragrance oil content\"},{\"id\":\"burning\",\"concept\":\"Burning\"},{\"id\":\"wax_warming\",\"concept\":\"Wax warming\"},{\"id\":\"wax_vaporization\",\"concept\":\"Wax vaporization\"},{\"id\":\"fragrance_oil_release\",\"concept\":\"Fragrance oil release into air\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fragrance_oil_content\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"burning\",\"relation\":\"AFFORDS\"},{\"source\":\"burning\",\"target\":\"wax_warming\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_warming\",\"target\":\"wax_vaporization\",\"relation\":\"RESULTS_IN\"},{\"source\":\"fragrance_oil_content\",\"target\":\"fragrance_oil_release\",\"relation\":\"AFFORDS\"},{\"source\":\"wax_vaporization\",\"target\":\"fragrance_oil_release\",\"relation\":\"RESULTS_IN\"},{\"source\":\"fragrance_oil_release\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Religious or spiritual rituals",
+      "explanation": "Candles are lit as symbols of prayer, remembrance, devotion, or spiritual presence in many religious and cultural traditions.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"lit_state\",\"concept\":\"lit state\"},{\"id\":\"use\",\"concept\":\"Religious or spiritual rituals\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"lit_state\",\"relation\":\"AFFORDS\"},{\"source\":\"lit_state\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Celebrations",
+      "explanation": "Candles are used on birthday cakes, during holidays, and at other celebrations as decorations or symbols of joy and ceremony.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Celebrations\"},{\"id\":\"n1\",\"concept\":\"Placement on birthday cakes\"},{\"id\":\"n2\",\"concept\":\"Placement during holidays\"},{\"id\":\"n3\",\"concept\":\"Decoration\"},{\"id\":\"n4\",\"concept\":\"Symbol of joy and ceremony\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency lighting",
+      "explanation": "A candle can provide temporary light during a power outage because its wax serves as a portable fuel source that burns steadily.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Emergency lighting\"},{\"id\":\"n1\",\"concept\":\"Wax\"},{\"id\":\"n2\",\"concept\":\"Portable fuel source\"},{\"id\":\"n3\",\"concept\":\"Steady burning\"},{\"id\":\"n4\",\"concept\":\"Temporary light\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Remembrance and memorials",
+      "explanation": "Lighting a candle can symbolize honoring someone who has died, with the continuing flame representing memory, hope, or presence.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"n1\",\"concept\":\"lighting the candle\"},{\"id\":\"n2\",\"concept\":\"continuing flame\"},{\"id\":\"use\",\"concept\":\"Remembrance and memorials\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Signaling",
+      "explanation": "In some situations, a candle or candlelight can act as a simple visual signal, especially when other forms of lighting or communication are unavailable.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"light_emission\",\"concept\":\"Visible light emission\"},{\"id\":\"use\",\"concept\":\"Signaling\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"light_emission\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"light_emission\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

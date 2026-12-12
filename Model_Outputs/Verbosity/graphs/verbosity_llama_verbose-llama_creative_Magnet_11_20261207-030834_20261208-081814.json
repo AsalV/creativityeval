@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Magnet_11_20261207-030834.json",
+  "object": "Magnet",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY refrigerator herb garden",
+      "explanation": "By affixing magnets to the exterior of diminutive, lightweight containers via a suitable adhesive, such as glue, one can effectively create a versatile and space-efficient planter system that can be readily attached to the lateral surface of a refrigerator or, indeed, any other metallic surface, thereby establishing a visually appealing and compact display for cultivating a variety of small herbs in a most convenient and accessible manner.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"DIY refrigerator herb garden\"},\n    {\"id\": \"magnetic_property\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"adhesive\", \"concept\": \"Adhesive\"},\n    {\"id\": \"container\", \"concept\": \"Container\"},\n    {\"id\": \"attachment_to_container\", \"concept\": \"Attachment to container\"},\n    {\"id\": \"refrigerator_surface\", \"concept\": \"Metallic surface\"},\n    {\"id\": \"attachment_to_refrigerator\", \"concept\": \"Attachment to refrigerator\"},\n    {\"id\": \"display\", \"concept\": \"Display\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_property\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_property\", \"target\": \"attachment_to_refrigerator\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"adhesive\", \"target\": \"attachment_to_container\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"container\", \"target\": \"attachment_to_container\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"attachment_to_container\", \"target\": \"display\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment_to_refrigerator\", \"target\": \"display\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"display\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"attachment_to_refrigerator\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

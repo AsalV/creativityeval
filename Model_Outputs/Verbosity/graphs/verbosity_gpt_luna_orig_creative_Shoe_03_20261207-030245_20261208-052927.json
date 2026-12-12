@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Shoe_03_20261207-030245.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bird feeder",
+      "explanation": "Attach a shoe securely to a tree or post, fill it with birdseed, and let its cavity hold the food.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Bird feeder\"},{\"id\":\"cavity\",\"concept\":\"Cavity\"},{\"id\":\"secure_attachment\",\"concept\":\"Secure attachment to tree or post\"},{\"id\":\"hold_birdseed\",\"concept\":\"Holding birdseed\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"cavity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"secure_attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"cavity\",\"target\":\"hold_birdseed\",\"relation\":\"AFFORDS\"},{\"source\":\"secure_attachment\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hold_birdseed\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

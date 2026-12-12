@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_03_20261207-025830.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Drawer and window track smoother",
+      "explanation": "Apply a thin layer of wax to wooden drawer runners or sliding window tracks. The hardened wax acts as a dry lubricant, making movement easier.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax_layer\", \"concept\": \"thin layer of wax\"},\n    {\"id\": \"hardened_wax\", \"concept\": \"hardened wax\"},\n    {\"id\": \"dry_lubricant\", \"concept\": \"dry lubricant\"},\n    {\"id\": \"easier_movement\", \"concept\": \"easier movement\"},\n    {\"id\": \"use\", \"concept\": \"drawer and window track smoother\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax_layer\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_layer\", \"target\": \"hardened_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hardened_wax\", \"target\": \"dry_lubricant\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"dry_lubricant\", \"target\": \"easier_movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"easier_movement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

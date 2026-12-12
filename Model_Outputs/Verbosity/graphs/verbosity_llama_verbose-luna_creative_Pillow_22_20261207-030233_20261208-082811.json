@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_22_20261207-030233.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Costume Prop",
+      "explanation": "A pillow can be placed beneath clothing and used as a simple costume prop to alter the wearer’s outline and create an intentionally exaggerated, comedic body shape. Depending on where it is positioned, it can serve as a fake belly, provide the appearance of padded armor, or help form a distinctive character silhouette. By arranging the pillow under the costume in the desired area, the clothing takes on a fuller shape that supports the overall visual design of the character.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Costume Prop\"},\n    {\"id\": \"placement_under_clothing\", \"concept\": \"Placement under clothing\"},\n    {\"id\": \"altered_outline\", \"concept\": \"Altered wearer outline\"},\n    {\"id\": \"exaggerated_body_shape\", \"concept\": \"Exaggerated body shape\"},\n    {\"id\": \"positioning\", \"concept\": \"Positioning\"},\n    {\"id\": \"fake_belly_or_armor\", \"concept\": \"Fake belly or padded armor appearance\"},\n    {\"id\": \"distinctive_silhouette\", \"concept\": \"Distinctive character silhouette\"},\n    {\"id\": \"fuller_shape\", \"concept\": \"Fuller clothing shape\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement_under_clothing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement_under_clothing\", \"target\": \"altered_outline\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"altered_outline\", \"target\": \"exaggerated_body_shape\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"exaggerated_body_shape\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"positioning\", \"target\": \"fake_belly_or_armor\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioning\", \"target\": \"distinctive_silhouette\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fake_belly_or_armor\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"distinctive_silhouette\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"positioning\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"placement_under_clothing\", \"target\": \"fuller_shape\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fuller_shape\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

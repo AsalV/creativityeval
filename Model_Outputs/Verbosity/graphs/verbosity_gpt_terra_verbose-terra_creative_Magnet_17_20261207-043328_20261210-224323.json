@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_17_20261207-043328.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY compass",
+      "explanation": "To make a simple DIY compass, repeatedly stroke a small magnet along the length of a sewing needle, always moving the magnet in the same direction rather than back and forth. After several strokes, the needle becomes magnetized. Place the magnetized needle on a small piece of foam or cork so that it can float freely on the surface of a container of water. Because the floating needle is able to turn with little resistance, it will align itself with Earth’s magnetic field, causing it to point in an approximate north-to-south direction.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"DIY compass\"},{\"id\":\"stroke\",\"concept\":\"repeated one-direction stroking of a sewing needle\"},{\"id\":\"magnetization\",\"concept\":\"needle magnetization\"},{\"id\":\"placement\",\"concept\":\"placing the magnetized needle on foam or cork\"},{\"id\":\"floating\",\"concept\":\"needle floating on water\"},{\"id\":\"low_resistance\",\"concept\":\"low resistance to turning\"},{\"id\":\"alignment\",\"concept\":\"alignment with Earth’s magnetic field\"},{\"id\":\"direction\",\"concept\":\"north-to-south pointing direction\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"stroke\",\"relation\":\"AFFORDS\"},{\"source\":\"stroke\",\"target\":\"magnetization\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnetization\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"floating\",\"relation\":\"RESULTS_IN\"},{\"source\":\"floating\",\"target\":\"low_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"low_resistance\",\"target\":\"alignment\",\"relation\":\"AFFORDS\"},{\"source\":\"alignment\",\"target\":\"direction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"direction\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

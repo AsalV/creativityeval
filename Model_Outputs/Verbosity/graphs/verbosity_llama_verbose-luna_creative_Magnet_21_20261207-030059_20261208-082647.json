@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_21_20261207-030059.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Retrieve objects from tight spaces",
+      "explanation": "Securely attach the magnet to the end of a suitable stick, length of string, or piece of flexible wire, depending on the space and the amount of control required. Then guide the magnet into the narrow opening, drain, gap, or area behind the furniture, moving it carefully until it comes close to the misplaced metal object. Because the magnet attracts certain metal items, such as screws or keys, it can grip them and allow you to draw them back out of places that are otherwise difficult to reach directly. Once the object has attached to the magnet, slowly pull the magnet and its support back toward you, taking care not to dislodge the item before it has been removed from the tight space.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Retrieve objects from tight spaces\"},\n    {\"id\": \"stick\", \"concept\": \"Stick\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to stick\"},\n    {\"id\": \"guiding\", \"concept\": \"Guiding into narrow opening\"},\n    {\"id\": \"attraction\", \"concept\": \"Attraction to metal items\"},\n    {\"id\": \"gripping\", \"concept\": \"Gripping metal objects\"},\n    {\"id\": \"pulling\", \"concept\": \"Pulling back toward user\"},\n    {\"id\": \"support\", \"concept\": \"Support for magnet\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attachment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment\", \"target\": \"guiding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"guiding\", \"target\": \"attraction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attraction\", \"target\": \"gripping\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"gripping\", \"target\": \"pulling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pulling\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stick\", \"target\": \"attachment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"support\", \"target\": \"pulling\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"attraction\", \"relation\": \"HAS_PROPERTY\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_35_20261207-030540.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "Several spoons can be glued together, or attached to a heavy base, to form a distinctive and unconventional bookend. Once assembled, the resulting structure can be placed on a shelf beside a group of books, where its weight and shape can help hold the books in place and prevent them from shifting.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"glue_spoons\",\"concept\":\"Gluing spoons together\"},{\"id\":\"heavy_base\",\"concept\":\"High-mass base\"},{\"id\":\"attach_base\",\"concept\":\"Attaching spoons to a base\"},{\"id\":\"assembled_structure\",\"concept\":\"Assembled spoon structure\"},{\"id\":\"weight\",\"concept\":\"Weight\"},{\"id\":\"shape\",\"concept\":\"Shape\"},{\"id\":\"shelf_placement\",\"concept\":\"Placing structure on a shelf beside books\"},{\"id\":\"hold_books\",\"concept\":\"Holding books in place\"},{\"id\":\"prevent_shifting\",\"concept\":\"Preventing books from shifting\"},{\"id\":\"use\",\"concept\":\"Bookend\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"glue_spoons\",\"relation\":\"AFFORDS\"},{\"source\":\"glue_spoons\",\"target\":\"assembled_structure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"heavy_base\",\"target\":\"attach_base\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"attach_base\",\"relation\":\"AFFORDS\"},{\"source\":\"attach_base\",\"target\":\"assembled_structure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"assembled_structure\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"assembled_structure\",\"target\":\"shape\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"assembled_structure\",\"target\":\"shelf_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"shelf_placement\",\"target\":\"hold_books\",\"relation\":\"AFFORDS\"},{\"source\":\"weight\",\"target\":\"hold_books\",\"relation\":\"AFFORDS\"},{\"source\":\"shape\",\"target\":\"hold_books\",\"relation\":\"AFFORDS\"},{\"source\":\"hold_books\",\"target\":\"prevent_shifting\",\"relation\":\"RESULTS_IN\"},{\"source\":\"prevent_shifting\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

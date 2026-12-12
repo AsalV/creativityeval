@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_21_20261207-031317.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Tablecloth Anchor",
+      "explanation": "To use a brick as an anchor for an outdoor tablecloth, first wrap the brick in cloth so that the hard surface is covered. Then place the wrapped brick on the corners of the tablecloth. The weight of the brick helps hold the corners down, reducing the chance that wind will catch the fabric and lift or blow the tablecloth away.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Tablecloth Anchor\"},{\"id\":\"hard_surface\",\"concept\":\"hard surface\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"wrap\",\"concept\":\"wrapping in cloth\"},{\"id\":\"covered_surface\",\"concept\":\"covered hard surface\"},{\"id\":\"place\",\"concept\":\"placing on tablecloth corners\"},{\"id\":\"corner_position\",\"concept\":\"position on tablecloth corners\"},{\"id\":\"hold_down\",\"concept\":\"holding tablecloth corners down\"},{\"id\":\"reduced_wind_catch\",\"concept\":\"reduced wind catching fabric\"},{\"id\":\"reduced_lift_blow\",\"concept\":\"reduced lifting or blowing away\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"hard_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"hard_surface\",\"target\":\"wrap\",\"relation\":\"AFFORDS\"},{\"source\":\"wrap\",\"target\":\"covered_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"covered_surface\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"place\",\"target\":\"corner_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"weight\",\"target\":\"hold_down\",\"relation\":\"AFFORDS\"},{\"source\":\"corner_position\",\"target\":\"hold_down\",\"relation\":\"AFFORDS\"},{\"source\":\"hold_down\",\"target\":\"reduced_wind_catch\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_wind_catch\",\"target\":\"reduced_lift_blow\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_lift_blow\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

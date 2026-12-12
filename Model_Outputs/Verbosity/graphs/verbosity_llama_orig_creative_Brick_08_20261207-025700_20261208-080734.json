@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_08_20261207-025700.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paintbrush holder",
+      "explanation": "Use the holes in a perforated brick to hold paintbrushes upright while painting or drying.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Paintbrush holder\"},\n    {\"id\": \"holes\", \"concept\": \"Holes\"},\n    {\"id\": \"perforated\", \"concept\": \"Perforated\"},\n    {\"id\": \"holding_paintbrushes\", \"concept\": \"Holding paintbrushes\"},\n    {\"id\": \"upright_position\", \"concept\": \"Upright position\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"perforated\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"perforated\", \"target\": \"holes\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holes\", \"target\": \"holding_paintbrushes\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_paintbrushes\", \"target\": \"upright_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"upright_position\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_03_20261207-030553.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "By situating a brick in a strategic location behind a door that is currently in an open state, one can effectively prevent the door from being inadvertently or forcefully closed by external factors such as gusts of wind or other forms of movement, thereby maintaining the door in its desired open position and ensuring a clear passage or unobstructed view as required.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"brick\"},{\"id\":\"use\",\"concept\":\"doorstop\"},{\"id\":\"n1\",\"concept\":\"location behind an open door\"},{\"id\":\"n2\",\"concept\":\"door movement toward closed position\"},{\"id\":\"n3\",\"concept\":\"door held in open position\"},{\"id\":\"n4\",\"concept\":\"clear passage or unobstructed view\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"MODIFIES\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

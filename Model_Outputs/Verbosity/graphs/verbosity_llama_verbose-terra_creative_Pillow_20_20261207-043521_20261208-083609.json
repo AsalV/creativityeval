@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_20_20261207-043521.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Indoor fort building block",
+      "explanation": "Pillows can be used as flexible, soft building materials when creating an indoor blanket fort or a comfortable play space. Arrange them around the edges of the area to form cushioned walls, stack or position them to help support a roof made from blankets, and place them on the floor to create a softer surface for sitting, playing, or relaxing inside the fort.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"soft\", \"concept\": \"softness\"},\n    {\"id\": \"flexible\", \"concept\": \"flexibility\"},\n    {\"id\": \"cushioned_walls\", \"concept\": \"cushioned walls\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"softer_surface\", \"concept\": \"softer surface\"},\n    {\"id\": \"arranging\", \"concept\": \"arranging\"},\n    {\"id\": \"stacking\", \"concept\": \"stacking\"},\n    {\"id\": \"placing\", \"concept\": \"placing\"},\n    {\"id\": \"use\", \"concept\": \"indoor fort building block\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"soft\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"flexible\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"soft\", \"target\": \"cushioned_walls\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soft\", \"target\": \"softer_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flexible\", \"target\": \"arranging\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"arranging\", \"target\": \"cushioned_walls\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stacking\", \"target\": \"support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flexible\", \"target\": \"stacking\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"flexible\", \"target\": \"placing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placing\", \"target\": \"softer_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"cushioned_walls\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"softer_surface\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_04_20261207-025835.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Waterproofing for cotton cord",
+      "explanation": "Melt the candle wax and apply it evenly to a piece of cotton string, a shoelace, or a length of thread. Once the wax has been spread over the fibers, allow the coated cord to cool and harden. The resulting wax layer helps repel moisture from the cotton, while also making the cord somewhat stiffer. This added stiffness can make the string, shoelace, or thread easier to handle and simpler to guide through an opening or other space when threading it.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"application\", \"concept\": \"Application to cotton cord\"},\n    {\"id\": \"cooling\", \"concept\": \"Cooling\"},\n    {\"id\": \"hardening\", \"concept\": \"Hardening\"},\n    {\"id\": \"wax_layer\", \"concept\": \"Wax layer on cotton cord\"},\n    {\"id\": \"moisture_repulsion\", \"concept\": \"Moisture repulsion\"},\n    {\"id\": \"stiffness\", \"concept\": \"Stiffness\"},\n    {\"id\": \"ease_of_handling\", \"concept\": \"Ease of handling\"},\n    {\"id\": \"use\", \"concept\": \"Waterproofing for cotton cord\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melting\", \"target\": \"application\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"application\", \"target\": \"cooling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cooling\", \"target\": \"hardening\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hardening\", \"target\": \"wax_layer\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_layer\", \"target\": \"moisture_repulsion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wax_layer\", \"target\": \"stiffness\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stiffness\", \"target\": \"ease_of_handling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"moisture_repulsion\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"ease_of_handling\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

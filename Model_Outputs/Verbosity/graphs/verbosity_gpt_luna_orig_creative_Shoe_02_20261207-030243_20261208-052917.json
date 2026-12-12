@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Shoe_02_20261207-030243.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "Place a sturdy shoe behind a door to keep it open or prevent it from swinging shut.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Keep door open\"},{\"id\":\"n1\",\"concept\":\"Sturdiness\"},{\"id\":\"n2\",\"concept\":\"Placement behind door\"},{\"id\":\"n3\",\"concept\":\"Door prevented from swinging shut\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

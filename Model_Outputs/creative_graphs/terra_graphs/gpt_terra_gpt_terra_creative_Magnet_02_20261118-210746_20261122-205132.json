@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_creative_Magnet_02_20261118-210746.json",
+  "object": "Magnet",
+  "generator_model": "gpt_terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paperclip sculpture builder",
+      "explanation": "Use a magnet as a hidden base or connector to arrange paperclips into small sculptures, geometric shapes, or movable characters.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Paperclip sculpture builder\"},{\"id\":\"n1\",\"concept\":\"magnetic attraction\"},{\"id\":\"n2\",\"concept\":\"attaching paperclips\"},{\"id\":\"n3\",\"concept\":\"arranging paperclips into sculptures\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lost-item finder",
+      "explanation": "Attach a strong magnet to a string or stick and sweep it through grass, under furniture, or into narrow gaps to retrieve metal screws, pins, keys, or tools.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"lost-item finder\"},{\"id\":\"magnetic_force\",\"concept\":\"magnetic attraction to metal\"},{\"id\":\"attachment\",\"concept\":\"attachment to a string or stick\"},{\"id\":\"sweeping\",\"concept\":\"sweeping through grass, under furniture, or into narrow gaps\"},{\"id\":\"metal_items\",\"concept\":\"metal screws, pins, keys, or tools\"},{\"id\":\"retrieval\",\"concept\":\"retrieval of metal items\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_force\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"attachment\",\"relation\":\"MODIFIES\"},{\"source\":\"attachment\",\"target\":\"sweeping\",\"relation\":\"AFFORDS\"},{\"source\":\"magnetic_force\",\"target\":\"metal_items\",\"relation\":\"AFFORDS\"},{\"source\":\"sweeping\",\"target\":\"retrieval\",\"relation\":\"RESULTS_IN\"},{\"source\":\"metal_items\",\"target\":\"retrieval\",\"relation\":\"RESULTS_IN\"},{\"source\":\"retrieval\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY refrigerator poetry board",
+      "explanation": "Glue small magnets to the backs of word tiles, bottle caps, or letter pieces so they can be rearranged on a refrigerator into poems, messages, or games.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"DIY refrigerator poetry board\"},{\"id\":\"n1\",\"concept\":\"small size\"},{\"id\":\"n2\",\"concept\":\"gluing to backs of word tiles, bottle caps, or letter pieces\"},{\"id\":\"n3\",\"concept\":\"magnets attached to backs of word tiles, bottle caps, or letter pieces\"},{\"id\":\"n4\",\"concept\":\"rearranging word tiles, bottle caps, or letter pieces on a refrigerator\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic cable organizer",
+      "explanation": "Place magnets on a desk and attach small metal clips or magnet-backed cable holders to keep charging cables from falling behind furniture.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic cable organizer\"},{\"id\":\"p1\",\"concept\":\"magnetic attraction\"},{\"id\":\"a1\",\"concept\":\"placement on a desk\"},{\"id\":\"a2\",\"concept\":\"attachment of small metal clips or magnet-backed cable holders\"},{\"id\":\"s1\",\"concept\":\"charging cables held away from furniture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"p1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Floating compass experiment",
+      "explanation": "Rub a sewing needle against a magnet to magnetize it, then float the needle on a small piece of cork in water. It will align roughly north-south like a compass.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Floating compass experiment\"},{\"id\":\"rub\",\"concept\":\"rubbing a sewing needle against the magnet\"},{\"id\":\"magnetized_needle\",\"concept\":\"needle magnetization\"},{\"id\":\"float\",\"concept\":\"floating the needle on cork in water\"},{\"id\":\"align\",\"concept\":\"north-south alignment\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"rub\",\"relation\":\"AFFORDS\"},{\"source\":\"rub\",\"target\":\"magnetized_needle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnetized_needle\",\"target\":\"align\",\"relation\":\"AFFORDS\"},{\"source\":\"float\",\"target\":\"align\",\"relation\":\"AFFORDS\"},{\"source\":\"align\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Secret latch for a box",
+      "explanation": "Install a magnet inside a small box lid and a metal washer inside the base. The magnetic attraction holds the box closed without a visible clasp.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"secret latch for a box\"},{\"id\":\"n1\",\"concept\":\"inside small box lid\"},{\"id\":\"n2\",\"concept\":\"metal washer inside box base\"},{\"id\":\"n3\",\"concept\":\"magnetic attraction\"},{\"id\":\"n4\",\"concept\":\"closed box\"},{\"id\":\"n5\",\"concept\":\"visible clasp\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"MODIFIES\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"MODIFIES\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paintbrush and tool holder",
+      "explanation": "Attach a magnet strip to a workshop wall or easel to hold metal-handled tools, palette knives, tweezers, scissors, and other small metal items.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Paintbrush and tool holder\"},{\"id\":\"magnetic_attraction\",\"concept\":\"magnetic attraction to metal\"},{\"id\":\"attach_to_wall_or_easel\",\"concept\":\"attaching magnet strip to workshop wall or easel\"},{\"id\":\"mounted_position\",\"concept\":\"magnet strip positioned on workshop wall or easel\"},{\"id\":\"hold_metal_items\",\"concept\":\"holding metal-handled tools and small metal items\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_attraction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"attach_to_wall_or_easel\",\"target\":\"mounted_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mounted_position\",\"target\":\"hold_metal_items\",\"relation\":\"AFFORDS\"},{\"source\":\"magnetic_attraction\",\"target\":\"hold_metal_items\",\"relation\":\"AFFORDS\"},{\"source\":\"hold_metal_items\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic fishing game",
+      "explanation": "Add paperclips to cardboard or paper fish and tie a magnet to a string as a fishing hook. Players can catch the fish without using sharp hooks.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic fishing game\"},{\"id\":\"magnetic_attraction\",\"concept\":\"magnetic attraction\"},{\"id\":\"paperclips_added\",\"concept\":\"attaching paperclips to paper fish\"},{\"id\":\"paperclips_on_fish\",\"concept\":\"paperclips on paper fish\"},{\"id\":\"magnet_tied\",\"concept\":\"tying magnet to a string\"},{\"id\":\"magnet_on_string\",\"concept\":\"magnet connected to string\"},{\"id\":\"attract_paperclips\",\"concept\":\"attracting paperclips\"},{\"id\":\"catch_fish\",\"concept\":\"catching paper fish\"},{\"id\":\"no_sharp_hooks\",\"concept\":\"absence of sharp hooks\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_attraction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"paperclips_added\",\"target\":\"paperclips_on_fish\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnet_tied\",\"target\":\"magnet_on_string\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnetic_attraction\",\"target\":\"attract_paperclips\",\"relation\":\"AFFORDS\"},{\"source\":\"paperclips_on_fish\",\"target\":\"attract_paperclips\",\"relation\":\"AFFORDS\"},{\"source\":\"magnet_on_string\",\"target\":\"catch_fish\",\"relation\":\"AFFORDS\"},{\"source\":\"attract_paperclips\",\"target\":\"catch_fish\",\"relation\":\"RESULTS_IN\"},{\"source\":\"catch_fish\",\"target\":\"no_sharp_hooks\",\"relation\":\"RESULTS_IN\"},{\"source\":\"no_sharp_hooks\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Metallic pattern maker",
+      "explanation": "Place a magnet beneath paper or a thin plastic sheet, sprinkle iron filings on top, and gently tap the surface. The filings form visible patterns that reveal the magnetic field.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Metallic pattern maker\"},{\"id\":\"n1\",\"concept\":\"magnetic field\"},{\"id\":\"n2\",\"concept\":\"magnet position beneath a thin sheet\"},{\"id\":\"n3\",\"concept\":\"magnetic field at the sheet surface\"},{\"id\":\"n4\",\"concept\":\"iron filings on the sheet surface\"},{\"id\":\"n5\",\"concept\":\"surface tapping\"},{\"id\":\"n6\",\"concept\":\"iron filings movement\"},{\"id\":\"n7\",\"concept\":\"iron filings alignment\"},{\"id\":\"n8\",\"concept\":\"visible iron-filings patterns\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n7\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"AFFORDS\"},{\"source\":\"n7\",\"target\":\"n8\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n8\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary photo display",
+      "explanation": "Use decorative magnets to hold photos, postcards, recipes, or children's artwork on a refrigerator, filing cabinet, or other steel surface without tape or pins.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Temporary photo display\"},{\"id\":\"magnetic\",\"concept\":\"magnetic attraction\"},{\"id\":\"steel_surface\",\"concept\":\"steel surface\"},{\"id\":\"hold_items\",\"concept\":\"hold photos, postcards, recipes, or artwork\"},{\"id\":\"positioned_items\",\"concept\":\"items positioned on the surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"steel_surface\",\"target\":\"magnetic\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic\",\"target\":\"hold_items\",\"relation\":\"AFFORDS\"},{\"source\":\"hold_items\",\"target\":\"positioned_items\",\"relation\":\"RESULTS_IN\"},{\"source\":\"positioned_items\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_14_20261207-043615.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted organizer",
+      "explanation": "Secure the shoe to a wall or pegboard so that it functions as a compact wall-mounted storage pocket. Once fastened in place, the interior of the shoe can be used to hold and organize a variety of small items, including tools, scarves, mail, or craft supplies. This turns the shoe into a simple organizer that keeps these belongings contained and readily accessible on the wall.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"wall-mounted organizer\"},{\"id\":\"fastening\",\"concept\":\"fastening to a wall or pegboard\"},{\"id\":\"mounted\",\"concept\":\"wall-mounted position\"},{\"id\":\"interior\",\"concept\":\"interior cavity\"},{\"id\":\"holding\",\"concept\":\"holding small items\"},{\"id\":\"contained\",\"concept\":\"contained belongings\"},{\"id\":\"accessible\",\"concept\":\"wall access\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fastening\",\"relation\":\"AFFORDS\"},{\"source\":\"fastening\",\"target\":\"mounted\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"interior\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"interior\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"holding\",\"target\":\"contained\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mounted\",\"target\":\"accessible\",\"relation\":\"AFFORDS\"},{\"source\":\"contained\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"accessible\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

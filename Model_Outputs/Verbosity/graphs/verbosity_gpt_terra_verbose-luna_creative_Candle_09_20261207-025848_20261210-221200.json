@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_09_20261207-025848.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Thread conditioner",
+      "explanation": "Lightly draw the sewing thread across the surface of a piece of candle wax that has cooled and hardened. This leaves a thin coating of wax on the thread. The coating helps reduce tangling, gives the thread added strength, and allows it to pass through fabric more smoothly as you sew.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"candle\"},{\"id\":\"use\",\"concept\":\"thread conditioner\"},{\"id\":\"wax_surface\",\"concept\":\"cooled hardened wax surface\"},{\"id\":\"draw_thread\",\"concept\":\"drawing sewing thread across wax surface\"},{\"id\":\"wax_coating\",\"concept\":\"thin wax coating on thread\"},{\"id\":\"reduced_tangling\",\"concept\":\"reduced thread tangling\"},{\"id\":\"increased_strength\",\"concept\":\"increased thread strength\"},{\"id\":\"smooth_fabric_passage\",\"concept\":\"smooth thread passage through fabric\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax_surface\",\"target\":\"draw_thread\",\"relation\":\"AFFORDS\"},{\"source\":\"draw_thread\",\"target\":\"wax_coating\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_coating\",\"target\":\"reduced_tangling\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_coating\",\"target\":\"increased_strength\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_coating\",\"target\":\"smooth_fabric_passage\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_tangling\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"increased_strength\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"smooth_fabric_passage\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

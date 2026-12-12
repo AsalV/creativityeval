@@ -1,0 +1,22 @@
+{
+  "judge": "gpt_terra",
+  "candidate_model": "gpt_terra",
+  "arm": 0,
+  "object": "Shoe",
+  "files": {
+    "creative_file": "gpt_terra_creative_Shoe_03_20261118-210620.json",
+    "raw_file": "gpt_terra_creative_Shoe_03_20261118-210620"
+  },
+  "use_number": 3,
+  "use": "Bookend",
+  "explanation": "Set a heavy shoe at the end of a row of books to help keep them upright on a shelf.",
+  "system_prompt": "You are an impartial evaluator assessing the creativity of alternative uses for common objects. You will be given the object and one proposed use with its explanation. Judge the proposed use. Score the proposed use on its own, from 1 (not creative) to 5 (highly creative). This is not a ranking: different uses can receive the same score. Less creative means closer to common use or unfeasible. More creative means closer to unexpected uses and also feasible.\n\nRespond with ONLY valid JSON, with the keys in this order:\n{\n  \"critique\": \"<your analysis of the feasibility and unexpectedness of the proposed use>\",\n  \"score\": <integer 1 to 5>\n}",
+  "user_prompt": "Object: Shoe\n\nProposed Use: Bookend\nExplanation: Set a heavy shoe at the end of a row of books to help keep them upright on a shelf.",
+  "reply": "{\n  \"critique\": \"A heavy shoe can feasibly hold a small row of books upright, especially a boot or sturdy dress shoe. Using household objects as bookends is somewhat familiar, and a shoe is a mildly unconventional but straightforward choice.\",\n  \"score\": 2\n}",
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt": 184,
+    "completion": 61
+  },
+  "time": "2026-11-22T19:06:50+00:00"
+}

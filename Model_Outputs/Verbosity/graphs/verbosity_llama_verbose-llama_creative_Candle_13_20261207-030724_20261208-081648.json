@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Candle_13_20261207-030724.json",
+  "object": "Candle",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bottle or jar stopper",
+      "explanation": "In instances where a temporary yet effective means of preserving the contents of a bottle or jar is required, a candle can be repurposed to serve as a rudimentary yet efficacious stopper, thereby affording a measure of protection against the ingress of moisture. To achieve this, one must first melt the wax comprising the candle, allowing it to attain a state of liquidity, whereupon it can be carefully dripped around the periphery of a cork or cap, thus forming a seal that, while not necessarily permanent, is nonetheless resistant to the detrimental effects of moisture, thereby ensuring the contents of the vessel remain in a satisfactory condition for a limited duration.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"liquid_wax\", \"concept\": \"Liquid Wax\"},\n    {\"id\": \"seal\", \"concept\": \"Seal\"},\n    {\"id\": \"moisture_resistance\", \"concept\": \"Moisture Resistance\"},\n    {\"id\": \"use\", \"concept\": \"Bottle or jar stopper\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"liquid_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"liquid_wax\", \"target\": \"seal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"seal\", \"target\": \"moisture_resistance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"moisture_resistance\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_15_20261207-031301.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden doorstop",
+      "explanation": "Place the brick firmly on the ground against the base of a garden gate or shed door so that it acts as a simple doorstop. Its weight can help hold the door in an open position while you move through the area or work nearby, and it can also keep the door from swinging or shifting when it is caught by the wind.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"weight\", \"concept\": \"weight\"},\n    {\"id\": \"firmly_on_ground\", \"concept\": \"firmly on ground\"},\n    {\"id\": \"against_door\", \"concept\": \"against door\"},\n    {\"id\": \"holding_door_open\", \"concept\": \"holding door open\"},\n    {\"id\": \"preventing_door_swing\", \"concept\": \"preventing door swing\"},\n    {\"id\": \"use\", \"concept\": \"Garden doorstop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"firmly_on_ground\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"firmly_on_ground\", \"target\": \"against_door\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"weight\", \"target\": \"holding_door_open\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"weight\", \"target\": \"preventing_door_swing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"against_door\", \"target\": \"holding_door_open\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"against_door\", \"target\": \"preventing_door_swing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_door_open\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"preventing_door_swing\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

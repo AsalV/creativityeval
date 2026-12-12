@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_16_20261207-030616.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paperweight",
+      "explanation": "By strategically positioning the brick upon a collection of papers, a tablecloth, or other similarly lightweight outdoor materials, one can effectively prevent these items from being displaced or otherwise disturbed by the vagaries of the wind, thereby maintaining their stability and ensuring they remain in their intended location, secured firmly in place beneath the weighty presence of the brick.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"weight\", \"concept\": \"weight\"},\n    {\"id\": \"positioning\", \"concept\": \"positioning on top\"},\n    {\"id\": \"pressure\", \"concept\": \"pressure on surface\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"use\", \"concept\": \"Paperweight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"pressure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"positioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"positioning\", \"target\": \"pressure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pressure\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

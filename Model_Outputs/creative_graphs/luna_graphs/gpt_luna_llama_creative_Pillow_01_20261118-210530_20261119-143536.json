@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "llama_creative_Pillow_01_20261118-210530.json",
+  "object": "Pillow",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Fort or Castle Building Block",
+      "explanation": "A pillow can be used as a soft building block to construct forts or castles, especially for kids, providing a comfortable and safe structure.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Construct forts or castles\"},{\"id\":\"softness\",\"concept\":\"Softness\"},{\"id\":\"stacking\",\"concept\":\"Stacking as a building block\"},{\"id\":\"cushioning\",\"concept\":\"Cushioning\"},{\"id\":\"impact_protection\",\"concept\":\"Impact protection\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"softness\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"softness\",\"target\":\"stacking\",\"relation\":\"AFFORDS\"},{\"source\":\"stacking\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"cushioning\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"cushioning\",\"target\":\"impact_protection\",\"relation\":\"RESULTS_IN\"},{\"source\":\"impact_protection\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pet Bed or Cushion",
+      "explanation": "Pillows can be repurposed as beds or cushions for pets, offering them a comfortable place to rest.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Provide a resting surface for pets\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Photo Prop or Display Stand",
+      "explanation": "A pillow can be used as a prop or stand to display decorative items or photographs, adding a touch of comfort and warmth to the display.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"n1\",\"concept\":\"cushioned surface\"},{\"id\":\"n2\",\"concept\":\"supporting decorative items or photographs\"},{\"id\":\"use\",\"concept\":\"Photo Prop or Display Stand\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Soundproofing Material",
+      "explanation": "Pillows can be used to help soundproof a room by placing them against doors or walls to absorb sound.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"placement\",\"concept\":\"Placement against doors or walls\"},{\"id\":\"absorption\",\"concept\":\"Sound absorption\"},{\"id\":\"use\",\"concept\":\"Soundproofing Material\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"absorption\",\"relation\":\"RESULTS_IN\"},{\"source\":\"absorption\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Exercise or Yoga Prop",
+      "explanation": "Pillows can be used as props during exercise or yoga to provide support or cushioning for various poses.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"property1\",\"concept\":\"soft padded surface\"},{\"id\":\"state1\",\"concept\":\"support for body positions\"},{\"id\":\"state2\",\"concept\":\"cushioning for body positions\"},{\"id\":\"use\",\"concept\":\"Exercise or Yoga Prop\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"property1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"property1\",\"target\":\"state1\",\"relation\":\"AFFORDS\"},{\"source\":\"property1\",\"target\":\"state2\",\"relation\":\"AFFORDS\"},{\"source\":\"state1\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"state2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Drop Cloth or Painting Surface Protector",
+      "explanation": "A pillow can be used to protect surfaces from paint spills or stains when used as a drop cloth or placed under a painting surface.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"protect surfaces from paint spills or stains\"},{\"id\":\"n1\",\"concept\":\"use as a drop cloth\"},{\"id\":\"n2\",\"concept\":\"placement under a painting surface\"},{\"id\":\"n3\",\"concept\":\"paint spill or stain interception\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Draft Stopper",
+      "explanation": "Pillows can be placed at the bottom of doors to prevent cold air from entering or warm air from escaping, acting as a simple draft stopper.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"placement\",\"concept\":\"placement at the bottom of a door\"},{\"id\":\"gap_coverage\",\"concept\":\"coverage of the door gap\"},{\"id\":\"air_blockage\",\"concept\":\"blocked air passage\"},{\"id\":\"use\",\"concept\":\"prevent cold air from entering or warm air from escaping\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"gap_coverage\",\"relation\":\"RESULTS_IN\"},{\"source\":\"gap_coverage\",\"target\":\"air_blockage\",\"relation\":\"RESULTS_IN\"},{\"source\":\"air_blockage\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Theater or Puppet Show Prop",
+      "explanation": "Pillows can be used as props in theater or puppet shows to add a touch of realism or comfort to the performance.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Add realism or comfort to a theater or puppet show performance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Packing Material for Fragile Items",
+      "explanation": "Pillows can be used to protect fragile items during shipping or storage by wrapping them around the items to cushion potential impacts.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"p1\",\"concept\":\"Soft compressibility\"},{\"id\":\"a1\",\"concept\":\"Wrapping around fragile items\"},{\"id\":\"a2\",\"concept\":\"Cushioning potential impacts\"},{\"id\":\"use\",\"concept\":\"Packing material for fragile items\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Outdoor Seating Cushion",
+      "explanation": "Pillows can be taken outdoors and used as cushions for outdoor seating, making the seating more comfortable.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"portable\",\"concept\":\"Portability\"},{\"id\":\"soft\",\"concept\":\"Softness\"},{\"id\":\"cushioning\",\"concept\":\"Cushioning\"},{\"id\":\"use\",\"concept\":\"More comfortable outdoor seating\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"portable\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"soft\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"soft\",\"target\":\"cushioning\",\"relation\":\"AFFORDS\"},{\"source\":\"cushioning\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

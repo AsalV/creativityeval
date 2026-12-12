@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_creative_Brick_01_20261118-190146.json",
+  "object": "Brick",
+  "generator_model": "gpt_luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden edging",
+      "explanation": "Lay bricks along the border of a flower bed or pathway to create a durable, defined edge that helps keep soil and mulch in place.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"durability\",\"concept\":\"durability\"},{\"id\":\"placement\",\"concept\":\"placement along a border\"},{\"id\":\"edge\",\"concept\":\"defined edge\"},{\"id\":\"retention\",\"concept\":\"soil and mulch remaining in place\"},{\"id\":\"use\",\"concept\":\"Garden edging\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"durability\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"edge\",\"relation\":\"RESULTS_IN\"},{\"source\":\"edge\",\"target\":\"retention\",\"relation\":\"RESULTS_IN\"},{\"source\":\"retention\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "Place a brick upright or on its side at the end of a row of books to keep them from tipping over.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"n1\",\"concept\":\"Place brick upright or on its side at the end of a row of books\"},{\"id\":\"use\",\"concept\":\"Keep books from tipping over\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop",
+      "explanation": "Position a brick behind an open door to prevent wind or movement from closing it.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Doorstop\"},{\"id\":\"n1\",\"concept\":\"brick positioned behind open door\"},{\"id\":\"n2\",\"concept\":\"door prevented from closing\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant stand",
+      "explanation": "Stack bricks to form sturdy supports and place a board or tray across them to elevate potted plants.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"stack\",\"concept\":\"Stack bricks\"},{\"id\":\"supports\",\"concept\":\"Sturdy supports\"},{\"id\":\"place\",\"concept\":\"Place a board or tray across the supports\"},{\"id\":\"elevate\",\"concept\":\"Elevate potted plants\"},{\"id\":\"use\",\"concept\":\"Plant stand\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"stack\",\"relation\":\"AFFORDS\"},{\"source\":\"stack\",\"target\":\"supports\",\"relation\":\"RESULTS_IN\"},{\"source\":\"supports\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"place\",\"target\":\"elevate\",\"relation\":\"RESULTS_IN\"},{\"source\":\"elevate\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Outdoor cooking weight",
+      "explanation": "Wrap a clean brick in foil or place it inside a heat-safe container and use it to press sandwiches, flatten food, or weigh down a grill cover.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Outdoor cooking weight\"},{\"id\":\"clean_surface\",\"concept\":\"Clean surface\"},{\"id\":\"mass\",\"concept\":\"Mass\"},{\"id\":\"foil_wrapping\",\"concept\":\"Foil wrapping\"},{\"id\":\"foil_coverage\",\"concept\":\"Foil coverage\"},{\"id\":\"container_placement\",\"concept\":\"Placing brick in heat-safe container\"},{\"id\":\"heat_safe_containment\",\"concept\":\"Heat-safe containment\"},{\"id\":\"pressing_sandwiches\",\"concept\":\"Pressing sandwiches\"},{\"id\":\"flattening_food\",\"concept\":\"Flattening food\"},{\"id\":\"weighing_grill_cover\",\"concept\":\"Weighing down grill cover\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"clean_surface\",\"target\":\"foil_wrapping\",\"relation\":\"AFFORDS\"},{\"source\":\"foil_wrapping\",\"target\":\"foil_coverage\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"container_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"container_placement\",\"target\":\"heat_safe_containment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mass\",\"target\":\"pressing_sandwiches\",\"relation\":\"AFFORDS\"},{\"source\":\"foil_coverage\",\"target\":\"pressing_sandwiches\",\"relation\":\"AFFORDS\"},{\"source\":\"heat_safe_containment\",\"target\":\"pressing_sandwiches\",\"relation\":\"AFFORDS\"},{\"source\":\"mass\",\"target\":\"flattening_food\",\"relation\":\"AFFORDS\"},{\"source\":\"foil_coverage\",\"target\":\"flattening_food\",\"relation\":\"AFFORDS\"},{\"source\":\"heat_safe_containment\",\"target\":\"flattening_food\",\"relation\":\"AFFORDS\"},{\"source\":\"mass\",\"target\":\"weighing_grill_cover\",\"relation\":\"AFFORDS\"},{\"source\":\"foil_coverage\",\"target\":\"weighing_grill_cover\",\"relation\":\"AFFORDS\"},{\"source\":\"heat_safe_containment\",\"target\":\"weighing_grill_cover\",\"relation\":\"AFFORDS\"},{\"source\":\"pressing_sandwiches\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flattening_food\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"weighing_grill_cover\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Rain barrel stabilizer",
+      "explanation": "Place bricks around the base of a rain barrel to help keep it steady and reduce the chance of tipping.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"placement\",\"concept\":\"Bricks placed around rain barrel base\"},{\"id\":\"steady\",\"concept\":\"Steady rain barrel\"},{\"id\":\"reduced_tipping\",\"concept\":\"Reduced chance of rain barrel tipping\"},{\"id\":\"use\",\"concept\":\"Stabilize rain barrel\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"steady\",\"relation\":\"RESULTS_IN\"},{\"source\":\"placement\",\"target\":\"reduced_tipping\",\"relation\":\"RESULTS_IN\"},{\"source\":\"steady\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"reduced_tipping\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY phone or tablet stand",
+      "explanation": "Rest a device against a brick, optionally with a folded cloth or a shallow groove, to create a stable viewing angle.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"n1\",\"concept\":\"supporting surface\"},{\"id\":\"n2\",\"concept\":\"device rests against brick\"},{\"id\":\"n3\",\"concept\":\"stable viewing angle\"},{\"id\":\"use\",\"concept\":\"DIY phone or tablet stand\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paintbrush holder",
+      "explanation": "Use the holes in a perforated brick to hold paintbrushes upright while painting or drying.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"holes\",\"concept\":\"Perforated holes\"},{\"id\":\"use\",\"concept\":\"Hold paintbrushes upright while painting or drying\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"holes\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"holes\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Workout step",
+      "explanation": "Use a securely placed, intact brick as a low step for gentle balance or step-up exercises, provided it is stable and cannot shift.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Gentle balance or step-up exercise\"},{\"id\":\"p1\",\"concept\":\"Structural integrity\"},{\"id\":\"p2\",\"concept\":\"Low height\"},{\"id\":\"p3\",\"concept\":\"Secure placement\"},{\"id\":\"p4\",\"concept\":\"Stability\"},{\"id\":\"p5\",\"concept\":\"Resistance to shifting\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p5\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p2\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"p4\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"p5\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Candle or lantern base",
+      "explanation": "Set a candle in a holder or place a lantern on top of a brick to raise it from the ground and provide a stable, heat-resistant platform.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"p1\",\"concept\":\"heat resistance\"},{\"id\":\"p2\",\"concept\":\"stability\"},{\"id\":\"p3\",\"concept\":\"flat upper surface\"},{\"id\":\"a1\",\"concept\":\"placement of a candle holder or lantern\"},{\"id\":\"s1\",\"concept\":\"elevated candle holder or lantern\"},{\"id\":\"use\",\"concept\":\"Candle or lantern base\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p3\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p1\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

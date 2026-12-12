@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "gpt_luna_creative_Pillow_01_20261118-210835.json",
+  "object": "Pillow",
+  "generator_model": "gpt_luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Laptop stand",
+      "explanation": "Place the pillow under a laptop to raise the screen and improve viewing comfort, especially when working from a bed or sofa.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"height\", \"concept\": \"Height\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"laptop_position\", \"concept\": \"Laptop position\"},\n    {\"id\": \"screen_height\", \"concept\": \"Screen height\"},\n    {\"id\": \"viewing_angle\", \"concept\": \"Viewing angle\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"use\", \"concept\": \"Laptop stand\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"height\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"height\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"laptop_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"laptop_position\", \"target\": \"screen_height\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"screen_height\", \"target\": \"viewing_angle\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"viewing_angle\", \"target\": \"comfort\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Knee support during exercise",
+      "explanation": "Use the pillow beneath your knees during floor exercises, stretching, or yoga to cushion joints and reduce pressure.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Knee support during exercise\"},\n    {\"id\": \"placement\", \"concept\": \"Being beneath knees\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning joints\"},\n    {\"id\": \"pressure_reduction\", \"concept\": \"Reducing pressure\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement\", \"target\": \"cushioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cushioning\", \"target\": \"pressure_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pressure_reduction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Door draft blocker",
+      "explanation": "Position a long pillow or body pillow along the bottom of a door to help reduce drafts, dust, and outside noise.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Door draft blocker\"},\n    {\"id\": \"long shape\", \"concept\": \"long shape\"},\n    {\"id\": \"positioned at door bottom\", \"concept\": \"positioned at door bottom\"},\n    {\"id\": \"blocking drafts\", \"concept\": \"blocking drafts\"},\n    {\"id\": \"reducing dust entry\", \"concept\": \"reducing dust entry\"},\n    {\"id\": \"reducing outside noise\", \"concept\": \"reducing outside noise\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"long shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"long shape\", \"target\": \"positioned at door bottom\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"positioned at door bottom\", \"target\": \"blocking drafts\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioned at door bottom\", \"target\": \"reducing dust entry\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioned at door bottom\", \"target\": \"reducing outside noise\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"blocking drafts\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"reducing dust entry\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"reducing outside noise\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary window-seat cushion",
+      "explanation": "Place the pillow on a sturdy window ledge or bench to create a softer, more comfortable reading spot.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Temporary window-seat cushion\"},\n    {\"id\": \"placement\", \"concept\": \"Placement on a surface\"},\n    {\"id\": \"window ledge\", \"concept\": \"Sturdy window ledge\"},\n    {\"id\": \"softness\", \"concept\": \"Softer surface\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfortable reading spot\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement\", \"target\": \"softness\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"window ledge\", \"target\": \"placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"softness\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Photography prop",
+      "explanation": "Arrange the pillow as a background element, posing aid, or soft support for products, pets, or portrait subjects.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Photography prop\"},\n    {\"id\": \"arrangement\", \"concept\": \"Arrangement as background element\"},\n    {\"id\": \"posing_aid\", \"concept\": \"Posing aid\"},\n    {\"id\": \"soft_support\", \"concept\": \"Soft support\"},\n    {\"id\": \"shape\", \"concept\": \"Shape\"},\n    {\"id\": \"softness\", \"concept\": \"Softness\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"shape\", \"target\": \"arrangement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"softness\", \"target\": \"soft_support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"arrangement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"posing_aid\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soft_support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Packing material",
+      "explanation": "Wrap fragile items in pillowcases or surround them with pillows inside a box to provide cushioning during a move.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Packing material\"},\n    {\"id\": \"pillowcase\", \"concept\": \"Pillowcase\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"surrounding\", \"concept\": \"Surrounding fragile items\"},\n    {\"id\": \"fragile_items\", \"concept\": \"Fragile items\"},\n    {\"id\": \"box\", \"concept\": \"Box\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"pillowcase\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"pillowcase\", \"target\": \"surrounding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"surrounding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"surrounding\", \"target\": \"cushioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cushioning\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fragile_items\", \"target\": \"surrounding\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"box\", \"target\": \"surrounding\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Camping comfort pad",
+      "explanation": "Use the pillow under your head, lower back, or knees to add comfort inside a tent, provided it stays dry and clean.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Camping comfort pad\"},\n    {\"id\": \"placement\", \"concept\": \"Placement under head, lower back, or knees\"},\n    {\"id\": \"comfort\", \"concept\": \"Added comfort\"},\n    {\"id\": \"dryness\", \"concept\": \"Dryness\"},\n    {\"id\": \"cleanliness\", \"concept\": \"Cleanliness\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"dryness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"dryness\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"cleanliness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cleanliness\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Makeshift meditation cushion",
+      "explanation": "Fold or stack the pillow to elevate your hips while sitting cross-legged, helping create a more comfortable posture.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Makeshift meditation cushion\"},\n    {\"id\": \"foldability\", \"concept\": \"Foldability\"},\n    {\"id\": \"stackability\", \"concept\": \"Stackability\"},\n    {\"id\": \"elevation\", \"concept\": \"Elevation of hips\"},\n    {\"id\": \"comfortable_posture\", \"concept\": \"Comfortable posture\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"foldability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"stackability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"foldability\", \"target\": \"elevation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stackability\", \"target\": \"elevation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"elevation\", \"target\": \"comfortable_posture\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfortable_posture\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pet bed insert",
+      "explanation": "Place the pillow inside a washable cover or sturdy crate to provide a soft resting surface for a pet.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"softness\", \"concept\": \"Softness\"},\n    {\"id\": \"resting_surface\", \"concept\": \"Resting surface\"},\n    {\"id\": \"use\", \"concept\": \"Pet bed insert\"},\n    {\"id\": \"washable_cover\", \"concept\": \"Washable cover\"},\n    {\"id\": \"crate\", \"concept\": \"Crate\"},\n    {\"id\": \"containment\", \"concept\": \"Containment\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"resting_surface\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"resting_surface\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"washable_cover\", \"target\": \"containment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"crate\", \"target\": \"containment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"containment\", \"target\": \"resting_surface\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"containment\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Furniture corner protector",
+      "explanation": "Secure the pillow around a sharp furniture edge with fabric ties or a cover to create temporary padding in areas where children play.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"sharp_edge\", \"concept\": \"Sharp Edge\"},\n    {\"id\": \"padding\", \"concept\": \"Padding\"},\n    {\"id\": \"softness\", \"concept\": \"Softness\"},\n    {\"id\": \"securing\", \"concept\": \"Securing\"},\n    {\"id\": \"use\", \"concept\": \"Furniture Corner Protector\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"padding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"padding\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sharp_edge\", \"target\": \"securing\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"securing\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"securing\", \"target\": \"padding\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

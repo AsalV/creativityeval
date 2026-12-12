@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_25_20261207-030341.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Draft Blocker",
+      "explanation": "Lay one or more shoes along the bottom of a drafty door or window to reduce cold air flowing through gaps.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Draft Blocker\"},\n    {\"id\": \"placed_at_gap\", \"concept\": \"Positioned at gap\"},\n    {\"id\": \"blocking\", \"concept\": \"Blocking\"},\n    {\"id\": \"cold_air_flow\", \"concept\": \"Cold air flow\"},\n    {\"id\": \"reduction\", \"concept\": \"Reduction\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placed_at_gap\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placed_at_gap\", \"target\": \"blocking\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"blocking\", \"target\": \"reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cold_air_flow\", \"target\": \"reduction\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"blocking\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

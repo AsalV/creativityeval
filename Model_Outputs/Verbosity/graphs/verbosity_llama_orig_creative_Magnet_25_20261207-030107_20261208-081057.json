@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_25_20261207-030107.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paintbrush and tool holder",
+      "explanation": "Attach a magnet strip to a workshop wall or easel to hold metal-handled tools, palette knives, tweezers, scissors, and other small metal items.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Paintbrush and tool holder\"},\n    {\"id\": \"magnet_strip\", \"concept\": \"Magnet strip\"},\n    {\"id\": \"magnetic_property\", \"concept\": \"Magnetic property\"},\n    {\"id\": \"attaching\", \"concept\": \"Attaching to wall or easel\"},\n    {\"id\": \"holding_metal_items\", \"concept\": \"Holding metal items\"},\n    {\"id\": \"metal_handled_tools\", \"concept\": \"Metal handled tools\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnet_strip\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnet_strip\", \"target\": \"magnetic_property\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_property\", \"target\": \"holding_metal_items\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"magnet_strip\", \"target\": \"attaching\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attaching\", \"target\": \"holding_metal_items\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_metal_items\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_handled_tools\", \"target\": \"holding_metal_items\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_29_20261207-025752.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Campfire Cooking Support",
+      "explanation": "Arrange several bricks around a fire to support a grill grate or cooking pan above the heat.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Campfire Cooking Support\"},\n    {\"id\": \"arrangement\", \"concept\": \"Arrangement around a fire\"},\n    {\"id\": \"support\", \"concept\": \"Support for objects\"},\n    {\"id\": \"height\", \"concept\": \"Elevation above the heat\"},\n    {\"id\": \"grill_grate\", \"concept\": \"Grill grate or cooking pan\"},\n    {\"id\": \"stability\", \"concept\": \"Stability of the arrangement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arrangement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"arrangement\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"arrangement\", \"target\": \"height\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"height\", \"target\": \"grill_grate\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"support\", \"target\": \"grill_grate\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"grill_grate\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

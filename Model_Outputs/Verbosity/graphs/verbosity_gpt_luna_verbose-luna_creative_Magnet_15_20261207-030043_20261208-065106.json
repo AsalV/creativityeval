@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_15_20261207-030043.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Reusable refrigerator labels",
+      "explanation": "Magnets can be attached to the backs of labeled cards or small whiteboard pieces so that the cards or pieces can be placed on a refrigerator or another steel appliance. This makes it possible to display notes about groceries, chores, or reminders in a visible location while also allowing those notes to be moved, rearranged, removed, and reused as needed.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Display, move, rearrange, remove, and reuse labeled notes on steel appliances\"},{\"id\":\"magnetic_attraction\",\"concept\":\"Magnetic attraction\"},{\"id\":\"attach_magnet_to_card\",\"concept\":\"Attachment of a magnet to the back of a labeled card or whiteboard piece\"},{\"id\":\"steel_appliance_surface\",\"concept\":\"Ferromagnetic appliance surface\"},{\"id\":\"place_card_on_appliance\",\"concept\":\"Placement of a labeled card or whiteboard piece on an appliance surface\"},{\"id\":\"displayed_note\",\"concept\":\"Displayed note on an appliance surface\"},{\"id\":\"move_note\",\"concept\":\"Movement of a displayed note\"},{\"id\":\"rearrange_note\",\"concept\":\"Rearrangement of displayed notes\"},{\"id\":\"remove_note\",\"concept\":\"Removal of a displayed note\"},{\"id\":\"reuse_note\",\"concept\":\"Reuse of a labeled note\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_attraction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_attraction\",\"target\":\"attach_magnet_to_card\",\"relation\":\"AFFORDS\"},{\"source\":\"attach_magnet_to_card\",\"target\":\"place_card_on_appliance\",\"relation\":\"AFFORDS\"},{\"source\":\"steel_appliance_surface\",\"target\":\"place_card_on_appliance\",\"relation\":\"AFFORDS\"},{\"source\":\"place_card_on_appliance\",\"target\":\"displayed_note\",\"relation\":\"RESULTS_IN\"},{\"source\":\"displayed_note\",\"target\":\"move_note\",\"relation\":\"AFFORDS\"},{\"source\":\"displayed_note\",\"target\":\"rearrange_note\",\"relation\":\"AFFORDS\"},{\"source\":\"displayed_note\",\"target\":\"remove_note\",\"relation\":\"AFFORDS\"},{\"source\":\"remove_note\",\"target\":\"reuse_note\",\"relation\":\"RESULTS_IN\"},{\"source\":\"move_note\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"rearrange_note\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"remove_note\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reuse_note\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

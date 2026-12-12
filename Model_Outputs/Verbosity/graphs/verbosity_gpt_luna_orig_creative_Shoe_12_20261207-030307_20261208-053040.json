@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Shoe_12_20261207-030307.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "Place the shoe in front of a door to keep it propped open. A heavier shoe works best.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"keep door propped open\"},{\"id\":\"mass\",\"concept\":\"greater mass\"},{\"id\":\"place\",\"concept\":\"place shoe in front of door\"},{\"id\":\"position\",\"concept\":\"shoe in front of door\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"place\",\"target\":\"position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"position\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"mass\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

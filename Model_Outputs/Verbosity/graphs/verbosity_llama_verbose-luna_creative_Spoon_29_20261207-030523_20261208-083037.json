@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_29_20261207-030523.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paint palette and mixer",
+      "explanation": "Use the spoon’s bowl as a small container for holding a limited amount of paint, glue, or dye. Once the material has been placed in the bowl, use the spoon’s handle to stir it, combine it, or mix it as needed.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Paint palette and mixer\"},\n    {\"id\": \"bowl\", \"concept\": \"Bowl shape\"},\n    {\"id\": \"container\", \"concept\": \"Container\"},\n    {\"id\": \"handle\", \"concept\": \"Handle shape\"},\n    {\"id\": \"stirring\", \"concept\": \"Stirring action\"},\n    {\"id\": \"material\", \"concept\": \"Material presence\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"bowl\", \"target\": \"container\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"container\", \"target\": \"material\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"handle\", \"target\": \"stirring\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stirring\", \"target\": \"material\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"material\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

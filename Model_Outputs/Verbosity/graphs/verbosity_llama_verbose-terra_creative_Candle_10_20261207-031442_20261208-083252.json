@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_10_20261207-031442.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Miniature mold material",
+      "explanation": "Candle wax can be melted and poured into small, heat-safe molds to form a variety of temporary miniature items. Once the wax cools and solidifies, it can take the shape of decorative figures, simple charms, small ornaments, or practice models. Because the material can be melted again after use, the same wax may be reshaped repeatedly into new forms whenever a different design or model is wanted.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"pouring\", \"concept\": \"Pouring\"},\n    {\"id\": \"solidifying\", \"concept\": \"Solidifying\"},\n    {\"id\": \"shape_taking\", \"concept\": \"Taking shape\"},\n    {\"id\": \"remelting\", \"concept\": \"Remelting\"},\n    {\"id\": \"reshaping\", \"concept\": \"Reshaping\"},\n    {\"id\": \"use\", \"concept\": \"Miniature mold material\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melting\", \"target\": \"pouring\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pouring\", \"target\": \"solidifying\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"solidifying\", \"target\": \"shape_taking\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"shape_taking\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax\", \"target\": \"remelting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"remelting\", \"target\": \"reshaping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"reshaping\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

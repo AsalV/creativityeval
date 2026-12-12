@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_08_20261207-043448.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Makeshift meditation cushion",
+      "explanation": "To use a pillow as a makeshift meditation cushion, fold it over or stack it in a way that creates a raised, supportive surface to sit on. Place the pillow beneath your hips while sitting cross-legged, so that your hips are slightly elevated above the floor. This added elevation can help make the seated position feel more comfortable and easier to maintain during meditation.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Makeshift meditation cushion\"},\n    {\"id\": \"folding\", \"concept\": \"Folding\"},\n    {\"id\": \"stacking\", \"concept\": \"Stacking\"},\n    {\"id\": \"raised_surface\", \"concept\": \"Raised surface\"},\n    {\"id\": \"supportive_surface\", \"concept\": \"Supportive surface\"},\n    {\"id\": \"elevation\", \"concept\": \"Elevation of hips\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort in seated position\"},\n    {\"id\": \"sitting_cross_legged\", \"concept\": \"Sitting cross-legged\"},\n    {\"id\": \"placement_beneath_hips\", \"concept\": \"Placement beneath hips\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"folding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"stacking\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"folding\", \"target\": \"raised_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stacking\", \"target\": \"raised_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"raised_surface\", \"target\": \"supportive_surface\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"supportive_surface\", \"target\": \"placement_beneath_hips\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sitting_cross_legged\", \"target\": \"placement_beneath_hips\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"placement_beneath_hips\", \"target\": \"elevation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"elevation\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

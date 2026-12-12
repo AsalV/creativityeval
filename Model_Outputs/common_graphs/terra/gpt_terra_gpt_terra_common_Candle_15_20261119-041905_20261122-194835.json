@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Candle_15_20261119-041905.json",
+  "object": "Candle",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Lighting",
+      "explanation": "A candle produces light when its wick is lit. Heat melts nearby wax, the wick draws the liquid wax upward, and the wax vapor burns to create a flame.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Lighting\"},{\"id\":\"wick\",\"concept\":\"wick\"},{\"id\":\"lit_wick\",\"concept\":\"wick ignition\"},{\"id\":\"heat\",\"concept\":\"heat\"},{\"id\":\"wax\",\"concept\":\"wax\"},{\"id\":\"liquid_wax\",\"concept\":\"liquid wax\"},{\"id\":\"wax_draw\",\"concept\":\"liquid wax upward movement\"},{\"id\":\"wax_vapor\",\"concept\":\"wax vapor\"},{\"id\":\"wax_burning\",\"concept\":\"wax vapor combustion\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"light\",\"concept\":\"light\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wick\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wick\",\"target\":\"lit_wick\",\"relation\":\"AFFORDS\"},{\"source\":\"lit_wick\",\"target\":\"heat\",\"relation\":\"RESULTS_IN\"},{\"source\":\"heat\",\"target\":\"liquid_wax\",\"relation\":\"MODIFIES\"},{\"source\":\"wax\",\"target\":\"liquid_wax\",\"relation\":\"MODIFIES\"},{\"source\":\"liquid_wax\",\"target\":\"wax_draw\",\"relation\":\"AFFORDS\"},{\"source\":\"wick\",\"target\":\"wax_draw\",\"relation\":\"AFFORDS\"},{\"source\":\"wax_draw\",\"target\":\"wax_vapor\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_vapor\",\"target\":\"wax_burning\",\"relation\":\"AFFORDS\"},{\"source\":\"wax_burning\",\"target\":\"flame\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flame\",\"target\":\"light\",\"relation\":\"RESULTS_IN\"},{\"source\":\"light\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency illumination",
+      "explanation": "During power outages or when no electric light is available, a candle can provide temporary local light as long as it is placed securely and monitored.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"light\",\"concept\":\"temporary local light\"},{\"id\":\"placement\",\"concept\":\"placement\"},{\"id\":\"monitoring\",\"concept\":\"monitoring\"},{\"id\":\"use\",\"concept\":\"Emergency illumination\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"light\",\"relation\":\"RESULTS_IN\"},{\"source\":\"light\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decoration and ambience",
+      "explanation": "Candles create a warm, flickering glow that can make rooms, tables, and events feel more inviting or relaxing.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Decoration and ambience\"},{\"id\":\"n1\",\"concept\":\"warm, flickering glow\"},{\"id\":\"n2\",\"concept\":\"rooms, tables, and events feeling inviting or relaxing\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scenting a room",
+      "explanation": "Scented candles contain fragrance oils. As the wax warms and melts, the heat helps release fragrance molecules into the surrounding air.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Scenting a room\"},{\"id\":\"fragrance_oils\",\"concept\":\"fragrance oils\"},{\"id\":\"wax_warming\",\"concept\":\"wax warming\"},{\"id\":\"wax_melting\",\"concept\":\"wax melting\"},{\"id\":\"heat\",\"concept\":\"heat\"},{\"id\":\"fragrance_release\",\"concept\":\"release of fragrance molecules\"},{\"id\":\"surrounding_air\",\"concept\":\"surrounding air\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fragrance_oils\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"wax_warming\",\"relation\":\"AFFORDS\"},{\"source\":\"wax_warming\",\"target\":\"wax_melting\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_melting\",\"target\":\"heat\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heat\",\"target\":\"fragrance_release\",\"relation\":\"AFFORDS\"},{\"source\":\"fragrance_release\",\"target\":\"surrounding_air\",\"relation\":\"RESULTS_IN\"},{\"source\":\"surrounding_air\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Religious or ceremonial practice",
+      "explanation": "Candles are often lit as symbols of remembrance, prayer, celebration, devotion, or spiritual presence in many traditions.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Religious or ceremonial practice\"},{\"id\":\"lighting\",\"concept\":\"lighting\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"lighting\",\"relation\":\"AFFORDS\"},{\"source\":\"lighting\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Birthday celebrations",
+      "explanation": "Small candles are placed on a cake to represent a person's age or make a wish. They are lit briefly and usually blown out before serving.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"candle\"},{\"id\":\"use\",\"concept\":\"birthday celebrations\"},{\"id\":\"small_size\",\"concept\":\"small size\"},{\"id\":\"placement\",\"concept\":\"placement on a cake\"},{\"id\":\"lighting\",\"concept\":\"lighting\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"blowing_out\",\"concept\":\"blowing out\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"small_size\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"small_size\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"lighting\",\"relation\":\"AFFORDS\"},{\"source\":\"lighting\",\"target\":\"flame\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flame\",\"target\":\"blowing_out\",\"relation\":\"AFFORDS\"},{\"source\":\"blowing_out\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Aromatherapy and relaxation",
+      "explanation": "Candles made with calming fragrances, such as lavender or eucalyptus, may be used to create a relaxing atmosphere through their scent and soft light.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Aromatherapy and relaxation\"},{\"id\":\"fragrance\",\"concept\":\"lavender or eucalyptus fragrance\"},{\"id\":\"scent_release\",\"concept\":\"scent release\"},{\"id\":\"soft_light\",\"concept\":\"soft light emission\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fragrance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"fragrance\",\"target\":\"scent_release\",\"relation\":\"AFFORDS\"},{\"source\":\"scent_release\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"soft_light\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"soft_light\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Keeping food warm",
+      "explanation": "Tea lights or small candles can be placed beneath chafing dishes or fondue pots, where their heat helps keep food warm for a limited time.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Keeping food warm\"},{\"id\":\"p1\",\"concept\":\"heat\"},{\"id\":\"a1\",\"concept\":\"placing beneath chafing dishes or fondue pots\"},{\"id\":\"s1\",\"concept\":\"food warmth\"},{\"id\":\"s2\",\"concept\":\"limited time\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"s2\",\"relation\":\"MODIFIES\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wax sealing",
+      "explanation": "A candle flame melts sealing wax, which can be dripped onto an envelope or document and pressed with a seal to create a decorative closure.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Wax sealing\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"melt_wax\",\"concept\":\"melting sealing wax\"},{\"id\":\"molten_wax\",\"concept\":\"molten sealing wax\"},{\"id\":\"drip_wax\",\"concept\":\"dripping wax onto an envelope or document\"},{\"id\":\"wax_on_surface\",\"concept\":\"wax on an envelope or document\"},{\"id\":\"press_seal\",\"concept\":\"pressing wax with a seal\"},{\"id\":\"sealed_surface\",\"concept\":\"sealed envelope or document\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"melt_wax\",\"relation\":\"AFFORDS\"},{\"source\":\"melt_wax\",\"target\":\"molten_wax\",\"relation\":\"RESULTS_IN\"},{\"source\":\"molten_wax\",\"target\":\"drip_wax\",\"relation\":\"AFFORDS\"},{\"source\":\"drip_wax\",\"target\":\"wax_on_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_on_surface\",\"target\":\"press_seal\",\"relation\":\"AFFORDS\"},{\"source\":\"press_seal\",\"target\":\"sealed_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sealed_surface\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wax-based practical tasks",
+      "explanation": "Melted or rubbed candle wax can lubricate sticky drawers, zippers, screws, or threads because the wax reduces friction.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Wax-based practical tasks\"},{\"id\":\"wax\",\"concept\":\"candle wax\"},{\"id\":\"melting\",\"concept\":\"melting wax\"},{\"id\":\"rubbing\",\"concept\":\"rubbing wax\"},{\"id\":\"reduced_friction\",\"concept\":\"reduced friction\"},{\"id\":\"drawer\",\"concept\":\"sticky drawer\"},{\"id\":\"zipper\",\"concept\":\"zipper\"},{\"id\":\"screw\",\"concept\":\"screw\"},{\"id\":\"thread\",\"concept\":\"thread\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"melting\",\"relation\":\"AFFORDS\"},{\"source\":\"wax\",\"target\":\"rubbing\",\"relation\":\"AFFORDS\"},{\"source\":\"melting\",\"target\":\"reduced_friction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"rubbing\",\"target\":\"reduced_friction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_friction\",\"target\":\"drawer\",\"relation\":\"MODIFIES\"},{\"source\":\"reduced_friction\",\"target\":\"zipper\",\"relation\":\"MODIFIES\"},{\"source\":\"reduced_friction\",\"target\":\"screw\",\"relation\":\"MODIFIES\"},{\"source\":\"reduced_friction\",\"target\":\"thread\",\"relation\":\"MODIFIES\"},{\"source\":\"drawer\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"zipper\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"screw\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"thread\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

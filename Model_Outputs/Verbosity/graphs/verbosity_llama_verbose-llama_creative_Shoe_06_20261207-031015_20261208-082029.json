@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_06_20261207-031015.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Improvised phone stand",
+      "explanation": "By positioning a shoe in a strategic manner, an individual can effectively create a makeshift stand for their phone, thereby facilitating a hands-free viewing experience. To achieve this, one can either carefully lean their phone against the heel of the shoe, allowing it to rest at a stable angle, or alternatively, insert the phone into the shoe's opening, adjusting its position to attain the desired viewing orientation. In both instances, the shoe serves as a sturdy prop, holding the phone in place and enabling the user to peruse its screen without the need for manual support.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Improvised phone stand\"},\n    {\"id\": \"heel\", \"concept\": \"Heel\"},\n    {\"id\": \"opening\", \"concept\": \"Opening\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"phone_resting\", \"concept\": \"Phone resting at an angle\"},\n    {\"id\": \"phone_insertion\", \"concept\": \"Phone inserted into opening\"},\n    {\"id\": \"prop\", \"concept\": \"Sturdy prop\"},\n    {\"id\": \"hands_free\", \"concept\": \"Hands-free viewing\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heel\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"opening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heel\", \"target\": \"phone_resting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"opening\", \"target\": \"phone_insertion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"phone_resting\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"phone_insertion\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"prop\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"prop\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"prop\", \"target\": \"hands_free\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_creative_Pillow_02_20261118-210841.json",
+  "object": "Pillow",
+  "generator_model": "gpt_luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Knee pad for gardening",
+      "explanation": "Place the pillow on the ground and kneel on it while planting, weeding, or harvesting to cushion your knees and reduce strain.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"n1\",\"concept\":\"placing pillow on ground\"},{\"id\":\"n2\",\"concept\":\"pillow positioned on ground\"},{\"id\":\"n3\",\"concept\":\"kneeling on pillow\"},{\"id\":\"n4\",\"concept\":\"cushioned knees\"},{\"id\":\"n5\",\"concept\":\"reduced knee strain\"},{\"id\":\"use\",\"concept\":\"Knee pad for gardening\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary laptop stand",
+      "explanation": "Rest a laptop on the pillow to raise it closer to eye level and create a softer, more comfortable surface for working.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Temporary laptop stand\"},{\"id\":\"n1\",\"concept\":\"Softness\"},{\"id\":\"n2\",\"concept\":\"Supporting a laptop\"},{\"id\":\"n3\",\"concept\":\"Elevating a laptop\"},{\"id\":\"n4\",\"concept\":\"Creating a soft contact surface\"},{\"id\":\"n5\",\"concept\":\"Laptop closer to eye level\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Moving fragile objects",
+      "explanation": "Wrap delicate items in the pillow or place pillows around them inside a box to provide padding and reduce the risk of damage.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Moving fragile objects\"},{\"id\":\"wrap\",\"concept\":\"Wrapping delicate items\"},{\"id\":\"place\",\"concept\":\"Placing pillows around delicate items inside a box\"},{\"id\":\"padding\",\"concept\":\"Padding around delicate items\"},{\"id\":\"damage_reduction\",\"concept\":\"Reduced damage to delicate items\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wrap\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"wrap\",\"target\":\"padding\",\"relation\":\"RESULTS_IN\"},{\"source\":\"place\",\"target\":\"padding\",\"relation\":\"RESULTS_IN\"},{\"source\":\"padding\",\"target\":\"damage_reduction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"damage_reduction\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Draft blocker",
+      "explanation": "Lay the pillow along the bottom of a door or window to block cold air, dust, or outside noise from entering.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"action1\",\"concept\":\"Laying along the bottom of a door or window\"},{\"id\":\"state1\",\"concept\":\"Bottom gap covered\"},{\"id\":\"outcome1\",\"concept\":\"Cold air, dust, and outside noise blocked from entering\"},{\"id\":\"use\",\"concept\":\"Draft blocker\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"state1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state1\",\"target\":\"outcome1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"outcome1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Reading support",
+      "explanation": "Position the pillow behind your back or under your arms to create a comfortable support while reading in bed or on the floor.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"position_back\",\"concept\":\"Position pillow behind back\"},{\"id\":\"position_arms\",\"concept\":\"Position pillow under arms\"},{\"id\":\"back_arm_support\",\"concept\":\"Back and arm support\"},{\"id\":\"use\",\"concept\":\"Reading support\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"position_back\",\"relation\":\"AFFORDS\"},{\"source\":\"position_back\",\"target\":\"back_arm_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"position_arms\",\"relation\":\"AFFORDS\"},{\"source\":\"position_arms\",\"target\":\"back_arm_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"back_arm_support\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Picnic seat",
+      "explanation": "Place the pillow on the ground as a portable cushion that keeps you more comfortable and insulated during an outdoor picnic.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Provide a picnic seat\"},{\"id\":\"n1\",\"concept\":\"Portability\"},{\"id\":\"n2\",\"concept\":\"Cushioning\"},{\"id\":\"n3\",\"concept\":\"Thermal insulation\"},{\"id\":\"n4\",\"concept\":\"Place pillow on ground\"},{\"id\":\"n5\",\"concept\":\"Ground-supported cushion\"},{\"id\":\"n6\",\"concept\":\"Seated support\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sound dampener",
+      "explanation": "Position pillows around a small recording area or between a sound source and a wall to absorb some echoes and reduce reflected noise.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"placement\",\"concept\":\"Positioning around a recording area or between a sound source and a wall\"},{\"id\":\"absorption\",\"concept\":\"Absorption of reflected sound\"},{\"id\":\"reduced_echoes\",\"concept\":\"Reduced echoes\"},{\"id\":\"reduced_reflected_noise\",\"concept\":\"Reduced reflected noise\"},{\"id\":\"use\",\"concept\":\"Sound dampener\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"absorption\",\"relation\":\"RESULTS_IN\"},{\"source\":\"absorption\",\"target\":\"reduced_echoes\",\"relation\":\"RESULTS_IN\"},{\"source\":\"absorption\",\"target\":\"reduced_reflected_noise\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_reflected_noise\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop",
+      "explanation": "Tuck the pillow firmly under or against a lightweight door to keep it open without scratching the floor.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Doorstop\"},{\"id\":\"n1\",\"concept\":\"compressible material\"},{\"id\":\"n2\",\"concept\":\"placement under or against door\"},{\"id\":\"n3\",\"concept\":\"door resistance to movement\"},{\"id\":\"n4\",\"concept\":\"floor surface protection\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency arm or leg support",
+      "explanation": "Use the pillow to elevate or stabilize an injured limb while waiting for medical advice, helping reduce movement and swelling.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Emergency arm or leg support\"},{\"id\":\"elevate_limb\",\"concept\":\"Elevate injured limb\"},{\"id\":\"stabilize_limb\",\"concept\":\"Stabilize injured limb\"},{\"id\":\"reduced_movement\",\"concept\":\"Reduced limb movement\"},{\"id\":\"reduced_swelling\",\"concept\":\"Reduced limb swelling\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"elevate_limb\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"stabilize_limb\",\"relation\":\"AFFORDS\"},{\"source\":\"elevate_limb\",\"target\":\"reduced_swelling\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stabilize_limb\",\"target\":\"reduced_movement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"elevate_limb\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stabilize_limb\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pet bed",
+      "explanation": "Place the pillow in a protected corner or inside a pet-safe cover to create a soft resting spot for a small pet.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"p1\",\"concept\":\"softness\"},{\"id\":\"a1\",\"concept\":\"placement in a protected corner or pet-safe cover\"},{\"id\":\"s1\",\"concept\":\"protected soft resting spot\"},{\"id\":\"use\",\"concept\":\"Pet bed\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p1\",\"target\":\"s1\",\"relation\":\"MODIFIES\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

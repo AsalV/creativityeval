@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_14_20261207-043505.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Picnic seat",
+      "explanation": "Place the pillow on the ground at your picnic spot and use it as a portable seat cushion. Sitting on the pillow can provide a softer, more comfortable surface than sitting directly on the ground, while also creating an extra layer between you and the outdoor surface for added insulation during the picnic.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Picnic seat\"},{\"id\":\"place\",\"concept\":\"placing the pillow on the ground\"},{\"id\":\"ground_position\",\"concept\":\"pillow positioned on the ground\"},{\"id\":\"sit\",\"concept\":\"sitting on the pillow\"},{\"id\":\"soft_surface\",\"concept\":\"soft contact surface\"},{\"id\":\"layer\",\"concept\":\"layer between the person and the outdoor surface\"},{\"id\":\"insulation\",\"concept\":\"thermal insulation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"place\",\"target\":\"ground_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"ground_position\",\"target\":\"sit\",\"relation\":\"AFFORDS\"},{\"source\":\"sit\",\"target\":\"soft_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"ground_position\",\"target\":\"layer\",\"relation\":\"RESULTS_IN\"},{\"source\":\"layer\",\"target\":\"insulation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soft_surface\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"insulation\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Spoon_29_20261207-030521.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paint palette and mixer",
+      "explanation": "Use the bowl to hold a small amount of paint, glue, or dye, then use the handle to stir or mix the material.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"bowl\", \"concept\": \"bowl\"},\n    {\"id\": \"holding paint\", \"concept\": \"holding paint\"},\n    {\"id\": \"handle\", \"concept\": \"handle\"},\n    {\"id\": \"stirring\", \"concept\": \"stirring\"},\n    {\"id\": \"use\", \"concept\": \"Paint palette and mixer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"bowl\", \"target\": \"holding paint\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding paint\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"handle\", \"target\": \"stirring\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stirring\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

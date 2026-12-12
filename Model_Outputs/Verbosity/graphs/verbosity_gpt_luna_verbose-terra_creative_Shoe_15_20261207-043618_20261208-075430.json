@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_15_20261207-043618.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "Place the shoe at one end of a row of books so that it acts as a support and helps prevent the books from leaning over or falling sideways. The shoe should be positioned firmly against the outermost book, with its weight and shape providing a barrier that keeps the rest of the row upright. A boot or a sturdy sneaker is especially useful for this purpose, since its more substantial construction can offer greater stability than a lighter or softer shoe.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Keep row of books upright\"},{\"id\":\"weight\",\"concept\":\"Weight\"},{\"id\":\"shape\",\"concept\":\"Shape\"},{\"id\":\"construction\",\"concept\":\"Substantial construction\"},{\"id\":\"position\",\"concept\":\"Position against outermost book\"},{\"id\":\"barrier\",\"concept\":\"Barrier at end of book row\"},{\"id\":\"support\",\"concept\":\"Support for book row\"},{\"id\":\"prevention\",\"concept\":\"Prevention of leaning or sideways falling\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"shape\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"construction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"position\",\"relation\":\"AFFORDS\"},{\"source\":\"position\",\"target\":\"barrier\",\"relation\":\"RESULTS_IN\"},{\"source\":\"weight\",\"target\":\"barrier\",\"relation\":\"MODIFIES\"},{\"source\":\"shape\",\"target\":\"barrier\",\"relation\":\"MODIFIES\"},{\"source\":\"construction\",\"target\":\"support\",\"relation\":\"MODIFIES\"},{\"source\":\"barrier\",\"target\":\"support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support\",\"target\":\"prevention\",\"relation\":\"RESULTS_IN\"},{\"source\":\"prevention\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

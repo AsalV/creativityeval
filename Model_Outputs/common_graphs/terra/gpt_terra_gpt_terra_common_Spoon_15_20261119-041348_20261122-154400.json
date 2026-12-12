@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Spoon_15_20261119-041348.json",
+  "object": "Spoon",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating soups and liquids",
+      "explanation": "The bowl-shaped head holds a small amount of liquid, allowing it to be lifted from a bowl or cup to the mouth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Eating soups and liquids\"},{\"id\":\"prop1\",\"concept\":\"bowl-shaped head\"},{\"id\":\"state1\",\"concept\":\"small amount of liquid held\"},{\"id\":\"action1\",\"concept\":\"lifting liquid to the mouth\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"prop1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"prop1\",\"target\":\"state1\",\"relation\":\"AFFORDS\"},{\"source\":\"state1\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Eating soft foods",
+      "explanation": "A spoon can scoop foods such as yogurt, oatmeal, cereal, pudding, rice, and mashed potatoes without needing to pierce or cut them.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Eating soft foods\"},{\"id\":\"prop1\",\"concept\":\"scooping surface\"},{\"id\":\"action1\",\"concept\":\"scooping soft foods\"},{\"id\":\"state1\",\"concept\":\"soft foods held without piercing or cutting\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"prop1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"prop1\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"state1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring drinks",
+      "explanation": "Moving the spoon in circles mixes ingredients such as sugar, milk, cream, or flavoring into coffee, tea, or other beverages.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Stirring drinks\"},{\"id\":\"n1\",\"concept\":\"circular movement of the spoon\"},{\"id\":\"n2\",\"concept\":\"mixing of ingredients into beverages\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring cooking ingredients",
+      "explanation": "A spoon can move ingredients around a pot, bowl, or pan so they combine evenly and are less likely to stick in one place.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"stirring cooking ingredients\"},{\"id\":\"move_ingredients\",\"concept\":\"moving ingredients around a pot, bowl, or pan\"},{\"id\":\"combine_evenly\",\"concept\":\"ingredients combining evenly\"},{\"id\":\"stick_one_place\",\"concept\":\"ingredients sticking in one place\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"move_ingredients\",\"relation\":\"AFFORDS\"},{\"source\":\"move_ingredients\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"use\",\"target\":\"combine_evenly\",\"relation\":\"RESULTS_IN\"},{\"source\":\"use\",\"target\":\"stick_one_place\",\"relation\":\"MODIFIES\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "Standard measuring spoons hold fixed volumes, such as a teaspoon or tablespoon, for accurately adding spices, baking powder, or liquids.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Measuring ingredients\"},{\"id\":\"p1\",\"concept\":\"fixed volume\"},{\"id\":\"p2\",\"concept\":\"holding spices, baking powder, or liquids\"},{\"id\":\"a1\",\"concept\":\"adding ingredients\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"p2\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Serving food",
+      "explanation": "Larger spoons can transfer portions of foods like vegetables, sauces, casseroles, or side dishes from a serving dish to a plate.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Serving food\"},{\"id\":\"p1\",\"concept\":\"large size\"},{\"id\":\"a1\",\"concept\":\"transfer portions of food\"},{\"id\":\"s1\",\"concept\":\"food portions moved from a serving dish to a plate\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scooping and portioning",
+      "explanation": "The spoon's bowl can gather a roughly consistent amount of ingredients, helping divide foods such as cookie dough, ice cream, or fillings.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"scooping and portioning\"},{\"id\":\"n1\",\"concept\":\"bowl\"},{\"id\":\"n2\",\"concept\":\"gathering ingredients\"},{\"id\":\"n3\",\"concept\":\"roughly consistent amount of ingredients\"},{\"id\":\"n4\",\"concept\":\"dividing foods\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Skimming foam or fat",
+      "explanation": "A spoon can gently collect foam, oil, or fat floating on the surface of soups, stocks, and sauces without removing much liquid underneath.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"skimming foam or fat\"},{\"id\":\"collect\",\"concept\":\"collecting floating foam, oil, or fat\"},{\"id\":\"liquid\",\"concept\":\"removing little liquid underneath\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"collect\",\"relation\":\"AFFORDS\"},{\"source\":\"collect\",\"target\":\"liquid\",\"relation\":\"RESULTS_IN\"},{\"source\":\"collect\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tasting food while cooking",
+      "explanation": "A clean spoon can hold a small sample of food so a cook can check seasoning, texture, or temperature.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Tasting food while cooking\"},{\"id\":\"clean\",\"concept\":\"clean surface\"},{\"id\":\"hold_sample\",\"concept\":\"holding a small food sample\"},{\"id\":\"check_food\",\"concept\":\"checking seasoning, texture, or temperature\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"clean\",\"target\":\"hold_sample\",\"relation\":\"AFFORDS\"},{\"source\":\"hold_sample\",\"target\":\"check_food\",\"relation\":\"RESULTS_IN\"},{\"source\":\"check_food\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scraping bowls and containers",
+      "explanation": "The curved edge of a spoon can press against the inside of a bowl or jar to collect remaining food, batter, sauces, or spreads.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"scraping bowls and containers\"},{\"id\":\"n1\",\"concept\":\"curved edge\"},{\"id\":\"n2\",\"concept\":\"pressing against an inside surface\"},{\"id\":\"n3\",\"concept\":\"collecting remaining food, batter, sauces, or spreads\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

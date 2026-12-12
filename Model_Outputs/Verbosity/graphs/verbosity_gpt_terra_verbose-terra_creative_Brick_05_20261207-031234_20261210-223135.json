@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_05_20261207-031234.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Outdoor cooking weight",
+      "explanation": "A clean brick can be repurposed as a simple outdoor cooking weight when wrapped securely in aluminum foil or placed inside a heat-safe container. Once prepared this way, it can be set on top of sandwiches to press them down while they cook, helping keep them flattened and compact. It can also be used to apply weight to other foods that need to be held flat during cooking. In addition, the brick can serve as a practical weight for holding down a grill cover outdoors.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Outdoor cooking weight\"},{\"id\":\"clean\",\"concept\":\"clean surface\"},{\"id\":\"wrapped\",\"concept\":\"aluminum foil wrapping\"},{\"id\":\"contained\",\"concept\":\"heat-safe container placement\"},{\"id\":\"placed_on_sandwiches\",\"concept\":\"placement on top of sandwiches\"},{\"id\":\"presses_sandwiches\",\"concept\":\"downward pressure on sandwiches\"},{\"id\":\"flattened_sandwiches\",\"concept\":\"flattened sandwiches\"},{\"id\":\"compact_sandwiches\",\"concept\":\"compact sandwiches\"},{\"id\":\"placed_on_food\",\"concept\":\"placement on other foods\"},{\"id\":\"holds_food_flat\",\"concept\":\"foods held flat\"},{\"id\":\"placed_on_grill_cover\",\"concept\":\"placement on grill cover\"},{\"id\":\"holds_grill_cover\",\"concept\":\"grill cover held down\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"wrapped\",\"relation\":\"MODIFIES\"},{\"source\":\"obj\",\"target\":\"contained\",\"relation\":\"MODIFIES\"},{\"source\":\"wrapped\",\"target\":\"placed_on_sandwiches\",\"relation\":\"AFFORDS\"},{\"source\":\"contained\",\"target\":\"placed_on_sandwiches\",\"relation\":\"AFFORDS\"},{\"source\":\"placed_on_sandwiches\",\"target\":\"presses_sandwiches\",\"relation\":\"RESULTS_IN\"},{\"source\":\"presses_sandwiches\",\"target\":\"flattened_sandwiches\",\"relation\":\"RESULTS_IN\"},{\"source\":\"presses_sandwiches\",\"target\":\"compact_sandwiches\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wrapped\",\"target\":\"placed_on_food\",\"relation\":\"AFFORDS\"},{\"source\":\"contained\",\"target\":\"placed_on_food\",\"relation\":\"AFFORDS\"},{\"source\":\"placed_on_food\",\"target\":\"holds_food_flat\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"placed_on_grill_cover\",\"relation\":\"AFFORDS\"},{\"source\":\"placed_on_grill_cover\",\"target\":\"holds_grill_cover\",\"relation\":\"RESULTS_IN\"},{\"source\":\"presses_sandwiches\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"holds_food_flat\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"holds_grill_cover\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

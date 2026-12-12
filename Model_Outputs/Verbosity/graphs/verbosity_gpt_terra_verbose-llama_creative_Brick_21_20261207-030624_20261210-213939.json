@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_21_20261207-030624.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Tablecloth Anchor",
+      "explanation": "To effectively utilize a brick as a means of securing a tablecloth in an outdoor setting, one must first envelop the brick in a suitable cloth, thereby creating a weighted entity that is both functional and aesthetically considerate. Once this preparatory step is accomplished, the brick, now swathed in its cloth covering, can be strategically positioned at the corners of the tablecloth, where its substantial mass will serve to anchor the fabric firmly in place, thus preventing the capricious whims of the wind from disrupting the carefully arranged table setting by lifting the tablecloth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"brick\"},{\"id\":\"use\",\"concept\":\"tablecloth anchor\"},{\"id\":\"mass\",\"concept\":\"substantial mass\"},{\"id\":\"wrap\",\"concept\":\"enveloping in cloth\"},{\"id\":\"covering\",\"concept\":\"cloth covering\"},{\"id\":\"position\",\"concept\":\"positioning at tablecloth corners\"},{\"id\":\"anchor\",\"concept\":\"anchoring tablecloth fabric\"},{\"id\":\"prevent_lift\",\"concept\":\"preventing wind lifting the tablecloth\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"wrap\",\"relation\":\"AFFORDS\"},{\"source\":\"wrap\",\"target\":\"covering\",\"relation\":\"RESULTS_IN\"},{\"source\":\"covering\",\"target\":\"position\",\"relation\":\"AFFORDS\"},{\"source\":\"mass\",\"target\":\"anchor\",\"relation\":\"AFFORDS\"},{\"source\":\"position\",\"target\":\"anchor\",\"relation\":\"RESULTS_IN\"},{\"source\":\"anchor\",\"target\":\"prevent_lift\",\"relation\":\"RESULTS_IN\"},{\"source\":\"prevent_lift\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

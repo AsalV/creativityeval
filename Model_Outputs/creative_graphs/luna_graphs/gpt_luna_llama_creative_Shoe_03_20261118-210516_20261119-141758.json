@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "llama_creative_Shoe_03_20261118-210516.json",
+  "object": "Shoe",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pencil Holder",
+      "explanation": "A shoe can be used as a quirky pencil holder on a desk by simply placing it on its side and filling it with pens and pencils.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"side_placement\",\"concept\":\"placing on its side\"},{\"id\":\"side_orientation\",\"concept\":\"side orientation\"},{\"id\":\"filling\",\"concept\":\"filling with pens and pencils\"},{\"id\":\"use\",\"concept\":\"holding pens and pencils\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"side_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"side_placement\",\"target\":\"side_orientation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"side_orientation\",\"target\":\"filling\",\"relation\":\"AFFORDS\"},{\"source\":\"filling\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Planter",
+      "explanation": "A shoe can be repurposed as a planter for small plants by filling it with soil and planting a flower or herb, adding a touch of whimsy to a garden or indoor space.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Planter\"},{\"id\":\"n1\",\"concept\":\"Hollow interior\"},{\"id\":\"n2\",\"concept\":\"Filling with soil\"},{\"id\":\"n3\",\"concept\":\"Soil inside shoe\"},{\"id\":\"n4\",\"concept\":\"Planting a flower or herb\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY Drum",
+      "explanation": "A shoe can be used as a makeshift drum by filling it with beads or rice and using it as a shaker instrument, or by placing a piece of plastic or rubber over the top and using it as a drumhead.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"DIY Drum\"},{\"id\":\"n1\",\"concept\":\"Interior cavity\"},{\"id\":\"n2\",\"concept\":\"Filling shoe with beads or rice\"},{\"id\":\"n3\",\"concept\":\"Shaking shoe\"},{\"id\":\"n4\",\"concept\":\"Top opening\"},{\"id\":\"n5\",\"concept\":\"Placing plastic or rubber over top opening\"},{\"id\":\"n6\",\"concept\":\"Using plastic or rubber as drumhead\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Key Holder",
+      "explanation": "A shoe can be used as a key holder by attaching a hook or a small tray to the inside and hanging it near a door to keep keys organized.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"keep keys organized\"},{\"id\":\"n1\",\"concept\":\"interior cavity\"},{\"id\":\"n2\",\"concept\":\"attaching a hook or small tray\"},{\"id\":\"n3\",\"concept\":\"hook or small tray fixed inside shoe\"},{\"id\":\"n4\",\"concept\":\"hanging shoe near a door\"},{\"id\":\"n5\",\"concept\":\"shoe positioned near a door\"},{\"id\":\"n6\",\"concept\":\"holding keys\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "A shoe can be used as a bookend by placing it on a bookshelf to keep books upright and add a touch of personality to the decor.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Bookend\"},{\"id\":\"n1\",\"concept\":\"placing shoe on bookshelf\"},{\"id\":\"n2\",\"concept\":\"shoe on bookshelf\"},{\"id\":\"n3\",\"concept\":\"books upright\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pet Toy",
+      "explanation": "A shoe can be repurposed as a toy for pets by filling it with treats or catnip and using it as a puzzle toy or simply as a chew toy.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"fill\",\"concept\":\"Filling the shoe with treats or catnip\"},{\"id\":\"filled\",\"concept\":\"Interior containing treats or catnip\"},{\"id\":\"puzzle\",\"concept\":\"Puzzle manipulation\"},{\"id\":\"chew\",\"concept\":\"Chewing\"},{\"id\":\"use\",\"concept\":\"Pet Toy\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"filled\",\"relation\":\"RESULTS_IN\"},{\"source\":\"filled\",\"target\":\"puzzle\",\"relation\":\"AFFORDS\"},{\"source\":\"puzzle\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"filled\",\"target\":\"chew\",\"relation\":\"AFFORDS\"},{\"source\":\"chew\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Gift Container",
+      "explanation": "A shoe can be used as a unique gift container by filling it with small gifts or treats and decorating the outside to make it a fun and unexpected surprise.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Gift Container\"},{\"id\":\"n1\",\"concept\":\"Interior cavity\"},{\"id\":\"n2\",\"concept\":\"Filling interior cavity\"},{\"id\":\"n3\",\"concept\":\"Gifts inside cavity\"},{\"id\":\"n4\",\"concept\":\"Exterior surface\"},{\"id\":\"n5\",\"concept\":\"Decorating exterior surface\"},{\"id\":\"n6\",\"concept\":\"Decorated exterior\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wind Chime",
+      "explanation": "A shoe can be used to create a wind chime by attaching it to a metal ring or a piece of string along with other objects that create a pleasant sound when moved by the wind.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"create a wind chime\"},{\"id\":\"n1\",\"concept\":\"attachability\"},{\"id\":\"n2\",\"concept\":\"attachment to a metal ring or piece of string\"},{\"id\":\"n3\",\"concept\":\"assembly with other sound-producing objects\"},{\"id\":\"n4\",\"concept\":\"movement by wind\"},{\"id\":\"n5\",\"concept\":\"sound\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cache Container",
+      "explanation": "A shoe can be used as a hiding place for small items by burying it in a garden or a safe location and storing valuables or other items inside.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"p1\",\"concept\":\"Hollow interior\"},{\"id\":\"a1\",\"concept\":\"Storing valuables\"},{\"id\":\"a2\",\"concept\":\"Burying shoe\"},{\"id\":\"s1\",\"concept\":\"Concealed shoe\"},{\"id\":\"use\",\"concept\":\"Cache Container\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Theatrical Prop",
+      "explanation": "A shoe can be used as a prop in a theatrical performance by using it as a character's shoe or by incorporating it into a scene in a creative way.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Theatrical Prop\"},{\"id\":\"action1\",\"concept\":\"Wearing by a character\"},{\"id\":\"action2\",\"concept\":\"Placement in a scene\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"action2\",\"relation\":\"AFFORDS\"},{\"source\":\"action2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

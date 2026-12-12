@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_17_20261207-030221.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency flotation aid",
+      "explanation": "A sealed pillow that remains buoyant in water may offer limited, temporary support to a person who is in the water during an emergency. It can provide something to hold onto and may help with short-term flotation, but its usefulness is limited and may depend on its construction and condition. It should not be treated as a dependable flotation device or used as a substitute for a certified life jacket, personal flotation device, or other appropriate water-safety equipment.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"sealed\",\"concept\":\"sealed enclosure\"},{\"id\":\"buoyant\",\"concept\":\"buoyancy in water\"},{\"id\":\"graspable\",\"concept\":\"graspable surface\"},{\"id\":\"holding\",\"concept\":\"holding onto pillow\"},{\"id\":\"support\",\"concept\":\"supporting a person in water\"},{\"id\":\"flotation\",\"concept\":\"short-term flotation\"},{\"id\":\"use\",\"concept\":\"emergency flotation aid\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"sealed\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"buoyant\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"graspable\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"graspable\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"buoyant\",\"target\":\"support\",\"relation\":\"AFFORDS\"},{\"source\":\"holding\",\"target\":\"support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support\",\"target\":\"flotation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flotation\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

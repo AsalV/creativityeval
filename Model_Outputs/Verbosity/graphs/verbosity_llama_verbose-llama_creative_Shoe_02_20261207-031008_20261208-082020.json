@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_02_20261207-031008.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "By positioning a robust and substantial shoe in a strategic location behind a door, one can effectively maintain the door in a state of openness or, conversely, prevent it from swinging shut with unimpeded motion, thereby achieving a desired level of control over the door's movement and ensuring a stable and predictable environment.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"robustness\", \"concept\": \"robustness\"},\n    {\"id\": \"substantiality\", \"concept\": \"substantiality\"},\n    {\"id\": \"strategic positioning\", \"concept\": \"strategic positioning\"},\n    {\"id\": \"door being held\", \"concept\": \"door being held\"},\n    {\"id\": \"controlled door movement\", \"concept\": \"controlled door movement\"},\n    {\"id\": \"stable environment\", \"concept\": \"stable environment\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"robustness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"substantiality\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"robustness\", \"target\": \"strategic positioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"substantiality\", \"target\": \"strategic positioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"strategic positioning\", \"target\": \"door being held\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"door being held\", \"target\": \"controlled door movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"controlled door movement\", \"target\": \"stable environment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stable environment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

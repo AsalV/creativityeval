@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Pillow_03_20261118-210225.json",
+  "object": "Pillow",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Sleeping",
+      "explanation": "A pillow provides support and comfort for the head and neck while sleeping, promoting a restful and rejuvenating rest by maintaining proper spinal alignment.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Sleeping\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"spinal_alignment\", \"concept\": \"Spinal Alignment\"},\n    {\"id\": \"restful_rest\", \"concept\": \"Restful Rest\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"comfort\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"spinal_alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"restful_rest\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"spinal_alignment\", \"target\": \"restful_rest\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"restful_rest\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative purposes",
+      "explanation": "Pillows can be used to add color, texture, and style to a room, and can be arranged on a bed or sofa to create a cozy and inviting atmosphere.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"texture\", \"concept\": \"texture\"},\n    {\"id\": \"style\", \"concept\": \"style\"},\n    {\"id\": \"arrangement\", \"concept\": \"arrangement on a bed or sofa\"},\n    {\"id\": \"atmosphere\", \"concept\": \"cozy and inviting atmosphere\"},\n    {\"id\": \"use\", \"concept\": \"Decorative purposes\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"color\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"texture\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"style\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"arrangement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"arrangement\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"atmosphere\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Support while sitting",
+      "explanation": "A pillow can be used to provide lumbar support or comfort while sitting on a couch or chair, helping to maintain good posture and reduce strain on the back.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"lumbar_support\", \"concept\": \"Lumbar Support\"},\n    {\"id\": \"posture\", \"concept\": \"Good Posture\"},\n    {\"id\": \"strain_reduction\", \"concept\": \"Strain Reduction\"},\n    {\"id\": \"use\", \"concept\": \"Support while sitting\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"lumbar_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lumbar_support\", \"target\": \"posture\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lumbar_support\", \"target\": \"strain_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"posture\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"strain_reduction\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Propping up while reading or watching TV",
+      "explanation": "Pillows can be used to support the back or provide a comfortable surface to lean against while engaging in activities like reading or watching TV in bed.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Propping up while reading or watching TV\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"comfortable_surface\", \"concept\": \"Comfortable surface\"},\n    {\"id\": \"leaning\", \"concept\": \"Leaning\"},\n    {\"id\": \"back_support\", \"concept\": \"Back support\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"back_support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"comfortable_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"back_support\", \"target\": \"support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfortable_surface\", \"target\": \"leaning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"leaning\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Body support during pregnancy",
+      "explanation": "Full-body pillows or specialized pregnancy pillows can provide support for the back, hips, and belly during pregnancy, helping to alleviate discomfort and promote better sleep.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Body support during pregnancy\"},\n    {\"id\": \"back_support\", \"concept\": \"Back support\"},\n    {\"id\": \"hips_support\", \"concept\": \"Hips support\"},\n    {\"id\": \"belly_support\", \"concept\": \"Belly support\"},\n    {\"id\": \"alleviate_discomfort\", \"concept\": \"Alleviate discomfort\"},\n    {\"id\": \"promote_better_sleep\", \"concept\": \"Promote better sleep\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"back_support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"hips_support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"belly_support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"back_support\", \"target\": \"alleviate_discomfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hips_support\", \"target\": \"alleviate_discomfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"belly_support\", \"target\": \"alleviate_discomfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"alleviate_discomfort\", \"target\": \"promote_better_sleep\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"promote_better_sleep\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

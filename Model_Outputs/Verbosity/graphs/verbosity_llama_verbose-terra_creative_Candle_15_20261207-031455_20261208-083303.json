@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_15_20261207-031455.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Protecting garden tool handles",
+      "explanation": "Rub candle wax thoroughly over clean, dry wooden garden tool handles to leave a thin protective coating across the surface. This wax layer creates a more moisture-resistant finish, helping limit the amount of water the wood can absorb during use or storage. By reducing repeated exposure to moisture, the coating can also help the handles resist excessive drying and lessen the likelihood of splintering over time.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"coating\", \"concept\": \"Protective coating\"},\n    {\"id\": \"moisture_resistance\", \"concept\": \"Moisture-resistant finish\"},\n    {\"id\": \"reduced_water_absorption\", \"concept\": \"Reduced water absorption\"},\n    {\"id\": \"resist_drying\", \"concept\": \"Resistance to excessive drying\"},\n    {\"id\": \"less_splintering\", \"concept\": \"Reduced splintering\"},\n    {\"id\": \"use\", \"concept\": \"Protecting garden tool handles\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"coating\", \"target\": \"moisture_resistance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"moisture_resistance\", \"target\": \"reduced_water_absorption\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_water_absorption\", \"target\": \"resist_drying\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"resist_drying\", \"target\": \"less_splintering\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"less_splintering\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_22_20261207-140142.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Cookie dough portioner",
+      "explanation": "Use the spoon to scoop up portions of cookie dough, batter, or other soft mixtures, aiming to fill it to roughly the same level each time. Repeating this process with similarly filled spoonfuls helps create portions that are close in size and shape. This can be useful when making cookies, muffins, or meatballs, since more evenly portioned pieces will be more consistent with one another.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Cookie dough portioner\"},\n    {\"id\": \"scooping_ability\", \"concept\": \"Scooping ability\"},\n    {\"id\": \"volume_capacity\", \"concept\": \"Volume capacity\"},\n    {\"id\": \"filled_level\", \"concept\": \"Filled level\"},\n    {\"id\": \"portion_size_consistency\", \"concept\": \"Portion size consistency\"},\n    {\"id\": \"repetition\", \"concept\": \"Repetition\"},\n    {\"id\": \"consistent_portions\", \"concept\": \"Consistent portions\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"scooping_ability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"scooping_ability\", \"target\": \"filled_level\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"volume_capacity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"volume_capacity\", \"target\": \"filled_level\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filled_level\", \"target\": \"portion_size_consistency\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"repetition\", \"target\": \"consistent_portions\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"portion_size_consistency\", \"target\": \"repetition\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"consistent_portions\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

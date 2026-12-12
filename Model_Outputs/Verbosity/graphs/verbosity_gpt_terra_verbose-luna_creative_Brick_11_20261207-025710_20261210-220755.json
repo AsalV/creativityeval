@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_11_20261207-025710.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary workout weight",
+      "explanation": "A brick can be used as a temporary workout weight by placing it securely inside a sturdy bag, or by holding the brick directly for controlled lifting exercises. In this way, it can serve as a makeshift hand weight for simple movements performed with deliberate control.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"temporary workout weight\"},{\"id\":\"hold\",\"concept\":\"holding brick directly\"},{\"id\":\"lift\",\"concept\":\"controlled lifting exercises\"},{\"id\":\"place\",\"concept\":\"placing brick inside bag\"},{\"id\":\"secured\",\"concept\":\"brick secured inside bag\"},{\"id\":\"bag\",\"concept\":\"sturdy bag\"},{\"id\":\"movement\",\"concept\":\"simple movements with deliberate control\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"hold\",\"relation\":\"AFFORDS\"},{\"source\":\"hold\",\"target\":\"lift\",\"relation\":\"RESULTS_IN\"},{\"source\":\"lift\",\"target\":\"movement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"movement\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"bag\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"place\",\"target\":\"secured\",\"relation\":\"RESULTS_IN\"},{\"source\":\"secured\",\"target\":\"lift\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

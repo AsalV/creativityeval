@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "llama_creative_Shoe_02_20261118-210513.json",
+  "object": "Shoe",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pencil Holder",
+      "explanation": "An old shoe can be cleaned and used as a quirky pencil holder on a desk. Simply place the shoe on the desk and fill it with pens, pencils, or markers.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Pencil Holder\"},{\"id\":\"aged\",\"concept\":\"aged material\"},{\"id\":\"cleaning\",\"concept\":\"cleaning\"},{\"id\":\"clean_surface\",\"concept\":\"clean surface\"},{\"id\":\"placing\",\"concept\":\"placing on a desk\"},{\"id\":\"desk_position\",\"concept\":\"position on a desk\"},{\"id\":\"filling\",\"concept\":\"filling with pens, pencils, or markers\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"aged\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"aged\",\"target\":\"cleaning\",\"relation\":\"AFFORDS\"},{\"source\":\"cleaning\",\"target\":\"clean_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"clean_surface\",\"target\":\"placing\",\"relation\":\"AFFORDS\"},{\"source\":\"placing\",\"target\":\"desk_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"desk_position\",\"target\":\"filling\",\"relation\":\"AFFORDS\"},{\"source\":\"filling\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Planter",
+      "explanation": "A shoe can be repurposed as a planter for small plants. Fill the shoe with soil and plant a small herb or succulent, then place it on a shelf or hang it from a hook.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Planter\"},{\"id\":\"fill\",\"concept\":\"filling with soil\"},{\"id\":\"soil_state\",\"concept\":\"soil inside shoe\"},{\"id\":\"plant\",\"concept\":\"planting a small herb or succulent\"},{\"id\":\"plant_state\",\"concept\":\"small plant in soil\"},{\"id\":\"shelf_place\",\"concept\":\"placing on a shelf\"},{\"id\":\"shelf_state\",\"concept\":\"shoe on a shelf\"},{\"id\":\"hook_hang\",\"concept\":\"hanging from a hook\"},{\"id\":\"hook_state\",\"concept\":\"shoe hanging from a hook\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"soil_state\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soil_state\",\"target\":\"plant\",\"relation\":\"AFFORDS\"},{\"source\":\"plant\",\"target\":\"plant_state\",\"relation\":\"RESULTS_IN\"},{\"source\":\"plant_state\",\"target\":\"shelf_place\",\"relation\":\"AFFORDS\"},{\"source\":\"shelf_place\",\"target\":\"shelf_state\",\"relation\":\"RESULTS_IN\"},{\"source\":\"plant_state\",\"target\":\"hook_hang\",\"relation\":\"AFFORDS\"},{\"source\":\"hook_hang\",\"target\":\"hook_state\",\"relation\":\"RESULTS_IN\"},{\"source\":\"shelf_state\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hook_state\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY Drum",
+      "explanation": "A metal shoe can be used as a makeshift drum. Add some beads or small pebbles inside the shoe, then seal the opening. Use a stick or mallet to create different sounds.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"DIY Drum\"},{\"id\":\"metal\",\"concept\":\"metal material\"},{\"id\":\"beads\",\"concept\":\"beads or small pebbles\"},{\"id\":\"add_beads\",\"concept\":\"placing beads or small pebbles inside\"},{\"id\":\"seal_opening\",\"concept\":\"sealing the opening\"},{\"id\":\"enclosed_beads\",\"concept\":\"beads or small pebbles enclosed inside\"},{\"id\":\"strike\",\"concept\":\"striking with a stick or mallet\"},{\"id\":\"sounds\",\"concept\":\"different sounds\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"metal\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"add_beads\",\"relation\":\"AFFORDS\"},{\"source\":\"beads\",\"target\":\"add_beads\",\"relation\":\"MODIFIES\"},{\"source\":\"add_beads\",\"target\":\"seal_opening\",\"relation\":\"RESULTS_IN\"},{\"source\":\"seal_opening\",\"target\":\"enclosed_beads\",\"relation\":\"RESULTS_IN\"},{\"source\":\"metal\",\"target\":\"strike\",\"relation\":\"AFFORDS\"},{\"source\":\"enclosed_beads\",\"target\":\"strike\",\"relation\":\"AFFORDS\"},{\"source\":\"strike\",\"target\":\"sounds\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sounds\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "A sturdy shoe can be used to hold up books on a shelf. Place the shoe on its side and stack books against it to keep them organized.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Bookend\"},{\"id\":\"n1\",\"concept\":\"sturdy structure\"},{\"id\":\"n2\",\"concept\":\"side orientation\"},{\"id\":\"n3\",\"concept\":\"books stacked against shoe\"},{\"id\":\"n4\",\"concept\":\"books held upright\"},{\"id\":\"n5\",\"concept\":\"books organized\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bird Feeder",
+      "explanation": "Fill a shoe with birdseed, attach a piece of twine or fishing line, and hang it from a tree. The shoe will provide a simple feeder for birds.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"bird feeder\"},{\"id\":\"fill\",\"concept\":\"filling shoe with birdseed\"},{\"id\":\"seed\",\"concept\":\"birdseed inside shoe\"},{\"id\":\"attach\",\"concept\":\"attaching twine or fishing line to shoe\"},{\"id\":\"line\",\"concept\":\"twine or fishing line attached to shoe\"},{\"id\":\"hang\",\"concept\":\"hanging shoe from tree\"},{\"id\":\"suspended\",\"concept\":\"shoe suspended from tree\"},{\"id\":\"feed\",\"concept\":\"holding birdseed for birds\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"seed\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"attach\",\"relation\":\"AFFORDS\"},{\"source\":\"attach\",\"target\":\"line\",\"relation\":\"RESULTS_IN\"},{\"source\":\"line\",\"target\":\"hang\",\"relation\":\"AFFORDS\"},{\"source\":\"hang\",\"target\":\"suspended\",\"relation\":\"RESULTS_IN\"},{\"source\":\"seed\",\"target\":\"feed\",\"relation\":\"AFFORDS\"},{\"source\":\"suspended\",\"target\":\"feed\",\"relation\":\"AFFORDS\"},{\"source\":\"feed\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Key Holder",
+      "explanation": "A shoe can be used to store keys near the front door. Attach a hook or nail to the wall, then hang the shoe from it. Store keys inside the shoe.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"key holder\"},{\"id\":\"attach_hook\",\"concept\":\"attaching a hook or nail to a wall\"},{\"id\":\"wall_hook\",\"concept\":\"hook or nail attached to a wall\"},{\"id\":\"hang_shoe\",\"concept\":\"hanging the shoe from the hook or nail\"},{\"id\":\"shoe_suspended\",\"concept\":\"shoe suspended from a wall\"},{\"id\":\"shoe_interior\",\"concept\":\"interior space\"},{\"id\":\"store_keys\",\"concept\":\"storing keys inside the shoe\"}],\"edges\":[{\"source\":\"attach_hook\",\"target\":\"wall_hook\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wall_hook\",\"target\":\"hang_shoe\",\"relation\":\"AFFORDS\"},{\"source\":\"hang_shoe\",\"target\":\"shoe_suspended\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"shoe_interior\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"shoe_interior\",\"target\":\"store_keys\",\"relation\":\"AFFORDS\"},{\"source\":\"shoe_suspended\",\"target\":\"store_keys\",\"relation\":\"AFFORDS\"},{\"source\":\"store_keys\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Gift Container",
+      "explanation": "A decorative shoe can be used as a unique container for a small gift. Fill the shoe with candy, small toys, or other treats, then wrap it in paper or fabric.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"gift container\"},{\"id\":\"n1\",\"concept\":\"interior space\"},{\"id\":\"n2\",\"concept\":\"filling the shoe with candy, small toys, or treats\"},{\"id\":\"n3\",\"concept\":\"candy, small toys, or treats inside the shoe\"},{\"id\":\"n4\",\"concept\":\"wrapping the shoe in paper or fabric\"},{\"id\":\"n5\",\"concept\":\"paper or fabric covering\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wind Chime",
+      "explanation": "A metal shoe can be used to create a simple wind chime. Attach the shoe to a metal ring or a piece of driftwood, then add other noise-making objects like keys or washers.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Wind Chime\"},{\"id\":\"metal\",\"concept\":\"metal construction\"},{\"id\":\"attach\",\"concept\":\"attaching the shoe to a metal ring or driftwood\"},{\"id\":\"add\",\"concept\":\"adding keys or washers\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"metal\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"metal\",\"target\":\"attach\",\"relation\":\"AFFORDS\"},{\"source\":\"attach\",\"target\":\"add\",\"relation\":\"RESULTS_IN\"},{\"source\":\"add\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Desk Organizer",
+      "explanation": "A shoe can be used to store small office supplies like paper clips, rubber bands, or pushpins. Label the shoe and place it on a desk or in a drawer.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Desk Organizer\"},{\"id\":\"n1\",\"concept\":\"interior cavity\"},{\"id\":\"n2\",\"concept\":\"holding small office supplies\"},{\"id\":\"n3\",\"concept\":\"labeling the shoe\"},{\"id\":\"n4\",\"concept\":\"placement on a desk or in a drawer\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"obj\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Dog Toy",
+      "explanation": "A durable shoe can be repurposed as a dog toy. Fill the shoe with treats or squeakers, then give it to a dog to play with. Supervise the dog to ensure the shoe is not a choking hazard.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"dog toy\"},{\"id\":\"durable\",\"concept\":\"durability\"},{\"id\":\"fill\",\"concept\":\"filling shoe with treats or squeakers\"},{\"id\":\"give\",\"concept\":\"giving shoe to dog\"},{\"id\":\"play\",\"concept\":\"dog playing with shoe\"},{\"id\":\"supervise\",\"concept\":\"supervising dog\"},{\"id\":\"choking\",\"concept\":\"choking hazard\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"durable\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"durable\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"give\",\"relation\":\"RESULTS_IN\"},{\"source\":\"give\",\"target\":\"play\",\"relation\":\"RESULTS_IN\"},{\"source\":\"play\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"give\",\"target\":\"supervise\",\"relation\":\"RESULTS_IN\"},{\"source\":\"supervise\",\"target\":\"choking\",\"relation\":\"MODIFIES\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

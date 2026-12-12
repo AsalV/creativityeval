@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_02_20261207-030010.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Hidden key holder",
+      "explanation": "Place a strong magnet under a table, shelf, or cabinet to hold a metal key ring or small metal key box out of sight.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Hidden key holder\"},\n    {\"id\": \"strong_magnet\", \"concept\": \"Strong magnetic field\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"holds_key\", \"concept\": \"Holds metal key ring or small metal key box\"},\n    {\"id\": \"out_of_sight\", \"concept\": \"Out of sight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"strong_magnet\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"strong_magnet\", \"target\": \"attracts_metal\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attracts_metal\", \"target\": \"holds_key\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holds_key\", \"target\": \"out_of_sight\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"out_of_sight\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

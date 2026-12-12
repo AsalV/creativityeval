@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_01_20261207-025646.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden edging",
+      "explanation": "Place the bricks continuously along the border of a flower bed or pathway to form a clear, durable, and well-defined edge. Arranged in this way, the bricks help separate the garden area from the surrounding space while also helping to keep soil and mulch in place.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"continuous_arrangement\", \"concept\": \"Continuous arrangement\"},\n    {\"id\": \"border_placement\", \"concept\": \"Border placement\"},\n    {\"id\": \"clear_edge\", \"concept\": \"Clear edge\"},\n    {\"id\": \"durable_edge\", \"concept\": \"Durable edge\"},\n    {\"id\": \"defined_edge\", \"concept\": \"Defined edge\"},\n    {\"id\": \"separation\", \"concept\": \"Separation\"},\n    {\"id\": \"soil_containment\", \"concept\": \"Soil containment\"},\n    {\"id\": \"mulch_containment\", \"concept\": \"Mulch containment\"},\n    {\"id\": \"use\", \"concept\": \"Garden edging\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"continuous_arrangement\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"continuous_arrangement\", \"target\": \"border_placement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"border_placement\", \"target\": \"clear_edge\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"border_placement\", \"target\": \"durable_edge\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"border_placement\", \"target\": \"defined_edge\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"clear_edge\", \"target\": \"separation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"defined_edge\", \"target\": \"separation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"separation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"border_placement\", \"target\": \"soil_containment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"border_placement\", \"target\": \"mulch_containment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soil_containment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"mulch_containment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

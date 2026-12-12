@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_07_20261207-025700.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY phone or tablet stand",
+      "explanation": "A brick can be used as a simple DIY stand for a phone or tablet by placing it on a stable, level surface and resting the device securely against it. The brick provides a solid support that helps hold the device upright at a convenient viewing angle. For additional cushioning or grip, a folded cloth may be placed between the device and the brick. Alternatively, if the brick has a shallow groove or recessed area suitable for supporting the device, the phone or tablet can be positioned there so it rests more securely while remaining easy to view.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"DIY phone or tablet stand\"},{\"id\":\"placement\",\"concept\":\"stable level placement\"},{\"id\":\"support\",\"concept\":\"solid support\"},{\"id\":\"resting\",\"concept\":\"device resting against brick\"},{\"id\":\"upright\",\"concept\":\"upright device orientation\"},{\"id\":\"viewing_angle\",\"concept\":\"viewing angle\"},{\"id\":\"cloth_placement\",\"concept\":\"folded cloth placed between device and brick\"},{\"id\":\"cushioning\",\"concept\":\"cushioning between device and brick\"},{\"id\":\"grip\",\"concept\":\"grip between device and brick\"},{\"id\":\"groove\",\"concept\":\"shallow groove or recessed area\"},{\"id\":\"groove_position\",\"concept\":\"device positioned in groove\"},{\"id\":\"secure_support\",\"concept\":\"secure device support\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"support\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"placement\",\"target\":\"resting\",\"relation\":\"AFFORDS\"},{\"source\":\"support\",\"target\":\"resting\",\"relation\":\"AFFORDS\"},{\"source\":\"resting\",\"target\":\"upright\",\"relation\":\"RESULTS_IN\"},{\"source\":\"upright\",\"target\":\"viewing_angle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"viewing_angle\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"cloth_placement\",\"target\":\"cushioning\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cloth_placement\",\"target\":\"grip\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cushioning\",\"target\":\"resting\",\"relation\":\"AFFORDS\"},{\"source\":\"grip\",\"target\":\"resting\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"groove\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"groove\",\"target\":\"groove_position\",\"relation\":\"AFFORDS\"},{\"source\":\"groove_position\",\"target\":\"secure_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"secure_support\",\"target\":\"viewing_angle\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

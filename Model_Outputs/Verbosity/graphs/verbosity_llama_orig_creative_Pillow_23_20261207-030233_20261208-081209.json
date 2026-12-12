@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_23_20261207-030233.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Drop Cloth or Painting Surface Protector",
+      "explanation": "A pillow can be used to protect surfaces from paint spills or stains when used as a drop cloth or placed under a painting surface.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Drop Cloth or Painting Surface Protector\"},\n    {\"id\": \"protective_placement\", \"concept\": \"Placement under painting surface\"},\n    {\"id\": \"surface_protection\", \"concept\": \"Protection from paint spills or stains\"},\n    {\"id\": \"drop_cloth_usage\", \"concept\": \"Usage as drop cloth\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"drop_cloth_usage\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"protective_placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"drop_cloth_usage\", \"target\": \"surface_protection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"protective_placement\", \"target\": \"surface_protection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"surface_protection\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

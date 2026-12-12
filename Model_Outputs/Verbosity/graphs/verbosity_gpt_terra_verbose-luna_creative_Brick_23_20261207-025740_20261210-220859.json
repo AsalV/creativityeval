@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_23_20261207-025740.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Kitchen Fermentation Weight",
+      "explanation": "Place a clean, sealed brick carefully on top of the plate that covers the fermentation crock. The brick’s weight will press down on the plate, helping to keep the vegetables held beneath the surface of the brine throughout the fermentation process.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"holding vegetables beneath the surface of brine throughout fermentation\"},{\"id\":\"n1\",\"concept\":\"weight\"},{\"id\":\"n2\",\"concept\":\"placement on top of the plate\"},{\"id\":\"n3\",\"concept\":\"downward pressure on the plate\"},{\"id\":\"n4\",\"concept\":\"plate holding vegetables beneath the brine surface\"},{\"id\":\"n5\",\"concept\":\"clean sealed surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n5\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

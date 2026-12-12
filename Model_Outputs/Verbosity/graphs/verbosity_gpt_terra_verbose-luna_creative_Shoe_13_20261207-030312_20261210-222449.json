@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_13_20261207-030312.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bird feeder",
+      "explanation": "Attach the shoe securely to a tree or post so that it remains in place, then fill the shoe with birdseed. Once the shoe has been prepared in this way, birds can use its opening as a feeding area and access the seed placed inside.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Bird feeder\"},{\"id\":\"attachment\",\"concept\":\"secure attachment to a tree or post\"},{\"id\":\"fixed\",\"concept\":\"fixed position\"},{\"id\":\"filling\",\"concept\":\"filling with birdseed\"},{\"id\":\"seed_inside\",\"concept\":\"birdseed inside the shoe\"},{\"id\":\"opening\",\"concept\":\"opening\"},{\"id\":\"bird_access\",\"concept\":\"bird access to the shoe interior\"},{\"id\":\"feeding_area\",\"concept\":\"feeding area\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"attachment\",\"target\":\"fixed\",\"relation\":\"RESULTS_IN\"},{\"source\":\"fixed\",\"target\":\"filling\",\"relation\":\"AFFORDS\"},{\"source\":\"filling\",\"target\":\"seed_inside\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"opening\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"opening\",\"target\":\"bird_access\",\"relation\":\"AFFORDS\"},{\"source\":\"seed_inside\",\"target\":\"feeding_area\",\"relation\":\"AFFORDS\"},{\"source\":\"bird_access\",\"target\":\"feeding_area\",\"relation\":\"AFFORDS\"},{\"source\":\"feeding_area\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_02_20261207-025648.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "Position a brick at one end of a row of books, either standing upright or resting on its side, so that it forms a firm barrier beside the books. The brick helps hold the row in place and prevents the books from leaning or tipping over.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Bookend\"},\n    {\"id\": \"positioned_at_end\", \"concept\": \"Positioned at end of row\"},\n    {\"id\": \"firm_barrier\", \"concept\": \"Firm barrier\"},\n    {\"id\": \"holds_in_place\", \"concept\": \"Holds in place\"},\n    {\"id\": \"prevents_leaning\", \"concept\": \"Prevents leaning\"},\n    {\"id\": \"prevents_tipping\", \"concept\": \"Prevents tipping\"},\n    {\"id\": \"standing_upright_or_on_side\", \"concept\": \"Standing upright or on side\"},\n    {\"id\": \"mass\", \"concept\": \"Mass\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"standing_upright_or_on_side\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"standing_upright_or_on_side\", \"target\": \"positioned_at_end\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioned_at_end\", \"target\": \"firm_barrier\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"mass\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"mass\", \"target\": \"firm_barrier\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"firm_barrier\", \"target\": \"holds_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holds_in_place\", \"target\": \"prevents_leaning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holds_in_place\", \"target\": \"prevents_tipping\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevents_leaning\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"prevents_tipping\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

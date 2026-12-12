@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_03_20261207-043544.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bird feeder",
+      "explanation": "Securely fasten the shoe to a tree trunk, branch, fence post, or similar upright support so that it remains stable and does not tip or fall. Once it is firmly attached, pour birdseed into the hollow interior of the shoe. The shoe’s existing cavity can serve as a small container that holds the seed in place, allowing birds to perch nearby and feed from it.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Bird feeder\"},\n    {\"id\": \"n1\", \"concept\": \"Hollow interior\"},\n    {\"id\": \"n2\", \"concept\": \"Cavity\"},\n    {\"id\": \"n3\", \"concept\": \"Stability\"},\n    {\"id\": \"n4\", \"concept\": \"Attachment to upright support\"},\n    {\"id\": \"n5\", \"concept\": \"Containing birdseed\"},\n    {\"id\": \"n6\", \"concept\": \"Birds perching and feeding\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"n1\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"n1\", \"target\": \"n2\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"n2\", \"target\": \"n5\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"n4\", \"target\": \"n3\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"n4\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"n5\", \"target\": \"n6\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"n3\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"n6\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

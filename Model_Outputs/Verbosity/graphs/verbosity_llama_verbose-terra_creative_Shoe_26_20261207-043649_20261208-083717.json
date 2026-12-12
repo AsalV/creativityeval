@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_26_20261207-043649.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Ice Scraper Substitute",
+      "explanation": "When a proper ice scraper is not available, the firm, flat edge of a shoe sole can be used as a temporary substitute for clearing light frost or a thin layer of snow from a car window. By holding the shoe securely and using the sturdier edge of the sole, it is possible to scrape across the glass and loosen or push away the accumulated frost or snow. This is most suitable for minor buildup, where the material on the window is light enough to be removed without specialized scraping equipment.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Ice Scraper Substitute\"},\n    {\"id\": \"firm_flat_edge\", \"concept\": \"Firm Flat Edge\"},\n    {\"id\": \"sturdier_edge\", \"concept\": \"Sturdy Edge\"},\n    {\"id\": \"scraping_action\", \"concept\": \"Scraping Action\"},\n    {\"id\": \"loosening_frost\", \"concept\": \"Loosening Frost\"},\n    {\"id\": \"removing_snow\", \"concept\": \"Removing Snow\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"firm_flat_edge\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"firm_flat_edge\", \"target\": \"scraping_action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"sturdier_edge\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sturdier_edge\", \"target\": \"scraping_action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scraping_action\", \"target\": \"loosening_frost\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"scraping_action\", \"target\": \"removing_snow\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"loosening_frost\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"removing_snow\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

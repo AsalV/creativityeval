@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_06_20261207-030253.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Improvised phone stand",
+      "explanation": "Lean a phone against the heel or place it inside the opening at an angle to create a hands-free viewing stand.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"phone stand\"},\n    {\"id\": \"heel\", \"concept\": \"heel\"},\n    {\"id\": \"opening\", \"concept\": \"opening\"},\n    {\"id\": \"angle\", \"concept\": \"angle\"},\n    {\"id\": \"leaning\", \"concept\": \"leaning\"},\n    {\"id\": \"placement\", \"concept\": \"placement\"},\n    {\"id\": \"hands-free viewing\", \"concept\": \"hands-free viewing\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heel\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"opening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heel\", \"target\": \"leaning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"opening\", \"target\": \"placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"leaning\", \"target\": \"angle\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement\", \"target\": \"angle\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"angle\", \"target\": \"hands-free viewing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hands-free viewing\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

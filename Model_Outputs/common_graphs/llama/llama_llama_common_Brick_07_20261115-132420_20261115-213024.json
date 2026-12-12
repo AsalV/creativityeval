@@ -1,0 +1,45 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Brick_07_20261115-132420.json",
+  "object": "Brick",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building construction",
+      "explanation": "Bricks are used to build walls, foundations, and other structural elements by laying them in a pattern with mortar holding them together.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"pattern\", \"concept\": \"pattern\"},\n    {\"id\": \"mortar\", \"concept\": \"mortar\"},\n    {\"id\": \"holding_together\", \"concept\": \"holding together\"},\n    {\"id\": \"structural_elements\", \"concept\": \"structural elements\"},\n    {\"id\": \"use\", \"concept\": \"Building construction\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"pattern\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"pattern\", \"target\": \"structural_elements\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"holding_together\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"mortar\", \"target\": \"holding_together\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"structural_elements\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_together\", \"target\": \"structural_elements\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving",
+      "explanation": "Bricks can be used to create durable and aesthetically pleasing outdoor surfaces, such as patios, walkways, and driveways, by arranging them in a pattern and securing them with sand or mortar.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"pattern_arrangement\", \"concept\": \"arranged in a pattern\"},\n    {\"id\": \"secured\", \"concept\": \"secured with sand or mortar\"},\n    {\"id\": \"durable_surface\", \"concept\": \"durable surface\"},\n    {\"id\": \"aesthetically_pleasing\", \"concept\": \"aesthetically pleasing\"},\n    {\"id\": \"use\", \"concept\": \"Paving\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"pattern_arrangement\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"pattern_arrangement\", \"target\": \"secured\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"secured\", \"target\": \"durable_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pattern_arrangement\", \"target\": \"aesthetically_pleasing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"durable_surface\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"aesthetically_pleasing\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fireplaces and chimneys",
+      "explanation": "Bricks are often used to build fireplaces and chimneys due to their heat resistance and durability, helping to contain and direct heat and flames.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"heat resistance\"},\n    {\"id\": \"durability\", \"concept\": \"durability\"},\n    {\"id\": \"contain_heat\", \"concept\": \"contain heat\"},\n    {\"id\": \"direct_heat\", \"concept\": \"direct heat\"},\n    {\"id\": \"contain_flames\", \"concept\": \"contain flames\"},\n    {\"id\": \"direct_flames\", \"concept\": \"direct flames\"},\n    {\"id\": \"use\", \"concept\": \"Fireplaces and chimneys\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"durability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heat_resistance\", \"target\": \"contain_heat\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"heat_resistance\", \"target\": \"contain_flames\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"contain_heat\", \"target\": \"direct_heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"contain_flames\", \"target\": \"direct_flames\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"direct_heat\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"direct_flames\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative features",
+      "explanation": "Bricks can be used to create decorative features, such as arches, columns, and ornamental walls, by arranging them in a specific pattern or design.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Decorative features\"},\n    {\"id\": \"arrangement\", \"concept\": \"Specific pattern or design\"},\n    {\"id\": \"shaping\", \"concept\": \"Arranging\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"shaping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"shaping\", \"target\": \"arrangement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"arrangement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Retaining walls",
+      "explanation": "Bricks can be used to build retaining walls, which help to hold back soil and prevent erosion, by stacking them in a staggered pattern and securing them with mortar.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Retaining walls\"},\n    {\"id\": \"stacking\", \"concept\": \"Stacking\"},\n    {\"id\": \"staggered pattern\", \"concept\": \"Staggered pattern\"},\n    {\"id\": \"mortar\", \"concept\": \"Mortar\"},\n    {\"id\": \"securing\", \"concept\": \"Securing\"},\n    {\"id\": \"holding back soil\", \"concept\": \"Holding back soil\"},\n    {\"id\": \"preventing erosion\", \"concept\": \"Preventing erosion\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"stacking\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"stacking\", \"target\": \"staggered pattern\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"staggered pattern\", \"target\": \"securing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"securing\", \"target\": \"mortar\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"securing\", \"target\": \"holding back soil\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding back soil\", \"target\": \"preventing erosion\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"preventing erosion\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Weight and ballast",
+      "explanation": "Bricks can be used as weights or ballast to hold down objects or surfaces, such as tarps or mats, by providing a heavy and stable base.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Weight and ballast\"},\n    {\"id\": \"weight\", \"concept\": \"Heavy\"},\n    {\"id\": \"stability\", \"concept\": \"Stable base\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

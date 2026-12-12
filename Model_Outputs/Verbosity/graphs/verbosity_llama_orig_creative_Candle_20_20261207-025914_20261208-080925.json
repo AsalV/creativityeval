@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_20_20261207-025914.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Making decorative wax ornaments",
+      "explanation": "Melt leftover candle wax, pour it into heat-resistant molds with a loop of string, and allow it to cool into ornaments for seasonal decorations.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"molten_wax\", \"concept\": \"Molten Wax\"},\n    {\"id\": \"pouring\", \"concept\": \"Pouring\"},\n    {\"id\": \"mold\", \"concept\": \"Mold\"},\n    {\"id\": \"string\", \"concept\": \"String\"},\n    {\"id\": \"cooling\", \"concept\": \"Cooling\"},\n    {\"id\": \"ornament\", \"concept\": \"Ornament\"},\n    {\"id\": \"use\", \"concept\": \"Making decorative wax ornaments\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"molten_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"molten_wax\", \"target\": \"pouring\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pouring\", \"target\": \"mold\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"mold\", \"target\": \"ornament\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"string\", \"target\": \"ornament\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"molten_wax\", \"target\": \"cooling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cooling\", \"target\": \"ornament\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"ornament\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_02_20261207-025830.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency zipper lubricant",
+      "explanation": "Once the candle wax has cooled and is clean, rub a small amount directly along the teeth of the stubborn zipper. Applying the wax to the teeth helps reduce the friction between the zipper’s moving parts, allowing the zipper to slide back and forth more smoothly.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Emergency zipper lubricant\"},\n    {\"id\": \"wax\", \"concept\": \"Candle wax\"},\n    {\"id\": \"cooled_wax\", \"concept\": \"Cooled wax\"},\n    {\"id\": \"clean_wax\", \"concept\": \"Clean wax\"},\n    {\"id\": \"application\", \"concept\": \"Applying wax to zipper teeth\"},\n    {\"id\": \"reduced_friction\", \"concept\": \"Reduced friction between zipper parts\"},\n    {\"id\": \"smooth_zipper\", \"concept\": \"Zipper sliding smoothly\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"cooled_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cooled_wax\", \"target\": \"clean_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"clean_wax\", \"target\": \"application\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"application\", \"target\": \"reduced_friction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_friction\", \"target\": \"smooth_zipper\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smooth_zipper\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_28_20261207-030115.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Stud finder alternative",
+      "explanation": "Slide a small magnet slowly across a wall to locate the screws or nails fastening drywall to wooden studs, helping identify likely stud locations.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Stud finder alternative\"},\n    {\"id\": \"attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"screws_or_nails\", \"concept\": \"Screws or nails\"},\n    {\"id\": \"metallic\", \"concept\": \"Metallic property\"},\n    {\"id\": \"sliding\", \"concept\": \"Sliding motion\"},\n    {\"id\": \"location_identification\", \"concept\": \"Location identification\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attraction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attraction\", \"target\": \"sliding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"screws_or_nails\", \"target\": \"attraction\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"screws_or_nails\", \"target\": \"location_identification\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sliding\", \"target\": \"location_identification\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"location_identification\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

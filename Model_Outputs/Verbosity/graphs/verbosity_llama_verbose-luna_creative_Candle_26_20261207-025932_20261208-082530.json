@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_26_20261207-025932.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Camping light reflector",
+      "explanation": "Place the candle in front of a curved piece of aluminum foil or another shiny metal surface, positioning the reflective material so that it faces toward the area you want to illuminate. The curved surface reflects and directs a greater portion of the candlelight forward instead of allowing as much of the light to spread in other directions. In this way, the small flame becomes more useful as a source of illumination for the surrounding camping area.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"light\", \"concept\": \"Light\"},\n    {\"id\": \"aluminum_foil\", \"concept\": \"Aluminum Foil\"},\n    {\"id\": \"curved_surface\", \"concept\": \"Curved Surface\"},\n    {\"id\": \"reflective_surface\", \"concept\": \"Reflective Surface\"},\n    {\"id\": \"directed_light\", \"concept\": \"Directed Light\"},\n    {\"id\": \"use\", \"concept\": \"Camping Light Reflector\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flame\", \"target\": \"light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"aluminum_foil\", \"target\": \"reflective_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"aluminum_foil\", \"target\": \"curved_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curved_surface\", \"target\": \"directed_light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reflective_surface\", \"target\": \"directed_light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"light\", \"target\": \"directed_light\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"directed_light\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

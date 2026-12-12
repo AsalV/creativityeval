@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_25_20261207-140153.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Ice cream softener",
+      "explanation": "To make hard ice cream easier to serve, use a metal spoon as a simple warming tool. Hold the spoon under hot running water for a short time so that the metal becomes warm, then dry it thoroughly with a towel. Once the spoon is dry and warm, press it gently into the surface of the hard ice cream. The warmth of the metal helps soften the area where the spoon touches, allowing it to slide into the ice cream more easily and making it simpler to scoop or serve.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"ice cream softener\"},{\"id\":\"metal\",\"concept\":\"metal composition\"},{\"id\":\"warm_under_water\",\"concept\":\"holding under hot running water\"},{\"id\":\"warm_metal\",\"concept\":\"warm metal\"},{\"id\":\"towel_drying\",\"concept\":\"drying with a towel\"},{\"id\":\"dry_spoon\",\"concept\":\"dry spoon\"},{\"id\":\"pressing\",\"concept\":\"pressing into ice cream\"},{\"id\":\"surface_contact\",\"concept\":\"contact with ice cream surface\"},{\"id\":\"softened_area\",\"concept\":\"softened ice cream area\"},{\"id\":\"sliding\",\"concept\":\"sliding into ice cream\"},{\"id\":\"scooping\",\"concept\":\"scooping ice cream\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"metal\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"metal\",\"target\":\"warm_under_water\",\"relation\":\"AFFORDS\"},{\"source\":\"warm_under_water\",\"target\":\"warm_metal\",\"relation\":\"RESULTS_IN\"},{\"source\":\"warm_metal\",\"target\":\"towel_drying\",\"relation\":\"AFFORDS\"},{\"source\":\"towel_drying\",\"target\":\"dry_spoon\",\"relation\":\"RESULTS_IN\"},{\"source\":\"dry_spoon\",\"target\":\"pressing\",\"relation\":\"AFFORDS\"},{\"source\":\"warm_metal\",\"target\":\"pressing\",\"relation\":\"AFFORDS\"},{\"source\":\"pressing\",\"target\":\"surface_contact\",\"relation\":\"RESULTS_IN\"},{\"source\":\"surface_contact\",\"target\":\"softened_area\",\"relation\":\"RESULTS_IN\"},{\"source\":\"softened_area\",\"target\":\"sliding\",\"relation\":\"AFFORDS\"},{\"source\":\"sliding\",\"target\":\"scooping\",\"relation\":\"AFFORDS\"},{\"source\":\"softened_area\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

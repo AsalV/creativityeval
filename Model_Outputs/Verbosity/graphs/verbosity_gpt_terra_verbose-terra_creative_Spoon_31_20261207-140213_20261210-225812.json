@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_31_20261207-140213.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pencil Holder",
+      "explanation": "Attach the spoon securely to a flat surface using glue or tape, positioning it so that the bowl of the spoon faces upward rather than outward or downward. Once it is fixed in place, the curved bowl can serve as a small, unconventional holder for pencils, creating a quirky and decorative way to keep a pencil within easy reach.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Pencil Holder\"},{\"id\":\"bowl\",\"concept\":\"curved bowl\"},{\"id\":\"attachment\",\"concept\":\"gluing or taping the spoon to a flat surface\"},{\"id\":\"fixed\",\"concept\":\"fixed position\"},{\"id\":\"upward\",\"concept\":\"upward-facing bowl orientation\"},{\"id\":\"holding\",\"concept\":\"holding a pencil\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"attachment\",\"target\":\"fixed\",\"relation\":\"RESULTS_IN\"},{\"source\":\"fixed\",\"target\":\"upward\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bowl\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"upward\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"holding\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

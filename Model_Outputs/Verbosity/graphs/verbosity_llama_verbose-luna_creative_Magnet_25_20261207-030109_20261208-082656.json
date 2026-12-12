@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_25_20261207-030109.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paintbrush and tool holder",
+      "explanation": "Attach a strip magnet securely to a workshop wall or easel to create a convenient holding area for metal-handled tools and other small metal objects. The magnetic strip can keep items such as paintbrushes with metal handles, palette knives, tweezers, scissors, and similar tools within easy reach, while helping organize them in a visible and accessible location.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Paintbrush and tool holder\"},\n    {\"id\": \"strip_magnet\", \"concept\": \"Strip magnet\"},\n    {\"id\": \"magnetic_property\", \"concept\": \"Magnetic property\"},\n    {\"id\": \"attachment_to_wall\", \"concept\": \"Attachment to wall or easel\"},\n    {\"id\": \"holding_metal_objects\", \"concept\": \"Holding metal objects\"},\n    {\"id\": \"organization\", \"concept\": \"Organization of tools\"},\n    {\"id\": \"accessibility\", \"concept\": \"Accessibility of tools\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"strip_magnet\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"strip_magnet\", \"target\": \"magnetic_property\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_property\", \"target\": \"holding_metal_objects\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"strip_magnet\", \"target\": \"attachment_to_wall\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment_to_wall\", \"target\": \"holding_metal_objects\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_metal_objects\", \"target\": \"organization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"organization\", \"target\": \"accessibility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"accessibility\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

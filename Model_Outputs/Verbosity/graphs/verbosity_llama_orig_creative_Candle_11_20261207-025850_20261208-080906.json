@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_11_20261207-025850.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency light",
+      "explanation": "Place the candle in a stable, heat-resistant holder to provide temporary illumination during a power outage.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Emergency light\"},\n    {\"id\": \"stable_holder\", \"concept\": \"Stable holder\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"Heat resistance\"},\n    {\"id\": \"illumination\", \"concept\": \"Illumination\"},\n    {\"id\": \"placement\", \"concept\": \"Placement in holder\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"placement\", \"target\": \"stable_holder\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stable_holder\", \"target\": \"illumination\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stable_holder\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heat_resistance\", \"target\": \"illumination\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"illumination\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

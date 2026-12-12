@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_21_20261207-025918.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Scented room freshener",
+      "explanation": "A scented candle may be used as a room freshener by warming it or lighting it so that it releases its fragrance into the surrounding room. When using the candle in this way, follow its intended use carefully, and for safety, never leave the candle unattended while it is burning.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"fragrance_release\", \"concept\": \"Fragrance release\"},\n    {\"id\": \"warming\", \"concept\": \"Warming\"},\n    {\"id\": \"lighting\", \"concept\": \"Lighting\"},\n    {\"id\": \"fragrance\", \"concept\": \"Fragrance\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"use\", \"concept\": \"Scented room freshener\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"fragrance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"fragrance\", \"target\": \"fragrance_release\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"warming\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"lighting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"warming\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lighting\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"fragrance_release\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fragrance_release\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Candle_36_20261207-025955.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Draft detector",
+      "explanation": "The flame of a candle can be used to detect drafts or air leaks in a room, as the flame will flicker or dance in response to air movement.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"air_movement_response\",\"concept\":\"response to air movement\"},{\"id\":\"flickering\",\"concept\":\"flickering\"},{\"id\":\"use\",\"concept\":\"Draft detector\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"air_movement_response\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"air_movement_response\",\"target\":\"flickering\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flickering\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_18_20261207-043627.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Improvised dustpan",
+      "explanation": "A shoe can serve as an improvised dustpan by using its flexible sole or the broad, curved area around the toe to gather loose material from the ground. Position the shoe so that the sole or toe edge lies close to the surface, then use it to push small piles of dirt, sand, or other light debris together. Once the debris has been collected into a manageable pile, continue guiding it with the shoe into a nearby container.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"flexible_sole\", \"concept\": \"flexible sole\"},\n    {\"id\": \"broad_curved_area\", \"concept\": \"broad curved area around toe\"},\n    {\"id\": \"positioning\", \"concept\": \"positioning near surface\"},\n    {\"id\": \"pushing_debris\", \"concept\": \"pushing small piles of debris\"},\n    {\"id\": \"guiding_debris\", \"concept\": \"guiding debris into container\"},\n    {\"id\": \"use\", \"concept\": \"improvised dustpan\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flexible_sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"broad_curved_area\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flexible_sole\", \"target\": \"positioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"broad_curved_area\", \"target\": \"positioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"positioning\", \"target\": \"pushing_debris\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pushing_debris\", \"target\": \"guiding_debris\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"guiding_debris\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

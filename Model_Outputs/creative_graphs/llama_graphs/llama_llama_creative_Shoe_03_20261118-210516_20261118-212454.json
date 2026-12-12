@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_creative_Shoe_03_20261118-210516.json",
+  "object": "Shoe",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pencil Holder",
+      "explanation": "A shoe can be used as a quirky pencil holder on a desk by simply placing it on its side and filling it with pens and pencils.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Pencil Holder\"},\n    {\"id\": \"sidePlacement\", \"concept\": \"Placed on its side\"},\n    {\"id\": \"containerSpace\", \"concept\": \"Internal space\"},\n    {\"id\": \"holdingPencils\", \"concept\": \"Holding pens and pencils\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"containerSpace\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"containerSpace\", \"target\": \"sidePlacement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sidePlacement\", \"target\": \"holdingPencils\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holdingPencils\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Planter",
+      "explanation": "A shoe can be repurposed as a planter for small plants by filling it with soil and planting a flower or herb, adding a touch of whimsy to a garden or indoor space.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Planter\"},\n    {\"id\": \"soil\", \"concept\": \"Soil\"},\n    {\"id\": \"plant\", \"concept\": \"Plant\"},\n    {\"id\": \"container\", \"concept\": \"Container\"},\n    {\"id\": \"filling\", \"concept\": \"Filling\"},\n    {\"id\": \"holding_soil\", \"concept\": \"Holding Soil\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"container\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"container\", \"target\": \"holding_soil\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_soil\", \"target\": \"filling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"filling\", \"target\": \"soil\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"soil\", \"target\": \"plant\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"plant\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY Drum",
+      "explanation": "A shoe can be used as a makeshift drum by filling it with beads or rice and using it as a shaker instrument, or by placing a piece of plastic or rubber over the top and using it as a drumhead.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"DIY Drum\"},\n    {\"id\": \"container\", \"concept\": \"Internal Space\"},\n    {\"id\": \"beads_or_rice\", \"concept\": \"Beads or Rice\"},\n    {\"id\": \"shaking\", \"concept\": \"Shaking\"},\n    {\"id\": \"sound_production\", \"concept\": \"Sound Production\"},\n    {\"id\": \"plastic_or_rubber\", \"concept\": \"Piece of Plastic or Rubber\"},\n    {\"id\": \"covering\", \"concept\": \"Covering\"},\n    {\"id\": \"drumhead\", \"concept\": \"Drumhead\"},\n    {\"id\": \"drumming\", \"concept\": \"Drumming\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"container\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"container\", \"target\": \"shaking\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"beads_or_rice\", \"target\": \"shaking\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"shaking\", \"target\": \"sound_production\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sound_production\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"covering\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"plastic_or_rubber\", \"target\": \"covering\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"covering\", \"target\": \"drumhead\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"drumhead\", \"target\": \"drumming\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"drumming\", \"target\": \"sound_production\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Key Holder",
+      "explanation": "A shoe can be used as a key holder by attaching a hook or a small tray to the inside and hanging it near a door to keep keys organized.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"hook\", \"concept\": \"Hook\"},\n    {\"id\": \"tray\", \"concept\": \"Small Tray\"},\n    {\"id\": \"inside_space\", \"concept\": \"Inside Space\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to Inside\"},\n    {\"id\": \"hanging\", \"concept\": \"Hanging Near Door\"},\n    {\"id\": \"key_organization\", \"concept\": \"Key Organization\"},\n    {\"id\": \"use\", \"concept\": \"Key Holder\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"inside_space\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"inside_space\", \"target\": \"attachment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hook\", \"target\": \"attachment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tray\", \"target\": \"attachment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment\", \"target\": \"hanging\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hanging\", \"target\": \"key_organization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"key_organization\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "A shoe can be used as a bookend by placing it on a bookshelf to keep books upright and add a touch of personality to the decor.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Bookend\"},\n    {\"id\": \"placement\", \"concept\": \"Placement on bookshelf\"},\n    {\"id\": \"booksUpright\", \"concept\": \"Books being upright\"},\n    {\"id\": \"decorativeTouch\", \"concept\": \"Adding a touch of personality to decor\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement\", \"target\": \"booksUpright\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement\", \"target\": \"decorativeTouch\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"booksUpright\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"decorativeTouch\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pet Toy",
+      "explanation": "A shoe can be repurposed as a toy for pets by filling it with treats or catnip and using it as a puzzle toy or simply as a chew toy.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"treats\", \"concept\": \"Treats\"},\n    {\"id\": \"catnip\", \"concept\": \"Catnip\"},\n    {\"id\": \"fillable\", \"concept\": \"Hollow interior\"},\n    {\"id\": \"filling\", \"concept\": \"Being filled\"},\n    {\"id\": \"puzzle_toy\", \"concept\": \"Puzzle toy state\"},\n    {\"id\": \"chew_toy\", \"concept\": \"Chew toy state\"},\n    {\"id\": \"use\", \"concept\": \"Pet Toy\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"fillable\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"fillable\", \"target\": \"filling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filling\", \"target\": \"puzzle_toy\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"filling\", \"target\": \"chew_toy\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"treats\", \"target\": \"filling\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"catnip\", \"target\": \"filling\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"puzzle_toy\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"chew_toy\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Gift Container",
+      "explanation": "A shoe can be used as a unique gift container by filling it with small gifts or treats and decorating the outside to make it a fun and unexpected surprise.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Gift Container\"},\n    {\"id\": \"capacity\", \"concept\": \"Internal Volume\"},\n    {\"id\": \"filling\", \"concept\": \"Being Filled\"},\n    {\"id\": \"decoration\", \"concept\": \"External Decoration\"},\n    {\"id\": \"surprise\", \"concept\": \"Unexpected Presentation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"capacity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"capacity\", \"target\": \"filling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filling\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"decoration\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"decoration\", \"target\": \"surprise\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"surprise\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wind Chime",
+      "explanation": "A shoe can be used to create a wind chime by attaching it to a metal ring or a piece of string along with other objects that create a pleasant sound when moved by the wind.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Wind Chime\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to a metal ring or string\"},\n    {\"id\": \"movement_by_wind\", \"concept\": \"Movement by wind\"},\n    {\"id\": \"sound_production\", \"concept\": \"Pleasant sound production\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attachment\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attachment\", \"target\": \"movement_by_wind\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"movement_by_wind\", \"target\": \"sound_production\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sound_production\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cache Container",
+      "explanation": "A shoe can be used as a hiding place for small items by burying it in a garden or a safe location and storing valuables or other items inside.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"enclosed_volume\", \"concept\": \"Enclosed Volume\"},\n    {\"id\": \"burying\", \"concept\": \"Burying\"},\n    {\"id\": \"hidden_location\", \"concept\": \"Hidden Location\"},\n    {\"id\": \"storing\", \"concept\": \"Storing\"},\n    {\"id\": \"use\", \"concept\": \"Cache Container\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"enclosed_volume\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"enclosed_volume\", \"target\": \"storing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"burying\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"burying\", \"target\": \"hidden_location\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"storing\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Theatrical Prop",
+      "explanation": "A shoe can be used as a prop in a theatrical performance by using it as a character's shoe or by incorporating it into a scene in a creative way.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Theatrical Prop\"},\n    {\"id\": \"character_shoe\", \"concept\": \"Character's Shoe\"},\n    {\"id\": \"scene_incorporation\", \"concept\": \"Incorporation into Scene\"},\n    {\"id\": \"creative_incorporation\", \"concept\": \"Creative Incorporation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"character_shoe\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"scene_incorporation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"character_shoe\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"scene_incorporation\", \"target\": \"creative_incorporation\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"creative_incorporation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

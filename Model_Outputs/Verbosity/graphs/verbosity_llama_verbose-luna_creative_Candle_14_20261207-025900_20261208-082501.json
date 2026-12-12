@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_14_20261207-025900.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Waterproofing shoelaces",
+      "explanation": "Allow the candle wax to cool and become solid before using it. Begin with clean, dry shoelaces, and rub the cooled wax carefully along their entire length so that it makes contact with the lace fibers. After applying the wax, gently warm the laces or flex them by hand. This helps distribute the wax more evenly across the fibers, creating a coating that helps the shoelaces repel water.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"cooled_wax\", \"concept\": \"Cooled Wax\"},\n    {\"id\": \"solid_state\", \"concept\": \"Solid State\"},\n    {\"id\": \"rubbing\", \"concept\": \"Rubbing\"},\n    {\"id\": \"wax_on_laces\", \"concept\": \"Wax on Laces\"},\n    {\"id\": \"warming\", \"concept\": \"Warming\"},\n    {\"id\": \"flexing\", \"concept\": \"Flexing\"},\n    {\"id\": \"even_distribution\", \"concept\": \"Even Distribution\"},\n    {\"id\": \"coating\", \"concept\": \"Coating\"},\n    {\"id\": \"water_repelled\", \"concept\": \"Water Repelled\"},\n    {\"id\": \"use\", \"concept\": \"Waterproofing Shoelaces\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"cooled_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cooled_wax\", \"target\": \"solid_state\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"solid_state\", \"target\": \"rubbing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rubbing\", \"target\": \"wax_on_laces\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_on_laces\", \"target\": \"warming\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wax_on_laces\", \"target\": \"flexing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"warming\", \"target\": \"even_distribution\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flexing\", \"target\": \"even_distribution\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"even_distribution\", \"target\": \"coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"coating\", \"target\": \"water_repelled\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"water_repelled\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

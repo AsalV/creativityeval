@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_creative_Brick_01_20261118-190127.json",
+  "object": "Brick",
+  "generator_model": "gpt_terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "Place the brick behind an open door to keep it from swinging shut in a breeze.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Doorstop\"},{\"id\":\"place\",\"concept\":\"placing the brick behind an open door\"},{\"id\":\"position\",\"concept\":\"brick behind an open door\"},{\"id\":\"door_motion\",\"concept\":\"door swinging shut\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"place\",\"target\":\"position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"position\",\"target\":\"door_motion\",\"relation\":\"MODIFIES\"},{\"source\":\"door_motion\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "Set one or two bricks at the ends of a shelf to hold books upright, especially for an industrial-style look.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Bookend\"},{\"id\":\"place\",\"concept\":\"placing at shelf ends\"},{\"id\":\"upright\",\"concept\":\"holding books upright\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"place\",\"target\":\"upright\",\"relation\":\"RESULTS_IN\"},{\"source\":\"upright\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden Edging",
+      "explanation": "Partially bury bricks along a flower bed or path to create a durable border that helps keep soil and mulch contained.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Garden Edging\"},{\"id\":\"bury\",\"concept\":\"partially burying bricks\"},{\"id\":\"border\",\"concept\":\"linear border\"},{\"id\":\"contain\",\"concept\":\"containing soil and mulch\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bury\",\"relation\":\"AFFORDS\"},{\"source\":\"bury\",\"target\":\"border\",\"relation\":\"RESULTS_IN\"},{\"source\":\"border\",\"target\":\"contain\",\"relation\":\"AFFORDS\"},{\"source\":\"contain\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant Pot Riser",
+      "explanation": "Put bricks beneath outdoor pots to raise them off the ground, improving drainage and reducing staining on patios.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Plant Pot Riser\"},{\"id\":\"n1\",\"concept\":\"placement beneath outdoor pots\"},{\"id\":\"n2\",\"concept\":\"raised pot position above ground\"},{\"id\":\"n3\",\"concept\":\"water drainage from pots\"},{\"id\":\"n4\",\"concept\":\"staining on patios\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"MODIFIES\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Exercise Weight",
+      "explanation": "Hold a brick during squats, lunges, or arm exercises as a simple improvised weight, provided it is clean and easy to grip safely.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Exercise Weight\"},{\"id\":\"clean\",\"concept\":\"clean surface\"},{\"id\":\"grip\",\"concept\":\"safe hand grip\"},{\"id\":\"hold\",\"concept\":\"holding\"},{\"id\":\"squat\",\"concept\":\"squatting\"},{\"id\":\"lunge\",\"concept\":\"lunging\"},{\"id\":\"arm_exercise\",\"concept\":\"arm exercise\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"grip\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"clean\",\"target\":\"hold\",\"relation\":\"AFFORDS\"},{\"source\":\"grip\",\"target\":\"hold\",\"relation\":\"AFFORDS\"},{\"source\":\"hold\",\"target\":\"squat\",\"relation\":\"AFFORDS\"},{\"source\":\"hold\",\"target\":\"lunge\",\"relation\":\"AFFORDS\"},{\"source\":\"hold\",\"target\":\"arm_exercise\",\"relation\":\"AFFORDS\"},{\"source\":\"squat\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"lunge\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arm_exercise\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tablecloth Anchor",
+      "explanation": "Wrap a brick in cloth and place it on the corners of an outdoor tablecloth to prevent wind from lifting it.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Tablecloth Anchor\"},{\"id\":\"wrap\",\"concept\":\"wrapping in cloth\"},{\"id\":\"place\",\"concept\":\"placement on tablecloth corners\"},{\"id\":\"prevent_lift\",\"concept\":\"prevention of wind lifting\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wrap\",\"relation\":\"AFFORDS\"},{\"source\":\"wrap\",\"target\":\"place\",\"relation\":\"RESULTS_IN\"},{\"source\":\"place\",\"target\":\"prevent_lift\",\"relation\":\"RESULTS_IN\"},{\"source\":\"prevent_lift\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY Candle Holder Base",
+      "explanation": "Use a brick as a heat-resistant base for candles or lanterns, keeping them elevated and adding a rustic display element.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"brick\"},{\"id\":\"use\",\"concept\":\"DIY candle holder base\"},{\"id\":\"n1\",\"concept\":\"heat resistance\"},{\"id\":\"n2\",\"concept\":\"base surface\"},{\"id\":\"n3\",\"concept\":\"candles or lanterns\"},{\"id\":\"n4\",\"concept\":\"elevated position\"},{\"id\":\"n5\",\"concept\":\"rustic display element\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n5\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Birdbath Pedestal",
+      "explanation": "Stack stable bricks beneath a shallow bowl to raise it into a simple birdbath, ensuring the stack is level and secure.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Birdbath Pedestal\"},{\"id\":\"n1\",\"concept\":\"stability\"},{\"id\":\"n2\",\"concept\":\"stacking bricks\"},{\"id\":\"n3\",\"concept\":\"level stack\"},{\"id\":\"n4\",\"concept\":\"secure stack\"},{\"id\":\"n5\",\"concept\":\"placing a shallow bowl above the stack\"},{\"id\":\"n6\",\"concept\":\"raising the shallow bowl\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Phone or Tablet Stand",
+      "explanation": "Lean a phone or tablet against a brick, or cut a shallow groove into a spare brick, to create a sturdy viewing stand.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Phone or Tablet Stand\"},{\"id\":\"lean\",\"concept\":\"leaning a phone or tablet against the brick\"},{\"id\":\"support\",\"concept\":\"phone or tablet support\"},{\"id\":\"cut\",\"concept\":\"cutting a shallow groove into the brick\"},{\"id\":\"groove\",\"concept\":\"shallow groove\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"lean\",\"relation\":\"AFFORDS\"},{\"source\":\"lean\",\"target\":\"support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"cut\",\"relation\":\"AFFORDS\"},{\"source\":\"cut\",\"target\":\"groove\",\"relation\":\"RESULTS_IN\"},{\"source\":\"groove\",\"target\":\"support\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Kitchen Fermentation Weight",
+      "explanation": "Place a clean, sealed brick on top of a plate covering a fermentation crock to keep vegetables submerged under brine.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"keep vegetables submerged under brine\"},{\"id\":\"clean_surface\",\"concept\":\"clean surface\"},{\"id\":\"sealed_surface\",\"concept\":\"sealed surface\"},{\"id\":\"placement\",\"concept\":\"placing the brick on top of a plate\"},{\"id\":\"plate_covering_crock\",\"concept\":\"plate covering a fermentation crock\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"sealed_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"plate_covering_crock\",\"relation\":\"MODIFIES\"},{\"source\":\"plate_covering_crock\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

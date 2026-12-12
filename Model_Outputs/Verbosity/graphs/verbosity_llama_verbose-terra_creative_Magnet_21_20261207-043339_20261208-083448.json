@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_21_20261207-043339.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Retrieve objects from tight spaces",
+      "explanation": "Attach a magnet securely to the end of a stick, length of string, or flexible wire, using tape or by tying it firmly in place. This creates a simple retrieval tool that can be extended into narrow, hard-to-reach areas where a hand may not fit. Lower, slide, or guide the magnet into locations such as drains, small gaps, or the space behind furniture, then use its magnetic pull to catch metal objects. Once an item such as a screw, key, or other small metal piece has attached to the magnet, carefully draw the stick, string, or wire back out to retrieve it.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Retrieve objects from tight spaces\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to stick or string\"},\n    {\"id\": \"extension\", \"concept\": \"Extension into narrow areas\"},\n    {\"id\": \"magnetic_pull\", \"concept\": \"Magnetic pull\"},\n    {\"id\": \"attraction\", \"concept\": \"Attraction of metal objects\"},\n    {\"id\": \"retrieval\", \"concept\": \"Retrieval of attached objects\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attachment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment\", \"target\": \"extension\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"extension\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"magnetic_pull\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_pull\", \"target\": \"attraction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attraction\", \"target\": \"retrieval\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"retrieval\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

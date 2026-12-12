@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_22_20261207-025921.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Crayon-style art medium",
+      "explanation": "Colored candle wax can be used as a crayon-style art medium by carefully melting it and then applying it to paper, canvas, or other suitable surfaces. The melted wax may be dripped or brushed onto the chosen surface, allowing the artist to build up layers of color and create designs with a distinctly textured, wax-based appearance. Through the repeated application of the colored wax, the surface can be developed into layered wax art featuring varied patterns, forms, and tactile effects.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Colored wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"dripping\", \"concept\": \"Dripping\"},\n    {\"id\": \"brushing\", \"concept\": \"Brushing\"},\n    {\"id\": \"layering\", \"concept\": \"Layering\"},\n    {\"id\": \"texture\", \"concept\": \"Textured appearance\"},\n    {\"id\": \"use\", \"concept\": \"Crayon-style art medium\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"dripping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melted_wax\", \"target\": \"brushing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"dripping\", \"target\": \"layering\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"brushing\", \"target\": \"layering\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"layering\", \"target\": \"texture\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"texture\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

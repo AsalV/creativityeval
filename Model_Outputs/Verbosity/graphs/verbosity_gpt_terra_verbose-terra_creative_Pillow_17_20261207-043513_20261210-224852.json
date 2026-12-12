@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_17_20261207-043513.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency flotation aid",
+      "explanation": "If a pillow is sealed so that it remains buoyant and does not become waterlogged, it may offer a limited amount of temporary support to a person in the water. In an emergency, holding onto or positioning oneself against such a pillow could provide some short-term assistance with staying afloat. However, this would only be a makeshift and unreliable measure, and a pillow should never be considered an adequate substitute for a properly certified life jacket or other appropriate water-safety equipment.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Emergency flotation aid\"},{\"id\":\"seal\",\"concept\":\"sealing\"},{\"id\":\"sealed\",\"concept\":\"sealed condition\"},{\"id\":\"buoyancy\",\"concept\":\"buoyancy\"},{\"id\":\"waterlogging\",\"concept\":\"waterlogging\"},{\"id\":\"support\",\"concept\":\"supporting a person in water\"},{\"id\":\"holding\",\"concept\":\"holding onto the pillow\"},{\"id\":\"positioning\",\"concept\":\"positioning against the pillow\"},{\"id\":\"staying_afloat\",\"concept\":\"staying afloat\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"seal\",\"relation\":\"AFFORDS\"},{\"source\":\"seal\",\"target\":\"sealed\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sealed\",\"target\":\"obj\",\"relation\":\"MODIFIES\"},{\"source\":\"sealed\",\"target\":\"buoyancy\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sealed\",\"target\":\"waterlogging\",\"relation\":\"MODIFIES\"},{\"source\":\"buoyancy\",\"target\":\"support\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"positioning\",\"relation\":\"AFFORDS\"},{\"source\":\"holding\",\"target\":\"support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"positioning\",\"target\":\"support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support\",\"target\":\"staying_afloat\",\"relation\":\"RESULTS_IN\"},{\"source\":\"staying_afloat\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

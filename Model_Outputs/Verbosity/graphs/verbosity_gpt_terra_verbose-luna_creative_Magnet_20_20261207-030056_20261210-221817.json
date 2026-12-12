@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_20_20261207-030056.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Hidden key holder",
+      "explanation": "Attach a strong magnet securely to a spare key, then position the key on a concealed metal surface where the magnet can hold it in place. Suitable locations include the underside of a metal railing or the interior of a steel utility box, allowing the key to remain hidden while staying attached to the metal surface.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Hidden key holder\"},{\"id\":\"magnetic_force\",\"concept\":\"strong magnetic attraction to metal\"},{\"id\":\"attach_key\",\"concept\":\"attaching the magnet to a spare key\"},{\"id\":\"magnet_key\",\"concept\":\"magnet secured to the spare key\"},{\"id\":\"position_key\",\"concept\":\"positioning the key on a concealed metal surface\"},{\"id\":\"held_key\",\"concept\":\"key held against the metal surface\"},{\"id\":\"concealed_key\",\"concept\":\"key concealed\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_force\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_force\",\"target\":\"attach_key\",\"relation\":\"AFFORDS\"},{\"source\":\"attach_key\",\"target\":\"magnet_key\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnet_key\",\"target\":\"position_key\",\"relation\":\"AFFORDS\"},{\"source\":\"position_key\",\"target\":\"held_key\",\"relation\":\"RESULTS_IN\"},{\"source\":\"held_key\",\"target\":\"concealed_key\",\"relation\":\"RESULTS_IN\"},{\"source\":\"concealed_key\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

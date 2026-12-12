@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Candle_01_20261119-030809.json",
+  "object": "Candle",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Providing light",
+      "explanation": "The flame melts the wax, and the liquid wax travels up the wick by capillary action. The wax vaporizes near the flame and burns, producing light.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Providing light\"},{\"id\":\"flame\",\"concept\":\"Flame\"},{\"id\":\"wax\",\"concept\":\"Wax\"},{\"id\":\"liquid_wax\",\"concept\":\"Liquid wax\"},{\"id\":\"capillary_action\",\"concept\":\"Capillary action\"},{\"id\":\"wax_travel\",\"concept\":\"Wax traveling up the wick\"},{\"id\":\"vaporization\",\"concept\":\"Wax vaporization near the flame\"},{\"id\":\"burning\",\"concept\":\"Wax burning\"},{\"id\":\"light\",\"concept\":\"Light\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"wax\",\"relation\":\"MODIFIES\"},{\"source\":\"flame\",\"target\":\"liquid_wax\",\"relation\":\"RESULTS_IN\"},{\"source\":\"liquid_wax\",\"target\":\"capillary_action\",\"relation\":\"AFFORDS\"},{\"source\":\"capillary_action\",\"target\":\"wax_travel\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_travel\",\"target\":\"vaporization\",\"relation\":\"RESULTS_IN\"},{\"source\":\"vaporization\",\"target\":\"burning\",\"relation\":\"RESULTS_IN\"},{\"source\":\"burning\",\"target\":\"light\",\"relation\":\"RESULTS_IN\"},{\"source\":\"light\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Creating ambiance",
+      "explanation": "The warm glow and gentle flickering of the flame create a relaxing, decorative atmosphere in homes, restaurants, ceremonies, and events.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"warm_glow\",\"concept\":\"warm glow\"},{\"id\":\"gentle_flickering\",\"concept\":\"gentle flickering\"},{\"id\":\"atmosphere\",\"concept\":\"relaxing decorative atmosphere\"},{\"id\":\"use\",\"concept\":\"Creating ambiance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"warm_glow\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"gentle_flickering\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"warm_glow\",\"target\":\"atmosphere\",\"relation\":\"RESULTS_IN\"},{\"source\":\"gentle_flickering\",\"target\":\"atmosphere\",\"relation\":\"RESULTS_IN\"},{\"source\":\"atmosphere\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Adding fragrance",
+      "explanation": "Scented candles contain fragrance oils mixed into the wax. When the wax melts and evaporates near the flame, the oils are released into the surrounding air.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"p1\",\"concept\":\"Fragrance oils mixed into wax\"},{\"id\":\"a1\",\"concept\":\"Wax melts near the flame\"},{\"id\":\"a2\",\"concept\":\"Wax evaporates near the flame\"},{\"id\":\"s1\",\"concept\":\"Fragrance oils released into the surrounding air\"},{\"id\":\"use\",\"concept\":\"Adding fragrance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Celebrating birthdays",
+      "explanation": "Candles are placed on a birthday cake and lit as part of a tradition. The person celebrating typically blows them out after making a wish.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"n1\",\"concept\":\"placement on a birthday cake\"},{\"id\":\"n2\",\"concept\":\"lighting\"},{\"id\":\"n3\",\"concept\":\"blowing out\"},{\"id\":\"use\",\"concept\":\"Celebrating birthdays\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Religious or spiritual ceremonies",
+      "explanation": "A lit candle can symbolize prayer, remembrance, hope, guidance, or the presence of the divine in various religious and spiritual practices.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"lit_flame\",\"concept\":\"lit flame\"},{\"id\":\"use\",\"concept\":\"Religious or spiritual ceremonies\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"lit_flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"lit_flame\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency lighting",
+      "explanation": "During a power outage, a candle can provide temporary illumination because its flame continues burning without electricity.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"burning\",\"concept\":\"continued burning without electricity\"},{\"id\":\"illumination\",\"concept\":\"temporary illumination\"},{\"id\":\"use\",\"concept\":\"Emergency lighting\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"burning\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"burning\",\"target\":\"illumination\",\"relation\":\"RESULTS_IN\"},{\"source\":\"illumination\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Memorials and remembrance",
+      "explanation": "Lighting a candle honors someone who has died or marks an important event, with the continuing flame symbolizing memory or presence.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Memorials and remembrance\"},{\"id\":\"n1\",\"concept\":\"Lighting\"},{\"id\":\"n2\",\"concept\":\"Continuing flame\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorating spaces",
+      "explanation": "Candles come in many colors, shapes, sizes, and holders, allowing them to serve as decorative objects while also providing light.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Decorating spaces\"},{\"id\":\"color_variation\",\"concept\":\"Multiple colors\"},{\"id\":\"shape_variation\",\"concept\":\"Multiple shapes\"},{\"id\":\"size_variation\",\"concept\":\"Multiple sizes\"},{\"id\":\"holder_variation\",\"concept\":\"Multiple holders\"},{\"id\":\"light_emission\",\"concept\":\"Light emission\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"color_variation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"shape_variation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"size_variation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"holder_variation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"light_emission\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"color_variation\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"shape_variation\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"size_variation\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"holder_variation\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"light_emission\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Relaxation and meditation",
+      "explanation": "Focusing on a steady flame and enjoying a candle's soft light or fragrance can help create a calm environment for relaxation or meditation.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"flame\",\"concept\":\"steady flame\"},{\"id\":\"light\",\"concept\":\"soft light\"},{\"id\":\"fragrance\",\"concept\":\"fragrance\"},{\"id\":\"focusing\",\"concept\":\"focusing on the flame\"},{\"id\":\"enjoying_light\",\"concept\":\"enjoying soft light\"},{\"id\":\"enjoying_fragrance\",\"concept\":\"enjoying fragrance\"},{\"id\":\"calm_environment\",\"concept\":\"calm environment\"},{\"id\":\"use\",\"concept\":\"relaxation and meditation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"light\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"fragrance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"focusing\",\"relation\":\"AFFORDS\"},{\"source\":\"light\",\"target\":\"enjoying_light\",\"relation\":\"AFFORDS\"},{\"source\":\"fragrance\",\"target\":\"enjoying_fragrance\",\"relation\":\"AFFORDS\"},{\"source\":\"focusing\",\"target\":\"calm_environment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"enjoying_light\",\"target\":\"calm_environment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"enjoying_fragrance\",\"target\":\"calm_environment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"calm_environment\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Heating or warming small items",
+      "explanation": "The heat from a candle flame can warm small amounts of wax, seal materials, or gently heat specially designed candle-based devices, though it is not suitable for substantial heating.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Heating or warming small items\"},{\"id\":\"flame\",\"concept\":\"candle flame\"},{\"id\":\"heat\",\"concept\":\"heat\"},{\"id\":\"wax_warming\",\"concept\":\"warming small amounts of wax\"},{\"id\":\"seal_material_warming\",\"concept\":\"warming seal materials\"},{\"id\":\"device_heating\",\"concept\":\"gently heating specially designed candle-based devices\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"heat\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heat\",\"target\":\"wax_warming\",\"relation\":\"AFFORDS\"},{\"source\":\"heat\",\"target\":\"seal_material_warming\",\"relation\":\"AFFORDS\"},{\"source\":\"heat\",\"target\":\"device_heating\",\"relation\":\"AFFORDS\"},{\"source\":\"wax_warming\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"seal_material_warming\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"device_heating\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

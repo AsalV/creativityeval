@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_35_20261207-025807.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pathway marker",
+      "explanation": "Bricks can be used to mark pathways or create visual guides in a garden or yard, providing a clear and durable indicator of the path.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Pathway marker\"},\n    {\"id\": \"durability\", \"concept\": \"Durability\"},\n    {\"id\": \"visibility\", \"concept\": \"Visibility\"},\n    {\"id\": \"indicator\", \"concept\": \"Clear indicator\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"durability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"visibility\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"durability\", \"target\": \"indicator\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"visibility\", \"target\": \"indicator\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"indicator\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

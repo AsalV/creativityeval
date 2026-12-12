@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "llama_creative_Shoe_01_20261118-210509.json",
+  "object": "Shoe",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pencil Holder",
+      "explanation": "A shoe can be used as a quirky pencil holder on a desk by simply placing pens, pencils, or markers inside it.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Pencil Holder\"},{\"id\":\"n1\",\"concept\":\"Interior cavity\"},{\"id\":\"n2\",\"concept\":\"Contains pens, pencils, or markers\"},{\"id\":\"n3\",\"concept\":\"Places writing instruments inside shoe\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant Pot",
+      "explanation": "A shoe can be repurposed as a planter for small plants or herbs by filling it with soil and planting the desired flora.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Plant Pot\"},{\"id\":\"n1\",\"concept\":\"Interior cavity\"},{\"id\":\"n2\",\"concept\":\"Filling with soil\"},{\"id\":\"n3\",\"concept\":\"Soil-filled interior\"},{\"id\":\"n4\",\"concept\":\"Planting flora\"},{\"id\":\"n5\",\"concept\":\"Planted flora\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY Drum",
+      "explanation": "A shoe can be used as a makeshift drum by filling it with beads, rice, or small pebbles and shaking or tapping it to create sounds.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"cavity\",\"concept\":\"internal cavity\"},{\"id\":\"fill\",\"concept\":\"filling the cavity\"},{\"id\":\"contents\",\"concept\":\"beads, rice, or small pebbles inside the cavity\"},{\"id\":\"shake_tap\",\"concept\":\"shaking or tapping the shoe\"},{\"id\":\"sound\",\"concept\":\"sound creation\"},{\"id\":\"use\",\"concept\":\"DIY Drum\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"cavity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"cavity\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"contents\",\"relation\":\"RESULTS_IN\"},{\"source\":\"shake_tap\",\"target\":\"contents\",\"relation\":\"MODIFIES\"},{\"source\":\"contents\",\"target\":\"shake_tap\",\"relation\":\"AFFORDS\"},{\"source\":\"shake_tap\",\"target\":\"sound\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sound\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bird Feeder",
+      "explanation": "A shoe can be converted into a bird feeder by filling it with birdseed, attaching a string to hang it, and placing it outside for birds to feed on.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Bird Feeder\"},{\"id\":\"n1\",\"concept\":\"Open cavity\"},{\"id\":\"n2\",\"concept\":\"Filling with birdseed\"},{\"id\":\"n3\",\"concept\":\"Shoe filled with birdseed\"},{\"id\":\"n4\",\"concept\":\"Attaching string\"},{\"id\":\"n5\",\"concept\":\"String attached to shoe\"},{\"id\":\"n6\",\"concept\":\"Hanging shoe\"},{\"id\":\"n7\",\"concept\":\"Placing shoe outside\"},{\"id\":\"n8\",\"concept\":\"Shoe placed outside\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"AFFORDS\"},{\"source\":\"n7\",\"target\":\"n8\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n8\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "A shoe can be used as a bookend by placing it at the end of a row of books to keep them organized and upright.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"place\",\"concept\":\"Shoe placed at the end of a row of books\"},{\"id\":\"upright\",\"concept\":\"Books upright\"},{\"id\":\"organized\",\"concept\":\"Books organized\"},{\"id\":\"use\",\"concept\":\"Keep books organized and upright\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"place\",\"target\":\"upright\",\"relation\":\"RESULTS_IN\"},{\"source\":\"place\",\"target\":\"organized\",\"relation\":\"RESULTS_IN\"},{\"source\":\"upright\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"organized\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Key Holder",
+      "explanation": "A shoe can be repurposed as a key holder by attaching it to a wall or a hook and using it to store keys, bags, or other accessories.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"attach\",\"concept\":\"Attaching shoe to a wall or hook\"},{\"id\":\"supported\",\"concept\":\"Shoe attached to a wall or hook\"},{\"id\":\"store\",\"concept\":\"Storing keys, bags, or accessories\"},{\"id\":\"use\",\"concept\":\"Key Holder\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"attach\",\"relation\":\"AFFORDS\"},{\"source\":\"attach\",\"target\":\"supported\",\"relation\":\"RESULTS_IN\"},{\"source\":\"supported\",\"target\":\"store\",\"relation\":\"AFFORDS\"},{\"source\":\"store\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Gift Container",
+      "explanation": "A shoe can be used as a unique gift container by filling it with small gifts, candies, or other treats and presenting it as a surprise.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"cavity\",\"concept\":\"interior cavity\"},{\"id\":\"fill\",\"concept\":\"filling with small gifts\"},{\"id\":\"contained\",\"concept\":\"small gifts inside shoe\"},{\"id\":\"present\",\"concept\":\"presenting filled shoe\"},{\"id\":\"use\",\"concept\":\"contain and present gifts\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"cavity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"cavity\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"contained\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contained\",\"target\":\"present\",\"relation\":\"AFFORDS\"},{\"source\":\"present\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wind Chime",
+      "explanation": "A shoe can be used to create a wind chime by filling it with metal washers, keys, or other noise-making objects and hanging it from a tree or a structure.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"cavity\",\"concept\":\"Hollow interior\"},{\"id\":\"fill\",\"concept\":\"Filling with noise-making objects\"},{\"id\":\"filled\",\"concept\":\"Filled shoe\"},{\"id\":\"hang\",\"concept\":\"Hanging from a tree or structure\"},{\"id\":\"suspended\",\"concept\":\"Suspended shoe\"},{\"id\":\"use\",\"concept\":\"Wind chime\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"cavity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"cavity\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"filled\",\"relation\":\"RESULTS_IN\"},{\"source\":\"filled\",\"target\":\"hang\",\"relation\":\"AFFORDS\"},{\"source\":\"hang\",\"target\":\"suspended\",\"relation\":\"RESULTS_IN\"},{\"source\":\"suspended\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Robot Body",
+      "explanation": "A shoe can be used as the body of a DIY robot by decorating it, attaching motors and other components, and programming it to perform various tasks.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"surface\",\"concept\":\"Exterior surface\"},{\"id\":\"decorate\",\"concept\":\"Decorating\"},{\"id\":\"decorated_shoe\",\"concept\":\"Decorated shoe\"},{\"id\":\"attach\",\"concept\":\"Attaching motors and components\"},{\"id\":\"assembled_body\",\"concept\":\"Assembled robot body\"},{\"id\":\"program\",\"concept\":\"Programming\"},{\"id\":\"task_performance\",\"concept\":\"Performing tasks\"},{\"id\":\"use\",\"concept\":\"Robot body\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"surface\",\"target\":\"decorate\",\"relation\":\"AFFORDS\"},{\"source\":\"decorate\",\"target\":\"decorated_shoe\",\"relation\":\"RESULTS_IN\"},{\"source\":\"decorated_shoe\",\"target\":\"attach\",\"relation\":\"AFFORDS\"},{\"source\":\"attach\",\"target\":\"assembled_body\",\"relation\":\"RESULTS_IN\"},{\"source\":\"assembled_body\",\"target\":\"program\",\"relation\":\"AFFORDS\"},{\"source\":\"program\",\"target\":\"task_performance\",\"relation\":\"RESULTS_IN\"},{\"source\":\"assembled_body\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Photo Display",
+      "explanation": "A shoe can be repurposed as a photo display by gluing photos to the inside or outside of the shoe and hanging it on a wall as a unique decorative piece.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"surface\",\"concept\":\"Inside or outside surface\"},{\"id\":\"photos\",\"concept\":\"Photos\"},{\"id\":\"gluing\",\"concept\":\"Gluing photos to shoe surface\"},{\"id\":\"attached\",\"concept\":\"Photos attached to shoe\"},{\"id\":\"hanging\",\"concept\":\"Hanging shoe on wall\"},{\"id\":\"use\",\"concept\":\"Photo Display\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"surface\",\"target\":\"gluing\",\"relation\":\"AFFORDS\"},{\"source\":\"photos\",\"target\":\"gluing\",\"relation\":\"MODIFIES\"},{\"source\":\"gluing\",\"target\":\"attached\",\"relation\":\"RESULTS_IN\"},{\"source\":\"attached\",\"target\":\"hanging\",\"relation\":\"AFFORDS\"},{\"source\":\"hanging\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

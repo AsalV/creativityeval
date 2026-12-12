@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_15_20261207-030318.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "Place the shoe at the outer end of a row of books, positioning it so that it presses against the final book and helps keep the entire row standing upright. A boot or another sturdy sneaker is especially suitable for this purpose because it provides additional stability.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Bookend\"},{\"id\":\"n1\",\"concept\":\"sturdy construction\"},{\"id\":\"n2\",\"concept\":\"placement at the outer end of a row of books\"},{\"id\":\"n3\",\"concept\":\"pressure against the final book\"},{\"id\":\"n4\",\"concept\":\"additional stability\"},{\"id\":\"n5\",\"concept\":\"upright standing of the row of books\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"MODIFIES\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

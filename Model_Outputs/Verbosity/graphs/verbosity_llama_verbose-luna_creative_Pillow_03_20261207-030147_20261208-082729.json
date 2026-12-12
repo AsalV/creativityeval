@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_03_20261207-030147.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Door draft blocker",
+      "explanation": "Place a long pillow or body pillow lengthwise along the bottom edge of the door, positioning it so that it rests against the gap between the door and the floor. In this position, the pillow can help reduce the amount of cold air, dust, and outside noise that passes through the space beneath the door.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Door draft blocker\"},\n    {\"id\": \"length\", \"concept\": \"Length\"},\n    {\"id\": \"positioning\", \"concept\": \"Positioning along door edge\"},\n    {\"id\": \"blocking\", \"concept\": \"Blocking gap between door and floor\"},\n    {\"id\": \"reduction\", \"concept\": \"Reduction of air, dust, and noise passage\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"length\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"length\", \"target\": \"positioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"positioning\", \"target\": \"blocking\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"blocking\", \"target\": \"reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

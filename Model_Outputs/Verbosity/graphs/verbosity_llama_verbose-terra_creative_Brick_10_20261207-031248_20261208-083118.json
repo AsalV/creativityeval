@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_10_20261207-031248.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Candle or lantern base",
+      "explanation": "A brick can serve as a simple, sturdy base for a candle or lantern. Place the candle in an appropriate holder, or set the lantern directly on the brick, so that it is lifted slightly above the ground. The brick provides a stable, level surface that helps support the light source, while its heat-resistant material offers a practical platform beneath a candle holder or lantern.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Candle or lantern base\"},\n    {\"id\": \"stable_surface\", \"concept\": \"stable surface\"},\n    {\"id\": \"level_surface\", \"concept\": \"level surface\"},\n    {\"id\": \"heat_resistant\", \"concept\": \"heat-resistant material\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"practical_platform\", \"concept\": \"practical platform\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"stable_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"level_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"heat_resistant\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"stable_surface\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat_resistant\", \"target\": \"practical_platform\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"practical_platform\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

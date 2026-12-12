@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Pillow_09_20261207-030935.json",
+  "object": "Pillow",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pet bed insert",
+      "explanation": "To repurpose a pillow as a comfortable resting place for a pet, one can simply position the pillow within a removable, washable encasement or a robust, enclosed container, thereby furnishing a plush and inviting surface upon which the animal can repose, the pillow's softness and loft providing a haven of relaxation for the pet as it rests within its newly designated sanctuary.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Pet bed insert\"},{\"id\":\"softness\",\"concept\":\"softness\"},{\"id\":\"loft\",\"concept\":\"loft\"},{\"id\":\"positioning\",\"concept\":\"positioning within an encasement or container\"},{\"id\":\"enclosed_placement\",\"concept\":\"enclosed placement\"},{\"id\":\"resting_surface\",\"concept\":\"plush resting surface\"},{\"id\":\"pet_reposing\",\"concept\":\"pet reposing\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"softness\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"loft\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"positioning\",\"relation\":\"AFFORDS\"},{\"source\":\"positioning\",\"target\":\"enclosed_placement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"enclosed_placement\",\"target\":\"resting_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"softness\",\"target\":\"resting_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"loft\",\"target\":\"resting_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"resting_surface\",\"target\":\"pet_reposing\",\"relation\":\"AFFORDS\"},{\"source\":\"pet_reposing\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_06_20261207-140046.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency phone stand",
+      "explanation": "A spoon can be used as a simple emergency stand for a phone by positioning the device so that it rests against the spoon’s curved bowl and handle. Place the phone carefully against these parts of the spoon and adjust its position until the angle provides stable, hands-free viewing. By changing the way the phone leans against the spoon, the viewing angle can be adjusted to suit the situation.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Emergency phone stand\"},{\"id\":\"n1\",\"concept\":\"curved bowl\"},{\"id\":\"n2\",\"concept\":\"handle\"},{\"id\":\"n3\",\"concept\":\"placing phone against spoon\"},{\"id\":\"n4\",\"concept\":\"phone contact with bowl and handle\"},{\"id\":\"n5\",\"concept\":\"phone leaning angle\"},{\"id\":\"n6\",\"concept\":\"changing phone lean\"},{\"id\":\"n7\",\"concept\":\"viewing angle adjustment\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"n5\",\"relation\":\"MODIFIES\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_06_20261207-025658.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Rain barrel stabilizer",
+      "explanation": "Place several bricks around the base of the rain barrel to provide additional support and help keep the barrel securely in position. By surrounding the lower portion of the barrel with this added weight and structure, the bricks can help reduce movement and lessen the chance that the barrel will tip over.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"weight\", \"concept\": \"weight\"},\n    {\"id\": \"structure\", \"concept\": \"structure\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"reduced_movement\", \"concept\": \"reduced movement\"},\n    {\"id\": \"use\", \"concept\": \"rain barrel stabilizer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"structure\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"structure\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"reduced_movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_movement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

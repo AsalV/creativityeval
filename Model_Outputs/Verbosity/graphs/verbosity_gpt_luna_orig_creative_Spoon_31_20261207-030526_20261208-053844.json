@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Spoon_31_20261207-030526.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pencil Holder",
+      "explanation": "Glue or tape a spoon to a flat surface with the bowl of the spoon facing upwards to create a quirky pencil holder.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"bowl\",\"concept\":\"Upward-facing concave bowl\"},{\"id\":\"adhesive\",\"concept\":\"Adhesive attachment\"},{\"id\":\"surface\",\"concept\":\"Flat surface\"},{\"id\":\"fixed\",\"concept\":\"Spoon fixed to flat surface\"},{\"id\":\"use\",\"concept\":\"Pencil Holder\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"adhesive\",\"relation\":\"AFFORDS\"},{\"source\":\"adhesive\",\"target\":\"fixed\",\"relation\":\"RESULTS_IN\"},{\"source\":\"surface\",\"target\":\"fixed\",\"relation\":\"MODIFIES\"},{\"source\":\"bowl\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"fixed\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

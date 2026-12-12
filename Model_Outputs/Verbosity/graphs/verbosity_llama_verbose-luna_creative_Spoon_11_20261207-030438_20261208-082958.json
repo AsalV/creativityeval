@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_11_20261207-030438.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Candle snuffer",
+      "explanation": "Place the bowl of the spoon directly over the small candle flame, using it to cover and block the flame’s access to oxygen. Keep the bowl positioned over the flame until the flame is extinguished, allowing the candle to go out without blowing on it and potentially scattering hot wax.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"bowl\", \"concept\": \"bowl shape\"},\n    {\"id\": \"covering\", \"concept\": \"covering flame\"},\n    {\"id\": \"oxygen_blockage\", \"concept\": \"oxygen blockage\"},\n    {\"id\": \"flame_extinguished\", \"concept\": \"flame extinguished\"},\n    {\"id\": \"use\", \"concept\": \"candle snuffer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"bowl\", \"target\": \"covering\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"covering\", \"target\": \"oxygen_blockage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"oxygen_blockage\", \"target\": \"flame_extinguished\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flame_extinguished\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

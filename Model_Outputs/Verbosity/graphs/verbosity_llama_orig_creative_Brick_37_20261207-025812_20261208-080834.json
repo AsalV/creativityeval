@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_37_20261207-025812.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Art project material",
+      "explanation": "Bricks can be used as a material for art projects, such as mosaics or sculptures, adding texture and structure to the piece.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Art project material\"},\n    {\"id\": \"texture\", \"concept\": \"Texture\"},\n    {\"id\": \"structure\", \"concept\": \"Structure\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"structure\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"texture\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"structure\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

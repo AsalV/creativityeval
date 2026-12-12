@@ -1,0 +1,57 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Brick_07_20261119-030007.json",
+  "object": "Brick",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building walls",
+      "explanation": "Bricks are stacked in bonded courses and joined with mortar, creating strong, durable walls for houses, buildings, and other structures.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"n1\",\"concept\":\"stacking bricks in bonded courses\"},{\"id\":\"n2\",\"concept\":\"bonded course arrangement\"},{\"id\":\"n3\",\"concept\":\"joining bricks with mortar\"},{\"id\":\"n4\",\"concept\":\"wall structure\"},{\"id\":\"n5\",\"concept\":\"structural strength\"},{\"id\":\"n6\",\"concept\":\"durability\"},{\"id\":\"use\",\"concept\":\"Building walls\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n4\",\"target\":\"n6\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Facades and exterior cladding",
+      "explanation": "Bricks can cover a building's exterior surface, protecting the structure from weather while providing a durable and decorative finish.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Facades and exterior cladding\"},{\"id\":\"n1\",\"concept\":\"Covering a building exterior surface\"},{\"id\":\"n2\",\"concept\":\"Weather protection\"},{\"id\":\"n3\",\"concept\":\"Durable finish\"},{\"id\":\"n4\",\"concept\":\"Decorative finish\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving paths and patios",
+      "explanation": "Bricks are laid on a compacted base, often with sand between them, to form hard-wearing walkways, patios, driveways, and courtyards.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"laying\",\"concept\":\"laying bricks\"},{\"id\":\"base\",\"concept\":\"compacted base\"},{\"id\":\"sand\",\"concept\":\"sand between bricks\"},{\"id\":\"surfaces\",\"concept\":\"walkways, patios, driveways, and courtyards\"},{\"id\":\"use\",\"concept\":\"Paving paths and patios\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"laying\",\"relation\":\"AFFORDS\"},{\"source\":\"laying\",\"target\":\"base\",\"relation\":\"MODIFIES\"},{\"source\":\"laying\",\"target\":\"sand\",\"relation\":\"RESULTS_IN\"},{\"source\":\"laying\",\"target\":\"surfaces\",\"relation\":\"RESULTS_IN\"},{\"source\":\"surfaces\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fireplaces and chimneys",
+      "explanation": "Heat-resistant bricks, often called firebricks, line fireplaces and chimneys because they tolerate high temperatures and help contain heat and flames.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Lining fireplaces and chimneys\"},{\"id\":\"p1\",\"concept\":\"High-temperature tolerance\"},{\"id\":\"p2\",\"concept\":\"Heat containment\"},{\"id\":\"p3\",\"concept\":\"Flame containment\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p2\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"p3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Retaining walls",
+      "explanation": "Bricks can be arranged to hold back soil on sloped land, with proper foundations and drainage helping the wall resist pressure from the earth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Retaining walls\"},{\"id\":\"arrangement\",\"concept\":\"arrangement into a wall\"},{\"id\":\"wall\",\"concept\":\"wall structure\"},{\"id\":\"foundation\",\"concept\":\"foundation support\"},{\"id\":\"drainage\",\"concept\":\"water drainage\"},{\"id\":\"resistance\",\"concept\":\"resistance to earth pressure\"},{\"id\":\"retention\",\"concept\":\"holding back soil\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrangement\",\"relation\":\"AFFORDS\"},{\"source\":\"arrangement\",\"target\":\"wall\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wall\",\"target\":\"foundation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wall\",\"target\":\"drainage\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wall\",\"target\":\"resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"foundation\",\"target\":\"resistance\",\"relation\":\"MODIFIES\"},{\"source\":\"drainage\",\"target\":\"resistance\",\"relation\":\"MODIFIES\"},{\"source\":\"resistance\",\"target\":\"retention\",\"relation\":\"AFFORDS\"},{\"source\":\"retention\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden edging",
+      "explanation": "Bricks placed along the boundaries of lawns, flower beds, or paths create a physical border that contains soil, mulch, or gravel and separates different areas.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"placement\",\"concept\":\"placement along boundaries\"},{\"id\":\"border\",\"concept\":\"physical border\"},{\"id\":\"containment\",\"concept\":\"containment of soil, mulch, or gravel\"},{\"id\":\"separation\",\"concept\":\"separation of different areas\"},{\"id\":\"use\",\"concept\":\"Garden edging\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"border\",\"relation\":\"RESULTS_IN\"},{\"source\":\"border\",\"target\":\"containment\",\"relation\":\"AFFORDS\"},{\"source\":\"border\",\"target\":\"separation\",\"relation\":\"AFFORDS\"},{\"source\":\"containment\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"separation\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative landscaping",
+      "explanation": "Bricks can be used to build planters, raised beds, columns, low walls, and other landscape features by stacking or mortaring them into the desired shape.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"stack\",\"concept\":\"Stacking bricks\"},{\"id\":\"mortar\",\"concept\":\"Mortaring bricks\"},{\"id\":\"features\",\"concept\":\"Landscape features\"},{\"id\":\"use\",\"concept\":\"Decorative landscaping\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"stack\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"mortar\",\"relation\":\"AFFORDS\"},{\"source\":\"stack\",\"target\":\"features\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mortar\",\"target\":\"features\",\"relation\":\"RESULTS_IN\"},{\"source\":\"features\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Structural support",
+      "explanation": "In some construction systems, specially designed brick masonry supports floors, roofs, arches, or openings by transferring loads through the brickwork to the foundation.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"masonry\",\"concept\":\"specially designed brick masonry\"},{\"id\":\"transfer\",\"concept\":\"transferring loads through brickwork\"},{\"id\":\"foundation\",\"concept\":\"load delivery to the foundation\"},{\"id\":\"use\",\"concept\":\"Structural support\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"masonry\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"masonry\",\"target\":\"transfer\",\"relation\":\"AFFORDS\"},{\"source\":\"transfer\",\"target\":\"foundation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"foundation\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

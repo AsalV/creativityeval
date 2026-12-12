@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_20_20261207-030501.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop shim",
+      "explanation": "A spoon can be used as a simple doorstop shim by sliding either its handle or the edge of its bowl underneath a lightweight door. Once positioned beneath the lower edge, the spoon helps keep the door from closing by providing an object between the door and the floor.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Keeping a door from closing\"},{\"id\":\"handle\",\"concept\":\"Elongated handle\"},{\"id\":\"bowl_edge\",\"concept\":\"Bowl edge\"},{\"id\":\"door_edge\",\"concept\":\"Lower door edge\"},{\"id\":\"floor\",\"concept\":\"Floor surface\"},{\"id\":\"slide_handle\",\"concept\":\"Sliding the handle beneath the lower door edge\"},{\"id\":\"slide_bowl_edge\",\"concept\":\"Sliding the bowl edge beneath the lower door edge\"},{\"id\":\"handle_position\",\"concept\":\"Handle positioned beneath the lower door edge\"},{\"id\":\"bowl_edge_position\",\"concept\":\"Bowl edge positioned beneath the lower door edge\"},{\"id\":\"handle_gap\",\"concept\":\"Handle occupying the gap between the door and floor\"},{\"id\":\"bowl_edge_gap\",\"concept\":\"Bowl edge occupying the gap between the door and floor\"},{\"id\":\"door_blocked\",\"concept\":\"Door movement blocked\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"bowl_edge\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"slide_handle\",\"relation\":\"AFFORDS\"},{\"source\":\"bowl_edge\",\"target\":\"slide_bowl_edge\",\"relation\":\"AFFORDS\"},{\"source\":\"slide_handle\",\"target\":\"handle_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"slide_bowl_edge\",\"target\":\"bowl_edge_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"handle_position\",\"target\":\"handle_gap\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bowl_edge_position\",\"target\":\"bowl_edge_gap\",\"relation\":\"RESULTS_IN\"},{\"source\":\"handle_gap\",\"target\":\"door_blocked\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bowl_edge_gap\",\"target\":\"door_blocked\",\"relation\":\"RESULTS_IN\"},{\"source\":\"door_blocked\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

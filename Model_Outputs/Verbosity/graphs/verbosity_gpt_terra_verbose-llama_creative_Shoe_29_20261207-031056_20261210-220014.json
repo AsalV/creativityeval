@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_29_20261207-031056.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pencil Holder",
+      "explanation": "The humble shoe, a staple of our daily attire, can be repurposed in a most unconventional yet intriguing manner, serving as a holder for an assortment of writing utensils on one's desk. By merely positioning the shoe in a suitable location and then inserting an array of pens, pencils, and markers within its spacious interior, an individual can create a truly singular and whimsical receptacle for their various writing instruments, thus adding a touch of eccentricity to their workspace. As the shoe's original function is subverted, it assumes a new role, providing a unique and conversation-starting means of storing and organizing one's pens and pencils, allowing the user to add a dash of personality to their desk and surroundings.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Pencil Holder\"},{\"id\":\"interior\",\"concept\":\"spacious interior\"},{\"id\":\"positioning\",\"concept\":\"positioning shoe\"},{\"id\":\"desk_position\",\"concept\":\"shoe positioned on desk\"},{\"id\":\"inserting\",\"concept\":\"inserting writing utensils\"},{\"id\":\"contained_utensils\",\"concept\":\"writing utensils within shoe\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"interior\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"positioning\",\"relation\":\"AFFORDS\"},{\"source\":\"positioning\",\"target\":\"desk_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"desk_position\",\"target\":\"inserting\",\"relation\":\"AFFORDS\"},{\"source\":\"interior\",\"target\":\"inserting\",\"relation\":\"AFFORDS\"},{\"source\":\"inserting\",\"target\":\"contained_utensils\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contained_utensils\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Candle_16_20261119-041913.json",
+  "object": "Candle",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Lighting",
+      "explanation": "A candle produces light when heat from its flame melts wax, which travels up the wick as fuel and burns.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"candle\"},{\"id\":\"use\",\"concept\":\"lighting\"},{\"id\":\"flame_heat\",\"concept\":\"heat from flame\"},{\"id\":\"wax_melting\",\"concept\":\"melted wax\"},{\"id\":\"wax_flow\",\"concept\":\"wax traveling up wick\"},{\"id\":\"wick\",\"concept\":\"wick\"},{\"id\":\"wax_fuel\",\"concept\":\"wax as fuel\"},{\"id\":\"wax_burning\",\"concept\":\"wax burning\"},{\"id\":\"light\",\"concept\":\"light\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame_heat\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame_heat\",\"target\":\"wax_melting\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_melting\",\"target\":\"wax_flow\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wick\",\"target\":\"wax_flow\",\"relation\":\"AFFORDS\"},{\"source\":\"wax_flow\",\"target\":\"wax_fuel\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_fuel\",\"target\":\"wax_burning\",\"relation\":\"AFFORDS\"},{\"source\":\"wax_burning\",\"target\":\"light\",\"relation\":\"RESULTS_IN\"},{\"source\":\"light\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency illumination",
+      "explanation": "During a power outage, candles can provide temporary local light without requiring electricity.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Emergency illumination\"},{\"id\":\"n1\",\"concept\":\"combustion\"},{\"id\":\"n2\",\"concept\":\"local light\"},{\"id\":\"n3\",\"concept\":\"electricity-free operation\"},{\"id\":\"n4\",\"concept\":\"temporary duration\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"MODIFIES\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decoration",
+      "explanation": "Candles add visual warmth, color, and a flickering flame that can enhance table settings, rooms, and events.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Decoration\"},{\"id\":\"color\",\"concept\":\"color\"},{\"id\":\"warm_light\",\"concept\":\"warm-colored light\"},{\"id\":\"flickering_flame\",\"concept\":\"flickering flame\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"color\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"warm_light\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"flickering_flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"color\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"warm_light\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"flickering_flame\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Creating ambiance",
+      "explanation": "The soft, moving light from a candle can make a space feel calmer, more intimate, or more relaxing.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Creating ambiance\"},{\"id\":\"light\",\"concept\":\"low-intensity moving light\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"light\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"light\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Aromatherapy and fragrance",
+      "explanation": "Scented candles release fragrance oils into the air as the warmed wax melts and the candle burns.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Aromatherapy and fragrance\"},{\"id\":\"n1\",\"concept\":\"fragrance oils\"},{\"id\":\"n2\",\"concept\":\"candle burning\"},{\"id\":\"n3\",\"concept\":\"wax warming\"},{\"id\":\"n4\",\"concept\":\"wax melting\"},{\"id\":\"n5\",\"concept\":\"fragrance oils in the air\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n5\",\"relation\":\"MODIFIES\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Religious or ceremonial practice",
+      "explanation": "Candles are often lit as symbols of remembrance, prayer, celebration, guidance, or spiritual presence.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Religious or ceremonial practice\"},{\"id\":\"n1\",\"concept\":\"lighting\"},{\"id\":\"n2\",\"concept\":\"remembrance\"},{\"id\":\"n3\",\"concept\":\"prayer\"},{\"id\":\"n4\",\"concept\":\"celebration\"},{\"id\":\"n5\",\"concept\":\"guidance\"},{\"id\":\"n6\",\"concept\":\"spiritual presence\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Birthday celebrations",
+      "explanation": "Small candles are placed on a cake and lit to mark a person's age or celebrate an occasion before being blown out.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Birthday celebrations\"},{\"id\":\"small_size\",\"concept\":\"small size\"},{\"id\":\"placed_on_cake\",\"concept\":\"placement on cake\"},{\"id\":\"lit\",\"concept\":\"lighting\"},{\"id\":\"blown_out\",\"concept\":\"blowing out\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"small_size\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"small_size\",\"target\":\"placed_on_cake\",\"relation\":\"AFFORDS\"},{\"source\":\"placed_on_cake\",\"target\":\"lit\",\"relation\":\"AFFORDS\"},{\"source\":\"lit\",\"target\":\"blown_out\",\"relation\":\"AFFORDS\"},{\"source\":\"blown_out\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Meditation and relaxation",
+      "explanation": "Watching a steady flame can provide a visual focus for breathing exercises, mindfulness, or quiet reflection.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Meditation and relaxation\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"steady_flame\",\"concept\":\"steady flame\"},{\"id\":\"watching\",\"concept\":\"watching\"},{\"id\":\"visual_focus\",\"concept\":\"visual focus\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"steady_flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"steady_flame\",\"target\":\"watching\",\"relation\":\"AFFORDS\"},{\"source\":\"watching\",\"target\":\"visual_focus\",\"relation\":\"RESULTS_IN\"},{\"source\":\"visual_focus\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wax sealing",
+      "explanation": "A candle flame melts sealing wax, which is dripped onto an envelope or document and pressed with a seal.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"candle\"},{\"id\":\"use\",\"concept\":\"wax sealing\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"melting\",\"concept\":\"melting sealing wax\"},{\"id\":\"dripping\",\"concept\":\"dripping melted sealing wax\"},{\"id\":\"wax_on_document\",\"concept\":\"melted sealing wax on an envelope or document\"},{\"id\":\"pressing\",\"concept\":\"pressing with a seal\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"melting\",\"relation\":\"AFFORDS\"},{\"source\":\"melting\",\"target\":\"dripping\",\"relation\":\"RESULTS_IN\"},{\"source\":\"dripping\",\"target\":\"wax_on_document\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_on_document\",\"target\":\"pressing\",\"relation\":\"AFFORDS\"},{\"source\":\"pressing\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Keeping food warm",
+      "explanation": "Small tea lights or chafing-fuel candles can provide gentle heat beneath a serving dish to help maintain food temperature.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Keeping food warm\"},{\"id\":\"n1\",\"concept\":\"gentle heat\"},{\"id\":\"n2\",\"concept\":\"heat beneath a serving dish\"},{\"id\":\"n3\",\"concept\":\"maintained food temperature\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Camping and outdoor use",
+      "explanation": "Candles can provide limited light and mild warmth in sheltered outdoor settings, though they must be used carefully around wind and flammable materials.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Camping and outdoor use\"},{\"id\":\"light\",\"concept\":\"limited light emission\"},{\"id\":\"warmth\",\"concept\":\"mild heat emission\"},{\"id\":\"shelter\",\"concept\":\"wind-sheltered outdoor setting\"},{\"id\":\"handling\",\"concept\":\"careful placement around flammable materials\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"light\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"warmth\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"shelter\",\"target\":\"obj\",\"relation\":\"MODIFIES\"},{\"source\":\"handling\",\"target\":\"obj\",\"relation\":\"MODIFIES\"},{\"source\":\"light\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"warmth\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Teaching fire safety and combustion",
+      "explanation": "A candle demonstrates how fuel, heat, and oxygen work together to sustain a flame.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Teaching fire safety and combustion\"},{\"id\":\"fuel\",\"concept\":\"fuel\"},{\"id\":\"heat\",\"concept\":\"heat\"},{\"id\":\"oxygen\",\"concept\":\"oxygen\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"sustain\",\"concept\":\"sustaining a flame\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fuel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"heat\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"oxygen\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"fuel\",\"target\":\"flame\",\"relation\":\"AFFORDS\"},{\"source\":\"heat\",\"target\":\"flame\",\"relation\":\"AFFORDS\"},{\"source\":\"oxygen\",\"target\":\"flame\",\"relation\":\"AFFORDS\"},{\"source\":\"flame\",\"target\":\"sustain\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sustain\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

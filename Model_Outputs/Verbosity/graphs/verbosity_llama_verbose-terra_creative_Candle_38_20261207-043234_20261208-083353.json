@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_38_20261207-043234.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Mood lighting for photography",
+      "explanation": "A candle can provide a warm, gentle source of illumination that helps create an inviting and atmospheric look in photographs. Its soft, flickering light can be particularly useful when aiming for a flattering effect in portrait photography, where the warm glow may contribute to a more intimate and visually pleasing mood. Candles can also be used in still-life photography to add a sense of warmth, softness, and ambience, helping the overall image feel more expressive and carefully lit.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Mood lighting for photography\"},\n    {\"id\": \"light\", \"concept\": \"Illumination\"},\n    {\"id\": \"warmth\", \"concept\": \"Warm light\"},\n    {\"id\": \"softness\", \"concept\": \"Soft light\"},\n    {\"id\": \"flicker\", \"concept\": \"Flickering light\"},\n    {\"id\": \"atmosphere\", \"concept\": \"Atmospheric look\"},\n    {\"id\": \"intimacy\", \"concept\": \"Intimate mood\"},\n    {\"id\": \"ambience\", \"concept\": \"Ambience\"},\n    {\"id\": \"expressiveness\", \"concept\": \"Expressive image\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"light\", \"target\": \"warmth\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"light\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"light\", \"target\": \"flicker\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"warmth\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"softness\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flicker\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"atmosphere\", \"target\": \"intimacy\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"atmosphere\", \"target\": \"ambience\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"ambience\", \"target\": \"expressiveness\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"expressiveness\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"intimacy\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

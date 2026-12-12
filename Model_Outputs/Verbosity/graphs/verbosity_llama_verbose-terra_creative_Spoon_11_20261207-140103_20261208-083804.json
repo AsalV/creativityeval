@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_11_20261207-140103.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Candle snuffer",
+      "explanation": "A spoon can be used as a simple improvised candle snuffer by carefully holding its bowl directly over the flame of a small candle. Covering the flame with the spoon limits the oxygen available to it, causing the flame to go out without needing to blow on it. This approach can be safer and less messy than blowing out the candle, since blowing may scatter or splash hot melted wax.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Candle snuffer\"},\n    {\"id\": \"bowl\", \"concept\": \"Bowl shape\"},\n    {\"id\": \"covering_flame\", \"concept\": \"Covering flame\"},\n    {\"id\": \"oxygen_limitation\", \"concept\": \"Oxygen limitation\"},\n    {\"id\": \"flame_extinction\", \"concept\": \"Flame extinction\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"bowl\", \"target\": \"covering_flame\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"covering_flame\", \"target\": \"oxygen_limitation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"oxygen_limitation\", \"target\": \"flame_extinction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flame_extinction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

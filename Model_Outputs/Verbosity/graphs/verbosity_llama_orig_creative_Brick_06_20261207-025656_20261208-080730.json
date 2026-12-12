@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_06_20261207-025656.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Rain barrel stabilizer",
+      "explanation": "Place bricks around the base of a rain barrel to help keep it steady and reduce the chance of tipping.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Rain barrel stabilizer\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"base_support\", \"concept\": \"Base support\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"tipping_reduction\", \"concept\": \"Tipping reduction\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"base_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"base_support\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"tipping_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tipping_reduction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

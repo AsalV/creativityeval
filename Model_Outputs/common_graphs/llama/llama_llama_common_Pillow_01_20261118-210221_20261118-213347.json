@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Pillow_01_20261118-210221.json",
+  "object": "Pillow",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Sleeping",
+      "explanation": "A pillow provides support and comfort for the head and neck during sleep, promoting a restful and relaxing experience.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"comfort\", \"concept\": \"comfort\"},\n    {\"id\": \"head_and_neck_support\", \"concept\": \"head and neck support\"},\n    {\"id\": \"relaxing_experience\", \"concept\": \"relaxing experience\"},\n    {\"id\": \"use\", \"concept\": \"Sleeping\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"comfort\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"head_and_neck_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"relaxing_experience\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"head_and_neck_support\", \"target\": \"relaxing_experience\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"relaxing_experience\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Propping up",
+      "explanation": "Pillows can be used to prop up the body in a comfortable position, such as when reading or watching TV in bed, by providing additional support and elevation.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"support\", \"concept\": \"additional support\"},\n    {\"id\": \"elevation\", \"concept\": \"elevation\"},\n    {\"id\": \"prop\", \"concept\": \"propping\"},\n    {\"id\": \"use\", \"concept\": \"propping up\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"elevation\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"prop\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"elevation\", \"target\": \"prop\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"prop\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative purposes",
+      "explanation": "Pillows can be used as a decorative element in a room, adding color, texture, and style to a bed or sofa, and creating a cozy atmosphere.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"texture\", \"concept\": \"texture\"},\n    {\"id\": \"style\", \"concept\": \"style\"},\n    {\"id\": \"atmosphere\", \"concept\": \"atmosphere\"},\n    {\"id\": \"cozy\", \"concept\": \"cozy\"},\n    {\"id\": \"use\", \"concept\": \"Decorative purposes\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"color\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"texture\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"style\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"atmosphere\", \"target\": \"cozy\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"cozy\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lumber support",
+      "explanation": "Pillows can be used to provide support and comfort for the lower back when sitting or reclining, helping to alleviate strain and discomfort.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Lumber support\"},\n    {\"id\": \"comfort\", \"concept\": \"comfort\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"alleviate strain\", \"concept\": \"alleviate strain\"},\n    {\"id\": \"lower back strain\", \"concept\": \"lower back strain\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"comfort\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"alleviate strain\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"alleviate strain\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"alleviate strain\", \"target\": \"lower back strain\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"lower back strain\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Throwing or play",
+      "explanation": "Pillows can be used in a playful manner, such as throwing or using as a projectile in a friendly pillow fight, or as a soft and cuddly object for children to play with.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"soft\", \"concept\": \"softness\"},\n    {\"id\": \"cuddly\", \"concept\": \"cuddliness\"},\n    {\"id\": \"throwable\", \"concept\": \"throwability\"},\n    {\"id\": \"projectile\", \"concept\": \"being a projectile\"},\n    {\"id\": \"play\", \"concept\": \"playfulness\"},\n    {\"id\": \"use\", \"concept\": \"Throwing or play\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"soft\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"cuddly\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"soft\", \"target\": \"play\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cuddly\", \"target\": \"play\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"throwable\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"throwable\", \"target\": \"projectile\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"projectile\", \"target\": \"play\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"play\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

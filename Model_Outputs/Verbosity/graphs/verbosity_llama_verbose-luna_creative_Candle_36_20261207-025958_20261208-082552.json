@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_36_20261207-025958.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Draft detector",
+      "explanation": "A candle flame can serve as a simple way to detect drafts or air leaks within a room. Because the flame responds visibly to the movement of air around it, even a small current may cause it to flicker, waver, or dance rather than burn steadily. By observing the flame in different areas of the room, changes in its movement can indicate where air is circulating or entering.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"air_movement\", \"concept\": \"Air movement\"},\n    {\"id\": \"flame_movement\", \"concept\": \"Flame movement\"},\n    {\"id\": \"visibility\", \"concept\": \"Visibility of flame movement\"},\n    {\"id\": \"draft_detection\", \"concept\": \"Draft detection\"},\n    {\"id\": \"use\", \"concept\": \"Draft detector\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flame\", \"target\": \"flame_movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"air_movement\", \"target\": \"flame_movement\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"flame_movement\", \"target\": \"visibility\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"visibility\", \"target\": \"draft_detection\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"draft_detection\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

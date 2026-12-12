@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_17_20261207-025905.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Making a hidden-message craft",
+      "explanation": "Write on paper with an unlit white candle, then brush diluted watercolor over the page. The wax resists the paint, revealing the message.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Making a hidden-message craft\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"resistance\", \"concept\": \"Resistance to paint\"},\n    {\"id\": \"writing\", \"concept\": \"Writing on paper\"},\n    {\"id\": \"paint_application\", \"concept\": \"Brushing paint over the page\"},\n    {\"id\": \"message_reveal\", \"concept\": \"Revealing the message\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"writing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"writing\", \"target\": \"paint_application\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"wax\", \"target\": \"resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"resistance\", \"target\": \"message_reveal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"paint_application\", \"target\": \"message_reveal\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"message_reveal\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

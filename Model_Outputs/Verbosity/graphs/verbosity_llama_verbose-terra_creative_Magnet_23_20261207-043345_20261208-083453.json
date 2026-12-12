@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_23_20261207-043345.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY refrigerator poetry board",
+      "explanation": "Attach small magnets securely to the backs of individual word tiles, bottle caps, letter pieces, or similar lightweight items. Once the magnets are in place, the pieces can be positioned on the metal surface of a refrigerator and moved around whenever desired. By rearranging the words, letters, or other pieces, you can create short poems, leave messages, form words, or make simple language-based games directly on the refrigerator door.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"attracts metal\"},\n    {\"id\": \"attachment_to_items\", \"concept\": \"attachment to items\"},\n    {\"id\": \"items_on_refrigerator\", \"concept\": \"items on refrigerator\"},\n    {\"id\": \"rearrangement\", \"concept\": \"rearrangement\"},\n    {\"id\": \"use\", \"concept\": \"DIY refrigerator poetry board\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"items_on_refrigerator\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"attachment_to_items\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment_to_items\", \"target\": \"items_on_refrigerator\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"items_on_refrigerator\", \"target\": \"rearrangement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rearrangement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

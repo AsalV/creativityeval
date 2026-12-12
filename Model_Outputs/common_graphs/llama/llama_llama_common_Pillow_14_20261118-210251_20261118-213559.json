@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Pillow_14_20261118-210251.json",
+  "object": "Pillow",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Sleeping Support",
+      "explanation": "A pillow provides support for the head and neck while sleeping, maintaining proper spinal alignment and promoting comfortable rest.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Sleeping Support\"},\n    {\"id\": \"head_support\", \"concept\": \"Head Support\"},\n    {\"id\": \"neck_support\", \"concept\": \"Neck Support\"},\n    {\"id\": \"spinal_alignment\", \"concept\": \"Spinal Alignment\"},\n    {\"id\": \"comfortable_rest\", \"concept\": \"Comfortable Rest\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"head_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"neck_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"head_support\", \"target\": \"spinal_alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"neck_support\", \"target\": \"spinal_alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"spinal_alignment\", \"target\": \"comfortable_rest\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfortable_rest\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative Accent",
+      "explanation": "Pillows can be used as decorative accents on beds, couches, and chairs, adding color, texture, and style to a room's decor.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"texture\", \"concept\": \"texture\"},\n    {\"id\": \"style\", \"concept\": \"style\"},\n    {\"id\": \"decor\", \"concept\": \"room's decor\"},\n    {\"id\": \"use\", \"concept\": \"Decorative Accent\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"color\", \"target\": \"decor\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"texture\", \"target\": \"decor\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"style\", \"target\": \"decor\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"decor\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lumbar Support",
+      "explanation": "Some pillows are designed to provide lumbar support while sitting, helping to maintain proper posture and alleviate back strain.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Lumbar Support\"},\n    {\"id\": \"lumbar_support_design\", \"concept\": \"Lumbar Support Design\"},\n    {\"id\": \"proper_posture\", \"concept\": \"Proper Posture\"},\n    {\"id\": \"back_strain_alleviation\", \"concept\": \"Back Strain Alleviation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"lumbar_support_design\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"lumbar_support_design\", \"target\": \"proper_posture\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"proper_posture\", \"target\": \"back_strain_alleviation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"back_strain_alleviation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Body Support during Pregnancy",
+      "explanation": "Full-body pillows or pregnancy pillows provide support for the back, belly, and legs during pregnancy, helping to alleviate discomfort and promote relaxation.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Body Support during Pregnancy\"},\n    {\"id\": \"support_back\", \"concept\": \"Supports Back\"},\n    {\"id\": \"support_belly\", \"concept\": \"Supports Belly\"},\n    {\"id\": \"support_legs\", \"concept\": \"Supports Legs\"},\n    {\"id\": \"alleviate_discomfort\", \"concept\": \"Alleviates Discomfort\"},\n    {\"id\": \"promote_relaxation\", \"concept\": \"Promotes Relaxation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support_back\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"support_belly\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"support_legs\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support_back\", \"target\": \"alleviate_discomfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support_belly\", \"target\": \"alleviate_discomfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support_legs\", \"target\": \"alleviate_discomfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"alleviate_discomfort\", \"target\": \"promote_relaxation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"promote_relaxation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Throw or Cuddle Pillow",
+      "explanation": "Pillows can be used as a throw or cuddle pillow, providing comfort and companionship while sitting or lounging on a couch or chair.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"softness\", \"concept\": \"softness\"},\n    {\"id\": \"comfort\", \"concept\": \"comfort\"},\n    {\"id\": \"companionship\", \"concept\": \"companionship\"},\n    {\"id\": \"use\", \"concept\": \"Throw or Cuddle Pillow\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"comfort\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"companionship\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"companionship\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

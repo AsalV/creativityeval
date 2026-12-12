@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_25_20261207-025742.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency wheel chock",
+      "explanation": "Place a brick snugly against a parked vehicle's tire on a slope to help reduce rolling when proper wheel chocks are unavailable.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Emergency wheel chock\"},\n    {\"id\": \"size_and_shape\", \"concept\": \"Size and shape\"},\n    {\"id\": \"placement_against_tire\", \"concept\": \"Placement against tire\"},\n    {\"id\": \"resistance_to_movement\", \"concept\": \"Resistance to movement\"},\n    {\"id\": \"reduction_in_rolling\", \"concept\": \"Reduction in rolling\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"size_and_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"size_and_shape\", \"target\": \"placement_against_tire\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement_against_tire\", \"target\": \"resistance_to_movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"resistance_to_movement\", \"target\": \"reduction_in_rolling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduction_in_rolling\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

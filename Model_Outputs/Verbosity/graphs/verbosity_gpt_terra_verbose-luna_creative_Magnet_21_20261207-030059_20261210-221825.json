@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_21_20261207-030059.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Retrieve objects from tight spaces",
+      "explanation": "Securely attach the magnet to the end of a suitable stick, length of string, or piece of flexible wire, depending on the space and the amount of control required. Then guide the magnet into the narrow opening, drain, gap, or area behind the furniture, moving it carefully until it comes close to the misplaced metal object. Because the magnet attracts certain metal items, such as screws or keys, it can grip them and allow you to draw them back out of places that are otherwise difficult to reach directly. Once the object has attached to the magnet, slowly pull the magnet and its support back toward you, taking care not to dislodge the item before it has been removed from the tight space.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Retrieve objects from tight spaces\"},{\"id\":\"support_attachment\",\"concept\":\"attachment to a stick, string, or flexible wire\"},{\"id\":\"guided_motion\",\"concept\":\"guiding into a narrow opening, drain, gap, or area behind furniture\"},{\"id\":\"magnetic_attraction\",\"concept\":\"attraction of certain metal items\"},{\"id\":\"metal_grip\",\"concept\":\"gripping a metal object\"},{\"id\":\"object_attachment\",\"concept\":\"attachment of the metal object to the magnet\"},{\"id\":\"pulling_motion\",\"concept\":\"pulling the magnet and support back\"},{\"id\":\"object_removal\",\"concept\":\"removal of the metal object from the tight space\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"support_attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"support_attachment\",\"target\":\"guided_motion\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"magnetic_attraction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_attraction\",\"target\":\"metal_grip\",\"relation\":\"AFFORDS\"},{\"source\":\"metal_grip\",\"target\":\"object_attachment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"object_attachment\",\"target\":\"pulling_motion\",\"relation\":\"AFFORDS\"},{\"source\":\"pulling_motion\",\"target\":\"object_removal\",\"relation\":\"RESULTS_IN\"},{\"source\":\"object_removal\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

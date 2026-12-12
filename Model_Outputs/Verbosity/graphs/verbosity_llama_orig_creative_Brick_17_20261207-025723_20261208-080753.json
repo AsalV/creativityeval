@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_17_20261207-025723.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Rainwater diverter",
+      "explanation": "Position the brick beneath a downspout or gutter outlet to guide flowing water away from a foundation or muddy area.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Rainwater diverter\"},\n    {\"id\": \"positioned_beneath_downspout\", \"concept\": \"Positioned beneath downspout\"},\n    {\"id\": \"guides_flowing_water\", \"concept\": \"Guides flowing water\"},\n    {\"id\": \"water_flow\", \"concept\": \"Water flow\"},\n    {\"id\": \"solidity\", \"concept\": \"Solidity\"},\n    {\"id\": \"redirected_water_flow\", \"concept\": \"Redirected water flow\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"solidity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"solidity\", \"target\": \"positioned_beneath_downspout\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"positioned_beneath_downspout\", \"target\": \"guides_flowing_water\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"guides_flowing_water\", \"target\": \"redirected_water_flow\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"redirected_water_flow\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_24_20261207-030511.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Tight-space scraper",
+      "explanation": "Use the edge of the spoon as a simple scraper when working in tight or difficult-to-reach spaces. Its rim can help loosen and gather residue from the inside surfaces of jars, along corners, within mixing bowls, or inside other narrow containers where reaching with larger tools may be inconvenient. By guiding the spoon edge carefully against the surface, you can scrape the remaining material together and make it easier to remove.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"tight-space scraper\"},{\"id\":\"edge\",\"concept\":\"edge\"},{\"id\":\"rim\",\"concept\":\"rim\"},{\"id\":\"guide_edge\",\"concept\":\"guiding the spoon edge against a surface\"},{\"id\":\"loosen_residue\",\"concept\":\"loosening residue\"},{\"id\":\"gather_residue\",\"concept\":\"gathering residue\"},{\"id\":\"remove_material\",\"concept\":\"removing remaining material\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"edge\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"rim\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"edge\",\"target\":\"guide_edge\",\"relation\":\"AFFORDS\"},{\"source\":\"rim\",\"target\":\"guide_edge\",\"relation\":\"AFFORDS\"},{\"source\":\"guide_edge\",\"target\":\"loosen_residue\",\"relation\":\"RESULTS_IN\"},{\"source\":\"guide_edge\",\"target\":\"gather_residue\",\"relation\":\"RESULTS_IN\"},{\"source\":\"gather_residue\",\"target\":\"remove_material\",\"relation\":\"AFFORDS\"},{\"source\":\"remove_material\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

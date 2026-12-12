@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_30_20261207-043701.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY Drum",
+      "explanation": "A shoe can be turned into a simple makeshift drum or percussion instrument by placing small loose materials, such as beads, grains of rice, or small pebbles, inside it. Once the shoe has been filled, it can be shaken to produce a rattling sound as the contents move around inside. It can also be tapped or struck to create additional percussive noises, with the sound changing depending on the material placed inside and the way the shoe is handled.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"DIY Drum\"},{\"id\":\"interior\",\"concept\":\"interior space\"},{\"id\":\"placing\",\"concept\":\"placing loose materials\"},{\"id\":\"contents\",\"concept\":\"loose materials inside shoe\"},{\"id\":\"filling\",\"concept\":\"filled shoe\"},{\"id\":\"shaking\",\"concept\":\"shaking shoe\"},{\"id\":\"movement\",\"concept\":\"contents moving inside shoe\"},{\"id\":\"rattle\",\"concept\":\"rattling sound\"},{\"id\":\"tapping\",\"concept\":\"tapping or striking shoe\"},{\"id\":\"percussion\",\"concept\":\"percussive noises\"},{\"id\":\"material\",\"concept\":\"material composition of contents\"},{\"id\":\"handling\",\"concept\":\"way shoe is handled\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"interior\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"interior\",\"target\":\"placing\",\"relation\":\"AFFORDS\"},{\"source\":\"placing\",\"target\":\"contents\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contents\",\"target\":\"filling\",\"relation\":\"RESULTS_IN\"},{\"source\":\"filling\",\"target\":\"shaking\",\"relation\":\"AFFORDS\"},{\"source\":\"shaking\",\"target\":\"movement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"movement\",\"target\":\"rattle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"filling\",\"target\":\"tapping\",\"relation\":\"AFFORDS\"},{\"source\":\"tapping\",\"target\":\"percussion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contents\",\"target\":\"material\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"material\",\"target\":\"rattle\",\"relation\":\"MODIFIES\"},{\"source\":\"material\",\"target\":\"percussion\",\"relation\":\"MODIFIES\"},{\"source\":\"handling\",\"target\":\"rattle\",\"relation\":\"MODIFIES\"},{\"source\":\"handling\",\"target\":\"percussion\",\"relation\":\"MODIFIES\"},{\"source\":\"rattle\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"percussion\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

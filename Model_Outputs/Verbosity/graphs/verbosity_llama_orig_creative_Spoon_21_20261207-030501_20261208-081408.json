@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Spoon_21_20261207-030501.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Small mirror signal",
+      "explanation": "A polished spoon can reflect sunlight or a flashlight beam, helping signal someone or illuminate a hard-to-see area.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Small mirror signal\"},\n    {\"id\": \"polished\", \"concept\": \"Polished surface\"},\n    {\"id\": \"reflects_light\", \"concept\": \"Reflects light\"},\n    {\"id\": \"signal\", \"concept\": \"Signal\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"polished\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"polished\", \"target\": \"reflects_light\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"reflects_light\", \"target\": \"signal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"signal\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

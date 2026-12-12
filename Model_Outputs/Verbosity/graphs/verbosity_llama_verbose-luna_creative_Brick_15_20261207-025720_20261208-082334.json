@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_15_20261207-025720.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden doorstop",
+      "explanation": "Place the brick firmly against the edge of a garden gate or shed door so that it acts as a simple, stable stop. By preventing the door from swinging or shifting, the brick can help hold it in an open position or keep it from being moved by the wind.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"friction\", \"concept\": \"Friction\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"stop\", \"concept\": \"Stopping door movement\"},\n    {\"id\": \"use\", \"concept\": \"Garden doorstop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"friction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"friction\", \"target\": \"stop\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"stop\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stop\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

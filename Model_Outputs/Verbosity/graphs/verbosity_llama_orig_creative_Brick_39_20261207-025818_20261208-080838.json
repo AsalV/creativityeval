@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_39_20261207-025818.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Ground stabilizer",
+      "explanation": "Bricks can be used to stabilize the ground in areas with erosion or shifting soil, providing a heavy and stable object to weigh down the surface.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Ground stabilizer\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"surface_stabilization\", \"concept\": \"Surface stabilization\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"surface_stabilization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"stability\", \"target\": \"surface_stabilization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"surface_stabilization\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

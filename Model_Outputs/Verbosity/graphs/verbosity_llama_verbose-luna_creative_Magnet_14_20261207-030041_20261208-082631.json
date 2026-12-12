@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_14_20261207-030041.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary cabinet latch",
+      "explanation": "Install one magnet on the inside surface of the cabinet door and position a metal plate on the corresponding area of the cabinet frame. When the door is closed, the magnet is brought close to the metal plate, and the resulting magnetic attraction holds the door in the closed position. This provides a temporary way to keep the cabinet shut without using a mechanical catch.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Temporary cabinet latch\"},\n    {\"id\": \"magnetic_attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"magnet_close_to_metal\", \"concept\": \"Magnet close to metal\"},\n    {\"id\": \"door_closed\", \"concept\": \"Door closed\"},\n    {\"id\": \"metal_plate\", \"concept\": \"Metal plate\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnet_close_to_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnet_close_to_metal\", \"target\": \"magnetic_attraction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetic_attraction\", \"target\": \"door_closed\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"door_closed\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"metal_plate\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

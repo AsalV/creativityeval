@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_08_20261207-140053.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Jewelry holder",
+      "explanation": "A spoon can be repurposed as a small, convenient jewelry holder while getting ready. Earrings, rings, or bracelets can be hung from or draped over the handle, keeping them visible and within easy reach. The bowl of the spoon can also serve as a shallow resting place for smaller jewelry pieces, helping prevent them from being misplaced while they are temporarily taken off or waiting to be put on.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"jewelry holder\"},{\"id\":\"handle\",\"concept\":\"handle\"},{\"id\":\"bowl\",\"concept\":\"bowl\"},{\"id\":\"hang\",\"concept\":\"hanging jewelry from the handle\"},{\"id\":\"drape\",\"concept\":\"draping jewelry over the handle\"},{\"id\":\"visible\",\"concept\":\"visible jewelry position\"},{\"id\":\"reachable\",\"concept\":\"jewelry position within reach\"},{\"id\":\"shallow\",\"concept\":\"shallow depth\"},{\"id\":\"rest\",\"concept\":\"resting smaller jewelry pieces in the bowl\"},{\"id\":\"misplacement_prevention\",\"concept\":\"jewelry remaining in one location\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"hang\",\"relation\":\"AFFORDS\"},{\"source\":\"handle\",\"target\":\"drape\",\"relation\":\"AFFORDS\"},{\"source\":\"hang\",\"target\":\"visible\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hang\",\"target\":\"reachable\",\"relation\":\"RESULTS_IN\"},{\"source\":\"drape\",\"target\":\"visible\",\"relation\":\"RESULTS_IN\"},{\"source\":\"drape\",\"target\":\"reachable\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bowl\",\"target\":\"shallow\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"shallow\",\"target\":\"rest\",\"relation\":\"AFFORDS\"},{\"source\":\"rest\",\"target\":\"misplacement_prevention\",\"relation\":\"RESULTS_IN\"},{\"source\":\"visible\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"reachable\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"misplacement_prevention\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

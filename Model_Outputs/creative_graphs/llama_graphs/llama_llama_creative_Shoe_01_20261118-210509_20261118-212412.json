@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_creative_Shoe_01_20261118-210509.json",
+  "object": "Shoe",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pencil Holder",
+      "explanation": "A shoe can be used as a quirky pencil holder on a desk by simply placing pens, pencils, or markers inside it.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Pencil Holder\"},\n    {\"id\": \"containerProperty\", \"concept\": \"Container\"},\n    {\"id\": \"placementAction\", \"concept\": \"Placing Objects Inside\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"containerProperty\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"containerProperty\", \"target\": \"placementAction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placementAction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant Pot",
+      "explanation": "A shoe can be repurposed as a planter for small plants or herbs by filling it with soil and planting the desired flora.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Plant Pot\"},\n    {\"id\": \"container\", \"concept\": \"Container\"},\n    {\"id\": \"soil\", \"concept\": \"Soil\"},\n    {\"id\": \"planting\", \"concept\": \"Planting\"},\n    {\"id\": \"flora\", \"concept\": \"Flora\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"container\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"container\", \"target\": \"soil\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"soil\", \"target\": \"planting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"planting\", \"target\": \"flora\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flora\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY Drum",
+      "explanation": "A shoe can be used as a makeshift drum by filling it with beads, rice, or small pebbles and shaking or tapping it to create sounds.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"DIY Drum\"},\n    {\"id\": \"fillable\", \"concept\": \"fillable space\"},\n    {\"id\": \"filling\", \"concept\": \"beads, rice, or small pebbles\"},\n    {\"id\": \"shaking\", \"concept\": \"shaking\"},\n    {\"id\": \"tapping\", \"concept\": \"tapping\"},\n    {\"id\": \"sound production\", \"concept\": \"sound production\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"fillable\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"fillable\", \"target\": \"filling\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"filling\", \"target\": \"shaking\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filling\", \"target\": \"tapping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"shaking\", \"target\": \"sound production\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tapping\", \"target\": \"sound production\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sound production\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bird Feeder",
+      "explanation": "A shoe can be converted into a bird feeder by filling it with birdseed, attaching a string to hang it, and placing it outside for birds to feed on.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"capacity\", \"concept\": \"Capacity to hold material\"},\n    {\"id\": \"birdseed\", \"concept\": \"Birdseed\"},\n    {\"id\": \"filled_with_birdseed\", \"concept\": \"Filled with birdseed\"},\n    {\"id\": \"string_attachment\", \"concept\": \"Attachment of a string\"},\n    {\"id\": \"hanging\", \"concept\": \"Hanging state\"},\n    {\"id\": \"outdoor_placement\", \"concept\": \"Placement outside\"},\n    {\"id\": \"birds_feeding\", \"concept\": \"Birds feeding\"},\n    {\"id\": \"use\", \"concept\": \"Bird Feeder\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"capacity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"capacity\", \"target\": \"filled_with_birdseed\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"filled_with_birdseed\", \"target\": \"string_attachment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"string_attachment\", \"target\": \"hanging\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hanging\", \"target\": \"outdoor_placement\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"outdoor_placement\", \"target\": \"birds_feeding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"birds_feeding\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "A shoe can be used as a bookend by placing it at the end of a row of books to keep them organized and upright.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Bookend\"},\n    {\"id\": \"placement\", \"concept\": \"Placement at the end of a row\"},\n    {\"id\": \"stability\", \"concept\": \"Keeping books upright\"},\n    {\"id\": \"organization\", \"concept\": \"Organization of books\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"organization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"organization\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Key Holder",
+      "explanation": "A shoe can be repurposed as a key holder by attaching it to a wall or a hook and using it to store keys, bags, or other accessories.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Key Holder\"},\n    {\"id\": \"attached\", \"concept\": \"Attached to wall or hook\"},\n    {\"id\": \"storage\", \"concept\": \"Storage of keys or accessories\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attached\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attached\", \"target\": \"storage\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"storage\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Gift Container",
+      "explanation": "A shoe can be used as a unique gift container by filling it with small gifts, candies, or other treats and presenting it as a surprise.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Gift Container\"},\n    {\"id\": \"capacity\", \"concept\": \"Internal Volume\"},\n    {\"id\": \"filling\", \"concept\": \"Being Filled\"},\n    {\"id\": \"presentation\", \"concept\": \"Being Presented\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"capacity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"capacity\", \"target\": \"filling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filling\", \"target\": \"presentation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"presentation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wind Chime",
+      "explanation": "A shoe can be used to create a wind chime by filling it with metal washers, keys, or other noise-making objects and hanging it from a tree or a structure.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"filled_with_noise_makers\", \"concept\": \"Filled with noise-making objects\"},\n    {\"id\": \"noise_making_objects\", \"concept\": \"Noise-making objects\"},\n    {\"id\": \"hanging\", \"concept\": \"Hanging\"},\n    {\"id\": \"suspended_object\", \"concept\": \"Suspended object\"},\n    {\"id\": \"producing_sound\", \"concept\": \"Producing sound\"},\n    {\"id\": \"use\", \"concept\": \"Wind Chime\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"filled_with_noise_makers\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"filled_with_noise_makers\", \"target\": \"producing_sound\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"hanging\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hanging\", \"target\": \"suspended_object\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"suspended_object\", \"target\": \"producing_sound\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"producing_sound\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"noise_making_objects\", \"target\": \"producing_sound\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Robot Body",
+      "explanation": "A shoe can be used as the body of a DIY robot by decorating it, attaching motors and other components, and programming it to perform various tasks.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Robot Body\"},\n    {\"id\": \"decoration\", \"concept\": \"Decoration\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment of Motors and Components\"},\n    {\"id\": \"programming\", \"concept\": \"Programming\"},\n    {\"id\": \"task performance\", \"concept\": \"Task Performance\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"decoration\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"decoration\", \"target\": \"attachment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment\", \"target\": \"programming\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"programming\", \"target\": \"task performance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"task performance\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Photo Display",
+      "explanation": "A shoe can be repurposed as a photo display by gluing photos to the inside or outside of the shoe and hanging it on a wall as a unique decorative piece.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"adhesion\", \"concept\": \"Adhesive force\"},\n    {\"id\": \"photos_attached\", \"concept\": \"Photos attached to shoe\"},\n    {\"id\": \"hanging\", \"concept\": \"Hanging on wall\"},\n    {\"id\": \"displayed\", \"concept\": \"Photos displayed\"},\n    {\"id\": \"use\", \"concept\": \"Photo Display\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"adhesion\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"adhesion\", \"target\": \"photos_attached\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"photos_attached\", \"target\": \"hanging\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hanging\", \"target\": \"displayed\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"displayed\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

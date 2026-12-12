@@ -1,0 +1,51 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Shoe_19_20261119-030335.json",
+  "object": "Shoe",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Protecting the feet",
+      "explanation": "A shoe covers the feet and helps shield them from sharp objects, rough surfaces, dirt, moisture, and minor impacts.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Protecting the feet\"},{\"id\":\"n1\",\"concept\":\"Foot-covering structure\"},{\"id\":\"n2\",\"concept\":\"Shielding feet from sharp objects\"},{\"id\":\"n3\",\"concept\":\"Shielding feet from rough surfaces\"},{\"id\":\"n4\",\"concept\":\"Shielding feet from dirt\"},{\"id\":\"n5\",\"concept\":\"Shielding feet from moisture\"},{\"id\":\"n6\",\"concept\":\"Shielding feet from minor impacts\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Providing traction",
+      "explanation": "The outsole uses textured rubber or other materials to grip the ground and reduce slipping while walking or running.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Providing traction\"},{\"id\":\"n1\",\"concept\":\"Textured outsole surface\"},{\"id\":\"n2\",\"concept\":\"Rubber outsole material\"},{\"id\":\"n3\",\"concept\":\"Gripping the ground\"},{\"id\":\"n4\",\"concept\":\"Reducing slipping while walking or running\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Supporting the feet",
+      "explanation": "The sole, heel, and upper help stabilize the foot and may provide cushioning and arch support during movement.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"sole\",\"concept\":\"sole structure\"},{\"id\":\"heel\",\"concept\":\"heel structure\"},{\"id\":\"upper\",\"concept\":\"upper structure\"},{\"id\":\"stabilize\",\"concept\":\"stabilizing the foot\"},{\"id\":\"cushion\",\"concept\":\"cushioning the foot\"},{\"id\":\"arch\",\"concept\":\"supporting the arch\"},{\"id\":\"movement\",\"concept\":\"movement\"},{\"id\":\"use\",\"concept\":\"supporting the feet\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"sole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"heel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"upper\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"sole\",\"target\":\"stabilize\",\"relation\":\"AFFORDS\"},{\"source\":\"heel\",\"target\":\"stabilize\",\"relation\":\"AFFORDS\"},{\"source\":\"upper\",\"target\":\"stabilize\",\"relation\":\"AFFORDS\"},{\"source\":\"sole\",\"target\":\"cushion\",\"relation\":\"AFFORDS\"},{\"source\":\"heel\",\"target\":\"cushion\",\"relation\":\"AFFORDS\"},{\"source\":\"sole\",\"target\":\"arch\",\"relation\":\"AFFORDS\"},{\"source\":\"upper\",\"target\":\"arch\",\"relation\":\"AFFORDS\"},{\"source\":\"stabilize\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cushion\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arch\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"movement\",\"target\":\"stabilize\",\"relation\":\"MODIFIES\"},{\"source\":\"movement\",\"target\":\"cushion\",\"relation\":\"MODIFIES\"},{\"source\":\"movement\",\"target\":\"arch\",\"relation\":\"MODIFIES\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Insulating the feet",
+      "explanation": "Shoe materials create a barrier between the feet and hot, cold, or wet surfaces, helping maintain comfort and dryness.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Insulating the feet\"},{\"id\":\"n1\",\"concept\":\"Barrier-forming shoe materials\"},{\"id\":\"n2\",\"concept\":\"Separation of feet from hot, cold, or wet surfaces\"},{\"id\":\"n3\",\"concept\":\"Maintained foot comfort and dryness\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Improving comfort while walking",
+      "explanation": "Cushioning and flexible construction absorb some impact and reduce pressure on the feet during standing or movement.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Improving comfort while walking\"},{\"id\":\"n1\",\"concept\":\"Cushioning\"},{\"id\":\"n2\",\"concept\":\"Flexible construction\"},{\"id\":\"n3\",\"concept\":\"Impact absorption\"},{\"id\":\"n4\",\"concept\":\"Pressure reduction\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Enabling specialized activities",
+      "explanation": "Sports, hiking, work, and safety shoes use specialized shapes and materials to provide features such as extra grip, impact protection, or water resistance.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"shape\",\"concept\":\"Specialized shape\"},{\"id\":\"material\",\"concept\":\"Specialized material\"},{\"id\":\"grip\",\"concept\":\"Extra grip\"},{\"id\":\"impact\",\"concept\":\"Impact protection\"},{\"id\":\"water\",\"concept\":\"Water resistance\"},{\"id\":\"use\",\"concept\":\"Enabling specialized activities\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"shape\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"material\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"shape\",\"target\":\"grip\",\"relation\":\"RESULTS_IN\"},{\"source\":\"material\",\"target\":\"impact\",\"relation\":\"RESULTS_IN\"},{\"source\":\"material\",\"target\":\"water\",\"relation\":\"RESULTS_IN\"},{\"source\":\"grip\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"impact\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"water\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Expressing style",
+      "explanation": "Shoes come in different colors, shapes, and designs, allowing people to coordinate outfits and communicate personal or cultural preferences.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"p1\",\"concept\":\"Color variety\"},{\"id\":\"p2\",\"concept\":\"Shape variety\"},{\"id\":\"p3\",\"concept\":\"Design variety\"},{\"id\":\"a1\",\"concept\":\"Coordinate outfits\"},{\"id\":\"a2\",\"concept\":\"Communicate personal preferences\"},{\"id\":\"a3\",\"concept\":\"Communicate cultural preferences\"},{\"id\":\"use\",\"concept\":\"Expressing style\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p3\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"p3\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"p1\",\"target\":\"a3\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"a3\",\"relation\":\"AFFORDS\"},{\"source\":\"p3\",\"target\":\"a3\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

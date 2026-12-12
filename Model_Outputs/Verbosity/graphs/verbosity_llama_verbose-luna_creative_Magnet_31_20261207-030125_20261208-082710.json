@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_31_20261207-030125.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic spice strips",
+      "explanation": "A magnet can be attached to a metal strip designed to hold spice containers. Once the magnet is in place, the strip can be easily attached to a suitable metal surface located near a cooking area, keeping the spice containers positioned there for convenient access.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic spice strips\"},\n    {\"id\": \"attaches_to_metal\", \"concept\": \"Attaches to metal\"},\n    {\"id\": \"strip_with_spice_containers\", \"concept\": \"Strip with spice containers\"},\n    {\"id\": \"attaches_to_surface\", \"concept\": \"Attaches to surface\"},\n    {\"id\": \"metal_surface\", \"concept\": \"Metal surface\"},\n    {\"id\": \"positioned_near_cooking_area\", \"concept\": \"Positioned near cooking area\"},\n    {\"id\": \"convenient_access\", \"concept\": \"Convenient access\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attaches_to_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attaches_to_metal\", \"target\": \"attaches_to_surface\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attaches_to_surface\", \"target\": \"positioned_near_cooking_area\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioned_near_cooking_area\", \"target\": \"convenient_access\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"strip_with_spice_containers\", \"target\": \"attaches_to_surface\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"convenient_access\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"strip_with_spice_containers\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_21_20261207-031042.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Cable holder",
+      "explanation": "By situating coiled charging cables or extension cords within the vacant interior of a clean and otherwise unused shoe, one can effectively contain these oft-untidy lengths of wire, thereby preventing the unsightly and frustrating tangles that frequently arise when they are left to their own devices, unsecured and unorganized, and instead maintaining a state of order and visual serenity in the surrounding environment.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"vacant_interior\", \"concept\": \"vacant interior\"},\n    {\"id\": \"cable_placement\", \"concept\": \"cable placement\"},\n    {\"id\": \"containment\", \"concept\": \"containment\"},\n    {\"id\": \"order\", \"concept\": \"order\"},\n    {\"id\": \"visual_serenity\", \"concept\": \"visual serenity\"},\n    {\"id\": \"use\", \"concept\": \"Cable holder\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"vacant_interior\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"vacant_interior\", \"target\": \"cable_placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cable_placement\", \"target\": \"containment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"containment\", \"target\": \"order\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"order\", \"target\": \"visual_serenity\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"containment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

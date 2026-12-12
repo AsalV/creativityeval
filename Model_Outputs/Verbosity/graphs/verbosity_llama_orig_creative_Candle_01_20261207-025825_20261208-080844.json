@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_01_20261207-025825.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wax seal maker",
+      "explanation": "Melt a small amount of candle wax onto an envelope, tag, or craft project, then press a textured object or stamp into the soft wax to create a decorative seal.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"soft_wax\", \"concept\": \"Soft Wax\"},\n    {\"id\": \"pressing\", \"concept\": \"Pressing\"},\n    {\"id\": \"textured_object\", \"concept\": \"Textured Object\"},\n    {\"id\": \"decoration\", \"concept\": \"Decoration\"},\n    {\"id\": \"use\", \"concept\": \"Wax Seal Maker\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"soft_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soft_wax\", \"target\": \"pressing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pressing\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"textured_object\", \"target\": \"pressing\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"decoration\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

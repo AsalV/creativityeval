@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_07_20261207-030156.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Camping comfort pad",
+      "explanation": "Use the pillow as a comfort pad while camping by placing it beneath your head, lower back, or knees inside the tent, depending on which area would benefit most from added cushioning and support. It can help make resting in the tent more comfortable, provided that the pillow is kept dry and clean throughout its use.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Camping comfort pad\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"placement\", \"concept\": \"Placement beneath body parts\"},\n    {\"id\": \"dryness\", \"concept\": \"Dryness\"},\n    {\"id\": \"cleanliness\", \"concept\": \"Cleanliness\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"dryness\", \"target\": \"comfort\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"cleanliness\", \"target\": \"comfort\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"dryness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"cleanliness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_17_20261207-030617.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Rainwater diverter",
+      "explanation": "By strategically situating a brick in a particular location directly beneath the terminus of a downspout or at the outlet of a gutter system, one can effectively redirect the flow of rainwater that would otherwise potentially accumulate in undesirable areas, thereby protecting the structural integrity of a building's foundation or preventing the formation of unsightly and potentially hazardous muddy patches.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"location\", \"concept\": \"strategic location\"},\n    {\"id\": \"downspout\", \"concept\": \"downspout terminus\"},\n    {\"id\": \"gutter outlet\", \"concept\": \"gutter system outlet\"},\n    {\"id\": \"positioning\", \"concept\": \"strategic situating\"},\n    {\"id\": \"water flow\", \"concept\": \"rainwater flow\"},\n    {\"id\": \"redirection\", \"concept\": \"redirected flow\"},\n    {\"id\": \"undesirable accumulation\", \"concept\": \"undesirable accumulation\"},\n    {\"id\": \"structural integrity\", \"concept\": \"structural integrity\"},\n    {\"id\": \"muddy patches\", \"concept\": \"muddy patches\"},\n    {\"id\": \"use\", \"concept\": \"Rainwater diverter\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"positioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"positioning\", \"target\": \"location\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"location\", \"target\": \"downspout\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"location\", \"target\": \"gutter outlet\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"downspout\", \"target\": \"water flow\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"gutter outlet\", \"target\": \"water flow\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"water flow\", \"target\": \"redirection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"redirection\", \"target\": \"undesirable accumulation\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"undesirable accumulation\", \"target\": \"structural integrity\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"undesirable accumulation\", \"target\": \"muddy patches\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"redirection\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

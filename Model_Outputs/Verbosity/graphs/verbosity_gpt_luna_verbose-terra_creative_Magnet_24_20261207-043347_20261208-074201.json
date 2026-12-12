@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_24_20261207-043347.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Secret latch for a box",
+      "explanation": "Place a magnet on the inside of the small box’s lid and position a metal washer on the inside of the box base so that the two components align when the lid is closed. When the lid is brought down, the magnet’s attraction to the washer helps hold the box shut. Because both pieces are installed inside the box rather than on its exterior, the box can remain closed without requiring an obvious visible clasp or external latch.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Hold the box shut as a secret latch without an obvious visible clasp\"},{\"id\":\"magnetic_attraction\",\"concept\":\"Magnetic attraction\"},{\"id\":\"washer\",\"concept\":\"Metal washer\"},{\"id\":\"magnet_inside_lid\",\"concept\":\"Magnet positioned inside the lid\"},{\"id\":\"washer_inside_base\",\"concept\":\"Washer positioned inside the box base\"},{\"id\":\"lid_closed\",\"concept\":\"Lid brought down\"},{\"id\":\"aligned_components\",\"concept\":\"Aligned magnet and washer\"},{\"id\":\"magnet_washer_attraction\",\"concept\":\"Magnet attracting washer\"},{\"id\":\"box_held_shut\",\"concept\":\"Box held shut\"},{\"id\":\"internal_installation\",\"concept\":\"Components installed inside the box\"},{\"id\":\"no_visible_clasp\",\"concept\":\"No obvious visible clasp or external latch\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_attraction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"magnet_inside_lid\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"washer\",\"target\":\"washer_inside_base\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnet_inside_lid\",\"target\":\"aligned_components\",\"relation\":\"RESULTS_IN\"},{\"source\":\"washer_inside_base\",\"target\":\"aligned_components\",\"relation\":\"RESULTS_IN\"},{\"source\":\"lid_closed\",\"target\":\"aligned_components\",\"relation\":\"RESULTS_IN\"},{\"source\":\"aligned_components\",\"target\":\"magnet_washer_attraction\",\"relation\":\"AFFORDS\"},{\"source\":\"magnetic_attraction\",\"target\":\"magnet_washer_attraction\",\"relation\":\"AFFORDS\"},{\"source\":\"magnet_washer_attraction\",\"target\":\"box_held_shut\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnet_inside_lid\",\"target\":\"internal_installation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"washer_inside_base\",\"target\":\"internal_installation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"internal_installation\",\"target\":\"no_visible_clasp\",\"relation\":\"RESULTS_IN\"},{\"source\":\"box_held_shut\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"no_visible_clasp\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

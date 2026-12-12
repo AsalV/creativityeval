@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_20_20261207-025916.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Making decorative wax ornaments",
+      "explanation": "Leftover candle wax can be repurposed into decorative ornaments by first melting it and then carefully pouring the liquid wax into heat-resistant molds. A loop of string should be placed in the mold so that it becomes part of the ornament as the wax sets. Once the wax has cooled and hardened, the finished pieces can be removed from the molds and used as seasonal decorations.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"liquid_wax\", \"concept\": \"Liquid Wax\"},\n    {\"id\": \"pouring\", \"concept\": \"Pouring\"},\n    {\"id\": \"mold\", \"concept\": \"Mold\"},\n    {\"id\": \"string\", \"concept\": \"String\"},\n    {\"id\": \"setting\", \"concept\": \"Setting\"},\n    {\"id\": \"ornament\", \"concept\": \"Ornament\"},\n    {\"id\": \"use\", \"concept\": \"Making decorative wax ornaments\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"liquid_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"liquid_wax\", \"target\": \"pouring\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pouring\", \"target\": \"mold\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"mold\", \"target\": \"setting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"string\", \"target\": \"ornament\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"setting\", \"target\": \"ornament\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"ornament\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

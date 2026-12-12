@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Magnet_14_20261207-030840.json",
+  "object": "Magnet",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary cabinet latch",
+      "explanation": "The ingenious utilization of a magnet as a temporary cabinet latch is facilitated by the strategic placement of the magnetic entity within the cabinet door, thereby establishing a symbiotic relationship between the magnet and a corresponding metal plate affixed to the cabinet frame, wherein the inherent magnetic attraction between the two components serves to maintain the door in a closed position, effectively obviating the necessity for a traditional mechanical catch, and thus providing a convenient and facile means of securing the cabinet door without the need for more complex fastening mechanisms.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Temporary cabinet latch\"},\n    {\"id\": \"magnetic_entity\", \"concept\": \"Magnetic entity\"},\n    {\"id\": \"metal_plate\", \"concept\": \"Metal plate\"},\n    {\"id\": \"magnetic_attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"door_closed\", \"concept\": \"Door closed\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_entity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_entity\", \"target\": \"magnetic_attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"metal_plate\", \"target\": \"magnetic_attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"magnetic_attraction\", \"target\": \"door_closed\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"door_closed\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

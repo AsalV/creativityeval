@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_37_20261207-025815.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Art project material",
+      "explanation": "Bricks can serve as a useful material for a variety of art projects, including mosaics and sculptures. Their solid form can contribute structure to an artwork, while their physical surface and texture can add visual and tactile interest to the finished piece. By incorporating bricks into an artistic composition, an artist can use these qualities to help shape the work and give it a distinctive material character.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Art project material\"},\n    {\"id\": \"solid_form\", \"concept\": \"Solid form\"},\n    {\"id\": \"physical_surface\", \"concept\": \"Physical surface\"},\n    {\"id\": \"texture\", \"concept\": \"Texture\"},\n    {\"id\": \"structure\", \"concept\": \"Structure\"},\n    {\"id\": \"visual_interest\", \"concept\": \"Visual interest\"},\n    {\"id\": \"tactile_interest\", \"concept\": \"Tactile interest\"},\n    {\"id\": \"material_character\", \"concept\": \"Material character\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"solid_form\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"physical_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"solid_form\", \"target\": \"structure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"physical_surface\", \"target\": \"visual_interest\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"texture\", \"target\": \"tactile_interest\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"structure\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"visual_interest\", \"target\": \"material_character\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"tactile_interest\", \"target\": \"material_character\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

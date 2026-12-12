@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Brick_11_20261207-025708.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary workout weight",
+      "explanation": "Place a brick inside a sturdy bag or use it for controlled lifting exercises as a makeshift hand weight.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"bag\",\"concept\":\"Sturdy bag\"},{\"id\":\"place\",\"concept\":\"Place brick inside bag\"},{\"id\":\"enclosed\",\"concept\":\"Brick enclosed in sturdy bag\"},{\"id\":\"lifting\",\"concept\":\"Controlled lifting exercises\"},{\"id\":\"use\",\"concept\":\"Temporary workout weight\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"bag\",\"target\":\"place\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"place\",\"target\":\"enclosed\",\"relation\":\"RESULTS_IN\"},{\"source\":\"enclosed\",\"target\":\"lifting\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"lifting\",\"relation\":\"AFFORDS\"},{\"source\":\"lifting\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

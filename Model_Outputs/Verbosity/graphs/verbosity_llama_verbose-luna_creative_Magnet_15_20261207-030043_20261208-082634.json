@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_15_20261207-030043.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Reusable refrigerator labels",
+      "explanation": "Magnets can be attached to the backs of labeled cards or small whiteboard pieces so that the cards or pieces can be placed on a refrigerator or another steel appliance. This makes it possible to display notes about groceries, chores, or reminders in a visible location while also allowing those notes to be moved, rearranged, removed, and reused as needed.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Reusable refrigerator labels\"},\n    {\"id\": \"attraction_to_steel\", \"concept\": \"attraction to steel\"},\n    {\"id\": \"attachment_to_labeled_cards\", \"concept\": \"attachment to labeled cards\"},\n    {\"id\": \"placement_on_refrigerator\", \"concept\": \"placement on refrigerator\"},\n    {\"id\": \"display_of_notes\", \"concept\": \"display of notes\"},\n    {\"id\": \"rearrangement_of_notes\", \"concept\": \"rearrangement of notes\"},\n    {\"id\": \"removal_of_notes\", \"concept\": \"removal of notes\"},\n    {\"id\": \"reuse_of_notes\", \"concept\": \"reuse of notes\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attraction_to_steel\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attraction_to_steel\", \"target\": \"attachment_to_labeled_cards\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attachment_to_labeled_cards\", \"target\": \"placement_on_refrigerator\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement_on_refrigerator\", \"target\": \"display_of_notes\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment_to_labeled_cards\", \"target\": \"rearrangement_of_notes\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rearrangement_of_notes\", \"target\": \"reuse_of_notes\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attachment_to_labeled_cards\", \"target\": \"removal_of_notes\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"removal_of_notes\", \"target\": \"reuse_of_notes\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"display_of_notes\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"reuse_of_notes\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

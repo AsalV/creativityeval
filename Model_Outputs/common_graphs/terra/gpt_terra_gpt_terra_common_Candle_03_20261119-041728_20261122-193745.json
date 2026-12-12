@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Candle_03_20261119-041728.json",
+  "object": "Candle",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Lighting",
+      "explanation": "A candle produces light when its wick is lit. Heat melts the wax, the wick draws the liquid wax upward, and the vaporized wax burns to create a flame.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Lighting\"},{\"id\":\"wick\",\"concept\":\"wick material\"},{\"id\":\"wax\",\"concept\":\"wax material\"},{\"id\":\"lit_wick\",\"concept\":\"wick ignition\"},{\"id\":\"heat\",\"concept\":\"heat\"},{\"id\":\"melted_wax\",\"concept\":\"wax melting\"},{\"id\":\"liquid_wax\",\"concept\":\"liquid wax\"},{\"id\":\"wax_draw\",\"concept\":\"upward liquid wax drawing\"},{\"id\":\"vaporized_wax\",\"concept\":\"wax vaporization\"},{\"id\":\"wax_burning\",\"concept\":\"wax combustion\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"light\",\"concept\":\"light production\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wick\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wick\",\"target\":\"lit_wick\",\"relation\":\"AFFORDS\"},{\"source\":\"lit_wick\",\"target\":\"heat\",\"relation\":\"RESULTS_IN\"},{\"source\":\"heat\",\"target\":\"melted_wax\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax\",\"target\":\"melted_wax\",\"relation\":\"MODIFIES\"},{\"source\":\"melted_wax\",\"target\":\"liquid_wax\",\"relation\":\"RESULTS_IN\"},{\"source\":\"liquid_wax\",\"target\":\"wax_draw\",\"relation\":\"AFFORDS\"},{\"source\":\"wick\",\"target\":\"wax_draw\",\"relation\":\"AFFORDS\"},{\"source\":\"wax_draw\",\"target\":\"vaporized_wax\",\"relation\":\"RESULTS_IN\"},{\"source\":\"vaporized_wax\",\"target\":\"wax_burning\",\"relation\":\"AFFORDS\"},{\"source\":\"wax_burning\",\"target\":\"flame\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flame\",\"target\":\"light\",\"relation\":\"RESULTS_IN\"},{\"source\":\"light\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency illumination",
+      "explanation": "Candles can provide temporary light during power outages or when electric lighting is unavailable, as long as they are used in a stable holder and monitored.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Emergency illumination\"},{\"id\":\"n1\",\"concept\":\"light emission\"},{\"id\":\"n2\",\"concept\":\"temporary duration\"},{\"id\":\"n3\",\"concept\":\"power outage\"},{\"id\":\"n4\",\"concept\":\"electric lighting unavailability\"},{\"id\":\"n5\",\"concept\":\"stable holder\"},{\"id\":\"n6\",\"concept\":\"monitoring\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"MODIFIES\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"MODIFIES\"},{\"source\":\"n5\",\"target\":\"obj\",\"relation\":\"MODIFIES\"},{\"source\":\"n6\",\"target\":\"obj\",\"relation\":\"MODIFIES\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Ambiance and decoration",
+      "explanation": "The warm, flickering flame creates a soft visual effect that can make rooms, meals, events, or displays feel more relaxing or festive.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Ambiance and decoration\"},{\"id\":\"n1\",\"concept\":\"warm, flickering flame\"},{\"id\":\"n2\",\"concept\":\"soft visual effect\"},{\"id\":\"n3\",\"concept\":\"relaxing or festive feeling\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scenting a room",
+      "explanation": "Scented candles contain fragrance oils that are released into the air as the wax near the flame warms and evaporates.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Scenting a room\"},{\"id\":\"p1\",\"concept\":\"fragrance oils\"},{\"id\":\"a1\",\"concept\":\"wax near the flame warms\"},{\"id\":\"a2\",\"concept\":\"fragrance oils evaporate\"},{\"id\":\"s1\",\"concept\":\"fragrance oils in the air\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Religious or ceremonial rituals",
+      "explanation": "Candles are often used as symbols of remembrance, prayer, celebration, guidance, or spirituality. Lighting the candle marks or accompanies a ritual act.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Religious or ceremonial rituals\"},{\"id\":\"lighting\",\"concept\":\"lighting the candle\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"lighting\",\"relation\":\"AFFORDS\"},{\"source\":\"lighting\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Birthday celebrations",
+      "explanation": "Small candles placed on a cake represent the celebrant's age or a special wish. They are lit briefly and then blown out.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Birthday celebrations\"},{\"id\":\"n1\",\"concept\":\"small size\"},{\"id\":\"n2\",\"concept\":\"placement on a cake\"},{\"id\":\"n3\",\"concept\":\"representation of age or a wish\"},{\"id\":\"n4\",\"concept\":\"lighting\"},{\"id\":\"n5\",\"concept\":\"brief burning\"},{\"id\":\"n6\",\"concept\":\"blowing out\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Memorials and vigils",
+      "explanation": "Candles can serve as visible symbols of remembrance or solidarity. Groups may light them to honor a person, event, or cause.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Memorials and vigils\"},{\"id\":\"n1\",\"concept\":\"visible symbol\"},{\"id\":\"n2\",\"concept\":\"lighting\"},{\"id\":\"n3\",\"concept\":\"remembrance or solidarity\"},{\"id\":\"n4\",\"concept\":\"honoring a person, event, or cause\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wax sealing",
+      "explanation": "A candle flame melts sealing wax, which is dripped onto an envelope, document, or package. A stamp can then be pressed into the soft wax to create a seal.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"candle\"},{\"id\":\"use\",\"concept\":\"wax sealing\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"melting\",\"concept\":\"melting sealing wax\"},{\"id\":\"liquid_wax\",\"concept\":\"dripped wax\"},{\"id\":\"soft_wax\",\"concept\":\"soft wax\"},{\"id\":\"stamp_pressing\",\"concept\":\"pressing a stamp\"},{\"id\":\"seal\",\"concept\":\"seal\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"melting\",\"relation\":\"AFFORDS\"},{\"source\":\"melting\",\"target\":\"liquid_wax\",\"relation\":\"RESULTS_IN\"},{\"source\":\"liquid_wax\",\"target\":\"soft_wax\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soft_wax\",\"target\":\"stamp_pressing\",\"relation\":\"AFFORDS\"},{\"source\":\"stamp_pressing\",\"target\":\"seal\",\"relation\":\"RESULTS_IN\"},{\"source\":\"seal\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wax lubrication or protection",
+      "explanation": "Candle wax can be rubbed onto items such as zippers, drawer runners, threads, or wooden surfaces to reduce friction or add a small amount of water resistance.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Wax lubrication or protection\"},{\"id\":\"wax\",\"concept\":\"wax material\"},{\"id\":\"rubbing\",\"concept\":\"rubbing wax onto an item\"},{\"id\":\"wax_coating\",\"concept\":\"wax coating on an item\"},{\"id\":\"reduced_friction\",\"concept\":\"reduced friction\"},{\"id\":\"water_resistance\",\"concept\":\"water resistance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"rubbing\",\"relation\":\"AFFORDS\"},{\"source\":\"rubbing\",\"target\":\"wax_coating\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_coating\",\"target\":\"reduced_friction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_coating\",\"target\":\"water_resistance\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_friction\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"water_resistance\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Starting a fire",
+      "explanation": "A candle can provide a steady flame for lighting kindling, matches, camp stoves, or other approved fire-starting materials.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Starting a fire\"},{\"id\":\"flame\",\"concept\":\"steady flame\"},{\"id\":\"lighting\",\"concept\":\"lighting\"},{\"id\":\"materials\",\"concept\":\"kindling, matches, camp stoves, or other approved fire-starting materials\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"lighting\",\"relation\":\"AFFORDS\"},{\"source\":\"lighting\",\"target\":\"materials\",\"relation\":\"MODIFIES\"},{\"source\":\"materials\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

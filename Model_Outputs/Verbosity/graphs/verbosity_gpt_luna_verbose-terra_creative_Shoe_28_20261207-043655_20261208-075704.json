@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_28_20261207-043655.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Water Scoop",
+      "explanation": "A waterproof shoe or boot can be used as a makeshift scoop for moving small amounts of water. By dipping the shoe into a puddle, bucket, or shallow flooded area and then lifting it carefully, the inside of the footwear can hold water long enough to carry it elsewhere. Repeating this process allows water to be transferred from one location to another, which may be useful for gradually clearing a small puddle or removing water from a limited flooded space.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Water Scoop\"},{\"id\":\"n1\",\"concept\":\"Waterproof construction\"},{\"id\":\"n2\",\"concept\":\"Interior cavity\"},{\"id\":\"n3\",\"concept\":\"Dipping shoe into water\"},{\"id\":\"n4\",\"concept\":\"Water inside shoe\"},{\"id\":\"n5\",\"concept\":\"Lifting shoe\"},{\"id\":\"n6\",\"concept\":\"Water carried in shoe\"},{\"id\":\"n7\",\"concept\":\"Repeating dipping and lifting\"},{\"id\":\"n8\",\"concept\":\"Water transferred between locations\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"AFFORDS\"},{\"source\":\"n7\",\"target\":\"n8\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n8\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

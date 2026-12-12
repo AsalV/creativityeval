@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Magnet_32_20261207-030911.json",
+  "object": "Magnet",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic whiteboard",
+      "explanation": "By affixing a sheet of metal to a suitable surface and subsequently attaching a white, writable material to the metal sheet, an individual can create a functional and versatile writing surface, thereby repurposing the metal sheet as a makeshift whiteboard. The metal sheet, being ferromagnetic in nature, can then be utilized in conjunction with magnets to securely hold various notes, reminders, or other documents in place, effectively keeping them visible and within easy reference, thus facilitating organization and communication.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic whiteboard\"},\n    {\"id\": \"metal_sheet\", \"concept\": \"Metal sheet\"},\n    {\"id\": \"ferromagnetic_nature\", \"concept\": \"Ferromagnetic nature\"},\n    {\"id\": \"holding_notes\", \"concept\": \"Holding notes\"},\n    {\"id\": \"being_attached\", \"concept\": \"Being attached\"},\n    {\"id\": \"white_writable_material\", \"concept\": \"White writable material\"},\n    {\"id\": \"surface\", \"concept\": \"Surface\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"holding_notes\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_sheet\", \"target\": \"holding_notes\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"metal_sheet\", \"target\": \"being_attached\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"white_writable_material\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"being_attached\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_sheet\", \"target\": \"being_attached\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"surface\", \"target\": \"metal_sheet\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"ferromagnetic_nature\", \"target\": \"holding_notes\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"metal_sheet\", \"target\": \"ferromagnetic_nature\", \"relation\": \"HAS_PROPERTY\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_36_20261207-030650.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary anchor",
+      "explanation": "The utilization of a brick as a provisional mooring or anchoring device is a pragmatic solution, wherein the brick serves as a substantial and inert entity to which ropes or lines can be securely fastened, thereby providing a stable and reliable point of fixation, owing to its considerable mass and resistance to displacement, thus effectively functioning as a makeshift anchor that can temporarily restrain or stabilize the attached cordage.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"mass\", \"concept\": \"considerable mass\"},\n    {\"id\": \"resistance\", \"concept\": \"resistance to displacement\"},\n    {\"id\": \"fixation\", \"concept\": \"stable point of fixation\"},\n    {\"id\": \"fastening\", \"concept\": \"ropes or lines being fastened\"},\n    {\"id\": \"restraint\", \"concept\": \"restraint or stabilization of cordage\"},\n    {\"id\": \"use\", \"concept\": \"temporary anchor\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"mass\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"mass\", \"target\": \"fixation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"resistance\", \"target\": \"fixation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"fixation\", \"target\": \"fastening\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"fastening\", \"target\": \"restraint\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"restraint\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

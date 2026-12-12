@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_12_20261207-043313.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Lost-item finder",
+      "explanation": "A strong magnet can be turned into a simple lost-item finder by tying it securely to a length of string or fastening it to the end of a telescoping handle. Once attached, the magnet can be slowly swept over the floor, ground, or other areas where a small steel object may have been dropped. As it passes through the suspected area, the magnet may attract and pick up items such as screws, needles, keys, and other small steel objects that would otherwise be difficult to see or retrieve.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Lost-item finder\"},{\"id\":\"n1\",\"concept\":\"Strong magnetic attraction to steel\"},{\"id\":\"n2\",\"concept\":\"Secure string attachment\"},{\"id\":\"n3\",\"concept\":\"Secure telescoping-handle attachment\"},{\"id\":\"n4\",\"concept\":\"Slow sweeping over a suspected area\"},{\"id\":\"n5\",\"concept\":\"Attracting small steel objects\"},{\"id\":\"n6\",\"concept\":\"Picking up small steel objects\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"MODIFIES\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

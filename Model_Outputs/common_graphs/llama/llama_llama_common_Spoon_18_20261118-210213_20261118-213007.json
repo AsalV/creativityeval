@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Spoon_18_20261118-210213.json",
+  "object": "Spoon",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating soups and liquids",
+      "explanation": "The spoon is used to scoop and lift liquids to the mouth, allowing for easy consumption. The curved shape of the spoon helps to hold the liquid, and the handle provides a comfortable grip.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"curved_shape\", \"concept\": \"Curved Shape\"},\n    {\"id\": \"holds_liquid\", \"concept\": \"Holds Liquid\"},\n    {\"id\": \"handle\", \"concept\": \"Handle\"},\n    {\"id\": \"comfortable_grip\", \"concept\": \"Comfortable Grip\"},\n    {\"id\": \"scooping\", \"concept\": \"Scooping\"},\n    {\"id\": \"lifting\", \"concept\": \"Lifting\"},\n    {\"id\": \"liquid_to_mouth\", \"concept\": \"Liquid to Mouth\"},\n    {\"id\": \"easy_consumption\", \"concept\": \"Easy Consumption\"},\n    {\"id\": \"use\", \"concept\": \"Eating Soups and Liquids\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"curved_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curved_shape\", \"target\": \"holds_liquid\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"handle\", \"target\": \"comfortable_grip\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"comfortable_grip\", \"target\": \"scooping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holds_liquid\", \"target\": \"scooping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping\", \"target\": \"lifting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lifting\", \"target\": \"liquid_to_mouth\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"liquid_to_mouth\", \"target\": \"easy_consumption\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"easy_consumption\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Feeding infants and toddlers",
+      "explanation": "The spoon is used to portion out small amounts of food, which are then brought to the child's mouth. The soft, rounded shape of some spoons makes them suitable for use with infants and toddlers.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Feeding infants and toddlers\"},\n    {\"id\": \"portioning\", \"concept\": \"Portioning out small amounts of food\"},\n    {\"id\": \"softShape\", \"concept\": \"Soft shape\"},\n    {\"id\": \"roundedShape\", \"concept\": \"Rounded shape\"},\n    {\"id\": \"bringingToMouth\", \"concept\": \"Bringing food to the child's mouth\"},\n    {\"id\": \"suitability\", \"concept\": \"Suitability for use with infants and toddlers\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"portioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"portioning\", \"target\": \"bringingToMouth\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"bringingToMouth\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"softShape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"roundedShape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softShape\", \"target\": \"suitability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"roundedShape\", \"target\": \"suitability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"suitability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "The spoon is used to scoop and measure ingredients for cooking and baking. The spoon's volume is often marked on the handle, allowing for accurate measurements.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Measuring ingredients\"},\n    {\"id\": \"volume\", \"concept\": \"Volume\"},\n    {\"id\": \"markings\", \"concept\": \"Markings on handle\"},\n    {\"id\": \"scooping\", \"concept\": \"Scooping action\"},\n    {\"id\": \"accurate measurements\", \"concept\": \"Accurate measurements\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"scooping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"volume\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"markings\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"markings\", \"target\": \"accurate measurements\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"accurate measurements\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring and mixing",
+      "explanation": "The spoon is used to stir and mix ingredients in a bowl or pot. The long handle and curved shape of the spoon allow for easy access to the contents of the container.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Stirring and mixing\"},\n    {\"id\": \"long handle\", \"concept\": \"long handle\"},\n    {\"id\": \"curved shape\", \"concept\": \"curved shape\"},\n    {\"id\": \"easy access\", \"concept\": \"easy access\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"long handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"curved shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"long handle\", \"target\": \"easy access\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"curved shape\", \"target\": \"easy access\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"easy access\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tasting food",
+      "explanation": "The spoon is used to take a small sample of food from a dish or pot, allowing the cook to taste and adjust the seasoning as needed.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Tasting food\"},\n    {\"id\": \"container\", \"concept\": \"Container\"},\n    {\"id\": \"food\", \"concept\": \"Food\"},\n    {\"id\": \"sample\", \"concept\": \"Small sample\"},\n    {\"id\": \"tasting\", \"concept\": \"Tasting\"},\n    {\"id\": \"seasoning\", \"concept\": \"Seasoning adjustment\"},\n    {\"id\": \"capacity\", \"concept\": \"Holding capacity\"},\n    {\"id\": \"taking\", \"concept\": \"Taking a sample\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"capacity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"capacity\", \"target\": \"taking\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"taking\", \"target\": \"sample\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sample\", \"target\": \"tasting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"tasting\", \"target\": \"seasoning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"taking\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"taking\", \"target\": \"food\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

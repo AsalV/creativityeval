@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_31_20261207-043704.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Key Holder",
+      "explanation": "A shoe can be repurposed into an unconventional key holder by securing it to a wall, hanging it from a hook, or otherwise positioning it where it can be easily reached near an entryway. Once mounted or hung in place, the shoe can serve as a convenient storage spot for keys, small bags, and other lightweight accessories. Its interior and openings provide a simple place to keep these items together, helping create a designated location for belongings that might otherwise be misplaced.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"key holder\"},{\"id\":\"mounting\",\"concept\":\"securing to a wall\"},{\"id\":\"hanging\",\"concept\":\"hanging from a hook\"},{\"id\":\"positioning\",\"concept\":\"positioning near an entryway\"},{\"id\":\"accessiblePlacement\",\"concept\":\"easily reached placement\"},{\"id\":\"interior\",\"concept\":\"interior\"},{\"id\":\"openings\",\"concept\":\"openings\"},{\"id\":\"keyStorage\",\"concept\":\"keeping keys together\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mounting\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"hanging\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"positioning\",\"relation\":\"AFFORDS\"},{\"source\":\"mounting\",\"target\":\"accessiblePlacement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hanging\",\"target\":\"accessiblePlacement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"positioning\",\"target\":\"accessiblePlacement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"interior\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"openings\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"interior\",\"target\":\"keyStorage\",\"relation\":\"AFFORDS\"},{\"source\":\"openings\",\"target\":\"keyStorage\",\"relation\":\"AFFORDS\"},{\"source\":\"accessiblePlacement\",\"target\":\"keyStorage\",\"relation\":\"AFFORDS\"},{\"source\":\"keyStorage\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

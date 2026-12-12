@@ -1,0 +1,81 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Pillow_20_20261119-041704.json",
+  "object": "Pillow",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Sleeping support",
+      "explanation": "A pillow supports the head and neck while sleeping, helping keep the spine in a more comfortable alignment.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Sleeping support\"},{\"id\":\"head_neck_support\",\"concept\":\"head and neck support\"},{\"id\":\"spine_alignment\",\"concept\":\"spine alignment\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"head_neck_support\",\"relation\":\"AFFORDS\"},{\"source\":\"head_neck_support\",\"target\":\"spine_alignment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"spine_alignment\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sitting back support",
+      "explanation": "Placed behind the lower back or upper back, a pillow fills gaps between the body and a chair to improve comfort and posture.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Sitting back support\"},{\"id\":\"placement\",\"concept\":\"placement behind the lower back or upper back\"},{\"id\":\"gap_filling\",\"concept\":\"filling gaps between the body and a chair\"},{\"id\":\"body_chair_gap\",\"concept\":\"gaps between the body and a chair\"},{\"id\":\"comfort\",\"concept\":\"comfort\"},{\"id\":\"posture\",\"concept\":\"posture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"gap_filling\",\"relation\":\"RESULTS_IN\"},{\"source\":\"body_chair_gap\",\"target\":\"gap_filling\",\"relation\":\"MODIFIES\"},{\"source\":\"gap_filling\",\"target\":\"comfort\",\"relation\":\"RESULTS_IN\"},{\"source\":\"gap_filling\",\"target\":\"posture\",\"relation\":\"RESULTS_IN\"},{\"source\":\"comfort\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"posture\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Leg elevation",
+      "explanation": "A pillow placed under the legs or feet raises them above the surrounding surface, which can reduce pressure and help with comfort while resting.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Leg elevation\"},{\"id\":\"placement\",\"concept\":\"placement under legs or feet\"},{\"id\":\"raised_position\",\"concept\":\"legs or feet above surrounding surface\"},{\"id\":\"pressure_reduction\",\"concept\":\"reduced pressure\"},{\"id\":\"resting_comfort\",\"concept\":\"comfort while resting\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"raised_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised_position\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised_position\",\"target\":\"pressure_reduction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pressure_reduction\",\"target\":\"resting_comfort\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Knee support while sleeping",
+      "explanation": "Putting a pillow between or beneath the knees can reduce strain on the hips, knees, and lower back, especially when sleeping on the side or back.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Knee support while sleeping\"},{\"id\":\"placement\",\"concept\":\"placing the pillow between or beneath the knees\"},{\"id\":\"side_sleeping\",\"concept\":\"side-sleeping body orientation\"},{\"id\":\"back_sleeping\",\"concept\":\"back-sleeping body orientation\"},{\"id\":\"hip_strain\",\"concept\":\"reduced strain on the hips\"},{\"id\":\"knee_strain\",\"concept\":\"reduced strain on the knees\"},{\"id\":\"lower_back_strain\",\"concept\":\"reduced strain on the lower back\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"hip_strain\",\"relation\":\"RESULTS_IN\"},{\"source\":\"placement\",\"target\":\"knee_strain\",\"relation\":\"RESULTS_IN\"},{\"source\":\"placement\",\"target\":\"lower_back_strain\",\"relation\":\"RESULTS_IN\"},{\"source\":\"side_sleeping\",\"target\":\"placement\",\"relation\":\"MODIFIES\"},{\"source\":\"back_sleeping\",\"target\":\"placement\",\"relation\":\"MODIFIES\"},{\"source\":\"placement\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pregnancy support",
+      "explanation": "A body pillow or wedge pillow supports the abdomen, back, hips, or legs, helping make side sleeping more comfortable during pregnancy.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Pregnancy support\"},{\"id\":\"n1\",\"concept\":\"body pillow or wedge shape\"},{\"id\":\"n2\",\"concept\":\"supporting the abdomen, back, hips, or legs\"},{\"id\":\"n3\",\"concept\":\"side sleeping comfort\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cushioning for injuries",
+      "explanation": "A pillow can protect a sore or injured area from pressure by creating a soft barrier between the body and a hard surface.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"pillow\"},{\"id\":\"use\",\"concept\":\"cushioning for injuries\"},{\"id\":\"n1\",\"concept\":\"softness\"},{\"id\":\"n2\",\"concept\":\"soft barrier\"},{\"id\":\"n3\",\"concept\":\"separation between body and hard surface\"},{\"id\":\"n4\",\"concept\":\"pressure on sore or injured area\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"MODIFIES\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative accent",
+      "explanation": "Throw pillows add color, texture, pattern, and visual balance to beds, sofas, chairs, and other furniture.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Decorative accent\"},{\"id\":\"color\",\"concept\":\"color\"},{\"id\":\"texture\",\"concept\":\"texture\"},{\"id\":\"pattern\",\"concept\":\"pattern\"},{\"id\":\"visual_balance\",\"concept\":\"visual balance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"color\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"texture\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"pattern\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"color\",\"target\":\"visual_balance\",\"relation\":\"MODIFIES\"},{\"source\":\"texture\",\"target\":\"visual_balance\",\"relation\":\"MODIFIES\"},{\"source\":\"pattern\",\"target\":\"visual_balance\",\"relation\":\"MODIFIES\"},{\"source\":\"visual_balance\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Reading or watching media in bed",
+      "explanation": "Stacked pillows or a wedge pillow prop up the upper body, making it easier to sit at an angle while reading, using a device, or watching television.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Reading or watching media in bed\"},{\"id\":\"n1\",\"concept\":\"stacked configuration\"},{\"id\":\"n2\",\"concept\":\"wedge shape\"},{\"id\":\"n3\",\"concept\":\"upper body elevation\"},{\"id\":\"n4\",\"concept\":\"angled sitting position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Travel comfort",
+      "explanation": "Travel pillows support the neck or lower back during car, train, or airplane trips, helping reduce discomfort from prolonged sitting.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Travel comfort\"},{\"id\":\"support\",\"concept\":\"neck or lower back support\"},{\"id\":\"reduced_discomfort\",\"concept\":\"reduced discomfort from prolonged sitting\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"support\",\"relation\":\"AFFORDS\"},{\"source\":\"support\",\"target\":\"reduced_discomfort\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_discomfort\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Floor seating",
+      "explanation": "Large pillows or cushions provide a softer surface for sitting on the floor and can make informal seating more comfortable.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Floor seating\"},{\"id\":\"n1\",\"concept\":\"large size\"},{\"id\":\"n2\",\"concept\":\"soft surface\"},{\"id\":\"n3\",\"concept\":\"sitting on the floor\"},{\"id\":\"n4\",\"concept\":\"informal seating\"},{\"id\":\"n5\",\"concept\":\"comfortable seating\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"MODIFIES\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Protection during transport or storage",
+      "explanation": "Pillows can be used as padding around fragile objects to absorb bumps and reduce the risk of damage.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Protection during transport or storage\"},{\"id\":\"padding\",\"concept\":\"padding around fragile objects\"},{\"id\":\"bumps\",\"concept\":\"bumps\"},{\"id\":\"absorption\",\"concept\":\"absorption of bumps\"},{\"id\":\"damage_risk\",\"concept\":\"risk of damage\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"padding\",\"relation\":\"AFFORDS\"},{\"source\":\"padding\",\"target\":\"bumps\",\"relation\":\"MODIFIES\"},{\"source\":\"bumps\",\"target\":\"absorption\",\"relation\":\"RESULTS_IN\"},{\"source\":\"absorption\",\"target\":\"damage_risk\",\"relation\":\"MODIFIES\"},{\"source\":\"damage_risk\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Play and comfort for children",
+      "explanation": "Soft pillows can be used for supervised indoor play, forts, quiet corners, or comforting spaces because they provide a cushioned surface.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Play and comfort for children\"},{\"id\":\"softness\",\"concept\":\"softness\"},{\"id\":\"cushioned_surface\",\"concept\":\"cushioned surface\"},{\"id\":\"indoor_play\",\"concept\":\"indoor play\"},{\"id\":\"fort_construction\",\"concept\":\"fort construction\"},{\"id\":\"corner_formation\",\"concept\":\"corner formation\"},{\"id\":\"comforting_space_formation\",\"concept\":\"comforting space formation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"softness\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"softness\",\"target\":\"cushioned_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cushioned_surface\",\"target\":\"indoor_play\",\"relation\":\"AFFORDS\"},{\"source\":\"cushioned_surface\",\"target\":\"fort_construction\",\"relation\":\"AFFORDS\"},{\"source\":\"cushioned_surface\",\"target\":\"corner_formation\",\"relation\":\"AFFORDS\"},{\"source\":\"cushioned_surface\",\"target\":\"comforting_space_formation\",\"relation\":\"AFFORDS\"},{\"source\":\"indoor_play\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"fort_construction\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"corner_formation\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"comforting_space_formation\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

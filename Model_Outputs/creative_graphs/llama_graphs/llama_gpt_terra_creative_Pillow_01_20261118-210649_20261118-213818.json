@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "gpt_terra_creative_Pillow_01_20261118-210649.json",
+  "object": "Pillow",
+  "generator_model": "gpt_terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Floor Meditation Seat",
+      "explanation": "Place the pillow on the floor to create a soft, insulated seat for meditation, stretching, or relaxed reading.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"softness\", \"concept\": \"Softness\"},\n    {\"id\": \"insulation\", \"concept\": \"Insulation\"},\n    {\"id\": \"placement_on_floor\", \"concept\": \"Placement on floor\"},\n    {\"id\": \"seat_for_meditation\", \"concept\": \"Seat for meditation\"},\n    {\"id\": \"use\", \"concept\": \"Floor Meditation Seat\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"insulation\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"seat_for_meditation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"insulation\", \"target\": \"seat_for_meditation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"placement_on_floor\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement_on_floor\", \"target\": \"seat_for_meditation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"seat_for_meditation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Laptop Elevation Cushion",
+      "explanation": "Use a firm pillow on your lap to raise a laptop slightly, improving screen height and helping protect your legs from heat.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Laptop Elevation Cushion\"},\n    {\"id\": \"firmness\", \"concept\": \"Firmness\"},\n    {\"id\": \"lap_placement\", \"concept\": \"Being on lap\"},\n    {\"id\": \"laptop_elevation\", \"concept\": \"Laptop elevation\"},\n    {\"id\": \"screen_height_improvement\", \"concept\": \"Improved screen height\"},\n    {\"id\": \"heat_protection\", \"concept\": \"Protection from heat\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"firmness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"firmness\", \"target\": \"lap_placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"lap_placement\", \"target\": \"laptop_elevation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"laptop_elevation\", \"target\": \"screen_height_improvement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"laptop_elevation\", \"target\": \"heat_protection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"screen_height_improvement\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"heat_protection\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Door Draft Blocker",
+      "explanation": "Lay a pillow along the bottom of a drafty door to reduce cold air, light, and noise entering the room.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Door Draft Blocker\"},\n    {\"id\": \"positioned_at_door_bottom\", \"concept\": \"Positioned at door bottom\"},\n    {\"id\": \"blocks_cold_air\", \"concept\": \"Blocks cold air\"},\n    {\"id\": \"blocks_light\", \"concept\": \"Blocks light\"},\n    {\"id\": \"reduces_noise\", \"concept\": \"Reduces noise\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"positioned_at_door_bottom\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioned_at_door_bottom\", \"target\": \"blocks_cold_air\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioned_at_door_bottom\", \"target\": \"blocks_light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioned_at_door_bottom\", \"target\": \"reduces_noise\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"blocks_cold_air\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"blocks_light\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"reduces_noise\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pet Bed",
+      "explanation": "Cover an old pillow with a washable case or blanket to make a comfortable sleeping spot for a cat or small dog.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Pet Bed\"},\n    {\"id\": \"oldPillow\", \"concept\": \"old\"},\n    {\"id\": \"washableCase\", \"concept\": \"washable\"},\n    {\"id\": \"coveredPillow\", \"concept\": \"covered\"},\n    {\"id\": \"comfortableSpot\", \"concept\": \"comfortable\"},\n    {\"id\": \"coverAction\", \"concept\": \"covering\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"oldPillow\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"oldPillow\", \"target\": \"coverAction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"washableCase\", \"target\": \"coverAction\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"coverAction\", \"target\": \"coveredPillow\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"coveredPillow\", \"target\": \"comfortableSpot\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfortableSpot\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Reading Book Rest",
+      "explanation": "Prop a pillow on your lap or against a table edge and rest an open book on it for hands-free, more comfortable reading.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Reading Book Rest\"},\n    {\"id\": \"prop1\", \"concept\": \"Propped Position\"},\n    {\"id\": \"lap\", \"concept\": \"Lap\"},\n    {\"id\": \"table_edge\", \"concept\": \"Table Edge\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"book\", \"concept\": \"Open Book\"},\n    {\"id\": \"rest\", \"concept\": \"Resting\"},\n    {\"id\": \"hands_free\", \"concept\": \"Hands-Free State\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfortable Reading\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"prop1\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"prop1\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"lap\", \"target\": \"prop1\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"table_edge\", \"target\": \"prop1\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"support\", \"target\": \"rest\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"book\", \"target\": \"rest\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"rest\", \"target\": \"hands_free\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rest\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hands_free\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Knee Support for Gardening",
+      "explanation": "Place a pillow under your knees while gardening, cleaning low surfaces, or doing household repairs to reduce pressure on joints.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Knee Support for Gardening\"},\n    {\"id\": \"placement_under_knees\", \"concept\": \"Placement under knees\"},\n    {\"id\": \"pressure_reduction\", \"concept\": \"Pressure reduction on joints\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement_under_knees\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement_under_knees\", \"target\": \"pressure_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pressure_reduction\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Photography Prop",
+      "explanation": "Use decorative pillows as background elements, product supports, or posing aids in home photography and video shoots.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Photography Prop\"},\n    {\"id\": \"decorativeAppearance\", \"concept\": \"Decorative Appearance\"},\n    {\"id\": \"supportCapability\", \"concept\": \"Support Capability\"},\n    {\"id\": \"posingAid\", \"concept\": \"Posing Aid\"},\n    {\"id\": \"backgroundElement\", \"concept\": \"Background Element\"},\n    {\"id\": \"productSupport\", \"concept\": \"Product Support\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"decorativeAppearance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"decorativeAppearance\", \"target\": \"backgroundElement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"supportCapability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"supportCapability\", \"target\": \"productSupport\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"posingAid\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"backgroundElement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"productSupport\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"posingAid\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sound Dampener",
+      "explanation": "Place pillows near noisy equipment, against thin walls, or around a recording area to absorb some reflected sound and soften echoes.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Sound Dampener\"},\n    {\"id\": \"placement\", \"concept\": \"Placement near noisy equipment\"},\n    {\"id\": \"absorption\", \"concept\": \"Sound absorption\"},\n    {\"id\": \"softened_echoes\", \"concept\": \"Softened echoes\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"placement\", \"target\": \"absorption\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"absorption\", \"target\": \"softened_echoes\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"softened_echoes\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary Armrest",
+      "explanation": "Position a pillow beside you on a couch, floor, or bench to create a soft armrest or support for your elbow.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Temporary Armrest\"},\n    {\"id\": \"positioned_beside_user\", \"concept\": \"Positioned beside user\"},\n    {\"id\": \"softness\", \"concept\": \"Softness\"},\n    {\"id\": \"support_for_elbow\", \"concept\": \"Support for elbow\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"support_for_elbow\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"positioned_beside_user\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioned_beside_user\", \"target\": \"support_for_elbow\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support_for_elbow\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Package Cushioning Material",
+      "explanation": "An old pillow can be used to pad fragile items inside a large box during moving, helping prevent objects from shifting and bumping together.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"softness\", \"concept\": \"Softness\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"padding\", \"concept\": \"Padding\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"prevention\", \"concept\": \"Prevention of Shifting\"},\n    {\"id\": \"protection\", \"concept\": \"Protection from Impact\"},\n    {\"id\": \"use\", \"concept\": \"Package Cushioning Material\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"cushioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cushioning\", \"target\": \"padding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"padding\", \"target\": \"prevention\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevention\", \"target\": \"protection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"protection\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

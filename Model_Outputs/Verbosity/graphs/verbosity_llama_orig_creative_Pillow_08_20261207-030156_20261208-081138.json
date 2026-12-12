@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_08_20261207-030156.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Makeshift meditation cushion",
+      "explanation": "Fold or stack the pillow to elevate your hips while sitting cross-legged, helping create a more comfortable posture.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Makeshift meditation cushion\"},\n    {\"id\": \"stackability\", \"concept\": \"Stackability\"},\n    {\"id\": \"elevation\", \"concept\": \"Elevation of hips\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfortable posture\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"stackability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"stackability\", \"target\": \"elevation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"elevation\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

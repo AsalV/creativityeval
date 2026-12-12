@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_15_20261207-030041.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Reusable refrigerator labels",
+      "explanation": "Attach magnets to the backs of labeled cards or small whiteboard pieces, allowing notes about groceries, chores, or reminders to be moved and reused on any steel appliance.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Reusable refrigerator labels\"},\n    {\"id\": \"attracts_steel\", \"concept\": \"Attracts steel\"},\n    {\"id\": \"attachment_to_labeled_cards\", \"concept\": \"Attachment to labeled cards\"},\n    {\"id\": \"movable_notes\", \"concept\": \"Movable notes\"},\n    {\"id\": \"reuse_on_steel_appliances\", \"concept\": \"Reuse on steel appliances\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_steel\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_steel\", \"target\": \"attachment_to_labeled_cards\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attachment_to_labeled_cards\", \"target\": \"movable_notes\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"movable_notes\", \"target\": \"reuse_on_steel_appliances\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reuse_on_steel_appliances\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

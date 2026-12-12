@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_11_20261207-043607.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant pot",
+      "explanation": "A shoe can be repurposed as a small, unconventional plant pot by filling its interior with soil and placing a suitable plant inside. Its compact size makes it particularly appropriate for small flowers, herbs, or succulents that do not require a large amount of growing space. Before planting, it may be helpful to add drainage holes to the bottom or sides of the shoe if necessary, so that excess water can escape rather than collecting around the plant’s roots.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"interior\", \"concept\": \"interior space\"},\n    {\"id\": \"soil\", \"concept\": \"soil\"},\n    {\"id\": \"plant\", \"concept\": \"plant\"},\n    {\"id\": \"compact size\", \"concept\": \"compact size\"},\n    {\"id\": \"drainage holes\", \"concept\": \"drainage holes\"},\n    {\"id\": \"excess water\", \"concept\": \"excess water\"},\n    {\"id\": \"use\", \"concept\": \"plant pot\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"interior\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"interior\", \"target\": \"soil\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"soil\", \"target\": \"plant\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"compact size\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"compact size\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"drainage holes\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"drainage holes\", \"target\": \"excess water\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"plant\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_23_20261207-030339.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Hidden Storage",
+      "explanation": "An old shoe can serve as a simple, inconspicuous place to store small objects. Items can be placed inside the shoe, which may then be kept in an ordinary closet or tucked beneath a bed among other belongings. Because it resembles regular footwear and fits naturally in those locations, the shoe blends in with its surroundings rather than drawing attention.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"hasSpace\", \"concept\": \"Internal Space\"},\n    {\"id\": \"canHoldItems\", \"concept\": \"Capacity to Hold Objects\"},\n    {\"id\": \"resemblesFootwear\", \"concept\": \"Resemblance to Footwear\"},\n    {\"id\": \"fitsInCloset\", \"concept\": \"Fits in Closet\"},\n    {\"id\": \"fitsUnderBed\", \"concept\": \"Fits Under Bed\"},\n    {\"id\": \"blendsIn\", \"concept\": \"Blends in with Surroundings\"},\n    {\"id\": \"use\", \"concept\": \"Hidden Storage\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"hasSpace\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"hasSpace\", \"target\": \"canHoldItems\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"canHoldItems\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"resemblesFootwear\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"resemblesFootwear\", \"target\": \"fitsInCloset\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"resemblesFootwear\", \"target\": \"fitsUnderBed\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"fitsInCloset\", \"target\": \"blendsIn\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fitsUnderBed\", \"target\": \"blendsIn\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"blendsIn\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

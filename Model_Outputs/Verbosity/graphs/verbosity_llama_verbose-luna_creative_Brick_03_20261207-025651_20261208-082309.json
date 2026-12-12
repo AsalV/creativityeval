@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_03_20261207-025651.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "Place the brick directly behind an open door so that it serves as a physical obstruction between the door and the floor or surrounding space. In this position, the brick helps prevent the door from moving, whether that movement is caused by wind or by some other force, and thereby keeps the door from closing.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"friction\", \"concept\": \"Friction\"},\n    {\"id\": \"obstruction\", \"concept\": \"Physical Obstruction\"},\n    {\"id\": \"prevents_movement\", \"concept\": \"Prevents Door Movement\"},\n    {\"id\": \"prevents_closing\", \"concept\": \"Prevents Door Closing\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"obstruction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"obstruction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obstruction\", \"target\": \"prevents_movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevents_movement\", \"target\": \"prevents_closing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevents_closing\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

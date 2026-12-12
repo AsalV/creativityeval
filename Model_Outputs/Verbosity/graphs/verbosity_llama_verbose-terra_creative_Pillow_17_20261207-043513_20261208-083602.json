@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_17_20261207-043513.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency flotation aid",
+      "explanation": "If a pillow is sealed so that it remains buoyant and does not become waterlogged, it may offer a limited amount of temporary support to a person in the water. In an emergency, holding onto or positioning oneself against such a pillow could provide some short-term assistance with staying afloat. However, this would only be a makeshift and unreliable measure, and a pillow should never be considered an adequate substitute for a properly certified life jacket or other appropriate water-safety equipment.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"sealed\", \"concept\": \"sealed state\"},\n    {\"id\": \"buoyant\", \"concept\": \"buoyancy\"},\n    {\"id\": \"not_waterlogged\", \"concept\": \"not waterlogged\"},\n    {\"id\": \"support\", \"concept\": \"temporary support\"},\n    {\"id\": \"holding_onto\", \"concept\": \"holding onto\"},\n    {\"id\": \"positioning_against\", \"concept\": \"positioning against\"},\n    {\"id\": \"staying_afloat\", \"concept\": \"staying afloat\"},\n    {\"id\": \"use\", \"concept\": \"Emergency flotation aid\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sealed\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sealed\", \"target\": \"buoyant\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sealed\", \"target\": \"not_waterlogged\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"buoyant\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"not_waterlogged\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"holding_onto\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"positioning_against\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_onto\", \"target\": \"staying_afloat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioning_against\", \"target\": \"staying_afloat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"staying_afloat\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

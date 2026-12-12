@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_01_20261207-031006.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant pot",
+      "explanation": "To repurpose a shoe as a planter, one must first fill the worn footwear with a suitable quantity of soil, thereby transforming it into a fertile vessel capable of nurturing a variety of flora. It may be necessary to create drainage holes in the shoe to prevent the soil from becoming waterlogged, a condition that could prove detrimental to the health and well-being of the plants it is intended to support. Once this preparatory step has been completed, the shoe is ready to receive its botanical inhabitants, which may take the form of small flowers, fragrant herbs, or hardy succulents, all of which can thrive in this unconventional container, adding a touch of whimsy and charm to the surrounding environment.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Plant pot\"},{\"id\":\"fill_soil\",\"concept\":\"filling with soil\"},{\"id\":\"soil_filled_interior\",\"concept\":\"soil-filled interior\"},{\"id\":\"create_holes\",\"concept\":\"creating drainage holes\"},{\"id\":\"drainage_holes\",\"concept\":\"drainage holes\"},{\"id\":\"waterlogged_soil\",\"concept\":\"waterlogged soil\"},{\"id\":\"receive_plants\",\"concept\":\"receiving plants\"},{\"id\":\"plants_in_shoe\",\"concept\":\"plants in shoe\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fill_soil\",\"relation\":\"AFFORDS\"},{\"source\":\"fill_soil\",\"target\":\"soil_filled_interior\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"create_holes\",\"relation\":\"AFFORDS\"},{\"source\":\"create_holes\",\"target\":\"drainage_holes\",\"relation\":\"RESULTS_IN\"},{\"source\":\"drainage_holes\",\"target\":\"waterlogged_soil\",\"relation\":\"MODIFIES\"},{\"source\":\"soil_filled_interior\",\"target\":\"receive_plants\",\"relation\":\"AFFORDS\"},{\"source\":\"receive_plants\",\"target\":\"plants_in_shoe\",\"relation\":\"RESULTS_IN\"},{\"source\":\"plants_in_shoe\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Magnet_28_20261207-030904.json",
+  "object": "Magnet",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Stud finder alternative",
+      "explanation": "By carefully maneuvering a compact magnet in a slow and deliberate motion across the surface of a wall, one can effectively pinpoint the precise locations of the screws or nails that serve to secure the drywall in place to the underlying wooden studs, thereby facilitating the identification of the probable positions of these studs, which can be of considerable utility in a variety of contexts.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Stud finder alternative\"},\n    {\"id\": \"compactness\", \"concept\": \"Compact\"},\n    {\"id\": \"motion\", \"concept\": \"Slow and deliberate motion\"},\n    {\"id\": \"magnetic_attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"screws_or_nails\", \"concept\": \"Screws or nails\"},\n    {\"id\": \"pinpointing\", \"concept\": \"Pinpointing locations\"},\n    {\"id\": \"identification\", \"concept\": \"Identification of stud positions\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"compactness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"compactness\", \"target\": \"motion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"magnetic_attraction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_attraction\", \"target\": \"pinpointing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"motion\", \"target\": \"pinpointing\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"pinpointing\", \"target\": \"screws_or_nails\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"screws_or_nails\", \"target\": \"identification\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"identification\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

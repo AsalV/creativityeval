@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Spoon_15_20261207-030446.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Heat shield for small repairs",
+      "explanation": "Place the spoon between a heat source and a nearby surface or component to reflect some heat and protect the area during brief, low-temperature work.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Heat shield for small repairs\"},\n    {\"id\": \"reflects_heat\", \"concept\": \"Reflects heat\"},\n    {\"id\": \"placed_between\", \"concept\": \"Placed between heat source and surface\"},\n    {\"id\": \"protects_area\", \"concept\": \"Protects nearby area\"},\n    {\"id\": \"heat_source\", \"concept\": \"Heat source\"},\n    {\"id\": \"nearby_surface\", \"concept\": \"Nearby surface or component\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placed_between\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"placed_between\", \"target\": \"protects_area\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"protects_area\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"reflects_heat\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"reflects_heat\", \"target\": \"protects_area\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"heat_source\", \"target\": \"placed_between\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"nearby_surface\", \"target\": \"placed_between\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Brick_10_20261115-211247.json",
+  "object": "Brick",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building construction",
+      "explanation": "Bricks are used to build walls, foundations, and other structural elements by laying them in a pattern with mortar to hold them together.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Building construction\"},\n    {\"id\": \"pattern\", \"concept\": \"Pattern\"},\n    {\"id\": \"mortar\", \"concept\": \"Mortar\"},\n    {\"id\": \"laying\", \"concept\": \"Laying bricks\"},\n    {\"id\": \"holding\", \"concept\": \"Holding together\"},\n    {\"id\": \"structural_elements\", \"concept\": \"Structural elements\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"laying\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"laying\", \"target\": \"pattern\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pattern\", \"target\": \"structural_elements\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"mortar\", \"target\": \"holding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding\", \"target\": \"structural_elements\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"structural_elements\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving",
+      "explanation": "Bricks can be used to create paved surfaces, such as patios, walkways, and driveways, by arranging them in a pattern and filling the gaps with sand or mortar.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"arrangement\", \"concept\": \"arrangement in a pattern\"},\n    {\"id\": \"gaps\", \"concept\": \"gaps between bricks\"},\n    {\"id\": \"filling\", \"concept\": \"filling with sand or mortar\"},\n    {\"id\": \"surface\", \"concept\": \"paved surface\"},\n    {\"id\": \"use\", \"concept\": \"Paving\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arrangement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"arrangement\", \"target\": \"gaps\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"gaps\", \"target\": \"filling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filling\", \"target\": \"surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"surface\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fireplaces and chimneys",
+      "explanation": "Bricks are often used to build fireplaces and chimneys due to their heat-resistant properties and ability to withstand high temperatures.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"property1\", \"concept\": \"heat-resistant properties\"},\n    {\"id\": \"property2\", \"concept\": \"ability to withstand high temperatures\"},\n    {\"id\": \"use\", \"concept\": \"Fireplaces and chimneys\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"property1\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"property2\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"property1\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"property2\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative features",
+      "explanation": "Bricks can be used to create decorative features, such as arches, columns, and garden walls, by using different colors, textures, and patterns.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Decorative features\"},\n    {\"id\": \"color\", \"concept\": \"Color\"},\n    {\"id\": \"texture\", \"concept\": \"Texture\"},\n    {\"id\": \"pattern\", \"concept\": \"Pattern\"},\n    {\"id\": \"variation\", \"concept\": \"Variation in appearance\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"color\", \"target\": \"variation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"texture\", \"target\": \"variation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pattern\", \"target\": \"variation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"variation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Retaining walls",
+      "explanation": "Bricks can be used to build retaining walls to hold back soil and prevent erosion by providing a structural barrier.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Retaining walls\"},\n    {\"id\": \"structural_barrier\", \"concept\": \"Structural barrier\"},\n    {\"id\": \"holding_back_soil\", \"concept\": \"Holding back soil\"},\n    {\"id\": \"preventing_erosion\", \"concept\": \"Preventing erosion\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"structural_barrier\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"structural_barrier\", \"target\": \"holding_back_soil\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_back_soil\", \"target\": \"preventing_erosion\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"preventing_erosion\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "BBQ and outdoor cooking",
+      "explanation": "Bricks can be used to build outdoor cooking structures, such as BBQs and pizza ovens, due to their heat-resistant properties.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"heat-resistant properties\"},\n    {\"id\": \"building_structures\", \"concept\": \"building structures\"},\n    {\"id\": \"cooking_structures\", \"concept\": \"outdoor cooking structures\"},\n    {\"id\": \"use\", \"concept\": \"BBQ and outdoor cooking\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heat_resistance\", \"target\": \"building_structures\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"building_structures\", \"target\": \"cooking_structures\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cooking_structures\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

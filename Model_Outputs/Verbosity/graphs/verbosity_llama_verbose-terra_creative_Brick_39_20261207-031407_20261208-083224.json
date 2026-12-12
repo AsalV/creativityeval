@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_39_20261207-031407.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Ground stabilizer",
+      "explanation": "Bricks can be placed in areas where the ground is prone to erosion or where the soil tends to shift and become unstable. Because they are heavy, solid, and stable objects, they can help weigh down the surface and provide additional support to the affected area. By adding this weight and firmness to the ground, bricks may help keep loose soil in place and reduce the effects of shifting or erosion.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Ground stabilizer\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"solidity\", \"concept\": \"Solidity\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"surface_weight\", \"concept\": \"Weighted surface\"},\n    {\"id\": \"additional_support\", \"concept\": \"Additional support\"},\n    {\"id\": \"soil_stabilization\", \"concept\": \"Soil stabilization\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"solidity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"surface_weight\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"solidity\", \"target\": \"additional_support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stability\", \"target\": \"additional_support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"surface_weight\", \"target\": \"soil_stabilization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"additional_support\", \"target\": \"soil_stabilization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soil_stabilization\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

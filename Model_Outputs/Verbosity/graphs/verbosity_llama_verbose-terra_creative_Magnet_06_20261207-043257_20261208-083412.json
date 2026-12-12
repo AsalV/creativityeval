@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_06_20261207-043257.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Reusable curtain tieback",
+      "explanation": "To use a magnet as a reusable curtain tieback, place magnets inside soft, fabric-covered holders positioned on opposite sides of the curtain. When the curtain is gathered open, bring the two covered magnetic pieces together around the fabric. The magnets will snap toward each other and hold the gathered curtain in place, creating a tieback without needing to install hooks or other permanent hardware.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Reusable curtain tieback\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"attractive_force\", \"concept\": \"Attractive force\"},\n    {\"id\": \"holding_fabric\", \"concept\": \"Holding fabric\"},\n    {\"id\": \"soft_holder\", \"concept\": \"Soft fabric-covered holder\"},\n    {\"id\": \"opposite_sides\", \"concept\": \"Positioned on opposite sides\"},\n    {\"id\": \"snapping_together\", \"concept\": \"Snapping together\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"attractive_force\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attractive_force\", \"target\": \"snapping_together\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soft_holder\", \"target\": \"opposite_sides\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"opposite_sides\", \"target\": \"snapping_together\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"snapping_together\", \"target\": \"holding_fabric\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_fabric\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

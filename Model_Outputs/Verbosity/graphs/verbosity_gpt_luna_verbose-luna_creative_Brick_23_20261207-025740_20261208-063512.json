@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_23_20261207-025740.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Kitchen Fermentation Weight",
+      "explanation": "Place a clean, sealed brick carefully on top of the plate that covers the fermentation crock. The brick’s weight will press down on the plate, helping to keep the vegetables held beneath the surface of the brine throughout the fermentation process.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Keep vegetables beneath the surface of the brine\"},{\"id\":\"clean\",\"concept\":\"Clean surface\"},{\"id\":\"sealed\",\"concept\":\"Sealed state\"},{\"id\":\"weight\",\"concept\":\"Weight\"},{\"id\":\"placement\",\"concept\":\"Placement on the covering plate\"},{\"id\":\"positioned\",\"concept\":\"Brick positioned atop the covering plate\"},{\"id\":\"press\",\"concept\":\"Downward pressing on the plate\"},{\"id\":\"force\",\"concept\":\"Downward force on the plate\"},{\"id\":\"pressure\",\"concept\":\"Pressure on the vegetables\"},{\"id\":\"held\",\"concept\":\"Vegetables held beneath the surface of the brine\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"sealed\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"positioned\",\"relation\":\"RESULTS_IN\"},{\"source\":\"weight\",\"target\":\"press\",\"relation\":\"AFFORDS\"},{\"source\":\"press\",\"target\":\"force\",\"relation\":\"RESULTS_IN\"},{\"source\":\"force\",\"target\":\"pressure\",\"relation\":\"MODIFIES\"},{\"source\":\"pressure\",\"target\":\"held\",\"relation\":\"RESULTS_IN\"},{\"source\":\"held\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

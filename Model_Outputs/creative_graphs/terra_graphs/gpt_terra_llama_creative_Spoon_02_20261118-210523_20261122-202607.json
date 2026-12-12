@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "llama_creative_Spoon_02_20261118-210523.json",
+  "object": "Spoon",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden Marker",
+      "explanation": "Write the name of a plant on a spoon and stick it into the soil next to the corresponding plant to keep track of what you've planted.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Garden Marker\"},{\"id\":\"n1\",\"concept\":\"writing a plant name\"},{\"id\":\"n2\",\"concept\":\"plant name inscription\"},{\"id\":\"n3\",\"concept\":\"sticking into soil\"},{\"id\":\"n4\",\"concept\":\"position next to a plant\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY Wind Chime",
+      "explanation": "Use multiple spoons of different sizes to create a unique sound when hung from a metal ring or a piece of driftwood.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"DIY Wind Chime\"},{\"id\":\"n1\",\"concept\":\"size variation among multiple spoons\"},{\"id\":\"n2\",\"concept\":\"hanging from a metal ring or driftwood\"},{\"id\":\"n3\",\"concept\":\"sound production\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Puppet Prop",
+      "explanation": "Attach a spoon to a hand puppet or a finger puppet to create a fun and interactive character.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Puppet Prop\"},{\"id\":\"attach\",\"concept\":\"attach spoon to a hand puppet or finger puppet\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"attach\",\"relation\":\"AFFORDS\"},{\"source\":\"attach\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bird Feeder Tool",
+      "explanation": "Use a spoon to fill a bird feeder or to spread birdseed on the ground for the birds to eat.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Bird Feeder Tool\"},{\"id\":\"fill_feeder\",\"concept\":\"filling a bird feeder with birdseed\"},{\"id\":\"spread_seed\",\"concept\":\"spreading birdseed on the ground\"},{\"id\":\"bird_eating\",\"concept\":\"birds eating birdseed\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fill_feeder\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"spread_seed\",\"relation\":\"AFFORDS\"},{\"source\":\"fill_feeder\",\"target\":\"bird_eating\",\"relation\":\"RESULTS_IN\"},{\"source\":\"spread_seed\",\"target\":\"bird_eating\",\"relation\":\"RESULTS_IN\"},{\"source\":\"fill_feeder\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"spread_seed\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cable Organizer",
+      "explanation": "Use a spoon to manage cables by wrapping them around the handle or using it as a makeshift cable tie.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"cable organization\"},{\"id\":\"handle\",\"concept\":\"handle\"},{\"id\":\"wrap\",\"concept\":\"wrapping cables\"},{\"id\":\"bind\",\"concept\":\"binding cables\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"wrap\",\"relation\":\"AFFORDS\"},{\"source\":\"wrap\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"bind\",\"relation\":\"AFFORDS\"},{\"source\":\"bind\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Painting Tool",
+      "explanation": "Use a spoon to create unique textures and patterns in paint by scraping or dragging it across a canvas.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"painting tool\"},{\"id\":\"n1\",\"concept\":\"spoon edge\"},{\"id\":\"n2\",\"concept\":\"scraping paint across canvas\"},{\"id\":\"n3\",\"concept\":\"dragging spoon across canvas\"},{\"id\":\"n4\",\"concept\":\"paint textures and patterns\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant Label Holder",
+      "explanation": "Attach a spoon to a stake or a stick and write the plant's name on it to keep track of your plants.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"plant label holder\"},{\"id\":\"n1\",\"concept\":\"attachment to a stake or stick\"},{\"id\":\"n2\",\"concept\":\"plant name written on spoon\"},{\"id\":\"n3\",\"concept\":\"plant identification\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"MODIFIES\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Musical Instrument",
+      "explanation": "Use a spoon as a percussion instrument by tapping it against a surface or using it as a shaker instrument filled with beads or rice.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Musical Instrument\"},{\"id\":\"tap\",\"concept\":\"tapping against a surface\"},{\"id\":\"fill\",\"concept\":\"filling with beads or rice\"},{\"id\":\"filled\",\"concept\":\"filled with beads or rice\"},{\"id\":\"shake\",\"concept\":\"shaking\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"tap\",\"relation\":\"AFFORDS\"},{\"source\":\"tap\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"filled\",\"relation\":\"RESULTS_IN\"},{\"source\":\"filled\",\"target\":\"shake\",\"relation\":\"AFFORDS\"},{\"source\":\"shake\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Zipper Pull",
+      "explanation": "Attach a spoon to a zipper to create a unique and easy-to-grip pull tab.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"zipper pull\"},{\"id\":\"attach\",\"concept\":\"attachment to zipper\"},{\"id\":\"tab\",\"concept\":\"pull tab\"},{\"id\":\"grip\",\"concept\":\"grippable shape\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"attach\",\"relation\":\"AFFORDS\"},{\"source\":\"attach\",\"target\":\"tab\",\"relation\":\"RESULTS_IN\"},{\"source\":\"tab\",\"target\":\"grip\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"grip\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Photography Prop",
+      "explanation": "Use a spoon as a prop in a still life or food photography setup to add a touch of rustic charm or whimsy.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Photography Prop\"},{\"id\":\"n1\",\"concept\":\"placement in still life or food photography setup\"},{\"id\":\"n2\",\"concept\":\"rustic visual appearance\"},{\"id\":\"n3\",\"concept\":\"whimsical visual appearance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_30_20261207-031342.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Painted Garden Marker",
+      "explanation": "Paint the names of individual herbs, flowers, or vegetables directly onto bricks, using each brick as a simple and durable garden marker. Once the paint has dried, place the labeled bricks near the appropriate plants so that each area of the garden is clearly identified. This allows the bricks to serve as visible markers indicating which herbs, flowers, or vegetables are growing in each location.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"surface\",\"concept\":\"Paint-receiving surface\"},{\"id\":\"paint_names\",\"concept\":\"Painting names onto brick\"},{\"id\":\"labeled_brick\",\"concept\":\"Painted name labels\"},{\"id\":\"paint_drying\",\"concept\":\"Paint drying\"},{\"id\":\"dried_labeled_brick\",\"concept\":\"Dried painted name labels\"},{\"id\":\"place_brick\",\"concept\":\"Placing labeled brick near plants\"},{\"id\":\"visible_marker\",\"concept\":\"Visible plant-location marker\"},{\"id\":\"use\",\"concept\":\"Identifying herbs, flowers, or vegetables by location\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"surface\",\"target\":\"paint_names\",\"relation\":\"AFFORDS\"},{\"source\":\"paint_names\",\"target\":\"labeled_brick\",\"relation\":\"RESULTS_IN\"},{\"source\":\"labeled_brick\",\"target\":\"paint_drying\",\"relation\":\"RESULTS_IN\"},{\"source\":\"paint_drying\",\"target\":\"dried_labeled_brick\",\"relation\":\"RESULTS_IN\"},{\"source\":\"dried_labeled_brick\",\"target\":\"place_brick\",\"relation\":\"AFFORDS\"},{\"source\":\"place_brick\",\"target\":\"visible_marker\",\"relation\":\"RESULTS_IN\"},{\"source\":\"visible_marker\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

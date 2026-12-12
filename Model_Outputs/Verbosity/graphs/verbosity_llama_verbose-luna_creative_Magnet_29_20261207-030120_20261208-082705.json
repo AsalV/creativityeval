@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_29_20261207-030120.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic jewelry organizer",
+      "explanation": "A magnet can be attached to a wall or a board and used as a simple organizer for jewelry. Once in place, it can hold small metal items, including earrings, necklaces, and clasps, keeping them gathered in one location rather than scattered across different surfaces. This provides a convenient way to arrange and store these pieces by allowing the magnet to keep them in place.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic jewelry organizer\"},\n    {\"id\": \"attaching\", \"concept\": \"Attachment to surface\"},\n    {\"id\": \"holding\", \"concept\": \"Holding metal items\"},\n    {\"id\": \"magnetic_force\", \"concept\": \"Magnetic force\"},\n    {\"id\": \"organization\", \"concept\": \"Organization of items\"},\n    {\"id\": \"storage\", \"concept\": \"Storage in one location\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attaching\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attaching\", \"target\": \"holding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"magnetic_force\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_force\", \"target\": \"holding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding\", \"target\": \"organization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"organization\", \"target\": \"storage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"storage\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

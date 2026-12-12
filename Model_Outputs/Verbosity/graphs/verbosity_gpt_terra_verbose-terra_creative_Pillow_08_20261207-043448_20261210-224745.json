@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_08_20261207-043448.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Makeshift meditation cushion",
+      "explanation": "To use a pillow as a makeshift meditation cushion, fold it over or stack it in a way that creates a raised, supportive surface to sit on. Place the pillow beneath your hips while sitting cross-legged, so that your hips are slightly elevated above the floor. This added elevation can help make the seated position feel more comfortable and easier to maintain during meditation.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Makeshift meditation cushion\"},{\"id\":\"fold\",\"concept\":\"folding the pillow\"},{\"id\":\"stack\",\"concept\":\"stacking the pillow\"},{\"id\":\"raised_surface\",\"concept\":\"raised supportive surface\"},{\"id\":\"sit_cross_legged\",\"concept\":\"sitting cross-legged on the pillow\"},{\"id\":\"hips_elevated\",\"concept\":\"hips elevated above the floor\"},{\"id\":\"maintain_position\",\"concept\":\"maintaining a seated position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fold\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"stack\",\"relation\":\"AFFORDS\"},{\"source\":\"fold\",\"target\":\"raised_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stack\",\"target\":\"raised_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised_surface\",\"target\":\"sit_cross_legged\",\"relation\":\"AFFORDS\"},{\"source\":\"sit_cross_legged\",\"target\":\"hips_elevated\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hips_elevated\",\"target\":\"maintain_position\",\"relation\":\"AFFORDS\"},{\"source\":\"maintain_position\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_17_20261207-031035.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pet toy dispenser",
+      "explanation": "By situating a selection of treats within the hollow interior of a shoe that has been thoroughly cleaned and verified to be sufficiently robust, one can create a stimulating and challenging diversion for a pet, as the animal is permitted to extract the edible rewards through the existing aperture, thereby necessitating a degree of problem-solving and manual dexterity on the part of the creature, all under the watchful eye of a supervising individual, who can ensure the safe and enjoyable progression of this enriching activity.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"hollow_interior\", \"concept\": \"hollow interior\"},\n    {\"id\": \"existing_aperture\", \"concept\": \"existing aperture\"},\n    {\"id\": \"treats_inside\", \"concept\": \"treats inside\"},\n    {\"id\": \"pet_extraction\", \"concept\": \"pet extraction\"},\n    {\"id\": \"problem_solving\", \"concept\": \"problem-solving\"},\n    {\"id\": \"manual_dexterity\", \"concept\": \"manual dexterity\"},\n    {\"id\": \"use\", \"concept\": \"Pet toy dispenser\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"hollow_interior\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"existing_aperture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"hollow_interior\", \"target\": \"treats_inside\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"existing_aperture\", \"target\": \"pet_extraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"treats_inside\", \"target\": \"pet_extraction\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"pet_extraction\", \"target\": \"problem_solving\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pet_extraction\", \"target\": \"manual_dexterity\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"problem_solving\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"manual_dexterity\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

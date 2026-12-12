@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_06_20261207-030019.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Reusable curtain tieback",
+      "explanation": "Place magnets inside fabric-covered holders on opposite sides of a curtain so they snap together and hold the curtain open without hooks.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Reusable curtain tieback\"},\n    {\"id\": \"magnetic_force\", \"concept\": \"Magnetic force\"},\n    {\"id\": \"attraction\", \"concept\": \"Attraction between magnets\"},\n    {\"id\": \"holders\", \"concept\": \"Fabric-covered holders\"},\n    {\"id\": \"curtain_held\", \"concept\": \"Curtain held open\"},\n    {\"id\": \"snap_together\", \"concept\": \"Magnets snapping together\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_force\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_force\", \"target\": \"attraction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attraction\", \"target\": \"snap_together\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"snap_together\", \"target\": \"curtain_held\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holders\", \"target\": \"snap_together\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"holders\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"curtain_held\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_40_20261207-025822.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Fire pit component",
+      "explanation": "Bricks can serve as a component in the construction of a fire pit by being arranged in a circular formation. When placed together in this way, they form a surrounding boundary that helps contain the fire within the designated area.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Fire pit component\"},\n    {\"id\": \"arrangement\", \"concept\": \"Circular formation\"},\n    {\"id\": \"boundary\", \"concept\": \"Surrounding boundary\"},\n    {\"id\": \"containment\", \"concept\": \"Containment of fire\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arrangement\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"arrangement\", \"target\": \"boundary\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"boundary\", \"target\": \"containment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"containment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

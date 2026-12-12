@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_30_20261207-025942.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Mold Test",
+      "explanation": "By placing a lit candle in a room and positioning a piece of aluminum foil or another nearby white surface where it can be observed, one may examine the soot patterns that develop over time. These patterns can potentially provide an indication of how air is circulating through the space, including areas where air may be moving differently or collecting. In turn, observing such circulation patterns may help identify locations that could warrant further attention as possible areas where mold might be growing.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"lit_candle\", \"concept\": \"Being Lit\"},\n    {\"id\": \"heat\", \"concept\": \"Heat Emission\"},\n    {\"id\": \"soot_production\", \"concept\": \"Soot Production\"},\n    {\"id\": \"soot_patterns\", \"concept\": \"Soot Patterns\"},\n    {\"id\": \"air_circulation\", \"concept\": \"Air Circulation\"},\n    {\"id\": \"circulation_patterns\", \"concept\": \"Circulation Patterns\"},\n    {\"id\": \"mold_growth_areas\", \"concept\": \"Potential Mold Growth Areas\"},\n    {\"id\": \"use\", \"concept\": \"Mold Test\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"lit_candle\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lit_candle\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"soot_production\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soot_production\", \"target\": \"soot_patterns\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soot_patterns\", \"target\": \"air_circulation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"air_circulation\", \"target\": \"circulation_patterns\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"circulation_patterns\", \"target\": \"mold_growth_areas\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"mold_growth_areas\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

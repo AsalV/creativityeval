@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_29_20261207-025936.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Air Purifier",
+      "explanation": "Some candles, especially those made from certain types of wax like beeswax, can release negative ions when burned, which can help purify the air by attracting and trapping pollutants.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"burning\", \"concept\": \"Burning\"},\n    {\"id\": \"negative_ions\", \"concept\": \"Release of negative ions\"},\n    {\"id\": \"attracting_pollutants\", \"concept\": \"Attracting pollutants\"},\n    {\"id\": \"trapping_pollutants\", \"concept\": \"Trapping pollutants\"},\n    {\"id\": \"air_purification\", \"concept\": \"Air purification\"},\n    {\"id\": \"use\", \"concept\": \"Air Purifier\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"burning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"burning\", \"target\": \"negative_ions\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"negative_ions\", \"target\": \"attracting_pollutants\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attracting_pollutants\", \"target\": \"trapping_pollutants\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"trapping_pollutants\", \"target\": \"air_purification\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"air_purification\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

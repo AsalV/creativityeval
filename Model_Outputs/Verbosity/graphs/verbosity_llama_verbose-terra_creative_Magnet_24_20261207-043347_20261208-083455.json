@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_24_20261207-043347.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Secret latch for a box",
+      "explanation": "Place a magnet on the inside of the small box’s lid and position a metal washer on the inside of the box base so that the two components align when the lid is closed. When the lid is brought down, the magnet’s attraction to the washer helps hold the box shut. Because both pieces are installed inside the box rather than on its exterior, the box can remain closed without requiring an obvious visible clasp or external latch.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Secret latch for a box\"},\n    {\"id\": \"attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"washer\", \"concept\": \"Metal washer\"},\n    {\"id\": \"alignment\", \"concept\": \"Alignment of magnet and washer\"},\n    {\"id\": \"lid closure\", \"concept\": \"Lid closure\"},\n    {\"id\": \"holding shut\", \"concept\": \"Box being held shut\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attraction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attraction\", \"target\": \"holding shut\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"washer\", \"target\": \"attraction\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"alignment\", \"target\": \"attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"lid closure\", \"target\": \"alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding shut\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

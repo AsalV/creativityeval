@@ -1,0 +1,57 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Shoe_10_20261119-030244.json",
+  "object": "Shoe",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Protecting the feet",
+      "explanation": "A shoe covers the feet and helps shield them from sharp objects, rough surfaces, dirt, moisture, and extreme temperatures.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Protecting the feet\"},{\"id\":\"n1\",\"concept\":\"Foot coverage\"},{\"id\":\"n2\",\"concept\":\"Covering the feet\"},{\"id\":\"n3\",\"concept\":\"Shielding feet from sharp objects\"},{\"id\":\"n4\",\"concept\":\"Shielding feet from rough surfaces\"},{\"id\":\"n5\",\"concept\":\"Shielding feet from dirt\"},{\"id\":\"n6\",\"concept\":\"Shielding feet from moisture\"},{\"id\":\"n7\",\"concept\":\"Shielding feet from extreme temperatures\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n7\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n7\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Providing comfort and support",
+      "explanation": "Cushioning, arch support, and a shaped sole help distribute pressure and reduce strain while standing or walking.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Providing comfort and support\"},{\"id\":\"cushioning\",\"concept\":\"Cushioning\"},{\"id\":\"arch_support\",\"concept\":\"Arch support\"},{\"id\":\"shaped_sole\",\"concept\":\"Shaped sole\"},{\"id\":\"pressure_distribution\",\"concept\":\"Distributing pressure\"},{\"id\":\"strain_reduction\",\"concept\":\"Reducing strain\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"cushioning\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"arch_support\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"shaped_sole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"cushioning\",\"target\":\"pressure_distribution\",\"relation\":\"AFFORDS\"},{\"source\":\"arch_support\",\"target\":\"pressure_distribution\",\"relation\":\"AFFORDS\"},{\"source\":\"shaped_sole\",\"target\":\"pressure_distribution\",\"relation\":\"AFFORDS\"},{\"source\":\"cushioning\",\"target\":\"strain_reduction\",\"relation\":\"AFFORDS\"},{\"source\":\"arch_support\",\"target\":\"strain_reduction\",\"relation\":\"AFFORDS\"},{\"source\":\"shaped_sole\",\"target\":\"strain_reduction\",\"relation\":\"AFFORDS\"},{\"source\":\"pressure_distribution\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"strain_reduction\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Improving traction",
+      "explanation": "The patterned outsole grips the ground, helping prevent slipping on various surfaces.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"n1\",\"concept\":\"Patterned outsole\"},{\"id\":\"n2\",\"concept\":\"Gripping the ground\"},{\"id\":\"n3\",\"concept\":\"Preventing slipping\"},{\"id\":\"use\",\"concept\":\"Improving traction\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Walking and running",
+      "explanation": "Flexible materials and shock-absorbing soles allow the feet to move efficiently while reducing impact on the body.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Walking and running\"},{\"id\":\"p1\",\"concept\":\"Material flexibility\"},{\"id\":\"p2\",\"concept\":\"Sole shock absorption\"},{\"id\":\"a1\",\"concept\":\"Foot movement\"},{\"id\":\"a2\",\"concept\":\"Body impact reduction\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Participating in sports",
+      "explanation": "Specialized shoes are designed with features such as extra grip, stability, cushioning, or flexibility suited to particular activities.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Participating in sports\"},{\"id\":\"grip\",\"concept\":\"Grip\"},{\"id\":\"stability\",\"concept\":\"Stability\"},{\"id\":\"cushioning\",\"concept\":\"Cushioning\"},{\"id\":\"flexibility\",\"concept\":\"Flexibility\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"grip\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"stability\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"cushioning\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"flexibility\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"grip\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"stability\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"cushioning\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"flexibility\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Keeping feet warm or dry",
+      "explanation": "Insulating materials retain heat, while waterproof fabrics and sealed construction help keep water out.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Keeping feet warm or dry\"},{\"id\":\"n1\",\"concept\":\"Thermal insulation\"},{\"id\":\"n2\",\"concept\":\"Retaining heat\"},{\"id\":\"n3\",\"concept\":\"Water impermeability\"},{\"id\":\"n4\",\"concept\":\"Sealed construction\"},{\"id\":\"n5\",\"concept\":\"Keeping water out\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Supporting workplace safety",
+      "explanation": "Safety shoes may include reinforced toe caps, slip-resistant soles, and puncture-resistant materials to reduce injury risks.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Supporting workplace safety\"},{\"id\":\"toe_caps\",\"concept\":\"Reinforced toe caps\"},{\"id\":\"soles\",\"concept\":\"Slip-resistant soles\"},{\"id\":\"materials\",\"concept\":\"Puncture-resistant materials\"},{\"id\":\"risk_reduction\",\"concept\":\"Reducing injury risks\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"toe_caps\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"soles\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"materials\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"toe_caps\",\"target\":\"risk_reduction\",\"relation\":\"AFFORDS\"},{\"source\":\"soles\",\"target\":\"risk_reduction\",\"relation\":\"AFFORDS\"},{\"source\":\"materials\",\"target\":\"risk_reduction\",\"relation\":\"AFFORDS\"},{\"source\":\"risk_reduction\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Expressing style or identity",
+      "explanation": "Shoes can complement clothing and communicate personal taste, cultural identity, profession, or social affiliation through their design.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"design\",\"concept\":\"Design\"},{\"id\":\"use\",\"concept\":\"Expressing style or identity\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"design\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"design\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

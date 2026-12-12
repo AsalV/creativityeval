@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_29_20261207-030351.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pencil Holder",
+      "explanation": "A shoe can be used as a quirky pencil holder on a desk by simply placing pens, pencils, or markers inside it.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Pencil Holder\"},\n    {\"id\": \"container_property\", \"concept\": \"Container\"},\n    {\"id\": \"holding_pencils\", \"concept\": \"Holding Pencils\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"container_property\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"container_property\", \"target\": \"holding_pencils\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_pencils\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

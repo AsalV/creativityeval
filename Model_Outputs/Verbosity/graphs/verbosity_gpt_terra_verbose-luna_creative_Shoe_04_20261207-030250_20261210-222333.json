@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_04_20261207-030250.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden kneeling pad",
+      "explanation": "Use the padded sole or cushioned upper portion of the shoe as a small, convenient support beneath your knees while gardening, planting, weeding, or carrying out low-level repairs. Position the shoe on the ground with the padded section facing upward, then kneel on it to provide a modest layer of cushioning between your knees and the hard or uneven surface.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Garden kneeling pad\"},{\"id\":\"padded_sole\",\"concept\":\"Padded sole\"},{\"id\":\"cushioned_upper\",\"concept\":\"Cushioned upper portion\"},{\"id\":\"positioning\",\"concept\":\"Positioning shoe on ground with padded section upward\"},{\"id\":\"padded_section_upward\",\"concept\":\"Padded section facing upward\"},{\"id\":\"kneeling\",\"concept\":\"Kneeling on shoe\"},{\"id\":\"cushioning_layer\",\"concept\":\"Cushioning layer between knees and hard or uneven surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"padded_sole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"cushioned_upper\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"padded_sole\",\"target\":\"positioning\",\"relation\":\"AFFORDS\"},{\"source\":\"cushioned_upper\",\"target\":\"positioning\",\"relation\":\"AFFORDS\"},{\"source\":\"positioning\",\"target\":\"padded_section_upward\",\"relation\":\"RESULTS_IN\"},{\"source\":\"padded_section_upward\",\"target\":\"kneeling\",\"relation\":\"AFFORDS\"},{\"source\":\"kneeling\",\"target\":\"cushioning_layer\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cushioning_layer\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

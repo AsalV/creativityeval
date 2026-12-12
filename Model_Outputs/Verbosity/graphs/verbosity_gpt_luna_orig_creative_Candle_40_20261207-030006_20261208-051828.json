@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Candle_40_20261207-030006.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Furniture polish",
+      "explanation": "Candle wax can be melted and used to polish and protect wood furniture, leaving a smooth and glossy finish.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"wax\",\"concept\":\"Candle wax\"},{\"id\":\"meltable\",\"concept\":\"Meltable\"},{\"id\":\"melt\",\"concept\":\"Melt wax\"},{\"id\":\"melted_wax\",\"concept\":\"Melted wax\"},{\"id\":\"use\",\"concept\":\"Polish and protect wood furniture\"},{\"id\":\"finish\",\"concept\":\"Smooth and glossy finish\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"meltable\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"meltable\",\"target\":\"melt\",\"relation\":\"AFFORDS\"},{\"source\":\"melt\",\"target\":\"melted_wax\",\"relation\":\"RESULTS_IN\"},{\"source\":\"melted_wax\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"use\",\"target\":\"finish\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

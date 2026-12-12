@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Pillow_16_20261118-210256.json",
+  "object": "Pillow",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Sleeping Support",
+      "explanation": "A pillow provides support for the head and neck while sleeping, maintaining proper spinal alignment and promoting comfort.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Sleeping Support\"},\n    {\"id\": \"head_support\", \"concept\": \"Head Support\"},\n    {\"id\": \"neck_support\", \"concept\": \"Neck Support\"},\n    {\"id\": \"spinal_alignment\", \"concept\": \"Spinal Alignment\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"head_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"neck_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"head_support\", \"target\": \"spinal_alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"neck_support\", \"target\": \"spinal_alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"spinal_alignment\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative Accent",
+      "explanation": "Pillows can be used as decorative accents on beds, couches, or chairs, adding color, texture, and style to a room's decor.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"texture\", \"concept\": \"texture\"},\n    {\"id\": \"style\", \"concept\": \"style\"},\n    {\"id\": \"room_decor\", \"concept\": \"room's decor\"},\n    {\"id\": \"use\", \"concept\": \"Decorative Accent\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"color\", \"target\": \"room_decor\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"texture\", \"target\": \"room_decor\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"style\", \"target\": \"room_decor\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"room_decor\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Back Support",
+      "explanation": "Pillows can be used to support the back while sitting, providing lumbar support and promoting good posture.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Back Support\"},\n    {\"id\": \"support\", \"concept\": \"Lumbar Support\"},\n    {\"id\": \"posture\", \"concept\": \"Good Posture\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"posture\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Body Support during Pregnancy",
+      "explanation": "Pregnancy pillows provide full-body support, alleviating discomfort and pressure on the back and joints during pregnancy.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Body Support during Pregnancy\"},\n    {\"id\": \"full-body support\", \"concept\": \"Full-body Support\"},\n    {\"id\": \"alleviating discomfort\", \"concept\": \"Alleviating Discomfort\"},\n    {\"id\": \"pressure on back and joints\", \"concept\": \"Pressure on Back and Joints\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"full-body support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"full-body support\", \"target\": \"alleviating discomfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"alleviating discomfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pressure on back and joints\", \"target\": \"alleviating discomfort\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fort or Play Structure",
+      "explanation": "Pillows can be used by children to build forts or other play structures, encouraging creativity and imagination.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Fort or Play Structure\"},\n    {\"id\": \"size\", \"concept\": \"Large Size\"},\n    {\"id\": \"softness\", \"concept\": \"Softness\"},\n    {\"id\": \"stackability\", \"concept\": \"Stackability\"},\n    {\"id\": \"structure formation\", \"concept\": \"Structure Formation\"},\n    {\"id\": \"creativity\", \"concept\": \"Creativity\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"size\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"size\", \"target\": \"stackability\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"softness\", \"target\": \"stackability\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stackability\", \"target\": \"structure formation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"structure formation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"use\", \"target\": \"creativity\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

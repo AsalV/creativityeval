@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_05_20261207-031427.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY fire starter",
+      "explanation": "Melt the candle wax and use it to thoroughly coat absorbent materials such as cotton balls, shredded paper, or small wood shavings. Once these materials have been saturated with the melted wax, set them aside and allow the wax to cool and harden completely. The resulting wax-coated pieces can be stored as small, compact fire starters, which can be useful when lighting a fireplace or starting an outdoor fire.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"DIY fire starter\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"coating\", \"concept\": \"Coating\"},\n    {\"id\": \"wax-coated_materials\", \"concept\": \"Wax-coated materials\"},\n    {\"id\": \"hardening\", \"concept\": \"Hardening\"},\n    {\"id\": \"fire_starting\", \"concept\": \"Fire starting\"},\n    {\"id\": \"absorbent_materials\", \"concept\": \"Absorbent materials\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"coating\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"absorbent_materials\", \"target\": \"coating\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"coating\", \"target\": \"wax-coated_materials\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax-coated_materials\", \"target\": \"hardening\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hardening\", \"target\": \"fire_starting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fire_starting\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

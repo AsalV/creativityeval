@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Brick_27_20261207-025747.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Natural pest barrier",
+      "explanation": "Arrange bricks around a garden bed to form a dry, rough edge that can make it harder for some crawling pests to reach plants.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Natural pest barrier\"},{\"id\":\"arrange\",\"concept\":\"Arrange bricks around a garden bed\"},{\"id\":\"dry_edge\",\"concept\":\"Dry edge\"},{\"id\":\"rough_edge\",\"concept\":\"Rough edge\"},{\"id\":\"reduced_access\",\"concept\":\"Reduced crawling pest access to plants\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange\",\"target\":\"dry_edge\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arrange\",\"target\":\"rough_edge\",\"relation\":\"RESULTS_IN\"},{\"source\":\"dry_edge\",\"target\":\"reduced_access\",\"relation\":\"AFFORDS\"},{\"source\":\"rough_edge\",\"target\":\"reduced_access\",\"relation\":\"AFFORDS\"},{\"source\":\"reduced_access\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

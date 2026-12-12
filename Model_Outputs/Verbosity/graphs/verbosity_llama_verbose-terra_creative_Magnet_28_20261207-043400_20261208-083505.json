@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_28_20261207-043400.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Stud finder alternative",
+      "explanation": "A small magnet can be used as a simple alternative to a dedicated stud finder by moving it slowly and carefully across the surface of a wall. As the magnet passes over areas where drywall screws or nails are present, it may be attracted to the metal fasteners concealed beneath the drywall. Because these screws or nails are used to secure the drywall to the wooden studs behind it, finding their locations can help indicate where the studs are likely positioned. By checking for multiple fasteners aligned in a vertical pattern, it may be possible to identify the approximate location of a stud.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"metal_fasteners\", \"concept\": \"Metal fasteners\"},\n    {\"id\": \"drywall_screws\", \"concept\": \"Drywall screws\"},\n    {\"id\": \"nails\", \"concept\": \"Nails\"},\n    {\"id\": \"vertical_pattern\", \"concept\": \"Vertical pattern\"},\n    {\"id\": \"stud_location\", \"concept\": \"Stud location\"},\n    {\"id\": \"use\", \"concept\": \"Stud finder alternative\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attraction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attraction\", \"target\": \"metal_fasteners\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_fasteners\", \"target\": \"drywall_screws\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"metal_fasteners\", \"target\": \"nails\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"drywall_screws\", \"target\": \"vertical_pattern\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"nails\", \"target\": \"vertical_pattern\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"vertical_pattern\", \"target\": \"stud_location\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stud_location\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

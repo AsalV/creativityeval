@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_12_20261207-025710.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Picnic-table paperweight",
+      "explanation": "Set a brick on top of napkins, tablecloth corners, menus, or lightweight outdoor decorations to keep them from blowing away.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Picnic-table paperweight\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"holding_down\", \"concept\": \"Holding down\"},\n    {\"id\": \"napkins\", \"concept\": \"Napkins\"},\n    {\"id\": \"tablecloth_corners\", \"concept\": \"Tablecloth corners\"},\n    {\"id\": \"menus\", \"concept\": \"Menus\"},\n    {\"id\": \"lightweight_decorations\", \"concept\": \"Lightweight outdoor decorations\"},\n    {\"id\": \"blowing_away\", \"concept\": \"Blowing away\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"holding_down\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_down\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"napkins\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"tablecloth_corners\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"menus\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"lightweight_decorations\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"blowing_away\", \"target\": \"holding_down\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"napkins\", \"target\": \"blowing_away\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"tablecloth_corners\", \"target\": \"blowing_away\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"menus\", \"target\": \"blowing_away\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"lightweight_decorations\", \"target\": \"blowing_away\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

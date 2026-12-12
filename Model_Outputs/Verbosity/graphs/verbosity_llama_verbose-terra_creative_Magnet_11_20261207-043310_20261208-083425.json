@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_11_20261207-043310.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY refrigerator herb garden",
+      "explanation": "Attach magnets securely to small, lightweight containers, then place the containers on the side of a refrigerator or any other suitable metal surface. Once mounted, the containers can serve as a compact vertical display for growing small herbs. This arrangement makes use of otherwise unused metal surface space while keeping the planter containers together in an accessible, space-saving display.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"DIY refrigerator herb garden\"},\n    {\"id\": \"magnetic_force\", \"concept\": \"Magnetic force\"},\n    {\"id\": \"attachment_to_metal\", \"concept\": \"Attachment to metal surface\"},\n    {\"id\": \"container_mounting\", \"concept\": \"Container mounting\"},\n    {\"id\": \"vertical_display\", \"concept\": \"Vertical display\"},\n    {\"id\": \"space_saving\", \"concept\": \"Space saving\"},\n    {\"id\": \"containers_together\", \"concept\": \"Containers together\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_force\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_force\", \"target\": \"attachment_to_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment_to_metal\", \"target\": \"container_mounting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"container_mounting\", \"target\": \"vertical_display\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"vertical_display\", \"target\": \"space_saving\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"container_mounting\", \"target\": \"containers_together\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"space_saving\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"containers_together\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

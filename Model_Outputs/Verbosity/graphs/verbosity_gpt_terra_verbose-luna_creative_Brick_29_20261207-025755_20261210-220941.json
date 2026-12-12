@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_29_20261207-025755.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Campfire Cooking Support",
+      "explanation": "Arrange several bricks around the fire in a stable formation, positioning them so that they can support a grill grate or cooking pan above the heat. The bricks serve as a raised support structure, allowing the grate or pan to rest over the fire while leaving space beneath it for the heat from the flames to reach the cooking surface.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Campfire Cooking Support\"},{\"id\":\"arrange\",\"concept\":\"arranging several bricks around a fire\"},{\"id\":\"stable_formation\",\"concept\":\"stable formation\"},{\"id\":\"raised_structure\",\"concept\":\"raised support structure\"},{\"id\":\"support\",\"concept\":\"supporting a grill grate or cooking pan\"},{\"id\":\"above_heat\",\"concept\":\"grill grate or cooking pan above heat\"},{\"id\":\"space_beneath\",\"concept\":\"space beneath the grill grate or cooking pan\"},{\"id\":\"heat_reach\",\"concept\":\"heat from flames reaching the cooking surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange\",\"target\":\"stable_formation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stable_formation\",\"target\":\"raised_structure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised_structure\",\"target\":\"support\",\"relation\":\"AFFORDS\"},{\"source\":\"support\",\"target\":\"above_heat\",\"relation\":\"RESULTS_IN\"},{\"source\":\"above_heat\",\"target\":\"space_beneath\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"space_beneath\",\"target\":\"heat_reach\",\"relation\":\"AFFORDS\"},{\"source\":\"above_heat\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"heat_reach\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

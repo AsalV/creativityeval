@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_19_20261207-030458.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Mini plant scoop",
+      "explanation": "Use the bowl of the spoon as a small scoop to lift and transfer measured amounts of soil, seeds, or fertilizer into small pots. Its compact size helps direct these materials into the potting area while minimizing spills.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Mini plant scoop\"},{\"id\":\"bowl\",\"concept\":\"Concave bowl\"},{\"id\":\"compact\",\"concept\":\"Compact size\"},{\"id\":\"small_capacity\",\"concept\":\"Small capacity\"},{\"id\":\"containment\",\"concept\":\"Material containment\"},{\"id\":\"lifting\",\"concept\":\"Lifting material\"},{\"id\":\"transfer\",\"concept\":\"Transferring material\"},{\"id\":\"direction\",\"concept\":\"Directing material into a potting area\"},{\"id\":\"reduced_spills\",\"concept\":\"Reduced material spills\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"compact\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"small_capacity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"containment\",\"relation\":\"AFFORDS\"},{\"source\":\"small_capacity\",\"target\":\"containment\",\"relation\":\"AFFORDS\"},{\"source\":\"containment\",\"target\":\"lifting\",\"relation\":\"AFFORDS\"},{\"source\":\"lifting\",\"target\":\"transfer\",\"relation\":\"RESULTS_IN\"},{\"source\":\"compact\",\"target\":\"direction\",\"relation\":\"AFFORDS\"},{\"source\":\"direction\",\"target\":\"reduced_spills\",\"relation\":\"RESULTS_IN\"},{\"source\":\"transfer\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_spills\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

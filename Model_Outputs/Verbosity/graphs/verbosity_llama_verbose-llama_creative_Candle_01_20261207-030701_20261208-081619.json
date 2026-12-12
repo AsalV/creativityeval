@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Candle_01_20261207-030701.json",
+  "object": "Candle",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wax seal maker",
+      "explanation": "To utilize a candle as a wax seal maker, one must first melt a modest quantity of the wax it contains onto the surface of an envelope, a tag, or indeed any craft project that is to be embellished with a decorative seal. As the wax reaches a state of softness and pliability, one may then take a textured object or a stamp, bearing the desired design or motif, and press it firmly into the molten wax, thereby creating a lasting impression that serves as a charming and elegant adornment to the project at hand.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"molten_wax\", \"concept\": \"Molten Wax\"},\n    {\"id\": \"softness\", \"concept\": \"Softness\"},\n    {\"id\": \"pliability\", \"concept\": \"Pliability\"},\n    {\"id\": \"pressing\", \"concept\": \"Pressing\"},\n    {\"id\": \"impression\", \"concept\": \"Impression\"},\n    {\"id\": \"use\", \"concept\": \"Wax seal maker\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"molten_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"molten_wax\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"molten_wax\", \"target\": \"pliability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"pressing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pliability\", \"target\": \"pressing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pressing\", \"target\": \"impression\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"impression\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

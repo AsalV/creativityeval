@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_35_20261207-030135.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary Fix for a Loose Screw",
+      "explanation": "A magnet can serve as a temporary way to keep a loose screw in place by attracting and holding the screw against a suitable surface. This magnetic attraction can make the screw easier to handle and may provide a makeshift means of maintaining its position until a proper, more permanent repair can be carried out.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Temporary Fix for a Loose Screw\"},\n    {\"id\": \"magnetic_attraction\", \"concept\": \"Magnetic Attraction\"},\n    {\"id\": \"attracts_screw\", \"concept\": \"Attracts Screw\"},\n    {\"id\": \"holds_screw\", \"concept\": \"Holds Screw Against Surface\"},\n    {\"id\": \"screw_in_place\", \"concept\": \"Screw in Place\"},\n    {\"id\": \"easier_to_handle\", \"concept\": \"Easier to Handle\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_attraction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_attraction\", \"target\": \"attracts_screw\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attracts_screw\", \"target\": \"holds_screw\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holds_screw\", \"target\": \"screw_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"screw_in_place\", \"target\": \"easier_to_handle\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"easier_to_handle\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

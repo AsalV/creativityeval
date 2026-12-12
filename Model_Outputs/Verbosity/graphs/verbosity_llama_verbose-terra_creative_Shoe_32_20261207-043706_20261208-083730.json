@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_32_20261207-043706.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Gift Container",
+      "explanation": "A shoe can serve as an unusual and memorable container for presenting a gift. Instead of using a traditional box or bag, the inside of the shoe can be filled with small presents, candies, treats, or other lightweight surprise items. When the shoe is given to someone, they can discover the contents tucked inside, making the presentation itself part of the surprise.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"hasInside\", \"concept\": \"Inside Space\"},\n    {\"id\": \"fillable\", \"concept\": \"Fillable\"},\n    {\"id\": \"filled\", \"concept\": \"Filled with Items\"},\n    {\"id\": \"use\", \"concept\": \"Gift Container\"},\n    {\"id\": \"containsItems\", \"concept\": \"Contains Items\"},\n    {\"id\": \"discovery\", \"concept\": \"Discovery of Contents\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"hasInside\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"hasInside\", \"target\": \"fillable\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"fillable\", \"target\": \"filled\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"filled\", \"target\": \"containsItems\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"containsItems\", \"target\": \"discovery\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"discovery\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

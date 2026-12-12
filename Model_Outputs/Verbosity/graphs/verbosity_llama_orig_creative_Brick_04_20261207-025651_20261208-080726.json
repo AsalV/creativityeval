@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_04_20261207-025651.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant stand",
+      "explanation": "Stack bricks to form sturdy supports and place a board or tray across them to elevate potted plants.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Plant stand\"},\n    {\"id\": \"stacked_bricks\", \"concept\": \"Stacked bricks\"},\n    {\"id\": \"sturdy_supports\", \"concept\": \"Sturdy supports\"},\n    {\"id\": \"board_or_tray\", \"concept\": \"Board or tray\"},\n    {\"id\": \"elevated_position\", \"concept\": \"Elevated position\"},\n    {\"id\": \"potted_plants\", \"concept\": \"Potted plants\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"stacked_bricks\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stacked_bricks\", \"target\": \"sturdy_supports\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sturdy_supports\", \"target\": \"elevated_position\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"board_or_tray\", \"target\": \"elevated_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"elevated_position\", \"target\": \"potted_plants\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"potted_plants\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

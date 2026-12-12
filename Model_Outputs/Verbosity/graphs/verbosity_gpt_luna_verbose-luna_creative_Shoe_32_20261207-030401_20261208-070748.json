@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_32_20261207-030401.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Gift Container",
+      "explanation": "A shoe can serve as a distinctive and unexpected gift container by being filled with small gifts, candies, or other treats. Once it has been filled, the shoe can be presented as a surprise, making the container itself part of the overall gift-giving experience.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"interior_cavity\",\"concept\":\"Interior cavity\"},{\"id\":\"fill_action\",\"concept\":\"Filling\"},{\"id\":\"filled_shoe\",\"concept\":\"Filled shoe\"},{\"id\":\"use\",\"concept\":\"Gift Container\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"interior_cavity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"interior_cavity\",\"target\":\"fill_action\",\"relation\":\"AFFORDS\"},{\"source\":\"fill_action\",\"target\":\"filled_shoe\",\"relation\":\"RESULTS_IN\"},{\"source\":\"filled_shoe\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

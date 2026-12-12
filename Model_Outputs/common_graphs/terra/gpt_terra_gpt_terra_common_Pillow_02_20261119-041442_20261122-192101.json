@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Pillow_02_20261119-041442.json",
+  "object": "Pillow",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Sleeping support",
+      "explanation": "A pillow supports the head and neck while sleeping, helping keep the spine in a more comfortable alignment.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Sleeping support\"},{\"id\":\"head_neck_support\",\"concept\":\"head and neck support\"},{\"id\":\"spine_alignment\",\"concept\":\"spine alignment\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"head_neck_support\",\"relation\":\"AFFORDS\"},{\"source\":\"head_neck_support\",\"target\":\"spine_alignment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"spine_alignment\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Back support",
+      "explanation": "Placed behind the lower back while sitting, a pillow can fill the gap between the body and a chair to improve comfort and posture.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Back support\"},{\"id\":\"n1\",\"concept\":\"placement behind lower back\"},{\"id\":\"n2\",\"concept\":\"filling gap between body and chair\"},{\"id\":\"n3\",\"concept\":\"body support\"},{\"id\":\"n4\",\"concept\":\"comfort\"},{\"id\":\"n5\",\"concept\":\"posture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Knee or leg elevation",
+      "explanation": "A pillow placed under the knees, legs, or ankles can elevate them, reduce pressure on certain joints, and make resting more comfortable.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Knee or leg elevation\"},{\"id\":\"n1\",\"concept\":\"placement under knees, legs, or ankles\"},{\"id\":\"n2\",\"concept\":\"elevation of knees, legs, or ankles\"},{\"id\":\"n3\",\"concept\":\"reduced pressure on certain joints\"},{\"id\":\"n4\",\"concept\":\"resting comfort\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Side-sleeping support",
+      "explanation": "A pillow between the knees can help keep the hips and legs aligned while sleeping on one side.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Side-sleeping support\"},{\"id\":\"between_knees\",\"concept\":\"positioning between the knees\"},{\"id\":\"hip_leg_alignment\",\"concept\":\"alignment of the hips and legs\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"between_knees\",\"relation\":\"AFFORDS\"},{\"source\":\"between_knees\",\"target\":\"hip_leg_alignment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hip_leg_alignment\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cushioning while sitting",
+      "explanation": "A pillow can soften a hard chair, bench, or floor surface by distributing body weight over a padded area.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Cushioning while sitting\"},{\"id\":\"padded_area\",\"concept\":\"padded area\"},{\"id\":\"weight_distribution\",\"concept\":\"body weight distribution\"},{\"id\":\"surface_softening\",\"concept\":\"surface softening\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"padded_area\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"padded_area\",\"target\":\"weight_distribution\",\"relation\":\"AFFORDS\"},{\"source\":\"weight_distribution\",\"target\":\"surface_softening\",\"relation\":\"RESULTS_IN\"},{\"source\":\"surface_softening\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorating a room",
+      "explanation": "Throw pillows add color, texture, patterns, and visual interest to beds, sofas, chairs, and other furniture.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Decorating a room\"},{\"id\":\"color\",\"concept\":\"color\"},{\"id\":\"texture\",\"concept\":\"surface texture\"},{\"id\":\"patterns\",\"concept\":\"surface patterns\"},{\"id\":\"furniture_placement\",\"concept\":\"placement on furniture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"color\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"texture\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"patterns\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"furniture_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"color\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"texture\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"patterns\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"furniture_placement\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Travel comfort",
+      "explanation": "Neck pillows and small travel pillows support the head or lower back during car, train, or airplane trips.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Travel comfort\"},{\"id\":\"n1\",\"concept\":\"neck pillow shape\"},{\"id\":\"n2\",\"concept\":\"small size\"},{\"id\":\"n3\",\"concept\":\"head support\"},{\"id\":\"n4\",\"concept\":\"lower back support\"},{\"id\":\"n5\",\"concept\":\"car, train, or airplane trip\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"MODIFIES\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"MODIFIES\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pregnancy support",
+      "explanation": "Body pillows can support the abdomen, back, hips, and legs, helping a person find a more comfortable sleeping position.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Pregnancy support\"},{\"id\":\"n1\",\"concept\":\"supporting the abdomen, back, hips, and legs\"},{\"id\":\"n2\",\"concept\":\"a sleeping position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Reading or watching television",
+      "explanation": "Several pillows can be arranged behind the back and head to create a supported reclining position in bed or on a couch.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Reading or watching television\"},{\"id\":\"n1\",\"concept\":\"multiple pillows\"},{\"id\":\"n2\",\"concept\":\"arrangement behind the back and head\"},{\"id\":\"n3\",\"concept\":\"supported reclining position\"},{\"id\":\"n4\",\"concept\":\"bed or couch\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Protective padding",
+      "explanation": "A pillow can be used as soft padding to protect delicate items during storage or transport, or to cushion someone against a hard surface.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"pillow\"},{\"id\":\"use\",\"concept\":\"protective padding\"},{\"id\":\"softness\",\"concept\":\"softness\"},{\"id\":\"padding\",\"concept\":\"padding\"},{\"id\":\"delicate_items\",\"concept\":\"delicate items\"},{\"id\":\"storage_or_transport\",\"concept\":\"storage or transport\"},{\"id\":\"hard_surface\",\"concept\":\"hard surface\"},{\"id\":\"cushioning\",\"concept\":\"cushioning\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"softness\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"softness\",\"target\":\"padding\",\"relation\":\"AFFORDS\"},{\"source\":\"padding\",\"target\":\"delicate_items\",\"relation\":\"MODIFIES\"},{\"source\":\"storage_or_transport\",\"target\":\"delicate_items\",\"relation\":\"MODIFIES\"},{\"source\":\"padding\",\"target\":\"cushioning\",\"relation\":\"AFFORDS\"},{\"source\":\"cushioning\",\"target\":\"hard_surface\",\"relation\":\"MODIFIES\"},{\"source\":\"padding\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

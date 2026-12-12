@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_31_20261207-025945.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Height Measurement",
+      "explanation": "A candle can be used as a simple measuring device in two related ways. First, markings may be placed along its length, and, if the candle burns at a consistent rate, the amount of candle that has been consumed can provide an indication of how much time has passed. The marks serve as reference points, allowing the remaining or burned portion of the candle to be compared over time. Second, if the candle’s length is already known, it can be used as a makeshift ruler for measuring the approximate length or height of another object by comparing that object with the candle.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Height Measurement\"},{\"id\":\"length\",\"concept\":\"length\"},{\"id\":\"markings\",\"concept\":\"markings along length\"},{\"id\":\"burning\",\"concept\":\"burning\"},{\"id\":\"consistent_burn_rate\",\"concept\":\"consistent burn rate\"},{\"id\":\"consumed_portion\",\"concept\":\"consumed candle portion\"},{\"id\":\"remaining_portion\",\"concept\":\"remaining candle portion\"},{\"id\":\"comparison_over_time\",\"concept\":\"comparison of candle portions over time\"},{\"id\":\"known_length\",\"concept\":\"known length\"},{\"id\":\"object_comparison\",\"concept\":\"comparison with another object\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"length\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"markings\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"burning\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"consistent_burn_rate\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"burning\",\"target\":\"consumed_portion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"consumed_portion\",\"target\":\"comparison_over_time\",\"relation\":\"AFFORDS\"},{\"source\":\"remaining_portion\",\"target\":\"comparison_over_time\",\"relation\":\"AFFORDS\"},{\"source\":\"markings\",\"target\":\"comparison_over_time\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"known_length\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"known_length\",\"target\":\"object_comparison\",\"relation\":\"AFFORDS\"},{\"source\":\"length\",\"target\":\"object_comparison\",\"relation\":\"AFFORDS\"},{\"source\":\"object_comparison\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

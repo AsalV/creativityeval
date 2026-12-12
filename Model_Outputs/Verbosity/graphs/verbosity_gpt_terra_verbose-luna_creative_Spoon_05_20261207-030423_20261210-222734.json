@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_05_20261207-030423.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Cable organizer",
+      "explanation": "Thin charging cables can be organized by wrapping them neatly around the spoon’s handle. Once the cable has been wound around the handle, use a twist tie to hold it securely in place. This keeps the cable contained and helps prevent it from becoming tangled.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"cable organizer\"},{\"id\":\"handle\",\"concept\":\"handle\"},{\"id\":\"wrapping\",\"concept\":\"wrapping cable around handle\"},{\"id\":\"wound_cable\",\"concept\":\"cable wound around handle\"},{\"id\":\"twist_tie_holding\",\"concept\":\"holding wound cable with twist tie\"},{\"id\":\"secured_cable\",\"concept\":\"cable secured in place\"},{\"id\":\"contained_cable\",\"concept\":\"cable contained\"},{\"id\":\"reduced_tangling\",\"concept\":\"reduced cable tangling\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"wrapping\",\"relation\":\"AFFORDS\"},{\"source\":\"wrapping\",\"target\":\"wound_cable\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wound_cable\",\"target\":\"twist_tie_holding\",\"relation\":\"AFFORDS\"},{\"source\":\"twist_tie_holding\",\"target\":\"secured_cable\",\"relation\":\"RESULTS_IN\"},{\"source\":\"secured_cable\",\"target\":\"contained_cable\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contained_cable\",\"target\":\"reduced_tangling\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contained_cable\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

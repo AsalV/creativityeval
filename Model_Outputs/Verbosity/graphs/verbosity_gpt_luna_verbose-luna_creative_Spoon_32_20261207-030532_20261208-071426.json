@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_32_20261207-030532.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bird Feeder",
+      "explanation": "To use the spoon as a simple bird feeder, fill its bowl with birdseed and then secure the spoon to a tree with a piece of string or twine. Once it has been attached in place, the spoon will provide a small feeding spot for birds. You can then watch as birds visit their new source of food.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"provide a small feeding spot for birds\"},{\"id\":\"bowl\",\"concept\":\"bowl\"},{\"id\":\"fill_action\",\"concept\":\"fill bowl with birdseed\"},{\"id\":\"filled_bowl\",\"concept\":\"bowl containing birdseed\"},{\"id\":\"secure_action\",\"concept\":\"secure spoon to tree with string or twine\"},{\"id\":\"attached_spoon\",\"concept\":\"spoon attached to tree\"},{\"id\":\"bird_visit\",\"concept\":\"birds visit feeding spot\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"fill_action\",\"relation\":\"AFFORDS\"},{\"source\":\"fill_action\",\"target\":\"filled_bowl\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"secure_action\",\"relation\":\"AFFORDS\"},{\"source\":\"secure_action\",\"target\":\"attached_spoon\",\"relation\":\"RESULTS_IN\"},{\"source\":\"filled_bowl\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"attached_spoon\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"use\",\"target\":\"bird_visit\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

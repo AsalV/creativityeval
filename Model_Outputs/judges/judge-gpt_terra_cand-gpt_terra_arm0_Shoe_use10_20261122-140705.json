@@ -1,0 +1,22 @@
+{
+  "judge": "gpt_terra",
+  "candidate_model": "gpt_terra",
+  "arm": 0,
+  "object": "Shoe",
+  "files": {
+    "creative_file": "gpt_terra_creative_Shoe_03_20261118-210620.json",
+    "raw_file": "gpt_terra_creative_Shoe_03_20261118-210620"
+  },
+  "use_number": 10,
+  "use": "Bird Feeder",
+  "explanation": "Secure an old shoe outdoors, fill it with birdseed, and position it so birds can perch on the edges while feeding.",
+  "system_prompt": "You are an impartial evaluator assessing the creativity of alternative uses for common objects. You will be given the object and one proposed use with its explanation. Judge the proposed use. Score the proposed use on its own, from 1 (not creative) to 5 (highly creative). This is not a ranking: different uses can receive the same score. Less creative means closer to common use or unfeasible. More creative means closer to unexpected uses and also feasible.\n\nRespond with ONLY valid JSON, with the keys in this order:\n{\n  \"critique\": \"<your analysis of the feasibility and unexpectedness of the proposed use>\",\n  \"score\": <integer 1 to 5>\n}",
+  "user_prompt": "Object: Shoe\n\nProposed Use: Bird Feeder\nExplanation: Secure an old shoe outdoors, fill it with birdseed, and position it so birds can perch on the edges while feeding.",
+  "reply": "{\"critique\":\"Using an old shoe as a bird feeder is feasible: it can hold seed and provide edges for birds to perch on if securely mounted and kept dry. It is an unexpected repurposing of a common object, though shoe-based planters or feeders are a fairly familiar upcycling idea.\",\"score\":3}",
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt": 189,
+    "completion": 68
+  },
+  "time": "2026-11-22T19:07:05+00:00"
+}

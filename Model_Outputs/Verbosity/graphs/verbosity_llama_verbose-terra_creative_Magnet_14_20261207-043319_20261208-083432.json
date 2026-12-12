@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_14_20261207-043319.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary cabinet latch",
+      "explanation": "A magnet can be used as a simple temporary latch for a cabinet door by attaching the magnet to the inside surface of the door and placing a metal plate in the corresponding position on the cabinet frame. When the door is closed, the magnet and metal plate come close together, and the magnetic attraction between them helps hold the door shut. This allows the cabinet door to remain closed without requiring a traditional mechanical catch or latch mechanism.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Temporary cabinet latch\"},\n    {\"id\": \"magnetic_attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"metal_plate\", \"concept\": \"Metal plate\"},\n    {\"id\": \"door_closed\", \"concept\": \"Door closed\"},\n    {\"id\": \"magnet_attached_to_door\", \"concept\": \"Magnet attached to door\"},\n    {\"id\": \"metal_plate_attached_to_frame\", \"concept\": \"Metal plate attached to cabinet frame\"},\n    {\"id\": \"door_held_shut\", \"concept\": \"Door held shut\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnet_attached_to_door\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnet_attached_to_door\", \"target\": \"magnetic_attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"metal_plate_attached_to_frame\", \"target\": \"magnetic_attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"magnetic_attraction\", \"target\": \"door_held_shut\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"door_held_shut\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"metal_plate\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"door_closed\", \"target\": \"magnetic_attraction\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_13_20261207-030611.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden tool holder",
+      "explanation": "By utilizing a brick, either by drilling additional perforations or leveraging the existing cavities, one can create a clever and practical storage solution for an assortment of small gardening implements, whereby the handles of said tools are inserted into the holes, thus maintaining their upright posture and facilitating a tidy and accessible arrangement in close proximity to a designated work area, thereby streamlining one's gardening endeavors and enhancing overall efficiency.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Garden tool holder\"},\n    {\"id\": \"cavities\", \"concept\": \"Cavities\"},\n    {\"id\": \"perforations\", \"concept\": \"Perforations\"},\n    {\"id\": \"tool handles\", \"concept\": \"Tool handles\"},\n    {\"id\": \"upright posture\", \"concept\": \"Upright posture\"},\n    {\"id\": \"tidy arrangement\", \"concept\": \"Tidy arrangement\"},\n    {\"id\": \"accessible arrangement\", \"concept\": \"Accessible arrangement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cavities\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cavities\", \"target\": \"perforations\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"perforations\", \"target\": \"tool handles\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"tool handles\", \"target\": \"upright posture\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"upright posture\", \"target\": \"tidy arrangement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tidy arrangement\", \"target\": \"accessible arrangement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"accessible arrangement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "gpt_terra_creative_Spoon_03_20261118-210641.json",
+  "object": "Spoon",
+  "generator_model": "gpt_terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Mini garden trowel",
+      "explanation": "Use the bowl of the spoon to scoop soil, transplant small seedlings, or dig shallow holes for seeds in potted plants.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Mini garden trowel\"},\n    {\"id\": \"bowl\", \"concept\": \"Bowl shape\"},\n    {\"id\": \"scooping\", \"concept\": \"Scooping action\"},\n    {\"id\": \"soil_scooped\", \"concept\": \"Soil scooped\"},\n    {\"id\": \"transplanting\", \"concept\": \"Transplanting action\"},\n    {\"id\": \"seedlings_transplanted\", \"concept\": \"Seedlings transplanted\"},\n    {\"id\": \"digging\", \"concept\": \"Digging action\"},\n    {\"id\": \"holes_dug\", \"concept\": \"Holes dug\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"bowl\", \"target\": \"scooping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping\", \"target\": \"soil_scooped\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"bowl\", \"target\": \"transplanting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"transplanting\", \"target\": \"seedlings_transplanted\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"bowl\", \"target\": \"digging\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"digging\", \"target\": \"holes_dug\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop shim",
+      "explanation": "Slide the handle or bowl edge under a lightweight door to keep it slightly open when a proper doorstop is unavailable.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop shim\"},\n    {\"id\": \"handle_or_bowl_edge\", \"concept\": \"edge\"},\n    {\"id\": \"sliding_under_door\", \"concept\": \"sliding\"},\n    {\"id\": \"door_slightly_open\", \"concept\": \"door open slightly\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"handle_or_bowl_edge\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"handle_or_bowl_edge\", \"target\": \"sliding_under_door\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sliding_under_door\", \"target\": \"door_slightly_open\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"door_slightly_open\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Improvised shoehorn",
+      "explanation": "Place the curved back of the spoon against your heel and slide your foot into a shoe to reduce friction and avoid crushing the heel collar.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"curved_back\", \"concept\": \"curved back\"},\n    {\"id\": \"against_heel\", \"concept\": \"against heel\"},\n    {\"id\": \"reduce_friction\", \"concept\": \"reduce friction\"},\n    {\"id\": \"sliding_foot\", \"concept\": \"sliding foot\"},\n    {\"id\": \"avoid_crushing\", \"concept\": \"avoid crushing\"},\n    {\"id\": \"heel_collar\", \"concept\": \"heel collar\"},\n    {\"id\": \"use\", \"concept\": \"improvised shoehorn\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"curved_back\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curved_back\", \"target\": \"against_heel\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"against_heel\", \"target\": \"reduce_friction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduce_friction\", \"target\": \"sliding_foot\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sliding_foot\", \"target\": \"avoid_crushing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"avoid_crushing\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"avoid_crushing\", \"target\": \"heel_collar\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant label",
+      "explanation": "Write a plant name on the handle with a permanent marker and place the spoon in the soil beside the plant.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"handle\", \"concept\": \"handle\"},\n    {\"id\": \"marker\", \"concept\": \"permanent marker\"},\n    {\"id\": \"write\", \"concept\": \"writing\"},\n    {\"id\": \"plant_name\", \"concept\": \"plant name on handle\"},\n    {\"id\": \"soil\", \"concept\": \"soil\"},\n    {\"id\": \"place\", \"concept\": \"placing in soil\"},\n    {\"id\": \"use\", \"concept\": \"Plant label\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"handle\", \"target\": \"write\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"marker\", \"target\": \"write\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"write\", \"target\": \"plant_name\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"place\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"place\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soil\", \"target\": \"place\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Small mirror substitute",
+      "explanation": "A polished spoon can provide a distorted but usable reflection for checking makeup, a contact lens, or food stuck in your teeth.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Small mirror substitute\"},\n    {\"id\": \"polished\", \"concept\": \"Polished surface\"},\n    {\"id\": \"reflection\", \"concept\": \"Reflection\"},\n    {\"id\": \"distorted_reflection\", \"concept\": \"Distorted reflection\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"polished\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"polished\", \"target\": \"reflection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reflection\", \"target\": \"distorted_reflection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"distorted_reflection\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Craft stamp",
+      "explanation": "Press the spoon bowl into clay, dough, paint, or soft foam to create repeated oval impressions and textured patterns.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Craft stamp\"},\n    {\"id\": \"bowl\", \"concept\": \"Spoon bowl\"},\n    {\"id\": \"soft_material\", \"concept\": \"Soft material\"},\n    {\"id\": \"pressing\", \"concept\": \"Pressing\"},\n    {\"id\": \"oval_impression\", \"concept\": \"Oval impression\"},\n    {\"id\": \"textured_pattern\", \"concept\": \"Textured pattern\"},\n    {\"id\": \"repeated_impressions\", \"concept\": \"Repeated impressions\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"bowl\", \"target\": \"pressing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pressing\", \"target\": \"oval_impression\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"oval_impression\", \"target\": \"textured_pattern\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"textured_pattern\", \"target\": \"repeated_impressions\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"repeated_impressions\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soft_material\", \"target\": \"pressing\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tea bag holder",
+      "explanation": "Rest a used tea bag on the spoon after steeping so it does not drip onto the table or countertop.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Tea bag holder\"},\n    {\"id\": \"flat_surface\", \"concept\": \"Flat surface\"},\n    {\"id\": \"support\", \"concept\": \"Support for objects\"},\n    {\"id\": \"tea_bag_rest\", \"concept\": \"Resting tea bag\"},\n    {\"id\": \"no_drip\", \"concept\": \"No dripping onto surface\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flat_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flat_surface\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"tea_bag_rest\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tea_bag_rest\", \"target\": \"no_drip\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paint palette and mixer",
+      "explanation": "Use the bowl to hold a small amount of paint, glue, or dye, then use the handle to stir or mix the material.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"bowl\", \"concept\": \"bowl\"},\n    {\"id\": \"holding paint\", \"concept\": \"holding paint\"},\n    {\"id\": \"handle\", \"concept\": \"handle\"},\n    {\"id\": \"stirring\", \"concept\": \"stirring\"},\n    {\"id\": \"use\", \"concept\": \"paint palette and mixer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"bowl\", \"target\": \"holding paint\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding paint\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"handle\", \"target\": \"stirring\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stirring\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sound effect instrument",
+      "explanation": "Tap two spoons together or strike one against your hand, knee, or another surface to create rhythmic percussion sounds.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Sound effect instrument\"},\n    {\"id\": \"material\", \"concept\": \"Material\"},\n    {\"id\": \"rigidity\", \"concept\": \"Rigidity\"},\n    {\"id\": \"striking\", \"concept\": \"Striking\"},\n    {\"id\": \"sound\", \"concept\": \"Sound\"},\n    {\"id\": \"surface\", \"concept\": \"Surface\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"material\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"material\", \"target\": \"rigidity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"rigidity\", \"target\": \"striking\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"striking\", \"target\": \"sound\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"striking\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"surface\", \"target\": \"striking\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"striking\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Ice scraper for small surfaces",
+      "explanation": "Use the edge of a sturdy metal spoon to gently scrape frost from a freezer shelf, small container, or narrow glass surface.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"edge_property\", \"concept\": \"edge\"},\n    {\"id\": \"material_property\", \"concept\": \"sturdy metal\"},\n    {\"id\": \"action\", \"concept\": \"scrape\"},\n    {\"id\": \"manner\", \"concept\": \"gently\"},\n    {\"id\": \"target_property\", \"concept\": \"frost\"},\n    {\"id\": \"use\", \"concept\": \"ice scraper for small surfaces\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"edge_property\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"material_property\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"edge_property\", \"target\": \"action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"material_property\", \"target\": \"action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"action\", \"target\": \"target_property\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"manner\", \"target\": \"action\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"action\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

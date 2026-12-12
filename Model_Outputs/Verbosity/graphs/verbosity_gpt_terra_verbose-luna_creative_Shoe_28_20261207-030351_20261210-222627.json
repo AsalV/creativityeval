@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_28_20261207-030351.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Water Scoop",
+      "explanation": "A waterproof shoe or boot can be used as a simple container for scooping up water and carrying it from one place to another. It may be used to collect water from a puddle, take water out of a bucket, or help move water away from a small flooded area.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"water scoop\"},{\"id\":\"waterproof\",\"concept\":\"waterproof material\"},{\"id\":\"container\",\"concept\":\"container cavity\"},{\"id\":\"scoop\",\"concept\":\"scooping water\"},{\"id\":\"water_contained\",\"concept\":\"water contained in shoe\"},{\"id\":\"carry\",\"concept\":\"carrying water\"},{\"id\":\"water_moved\",\"concept\":\"water moved from one place to another\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"waterproof\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"container\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"container\",\"target\":\"scoop\",\"relation\":\"AFFORDS\"},{\"source\":\"scoop\",\"target\":\"water_contained\",\"relation\":\"RESULTS_IN\"},{\"source\":\"water_contained\",\"target\":\"carry\",\"relation\":\"AFFORDS\"},{\"source\":\"carry\",\"target\":\"water_moved\",\"relation\":\"RESULTS_IN\"},{\"source\":\"water_moved\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

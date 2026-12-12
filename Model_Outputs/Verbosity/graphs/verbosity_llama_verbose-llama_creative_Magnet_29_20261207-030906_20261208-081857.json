@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Magnet_29_20261207-030906.json",
+  "object": "Magnet",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic jewelry organizer",
+      "explanation": "By virtue of its inherent magnetic properties, a magnet can be affixed to a vertical surface, such as a wall or a specially designated board, thereby providing a highly effective means of organizing and storing various types of jewelry, particularly those items constructed from or featuring metallic components, including but not limited to earrings, necklaces, and clasps, which are drawn to and securely held by the magnet, thus maintaining a state of order and tidiness amongst one's personal adornments.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic jewelry organizer\"},\n    {\"id\": \"magnetic_properties\", \"concept\": \"magnetic properties\"},\n    {\"id\": \"affixed_to_surface\", \"concept\": \"affixed to vertical surface\"},\n    {\"id\": \"vertical_surface\", \"concept\": \"vertical surface\"},\n    {\"id\": \"organizing_jewelry\", \"concept\": \"organizing jewelry\"},\n    {\"id\": \"metallic_components\", \"concept\": \"metallic components\"},\n    {\"id\": \"jewelry_drawn_to_magnet\", \"concept\": \"jewelry drawn to magnet\"},\n    {\"id\": \"jewelry_held_by_magnet\", \"concept\": \"jewelry held by magnet\"},\n    {\"id\": \"state_of_order\", \"concept\": \"state of order\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_properties\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_properties\", \"target\": \"affixed_to_surface\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"affixed_to_surface\", \"target\": \"organizing_jewelry\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"jewelry_drawn_to_magnet\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"jewelry_drawn_to_magnet\", \"target\": \"jewelry_held_by_magnet\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"jewelry_held_by_magnet\", \"target\": \"state_of_order\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"organizing_jewelry\", \"target\": \"state_of_order\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"state_of_order\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"vertical_surface\", \"target\": \"affixed_to_surface\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"metallic_components\", \"target\": \"jewelry_drawn_to_magnet\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

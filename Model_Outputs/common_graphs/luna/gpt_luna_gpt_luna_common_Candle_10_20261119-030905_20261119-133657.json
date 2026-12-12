@@ -1,0 +1,57 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Candle_10_20261119-030905.json",
+  "object": "Candle",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Lighting",
+      "explanation": "A wick draws melted wax upward by capillary action. The wax vaporizes near the flame and burns, producing light that can illuminate a small area.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"n1\",\"concept\":\"wick\"},{\"id\":\"n2\",\"concept\":\"capillary action\"},{\"id\":\"n3\",\"concept\":\"upward transport of melted wax\"},{\"id\":\"n4\",\"concept\":\"flame\"},{\"id\":\"n5\",\"concept\":\"wax vaporization near the flame\"},{\"id\":\"n6\",\"concept\":\"wax vapor\"},{\"id\":\"n7\",\"concept\":\"wax combustion\"},{\"id\":\"n8\",\"concept\":\"light emission\"},{\"id\":\"n9\",\"concept\":\"illumination of a small area\"},{\"id\":\"use\",\"concept\":\"Lighting\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"AFFORDS\"},{\"source\":\"n7\",\"target\":\"n8\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n8\",\"target\":\"n9\",\"relation\":\"AFFORDS\"},{\"source\":\"n9\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decoration and ambiance",
+      "explanation": "A candle's warm flame and appearance create a visually pleasing atmosphere for homes, events, dinners, and celebrations.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Decoration and ambiance\"},{\"id\":\"n1\",\"concept\":\"warm flame\"},{\"id\":\"n2\",\"concept\":\"appearance\"},{\"id\":\"n3\",\"concept\":\"visually pleasing atmosphere\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fragrance",
+      "explanation": "Scented candles contain fragrance oils that are released into the air as the surrounding wax warms and evaporates during burning.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Fragrance\"},{\"id\":\"n1\",\"concept\":\"fragrance oil content\"},{\"id\":\"n2\",\"concept\":\"wax content\"},{\"id\":\"n3\",\"concept\":\"burning\"},{\"id\":\"n4\",\"concept\":\"wax warming\"},{\"id\":\"n5\",\"concept\":\"wax evaporation\"},{\"id\":\"n6\",\"concept\":\"fragrance oil release into air\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"MODIFIES\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency lighting",
+      "explanation": "During a power outage, a candle can provide temporary light because its fuel, usually wax, burns steadily without requiring electricity.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Emergency lighting\"},{\"id\":\"n1\",\"concept\":\"Wax fuel\"},{\"id\":\"n2\",\"concept\":\"Steady burning without electricity\"},{\"id\":\"n3\",\"concept\":\"Temporary light\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Religious or spiritual practices",
+      "explanation": "Candles are lit in ceremonies, prayers, and rituals as symbols of devotion, remembrance, hope, or spiritual presence.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"p1\",\"concept\":\"Combustibility\"},{\"id\":\"a1\",\"concept\":\"Ignition\"},{\"id\":\"s1\",\"concept\":\"Flame\"},{\"id\":\"a2\",\"concept\":\"Being lit during ceremonies, prayers, and rituals\"},{\"id\":\"use\",\"concept\":\"Religious or spiritual practices\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Celebrations",
+      "explanation": "Candles are placed on birthday cakes and used at events because lighting or blowing them out can represent celebration and marking a special occasion.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"placement\",\"concept\":\"placement on birthday cake\"},{\"id\":\"lighting\",\"concept\":\"lighting candle\"},{\"id\":\"blowing\",\"concept\":\"blowing out candle\"},{\"id\":\"use\",\"concept\":\"Celebrations\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"lighting\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"blowing\",\"relation\":\"AFFORDS\"},{\"source\":\"lighting\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"blowing\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Relaxation and meditation",
+      "explanation": "The gentle light, warmth, and sometimes fragrance of a candle can provide a calming focal point and help create a relaxing environment.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Relaxation and meditation\"},{\"id\":\"light\",\"concept\":\"Gentle light\"},{\"id\":\"warmth\",\"concept\":\"Warmth\"},{\"id\":\"fragrance\",\"concept\":\"Fragrance\"},{\"id\":\"focal_point\",\"concept\":\"Focal point\"},{\"id\":\"environment\",\"concept\":\"Ambient environment\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"light\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"warmth\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"fragrance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"light\",\"target\":\"focal_point\",\"relation\":\"AFFORDS\"},{\"source\":\"warmth\",\"target\":\"environment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"fragrance\",\"target\":\"environment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"focal_point\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"environment\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Memorials",
+      "explanation": "Lighting a candle can serve as a symbolic gesture of remembrance, with the flame representing the continued memory or presence of someone who has died.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"lighting\",\"concept\":\"Lighting the candle\"},{\"id\":\"flame\",\"concept\":\"Flame\"},{\"id\":\"use\",\"concept\":\"Memorials\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"lighting\",\"relation\":\"AFFORDS\"},{\"source\":\"lighting\",\"target\":\"flame\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flame\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

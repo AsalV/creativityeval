@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_26_20261207-025747.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Cooking surface stabilizer",
+      "explanation": "Place one or more bricks beneath the legs of a portable grill or outdoor table when it is positioned on uneven ground. The bricks act as stable supports, helping compensate for differences in the ground’s height and allowing the legs to rest more evenly. By leveling the legs in this way, the bricks help stabilize the grill or table and reduce the imbalance caused by the uneven surface.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"uneven_ground\", \"concept\": \"uneven ground\"},\n    {\"id\": \"height_difference\", \"concept\": \"height difference\"},\n    {\"id\": \"legs_resting_unevenly\", \"concept\": \"legs resting unevenly\"},\n    {\"id\": \"bricks_as_supports\", \"concept\": \"bricks as supports\"},\n    {\"id\": \"legs_level\", \"concept\": \"legs level\"},\n    {\"id\": \"stable_grill\", \"concept\": \"stable grill or table\"},\n    {\"id\": \"use\", \"concept\": \"cooking surface stabilizer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"bricks_as_supports\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"uneven_ground\", \"target\": \"height_difference\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"height_difference\", \"target\": \"legs_resting_unevenly\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"legs_resting_unevenly\", \"target\": \"bricks_as_supports\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"bricks_as_supports\", \"target\": \"legs_level\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"legs_level\", \"target\": \"stable_grill\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stable_grill\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

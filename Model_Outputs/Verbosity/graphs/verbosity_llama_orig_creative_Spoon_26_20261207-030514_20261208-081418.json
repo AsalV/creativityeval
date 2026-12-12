@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Spoon_26_20261207-030514.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY embossing tool",
+      "explanation": "Press the rounded back of a spoon over paper, foil, or soft clay to create smooth raised or indented designs.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"back\", \"concept\": \"rounded back\"},\n    {\"id\": \"pressing\", \"concept\": \"pressing\"},\n    {\"id\": \"material_deformation\", \"concept\": \"material deformation\"},\n    {\"id\": \"design\", \"concept\": \"raised or indented designs\"},\n    {\"id\": \"use\", \"concept\": \"DIY embossing tool\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"back\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"back\", \"target\": \"pressing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pressing\", \"target\": \"material_deformation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"material_deformation\", \"target\": \"design\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"design\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

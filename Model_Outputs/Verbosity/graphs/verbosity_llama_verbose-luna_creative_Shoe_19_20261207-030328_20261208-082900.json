@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_19_20261207-030328.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted organizer",
+      "explanation": "A shoe can be secured to a wall or attached to a pegboard and repurposed as a convenient wall-mounted organizer. Once in place, its interior space can be used to hold and contain a variety of small items, including tools, art supplies, scarves, or other similar belongings. This arrangement makes use of the shoe as a simple storage compartment while keeping those items gathered in one accessible location.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Wall-mounted organizer\"},\n    {\"id\": \"interior_space\", \"concept\": \"Interior space\"},\n    {\"id\": \"securability\", \"concept\": \"Securability to a wall or pegboard\"},\n    {\"id\": \"containment\", \"concept\": \"Containment of small items\"},\n    {\"id\": \"storage_compartment\", \"concept\": \"Simple storage compartment\"},\n    {\"id\": \"accessibility\", \"concept\": \"Accessibility of stored items\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"securability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"securability\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"interior_space\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"interior_space\", \"target\": \"containment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"containment\", \"target\": \"storage_compartment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"storage_compartment\", \"target\": \"accessibility\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"accessibility\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

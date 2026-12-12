@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_24_20261207-031522.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant cutting support",
+      "explanation": "A candle can be used as a temporary aid when transporting a plant cutting by melting a small amount of wax and applying it to the freshly cut end. The wax creates a seal over the cut surface, which can help reduce the rate at which moisture escapes from the cutting while it is being moved or stored. This may be useful when the cutting cannot immediately be placed in water or another suitable medium.\n\nHowever, the wax seal should only be considered a temporary measure for preventing moisture loss during transport. It should not be used when the cutting is intended to propagate by taking up water through its cut end, since coating that surface with wax may prevent or interfere with the cutting’s ability to absorb water in that way.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"seal\", \"concept\": \"Seal\"},\n    {\"id\": \"moisture_retention\", \"concept\": \"Moisture retention\"},\n    {\"id\": \"cut_end_coating\", \"concept\": \"Cut end coating\"},\n    {\"id\": \"use\", \"concept\": \"Plant cutting support\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"seal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"seal\", \"target\": \"moisture_retention\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"seal\", \"target\": \"cut_end_coating\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"cut_end_coating\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"moisture_retention\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

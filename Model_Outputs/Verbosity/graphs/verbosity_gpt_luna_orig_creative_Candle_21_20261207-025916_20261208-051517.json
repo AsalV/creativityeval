@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Candle_21_20261207-025916.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Scented room freshener",
+      "explanation": "A scented candle can be warmed or burned to release fragrance into a room. For safety, use only as intended and never leave a burning candle unattended.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Scented room freshener\"},{\"id\":\"p1\",\"concept\":\"Fragrance-containing\"},{\"id\":\"p2\",\"concept\":\"Warmable\"},{\"id\":\"p3\",\"concept\":\"Burnable\"},{\"id\":\"a1\",\"concept\":\"Warming\"},{\"id\":\"a2\",\"concept\":\"Burning\"},{\"id\":\"a3\",\"concept\":\"Fragrance release into room\"},{\"id\":\"s1\",\"concept\":\"Fragrance in room\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p2\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p3\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"a3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a3\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

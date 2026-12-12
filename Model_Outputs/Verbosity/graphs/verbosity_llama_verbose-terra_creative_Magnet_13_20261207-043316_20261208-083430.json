@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_13_20261207-043316.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic picture frame hanger",
+      "explanation": "Attach magnets securely to the back of a lightweight picture frame, then install a thin steel strip in the desired location on the wall. The magnets on the frame will adhere to the steel strip, allowing the frame to be displayed without driving nails directly into the wall. Because the frame is held in place magnetically rather than permanently fastened, it can also be removed, adjusted, or repositioned along the steel strip with relative ease whenever a different placement is desired.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic picture frame hanger\"},\n    {\"id\": \"magnetic_force\", \"concept\": \"Magnetic force\"},\n    {\"id\": \"adhesion_to_steel\", \"concept\": \"Adhesion to steel\"},\n    {\"id\": \"steel_strip\", \"concept\": \"Steel strip\"},\n    {\"id\": \"frame_holding\", \"concept\": \"Frame holding\"},\n    {\"id\": \"removability\", \"concept\": \"Removability\"},\n    {\"id\": \"adjustability\", \"concept\": \"Adjustability\"},\n    {\"id\": \"repositioning\", \"concept\": \"Repositioning\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_force\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_force\", \"target\": \"adhesion_to_steel\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"adhesion_to_steel\", \"target\": \"frame_holding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"steel_strip\", \"target\": \"adhesion_to_steel\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"frame_holding\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"frame_holding\", \"target\": \"removability\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"removability\", \"target\": \"adjustability\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"removability\", \"target\": \"repositioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"steel_strip\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

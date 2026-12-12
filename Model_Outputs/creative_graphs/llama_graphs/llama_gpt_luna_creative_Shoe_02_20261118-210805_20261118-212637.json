@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "gpt_luna_creative_Shoe_02_20261118-210805.json",
+  "object": "Shoe",
+  "generator_model": "gpt_luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant pot",
+      "explanation": "Fill the shoe with soil and use it as a small planter for flowers, herbs, or succulents. Add drainage holes if needed.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Plant pot\"},\n    {\"id\": \"container\", \"concept\": \"Container shape\"},\n    {\"id\": \"soil\", \"concept\": \"Holding soil\"},\n    {\"id\": \"drainage\", \"concept\": \"Drainage holes\"},\n    {\"id\": \"modification\", \"concept\": \"Adding holes\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"container\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"container\", \"target\": \"soil\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soil\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"modification\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"modification\", \"target\": \"drainage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"drainage\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop",
+      "explanation": "Place the shoe in front of a door to keep it propped open. A heavier shoe works best.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"propping\", \"concept\": \"Propping\"},\n    {\"id\": \"door_open\", \"concept\": \"Door Open\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"propping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"propping\", \"target\": \"door_open\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"door_open\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bird feeder",
+      "explanation": "Attach the shoe securely to a tree or post, fill it with birdseed, and let birds use the opening as a feeding area.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Bird feeder\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to tree or post\"},\n    {\"id\": \"capacity\", \"concept\": \"Capacity to hold birdseed\"},\n    {\"id\": \"opening\", \"concept\": \"Opening\"},\n    {\"id\": \"filling\", \"concept\": \"Filling with birdseed\"},\n    {\"id\": \"feeding_area\", \"concept\": \"Feeding area for birds\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attachment\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attachment\", \"target\": \"filling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"capacity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"capacity\", \"target\": \"filling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filling\", \"target\": \"feeding_area\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"opening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"opening\", \"target\": \"feeding_area\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"feeding_area\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wall-mounted organizer",
+      "explanation": "Fasten the shoe to a wall or pegboard and use it to store items such as tools, scarves, mail, or craft supplies.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Wall-mounted organizer\"},\n    {\"id\": \"fastening\", \"concept\": \"Fastening\"},\n    {\"id\": \"wall\", \"concept\": \"Wall\"},\n    {\"id\": \"pegboard\", \"concept\": \"Pegboard\"},\n    {\"id\": \"storage\", \"concept\": \"Storage\"},\n    {\"id\": \"items\", \"concept\": \"Items\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"fastening\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"fastening\", \"target\": \"storage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wall\", \"target\": \"fastening\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"pegboard\", \"target\": \"fastening\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"storage\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"storage\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"items\", \"target\": \"storage\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden kneeling pad",
+      "explanation": "Place the shoe sole-up or use it as a support beneath your knees while gardening. Its cushioning helps protect against rough ground.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Garden kneeling pad\"},\n    {\"id\": \"sole_up\", \"concept\": \"Shoe is sole-up\"},\n    {\"id\": \"support\", \"concept\": \"Shoe provides support\"},\n    {\"id\": \"cushioning\", \"concept\": \"Shoe has cushioning\"},\n    {\"id\": \"protection\", \"concept\": \"Protection against rough ground\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sole_up\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"protection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"protection\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "Position the shoe at the end of a row of books to keep them upright. A boot or sturdy sneaker provides extra stability.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Bookend\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"positioned\", \"concept\": \"positioned at the end of a row of books\"},\n    {\"id\": \"upright\", \"concept\": \"upright\"},\n    {\"id\": \"sturdy\", \"concept\": \"sturdiness\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sturdy\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sturdy\", \"target\": \"stability\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"positioned\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioned\", \"target\": \"upright\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"upright\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"upright\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency phone stand",
+      "explanation": "Lean a phone against the shoe's heel or opening to create a simple stand for watching videos or making video calls.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Emergency phone stand\"},\n    {\"id\": \"heel\", \"concept\": \"Heel\"},\n    {\"id\": \"opening\", \"concept\": \"Opening\"},\n    {\"id\": \"lean_phone\", \"concept\": \"Leaning phone\"},\n    {\"id\": \"phone_stand\", \"concept\": \"Phone stand\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heel\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"opening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heel\", \"target\": \"lean_phone\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"opening\", \"target\": \"lean_phone\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"lean_phone\", \"target\": \"phone_stand\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"phone_stand\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Shoe-shaped door decoration",
+      "explanation": "Decorate the shoe with paint, fabric, or seasonal materials and hang it on a door as a quirky wreath or sign.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"decoration\", \"concept\": \"Decoration\"},\n    {\"id\": \"painted\", \"concept\": \"Painted surface\"},\n    {\"id\": \"fabric_added\", \"concept\": \"Fabric addition\"},\n    {\"id\": \"seasonal_materials_added\", \"concept\": \"Seasonal materials addition\"},\n    {\"id\": \"hanging\", \"concept\": \"Hanging action\"},\n    {\"id\": \"door\", \"concept\": \"Door\"},\n    {\"id\": \"wreath\", \"concept\": \"Wreath form\"},\n    {\"id\": \"sign\", \"concept\": \"Sign form\"},\n    {\"id\": \"use\", \"concept\": \"Shoe-shaped door decoration\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"painted\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"fabric_added\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"seasonal_materials_added\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"decoration\", \"target\": \"hanging\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hanging\", \"target\": \"door\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"hanging\", \"target\": \"wreath\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hanging\", \"target\": \"sign\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wreath\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sign\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pet toy dispenser",
+      "explanation": "Place treats inside a clean, sturdy shoe and let a pet work them out through the opening, providing supervised enrichment.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Pet toy dispenser\"},\n    {\"id\": \"clean\", \"concept\": \"Cleanliness\"},\n    {\"id\": \"sturdy\", \"concept\": \"Sturdiness\"},\n    {\"id\": \"opening\", \"concept\": \"Opening\"},\n    {\"id\": \"treats inside\", \"concept\": \"Treats inside\"},\n    {\"id\": \"pet works out treats\", \"concept\": \"Pet extracting treats\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"clean\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"sturdy\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"opening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"clean\", \"target\": \"treats inside\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sturdy\", \"target\": \"treats inside\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"opening\", \"target\": \"pet works out treats\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"treats inside\", \"target\": \"pet works out treats\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pet works out treats\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Improvised dustpan",
+      "explanation": "Use the shoe's flexible sole or broad toe to push small piles of dirt, sand, or debris into a container.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Improvised dustpan\"},\n    {\"id\": \"flexibleSole\", \"concept\": \"flexible sole\"},\n    {\"id\": \"broadToe\", \"concept\": \"broad toe\"},\n    {\"id\": \"pushDebris\", \"concept\": \"push small piles of debris\"},\n    {\"id\": \"debrisInContainer\", \"concept\": \"debris in a container\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flexibleSole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"broadToe\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flexibleSole\", \"target\": \"pushDebris\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"broadToe\", \"target\": \"pushDebris\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pushDebris\", \"target\": \"debrisInContainer\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"debrisInContainer\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

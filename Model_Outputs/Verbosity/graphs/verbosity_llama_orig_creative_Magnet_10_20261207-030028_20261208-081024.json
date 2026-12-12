@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_10_20261207-030028.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic bookmark",
+      "explanation": "Fold a strip of paper or fabric around two small magnets so they attract through the page and mark a book without slipping out.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic bookmark\"},\n    {\"id\": \"strip\", \"concept\": \"Strip of paper or fabric\"},\n    {\"id\": \"attract\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"folded\", \"concept\": \"Folded state\"},\n    {\"id\": \"marking\", \"concept\": \"Page marking\"},\n    {\"id\": \"slip_resistance\", \"concept\": \"Slip resistance\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attract\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attract\", \"target\": \"slip_resistance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"strip\", \"target\": \"folded\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"folded\", \"target\": \"marking\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"slip_resistance\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"marking\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"strip\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

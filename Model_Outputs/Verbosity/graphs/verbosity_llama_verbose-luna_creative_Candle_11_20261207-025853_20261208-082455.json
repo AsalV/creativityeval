@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_11_20261207-025853.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency light",
+      "explanation": "During a power outage, place the candle securely in a stable, heat-resistant holder. Once positioned in this holder, the candle can provide temporary illumination while the usual electric lighting is unavailable.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"holder\", \"concept\": \"Holder\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"Heat Resistance\"},\n    {\"id\": \"illumination\", \"concept\": \"Illumination\"},\n    {\"id\": \"use\", \"concept\": \"Emergency Light\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"illumination\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"holder\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"holder\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"holder\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"stability\", \"target\": \"illumination\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"heat_resistance\", \"target\": \"illumination\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"illumination\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

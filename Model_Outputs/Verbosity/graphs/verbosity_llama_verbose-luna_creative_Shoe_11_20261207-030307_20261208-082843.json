@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_11_20261207-030307.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant pot",
+      "explanation": "A shoe can be repurposed as a small, informal plant pot by filling its interior with soil and using it as a container for flowers, herbs, or succulents. Once the shoe has been filled with an appropriate amount of soil, the chosen plant can be placed inside and grown there as it would be in a small planter. If necessary, drainage holes can be added to the shoe to allow excess water to escape.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"interior\", \"concept\": \"interior space\"},\n    {\"id\": \"soil\", \"concept\": \"soil\"},\n    {\"id\": \"container\", \"concept\": \"container\"},\n    {\"id\": \"plant\", \"concept\": \"plant\"},\n    {\"id\": \"drainage_holes\", \"concept\": \"drainage holes\"},\n    {\"id\": \"excess_water\", \"concept\": \"excess water\"},\n    {\"id\": \"use\", \"concept\": \"plant pot\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"interior\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"interior\", \"target\": \"container\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"container\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"drainage_holes\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"drainage_holes\", \"target\": \"excess_water\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"interior\", \"target\": \"soil\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"soil\", \"target\": \"plant\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"plant\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

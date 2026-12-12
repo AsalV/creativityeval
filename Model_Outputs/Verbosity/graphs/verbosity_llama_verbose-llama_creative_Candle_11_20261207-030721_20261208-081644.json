@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Candle_11_20261207-030721.json",
+  "object": "Candle",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency light",
+      "explanation": "In the event of an unforeseen interruption to the electrical supply, thereby precipitating an unwelcome darkness, the candle can be effectively utilized as a reliable source of temporary illumination by carefully positioning it within a sturdy, heat-resistant container or holder, thus ensuring a stable and secure environment for the candle to function optimally, casting a warm and comforting glow to alleviate the immediate difficulties posed by the absence of primary lighting.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Emergency light\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"light\", \"concept\": \"Light emission\"},\n    {\"id\": \"container\", \"concept\": \"Sturdy container\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"Heat resistance\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"secure_environment\", \"concept\": \"Secure environment\"},\n    {\"id\": \"optimal_functioning\", \"concept\": \"Optimal functioning\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flame\", \"target\": \"light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"container\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"container\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heat_resistance\", \"target\": \"stability\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stability\", \"target\": \"secure_environment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"secure_environment\", \"target\": \"optimal_functioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"optimal_functioning\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"light\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

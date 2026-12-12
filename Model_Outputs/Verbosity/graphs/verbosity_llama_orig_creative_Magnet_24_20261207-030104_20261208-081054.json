@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_24_20261207-030104.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Secret latch for a box",
+      "explanation": "Install a magnet inside a small box lid and a metal washer inside the base. The magnetic attraction holds the box closed without a visible clasp.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Secret latch for a box\"},\n    {\"id\": \"magnetic_attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"metal_washer\", \"concept\": \"Metal washer\"},\n    {\"id\": \"box_lid\", \"concept\": \"Box lid\"},\n    {\"id\": \"box_base\", \"concept\": \"Box base\"},\n    {\"id\": \"holding_box_closed\", \"concept\": \"Holding box closed\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_attraction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_attraction\", \"target\": \"holding_box_closed\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_washer\", \"target\": \"magnetic_attraction\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"box_lid\", \"target\": \"magnetic_attraction\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"box_base\", \"target\": \"metal_washer\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"box_lid\", \"target\": \"obj\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"holding_box_closed\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

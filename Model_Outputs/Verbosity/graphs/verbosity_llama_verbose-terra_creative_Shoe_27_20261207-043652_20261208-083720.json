@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_27_20261207-043652.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pet Toy",
+      "explanation": "A clean old shoe can sometimes be repurposed as a supervised toy for certain pets, particularly pets that enjoy chewing, investigating familiar scents, or interacting with objects that can hold treats. Because a shoe often carries familiar household smells, it may provide an interesting scent-based activity for a pet. Placing a pet-safe treat or a piece of cloth inside the shoe can make the object more engaging by giving the pet something to sniff for, explore, or work to retrieve. This use should be limited to supervised play, so the pet can be monitored while interacting with the shoe.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Pet Toy\"},\n    {\"id\": \"familiarSmell\", \"concept\": \"Familiar Household Smells\"},\n    {\"id\": \"scentBasedActivity\", \"concept\": \"Scent-Based Activity\"},\n    {\"id\": \"holdsTreats\", \"concept\": \"Holding Treats\"},\n    {\"id\": \"petExploration\", \"concept\": \"Pet Exploration\"},\n    {\"id\": \"supervisedPlay\", \"concept\": \"Supervised Play\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"familiarSmell\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"familiarSmell\", \"target\": \"scentBasedActivity\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"holdsTreats\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holdsTreats\", \"target\": \"petExploration\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scentBasedActivity\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"petExploration\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"supervisedPlay\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

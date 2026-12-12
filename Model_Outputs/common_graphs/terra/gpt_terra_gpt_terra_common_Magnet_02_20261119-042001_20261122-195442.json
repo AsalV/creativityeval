@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Magnet_02_20261119-042001.json",
+  "object": "Magnet",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Holding objects together",
+      "explanation": "Magnets attract ferromagnetic materials such as iron and steel, allowing them to hold items like refrigerator notes, cabinet doors, and tool holders in place.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Holding objects together\"},{\"id\":\"magnetic_attraction\",\"concept\":\"Attraction to ferromagnetic materials\"},{\"id\":\"holding_in_place\",\"concept\":\"Holding items in place\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_attraction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_attraction\",\"target\":\"holding_in_place\",\"relation\":\"AFFORDS\"},{\"source\":\"holding_in_place\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Navigation compasses",
+      "explanation": "A magnetized compass needle aligns with Earth's magnetic field, causing it to point approximately north and south for navigation.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"navigation compasses\"},{\"id\":\"n1\",\"concept\":\"magnetized compass needle\"},{\"id\":\"n2\",\"concept\":\"alignment with Earth's magnetic field\"},{\"id\":\"n3\",\"concept\":\"north-south pointing\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Electric motors",
+      "explanation": "Motors use magnetic fields from magnets and electromagnets to create forces on coils of wire, producing rotation.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Electric motors\"},{\"id\":\"magnetic_fields\",\"concept\":\"magnetic fields\"},{\"id\":\"force_on_coils\",\"concept\":\"force on coils of wire\"},{\"id\":\"rotation\",\"concept\":\"rotation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_fields\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_fields\",\"target\":\"force_on_coils\",\"relation\":\"AFFORDS\"},{\"source\":\"force_on_coils\",\"target\":\"rotation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"rotation\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Electric generators",
+      "explanation": "Generators move magnets near coils of wire, or coils near magnets, changing the magnetic field through the wire and inducing an electric current.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Electric generators\"},{\"id\":\"field\",\"concept\":\"magnetic field\"},{\"id\":\"motion\",\"concept\":\"motion near a wire coil\"},{\"id\":\"field_change\",\"concept\":\"changing magnetic field through wire\"},{\"id\":\"current\",\"concept\":\"induced electric current\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"motion\",\"relation\":\"AFFORDS\"},{\"source\":\"motion\",\"target\":\"field_change\",\"relation\":\"MODIFIES\"},{\"source\":\"field_change\",\"target\":\"current\",\"relation\":\"RESULTS_IN\"},{\"source\":\"current\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Speakers and headphones",
+      "explanation": "An electrical audio signal passes through a coil near a magnet. The changing magnetic force moves a diaphragm, which creates sound waves.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Speakers and headphones\"},{\"id\":\"magnetic_field\",\"concept\":\"magnetic field\"},{\"id\":\"coil_near_magnet\",\"concept\":\"coil positioned near magnet\"},{\"id\":\"audio_signal_in_coil\",\"concept\":\"electrical audio signal passing through coil\"},{\"id\":\"changing_magnetic_force\",\"concept\":\"changing magnetic force\"},{\"id\":\"diaphragm_motion\",\"concept\":\"diaphragm movement\"},{\"id\":\"sound_waves\",\"concept\":\"sound waves\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_field\",\"target\":\"coil_near_magnet\",\"relation\":\"AFFORDS\"},{\"source\":\"coil_near_magnet\",\"target\":\"changing_magnetic_force\",\"relation\":\"AFFORDS\"},{\"source\":\"audio_signal_in_coil\",\"target\":\"changing_magnetic_force\",\"relation\":\"MODIFIES\"},{\"source\":\"changing_magnetic_force\",\"target\":\"diaphragm_motion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"diaphragm_motion\",\"target\":\"sound_waves\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sound_waves\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic locks and latches",
+      "explanation": "Magnets can hold doors, gates, cases, and drawers closed by attracting a metal plate or another magnet.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic locks and latches\"},{\"id\":\"attraction\",\"concept\":\"attracting a metal plate or another magnet\"},{\"id\":\"closed_state\",\"concept\":\"doors, gates, cases, and drawers held closed\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"attraction\",\"relation\":\"AFFORDS\"},{\"source\":\"attraction\",\"target\":\"closed_state\",\"relation\":\"RESULTS_IN\"},{\"source\":\"closed_state\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sorting and lifting metal",
+      "explanation": "Strong magnets, often electromagnets, attract iron and steel so they can be separated from other materials or lifted in recycling and industrial work.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Sorting and lifting metal\"},{\"id\":\"n1\",\"concept\":\"magnetic strength\"},{\"id\":\"n2\",\"concept\":\"electromagnetic operation\"},{\"id\":\"n3\",\"concept\":\"attraction of iron and steel\"},{\"id\":\"n4\",\"concept\":\"separation from other materials\"},{\"id\":\"n5\",\"concept\":\"lifting of iron and steel\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Data storage and identification",
+      "explanation": "Magnetic strips, hard drives, and some access cards store information by arranging tiny magnetic regions in different patterns that can be read electronically.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Data storage and identification\"},{\"id\":\"n1\",\"concept\":\"tiny magnetic regions\"},{\"id\":\"n2\",\"concept\":\"arranging magnetic regions\"},{\"id\":\"n3\",\"concept\":\"different magnetic patterns\"},{\"id\":\"n4\",\"concept\":\"electronic reading\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Medical imaging",
+      "explanation": "MRI machines use powerful magnets to align atoms in the body. Radio waves disturb that alignment, and the returning signals are used to create detailed images.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Medical imaging\"},{\"id\":\"field_strength\",\"concept\":\"high magnetic field strength\"},{\"id\":\"atomic_alignment\",\"concept\":\"atomic alignment in the body\"},{\"id\":\"radio_disturbance\",\"concept\":\"radio-wave disturbance of atomic alignment\"},{\"id\":\"returning_signals\",\"concept\":\"returning signals\"},{\"id\":\"image_creation\",\"concept\":\"image creation from returning signals\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"field_strength\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"field_strength\",\"target\":\"atomic_alignment\",\"relation\":\"AFFORDS\"},{\"source\":\"atomic_alignment\",\"target\":\"radio_disturbance\",\"relation\":\"AFFORDS\"},{\"source\":\"radio_disturbance\",\"target\":\"returning_signals\",\"relation\":\"RESULTS_IN\"},{\"source\":\"returning_signals\",\"target\":\"image_creation\",\"relation\":\"AFFORDS\"},{\"source\":\"image_creation\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sensors and switches",
+      "explanation": "Magnetic sensors, such as reed switches and Hall-effect sensors, detect the presence or movement of a magnet and use that detection to control electronic devices.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Sensors and switches\"},{\"id\":\"n1\",\"concept\":\"magnetic field\"},{\"id\":\"n2\",\"concept\":\"magnetic-field detection\"},{\"id\":\"n3\",\"concept\":\"electronic-device control\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

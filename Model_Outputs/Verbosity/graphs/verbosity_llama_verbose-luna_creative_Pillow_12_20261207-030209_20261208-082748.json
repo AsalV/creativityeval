@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_12_20261207-030209.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Moving fragile objects",
+      "explanation": "Use the pillow as protective padding when moving fragile objects. Delicate items can be wrapped securely in the pillow so that the soft material surrounds them, or pillows can be placed around the items inside a box to create cushioning on the sides and between the objects and the box. This added padding helps protect the fragile items and reduces the risk of damage while they are being moved.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"soft_material\", \"concept\": \"soft material\"},\n    {\"id\": \"wrapping\", \"concept\": \"wrapping\"},\n    {\"id\": \"cushioning\", \"concept\": \"cushioning\"},\n    {\"id\": \"padding\", \"concept\": \"padding\"},\n    {\"id\": \"protection\", \"concept\": \"protection\"},\n    {\"id\": \"use\", \"concept\": \"Moving fragile objects\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"soft_material\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"soft_material\", \"target\": \"wrapping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wrapping\", \"target\": \"padding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cushioning\", \"target\": \"padding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"padding\", \"target\": \"protection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"protection\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

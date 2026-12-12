@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "gpt_terra_creative_Shoe_02_20261118-210613.json",
+  "object": "Shoe",
+  "generator_model": "gpt_terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "Place the shoe snugly beneath the bottom edge of a door to keep it from swinging closed.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"size_and_shape\", \"concept\": \"Size and Shape\"},\n    {\"id\": \"firmness\", \"concept\": \"Firmness\"},\n    {\"id\": \"being_under_door\", \"concept\": \"Being Under Door\"},\n    {\"id\": \"door_stopped\", \"concept\": \"Door Stopped\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"size_and_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"firmness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"size_and_shape\", \"target\": \"being_under_door\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"firmness\", \"target\": \"being_under_door\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"being_under_door\", \"target\": \"door_stopped\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"door_stopped\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency Plant Pot",
+      "explanation": "Fill the shoe with soil, poke a few drainage holes in the sole, and use it as a quirky container for a small plant.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Emergency Plant Pot\"},\n    {\"id\": \"containerProperty\", \"concept\": \"Hollow Interior\"},\n    {\"id\": \"soilContainment\", \"concept\": \"Contains Soil\"},\n    {\"id\": \"drainageHoles\", \"concept\": \"Drainage Holes\"},\n    {\"id\": \"waterDrainage\", \"concept\": \"Water Drainage\"},\n    {\"id\": \"plantContainer\", \"concept\": \"Plant Container\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"containerProperty\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"containerProperty\", \"target\": \"soilContainment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"drainageHoles\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"drainageHoles\", \"target\": \"waterDrainage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soilContainment\", \"target\": \"plantContainer\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"waterDrainage\", \"target\": \"plantContainer\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"plantContainer\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "Set a sturdy shoe beside a row of books to help keep the books upright on a shelf.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Bookend\"},\n    {\"id\": \"sturdiness\", \"concept\": \"Sturdiness\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"upright_books\", \"concept\": \"Books Upright\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sturdiness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sturdiness\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"upright_books\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"upright_books\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY Bird Feeder",
+      "explanation": "Fill an old shoe with birdseed and place it on a ledge or hang it securely so birds can perch and feed.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"DIY Bird Feeder\"},\n    {\"id\": \"container\", \"concept\": \"capacity to hold birdseed\"},\n    {\"id\": \"birdseed\", \"concept\": \"birdseed\"},\n    {\"id\": \"ledge\", \"concept\": \"ledge or hanging location\"},\n    {\"id\": \"perch\", \"concept\": \"birds perching\"},\n    {\"id\": \"feed\", \"concept\": \"birds feeding\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"container\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"container\", \"target\": \"birdseed\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"ledge\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"ledge\", \"target\": \"perch\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"perch\", \"target\": \"feed\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"birdseed\", \"target\": \"feed\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"feed\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Hidden Storage Container",
+      "explanation": "Store small items such as spare keys, cash, or notes inside an unused shoe in a closet where it is unlikely to be noticed.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Hidden Storage Container\"},\n    {\"id\": \"emptySpace\", \"concept\": \"Empty Space Inside\"},\n    {\"id\": \"closetLocation\", \"concept\": \"Location in Closet\"},\n    {\"id\": \"unnoticed\", \"concept\": \"Unlikely to be Noticed\"},\n    {\"id\": \"storingItems\", \"concept\": \"Storing Small Items\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"emptySpace\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"closetLocation\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"closetLocation\", \"target\": \"unnoticed\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"emptySpace\", \"target\": \"storingItems\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"storingItems\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"unnoticed\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Ice Scraper Substitute",
+      "explanation": "Use the firm edge of a shoe sole to scrape light frost or snow from a car window when no proper scraper is available.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Ice Scraper Substitute\"},\n    {\"id\": \"firm_edge\", \"concept\": \"Firm Edge\"},\n    {\"id\": \"sole\", \"concept\": \"Sole\"},\n    {\"id\": \"scraping_action\", \"concept\": \"Scraping\"},\n    {\"id\": \"removing_frost\", \"concept\": \"Removing Frost or Snow\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sole\", \"target\": \"firm_edge\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"firm_edge\", \"target\": \"scraping_action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scraping_action\", \"target\": \"removing_frost\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"removing_frost\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Phone Amplifier",
+      "explanation": "Place a phone in the opening of a clean shoe with the speaker facing inward; the hollow space can slightly direct and amplify the sound.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Phone Amplifier\"},\n    {\"id\": \"opening\", \"concept\": \"opening\"},\n    {\"id\": \"hollow space\", \"concept\": \"hollow space\"},\n    {\"id\": \"directing sound\", \"concept\": \"directing sound\"},\n    {\"id\": \"amplifying sound\", \"concept\": \"amplifying sound\"},\n    {\"id\": \"phone in opening\", \"concept\": \"phone in opening\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"opening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"hollow space\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"opening\", \"target\": \"phone in opening\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"phone in opening\", \"target\": \"directing sound\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hollow space\", \"target\": \"directing sound\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"directing sound\", \"target\": \"amplifying sound\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"amplifying sound\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pet Toy",
+      "explanation": "A clean old shoe can be used as a supervised chew or scent toy for some pets, especially when filled with a pet-safe treat or cloth.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Pet Toy\"},\n    {\"id\": \"old\", \"concept\": \"Age\"},\n    {\"id\": \"clean\", \"concept\": \"Cleanliness\"},\n    {\"id\": \"fillable\", \"concept\": \"Internal Space\"},\n    {\"id\": \"filled\", \"concept\": \"Containing Treats or Cloth\"},\n    {\"id\": \"supervised chew\", \"concept\": \"Chew Action\"},\n    {\"id\": \"scent toy\", \"concept\": \"Scent Release\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"old\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"clean\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"fillable\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"fillable\", \"target\": \"filled\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"filled\", \"target\": \"supervised chew\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filled\", \"target\": \"scent toy\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"supervised chew\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"scent toy\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Water Scoop",
+      "explanation": "Use a waterproof shoe or boot to scoop and move water from a puddle, bucket, or small flooded area.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Water Scoop\"},\n    {\"id\": \"waterproof\", \"concept\": \"Waterproof\"},\n    {\"id\": \"scooping\", \"concept\": \"Scooping\"},\n    {\"id\": \"moving_water\", \"concept\": \"Moving Water\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"waterproof\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"waterproof\", \"target\": \"scooping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping\", \"target\": \"moving_water\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"moving_water\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Improvised Hammer",
+      "explanation": "A heavy shoe can be used to gently tap lightweight objects into place, such as a loose furniture peg or a tent stake.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"heavy\", \"concept\": \"weight\"},\n    {\"id\": \"tap\", \"concept\": \"tapping\"},\n    {\"id\": \"force_application\", \"concept\": \"force application\"},\n    {\"id\": \"use\", \"concept\": \"Improvised Hammer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heavy\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heavy\", \"target\": \"force_application\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"force_application\", \"target\": \"tap\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tap\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

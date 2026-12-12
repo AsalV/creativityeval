@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_30_20261207-025757.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Painted Garden Marker",
+      "explanation": "Paint the names of herbs, flowers, or vegetables directly onto individual bricks, using one brick for each type of plant. Once the paint has dried, place the labeled bricks in the garden near the corresponding plants so they can serve as simple, durable markers identifying what is growing in each area.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"painted\", \"concept\": \"Painted Surface\"},\n    {\"id\": \"dried_paint\", \"concept\": \"Dried Paint\"},\n    {\"id\": \"plant_name\", \"concept\": \"Plant Name on Surface\"},\n    {\"id\": \"durability\", \"concept\": \"Durability\"},\n    {\"id\": \"identification\", \"concept\": \"Plant Identification\"},\n    {\"id\": \"use\", \"concept\": \"Painted Garden Marker\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"painted\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"painted\", \"target\": \"dried_paint\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"painted\", \"target\": \"plant_name\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"dried_paint\", \"target\": \"durability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"plant_name\", \"target\": \"identification\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"durability\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"identification\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_24_20261207-030339.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Phone Amplifier",
+      "explanation": "Place a phone speaker-first inside a clean shoe; the hollow interior can direct and slightly amplify the sound.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Phone Amplifier\"},\n    {\"id\": \"hollow_interior\", \"concept\": \"hollow interior\"},\n    {\"id\": \"directs_sound\", \"concept\": \"directs sound\"},\n    {\"id\": \"amplifies_sound\", \"concept\": \"amplifies sound\"},\n    {\"id\": \"phone_inside_shoe\", \"concept\": \"phone inside shoe\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"hollow_interior\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"hollow_interior\", \"target\": \"directs_sound\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"directs_sound\", \"target\": \"amplifies_sound\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"phone_inside_shoe\", \"target\": \"directs_sound\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"phone_inside_shoe\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"amplifies_sound\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

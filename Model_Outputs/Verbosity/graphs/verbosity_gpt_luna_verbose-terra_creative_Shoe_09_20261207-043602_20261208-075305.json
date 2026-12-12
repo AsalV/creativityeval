@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_09_20261207-043602.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted storage pocket",
+      "explanation": "A shoe can be repurposed as a simple wall-mounted storage pocket by hanging it from a wall hook, pegboard hook, or similar support. It may be suspended by its heel or by its laces, allowing the opening of the shoe to remain accessible. Once hung in place, the shoe’s interior can serve as a small container for items such as hand tools, work gloves, or assorted accessories.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Wall-mounted storage pocket\"},{\"id\":\"heel\",\"concept\":\"Heel attachment point\"},{\"id\":\"laces\",\"concept\":\"Laces\"},{\"id\":\"hang_heel\",\"concept\":\"Hanging by heel from wall support\"},{\"id\":\"hang_laces\",\"concept\":\"Hanging by laces from wall support\"},{\"id\":\"suspended\",\"concept\":\"Wall-mounted suspension\"},{\"id\":\"opening\",\"concept\":\"Accessible shoe opening\"},{\"id\":\"interior\",\"concept\":\"Shoe interior cavity\"},{\"id\":\"contain\",\"concept\":\"Containing small items\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"laces\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heel\",\"target\":\"hang_heel\",\"relation\":\"AFFORDS\"},{\"source\":\"laces\",\"target\":\"hang_laces\",\"relation\":\"AFFORDS\"},{\"source\":\"hang_heel\",\"target\":\"suspended\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hang_laces\",\"target\":\"suspended\",\"relation\":\"RESULTS_IN\"},{\"source\":\"suspended\",\"target\":\"opening\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"interior\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"interior\",\"target\":\"contain\",\"relation\":\"AFFORDS\"},{\"source\":\"opening\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"contain\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

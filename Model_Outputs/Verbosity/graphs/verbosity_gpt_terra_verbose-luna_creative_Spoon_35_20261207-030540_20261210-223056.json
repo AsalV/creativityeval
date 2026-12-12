@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_35_20261207-030540.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "Several spoons can be glued together, or attached to a heavy base, to form a distinctive and unconventional bookend. Once assembled, the resulting structure can be placed on a shelf beside a group of books, where its weight and shape can help hold the books in place and prevent them from shifting.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Bookend\"},{\"id\":\"gluing\",\"concept\":\"gluing spoons together\"},{\"id\":\"attaching\",\"concept\":\"attaching spoons to a heavy base\"},{\"id\":\"structure\",\"concept\":\"assembled spoon structure\"},{\"id\":\"placement\",\"concept\":\"placing the structure beside books on a shelf\"},{\"id\":\"weight_shape\",\"concept\":\"weight and shape\"},{\"id\":\"holding\",\"concept\":\"holding books in place\"},{\"id\":\"preventing_shift\",\"concept\":\"preventing books from shifting\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"gluing\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"attaching\",\"relation\":\"AFFORDS\"},{\"source\":\"gluing\",\"target\":\"structure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"attaching\",\"target\":\"structure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"structure\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"structure\",\"target\":\"weight_shape\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"placement\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"weight_shape\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"holding\",\"target\":\"preventing_shift\",\"relation\":\"RESULTS_IN\"},{\"source\":\"preventing_shift\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

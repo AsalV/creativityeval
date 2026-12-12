@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_16_20261207-030451.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Book weight",
+      "explanation": "Place the spoon on top of an open page to help keep it flat and prevent it from lifting or turning while you read. This can be especially useful when consulting a recipe or reference book, allowing the desired page to remain open and visible while you work.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"downward_force\", \"concept\": \"Downward force\"},\n    {\"id\": \"page_flat\", \"concept\": \"Page remaining flat\"},\n    {\"id\": \"page_stable\", \"concept\": \"Page remaining stable\"},\n    {\"id\": \"use\", \"concept\": \"Book weight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"downward_force\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"downward_force\", \"target\": \"page_flat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"page_flat\", \"target\": \"page_stable\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"page_stable\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

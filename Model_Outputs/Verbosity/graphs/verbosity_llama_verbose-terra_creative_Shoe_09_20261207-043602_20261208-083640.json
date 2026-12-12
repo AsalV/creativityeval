@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_09_20261207-043602.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted storage pocket",
+      "explanation": "A shoe can be repurposed as a simple wall-mounted storage pocket by hanging it from a wall hook, pegboard hook, or similar support. It may be suspended by its heel or by its laces, allowing the opening of the shoe to remain accessible. Once hung in place, the shoe’s interior can serve as a small container for items such as hand tools, work gloves, or assorted accessories.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"has_hook\", \"concept\": \"Wall hook\"},\n    {\"id\": \"has_pegboard_hook\", \"concept\": \"Pegboard hook\"},\n    {\"id\": \"has_laces\", \"concept\": \"Laces\"},\n    {\"id\": \"has_heel\", \"concept\": \"Heel\"},\n    {\"id\": \"suspended\", \"concept\": \"Suspension\"},\n    {\"id\": \"has_opening\", \"concept\": \"Opening\"},\n    {\"id\": \"is_accessible\", \"concept\": \"Accessibility\"},\n    {\"id\": \"has_interior\", \"concept\": \"Interior\"},\n    {\"id\": \"is_container\", \"concept\": \"Container\"},\n    {\"id\": \"use\", \"concept\": \"Wall-mounted storage pocket\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"has_laces\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"has_heel\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"has_laces\", \"target\": \"suspended\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"has_heel\", \"target\": \"suspended\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"has_hook\", \"target\": \"suspended\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"has_pegboard_hook\", \"target\": \"suspended\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"suspended\", \"target\": \"is_accessible\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"has_opening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"has_opening\", \"target\": \"is_accessible\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"is_accessible\", \"target\": \"is_container\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"has_interior\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"has_interior\", \"target\": \"is_container\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"is_container\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

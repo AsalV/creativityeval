@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_20_20261207-030056.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Hidden key holder",
+      "explanation": "Attach a strong magnet securely to a spare key, then position the key on a concealed metal surface where the magnet can hold it in place. Suitable locations include the underside of a metal railing or the interior of a steel utility box, allowing the key to remain hidden while staying attached to the metal surface.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Hidden key holder\"},\n    {\"id\": \"magnet_strength\", \"concept\": \"Strong magnetic field\"},\n    {\"id\": \"key_attachment\", \"concept\": \"Attachment to key\"},\n    {\"id\": \"metal_surface\", \"concept\": \"Metal surface\"},\n    {\"id\": \"concealment\", \"concept\": \"Concealed location\"},\n    {\"id\": \"magnetic_attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"key_holding\", \"concept\": \"Key holding in place\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnet_strength\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnet_strength\", \"target\": \"magnetic_attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"key_attachment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"key_attachment\", \"target\": \"key_holding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetic_attraction\", \"target\": \"key_holding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"metal_surface\", \"target\": \"magnetic_attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"concealment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"key_holding\", \"target\": \"concealment\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

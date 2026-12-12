@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_12_20261207-030033.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Lost-item finder",
+      "explanation": "Tie a strong magnet to a string or attach it to a telescoping handle, then sweep it across areas where small steel objects such as screws, needles, or keys may have fallen.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Lost-item finder\"},\n    {\"id\": \"string_or_handle\", \"concept\": \"Attachment to a string or handle\"},\n    {\"id\": \"sweeping_action\", \"concept\": \"Sweeping motion\"},\n    {\"id\": \"attraction_to_steel\", \"concept\": \"Attraction to steel objects\"},\n    {\"id\": \"steel_objects\", \"concept\": \"Presence of small steel objects\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attraction_to_steel\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attraction_to_steel\", \"target\": \"sweeping_action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"string_or_handle\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"string_or_handle\", \"target\": \"sweeping_action\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sweeping_action\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"steel_objects\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

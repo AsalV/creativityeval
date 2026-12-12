@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "gpt_terra_creative_Candle_02_20261118-210722.json",
+  "object": "Candle",
+  "generator_model": "gpt_terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency wax seal",
+      "explanation": "Melt a small amount of candle wax onto an envelope flap or folded note, then press a coin, button, or seal into the soft wax to create a decorative closure.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"soft_wax\", \"concept\": \"Soft Wax\"},\n    {\"id\": \"pressing\", \"concept\": \"Pressing\"},\n    {\"id\": \"decoration\", \"concept\": \"Decoration\"},\n    {\"id\": \"closure\", \"concept\": \"Closure\"},\n    {\"id\": \"use\", \"concept\": \"Emergency wax seal\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"soft_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soft_wax\", \"target\": \"pressing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pressing\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"decoration\", \"target\": \"closure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"closure\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stuck zipper lubricant",
+      "explanation": "Rub a candle lightly along both sides of a stubborn zipper. The wax reduces friction and can help the zipper slide more smoothly.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Stuck zipper lubricant\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"friction_reduction\", \"concept\": \"Friction reduction\"},\n    {\"id\": \"zipper_movement\", \"concept\": \"Zipper movement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"friction_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"friction_reduction\", \"target\": \"zipper_movement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"zipper_movement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Drawer slide smoother",
+      "explanation": "Apply candle wax to wooden drawer runners or the underside edges of a sticking drawer. The wax creates a slippery surface that helps it glide.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"slippery surface\", \"concept\": \"Slippery surface\"},\n    {\"id\": \"glide\", \"concept\": \"Glide\"},\n    {\"id\": \"use\", \"concept\": \"Drawer slide smoother\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"slippery surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"slippery surface\", \"target\": \"glide\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"glide\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Thread conditioner",
+      "explanation": "Pull sewing thread across a candle before hand-sewing. A thin wax coating makes the thread stronger, less likely to tangle, and easier to pass through fabric.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Thread conditioner\"},\n    {\"id\": \"wax_coating\", \"concept\": \"Thin wax coating\"},\n    {\"id\": \"thread_strength\", \"concept\": \"Thread strength\"},\n    {\"id\": \"tangling\", \"concept\": \"Tangling\"},\n    {\"id\": \"fabric_passage\", \"concept\": \"Passage through fabric\"},\n    {\"id\": \"thread\", \"concept\": \"Sewing thread\"},\n    {\"id\": \"pulling_thread\", \"concept\": \"Pulling thread across candle\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"pulling_thread\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pulling_thread\", \"target\": \"wax_coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"thread\", \"target\": \"pulling_thread\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"wax_coating\", \"target\": \"thread_strength\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"wax_coating\", \"target\": \"tangling\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"wax_coating\", \"target\": \"fabric_passage\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"thread_strength\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"tangling\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"fabric_passage\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Waterproofing for paper labels",
+      "explanation": "Rub a small amount of wax over a paper label or tag to make it more resistant to splashes. This works best for temporary labels rather than important documents.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"rubbing\", \"concept\": \"Rubbing\"},\n    {\"id\": \"label_coverage\", \"concept\": \"Label Coverage\"},\n    {\"id\": \"resistance_to_splashes\", \"concept\": \"Resistance to Splashes\"},\n    {\"id\": \"use\", \"concept\": \"Waterproofing for paper labels\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"rubbing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rubbing\", \"target\": \"label_coverage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"label_coverage\", \"target\": \"resistance_to_splashes\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"resistance_to_splashes\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fire starter coating",
+      "explanation": "Drip melted wax onto dry cotton, cardboard, or wood shavings. The wax extends the burn time, making the material easier to ignite as a fire starter.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Fire starter coating\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"dripping\", \"concept\": \"Dripping\"},\n    {\"id\": \"wax_on_material\", \"concept\": \"Wax on material\"},\n    {\"id\": \"extended_burn_time\", \"concept\": \"Extended burn time\"},\n    {\"id\": \"easier_ignition\", \"concept\": \"Easier ignition\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"dripping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"dripping\", \"target\": \"wax_on_material\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_on_material\", \"target\": \"extended_burn_time\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"extended_burn_time\", \"target\": \"easier_ignition\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"easier_ignition\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Squeaky hinge treatment",
+      "explanation": "Rub candle wax directly onto a hinge pin or moving metal contact point. The wax can temporarily reduce friction and quiet mild squeaks.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"friction_reduction\", \"concept\": \"Friction reduction\"},\n    {\"id\": \"quiet_squeak\", \"concept\": \"Quiet squeak\"},\n    {\"id\": \"rubbing\", \"concept\": \"Rubbing\"},\n    {\"id\": \"use\", \"concept\": \"Squeaky hinge treatment\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"rubbing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rubbing\", \"target\": \"friction_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"friction_reduction\", \"target\": \"quiet_squeak\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"quiet_squeak\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Crayon-style art medium",
+      "explanation": "Use colored candle wax like a crayon on textured paper, or melt small amounts onto a heat-safe surface to create encaustic-inspired artwork.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Colored wax\"},\n    {\"id\": \"texture\", \"concept\": \"Texture\"},\n    {\"id\": \"paper\", \"concept\": \"Textured paper\"},\n    {\"id\": \"drawing\", \"concept\": \"Drawing on paper\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"melting\", \"concept\": \"Melting wax\"},\n    {\"id\": \"surface\", \"concept\": \"Heat-safe surface\"},\n    {\"id\": \"artwork\", \"concept\": \"Encaustic-inspired artwork\"},\n    {\"id\": \"use\", \"concept\": \"Crayon-style art medium\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"drawing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"paper\", \"target\": \"drawing\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"paper\", \"target\": \"drawing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"texture\", \"target\": \"drawing\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"melting\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"melting\", \"target\": \"artwork\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"surface\", \"target\": \"artwork\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary screw-thread lubricant",
+      "explanation": "Rub wax onto the threads of a screw before driving it into wood. This can make insertion easier and reduce the chance of splitting delicate wood.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"rubbing\", \"concept\": \"Rubbing\"},\n    {\"id\": \"threads\", \"concept\": \"Threads\"},\n    {\"id\": \"lubrication\", \"concept\": \"Lubrication\"},\n    {\"id\": \"easier_insertion\", \"concept\": \"Easier Insertion\"},\n    {\"id\": \"reduced_splitting\", \"concept\": \"Reduced Splitting\"},\n    {\"id\": \"use\", \"concept\": \"Temporary screw-thread lubricant\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"rubbing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rubbing\", \"target\": \"threads\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"threads\", \"target\": \"lubrication\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lubrication\", \"target\": \"easier_insertion\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lubrication\", \"target\": \"reduced_splitting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"easier_insertion\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_splitting\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Camping light reflector",
+      "explanation": "Place a candle in front of a curved piece of foil or a shiny metal surface. The reflector directs more of the candlelight forward, making the small flame more useful for illumination.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Camping light reflector\"},\n    {\"id\": \"flame\", \"concept\": \"Candlelight\"},\n    {\"id\": \"reflector\", \"concept\": \"Curved shiny surface\"},\n    {\"id\": \"direction\", \"concept\": \"Direction of light\"},\n    {\"id\": \"illumination\", \"concept\": \"Illumination\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flame\", \"target\": \"illumination\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reflector\", \"target\": \"direction\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"direction\", \"target\": \"illumination\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"illumination\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

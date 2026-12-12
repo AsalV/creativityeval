@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_01_20261207-030414.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant label",
+      "explanation": "Write the name of the plant on the handle of the spoon, then place the spoon in the soil with its bowl end pushed downward. The exposed handle will display the plant name, allowing the spoon to serve as a durable marker for identifying the plant in the garden.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Plant label\"},{\"id\":\"handle\",\"concept\":\"Handle\"},{\"id\":\"writable_surface\",\"concept\":\"Writable surface\"},{\"id\":\"write_name\",\"concept\":\"Writing plant name\"},{\"id\":\"plant_name_inscription\",\"concept\":\"Plant name inscription\"},{\"id\":\"bowl_end\",\"concept\":\"Bowl end\"},{\"id\":\"push_downward\",\"concept\":\"Pushing downward\"},{\"id\":\"soil_insertion\",\"concept\":\"Spoon inserted in soil\"},{\"id\":\"exposed_handle\",\"concept\":\"Exposed handle\"},{\"id\":\"displayed_name\",\"concept\":\"Displayed plant name\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"writable_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"writable_surface\",\"target\":\"write_name\",\"relation\":\"AFFORDS\"},{\"source\":\"write_name\",\"target\":\"plant_name_inscription\",\"relation\":\"RESULTS_IN\"},{\"source\":\"plant_name_inscription\",\"target\":\"handle\",\"relation\":\"MODIFIES\"},{\"source\":\"obj\",\"target\":\"bowl_end\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl_end\",\"target\":\"push_downward\",\"relation\":\"AFFORDS\"},{\"source\":\"push_downward\",\"target\":\"soil_insertion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soil_insertion\",\"target\":\"exposed_handle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"plant_name_inscription\",\"target\":\"displayed_name\",\"relation\":\"RESULTS_IN\"},{\"source\":\"exposed_handle\",\"target\":\"displayed_name\",\"relation\":\"AFFORDS\"},{\"source\":\"displayed_name\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Pillow_02_20261118-210223.json",
+  "object": "Pillow",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Sleeping",
+      "explanation": "A pillow provides support and comfort for the head and neck while sleeping, promoting a restful and comfortable night's rest by maintaining proper spinal alignment.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"comfort\", \"concept\": \"comfort\"},\n    {\"id\": \"head_and_neck_support\", \"concept\": \"support for head and neck\"},\n    {\"id\": \"spinal_alignment\", \"concept\": \"proper spinal alignment\"},\n    {\"id\": \"restful_rest\", \"concept\": \"restful night's rest\"},\n    {\"id\": \"use\", \"concept\": \"Sleeping\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"comfort\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"head_and_neck_support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"comfort\", \"target\": \"restful_rest\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"head_and_neck_support\", \"target\": \"spinal_alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"spinal_alignment\", \"target\": \"restful_rest\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"restful_rest\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Propping up",
+      "explanation": "Pillows can be used to prop up the body while sitting or lying down, providing support and comfort for reading, watching TV, or relaxing.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"comfort\", \"concept\": \"comfort\"},\n    {\"id\": \"use\", \"concept\": \"Propping up\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative purposes",
+      "explanation": "Pillows can be used as decorative accents on beds, couches, and chairs, adding color, texture, and style to a room's decor.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"texture\", \"concept\": \"texture\"},\n    {\"id\": \"style\", \"concept\": \"style\"},\n    {\"id\": \"decor\", \"concept\": \"room's decor\"},\n    {\"id\": \"use\", \"concept\": \"Decorative purposes\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"color\", \"target\": \"decor\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"texture\", \"target\": \"decor\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"style\", \"target\": \"decor\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"decor\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Support during exercise",
+      "explanation": "Pillows can be used as a support or prop during certain exercises, such as yoga or Pilates, to help maintain proper form and prevent injury.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Support during exercise\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"prop\", \"concept\": \"Prop\"},\n    {\"id\": \"proper form\", \"concept\": \"Proper form\"},\n    {\"id\": \"injury prevention\", \"concept\": \"Injury prevention\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"prop\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"proper form\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prop\", \"target\": \"proper form\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"proper form\", \"target\": \"injury prevention\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"injury prevention\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Comfort during travel",
+      "explanation": "Travel pillows provide comfort and support for the head and neck during long trips, helping to reduce fatigue and discomfort.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Comfort during travel\"},\n    {\"id\": \"support\", \"concept\": \"Support for the head and neck\"},\n    {\"id\": \"reduce fatigue\", \"concept\": \"Reduce fatigue\"},\n    {\"id\": \"reduce discomfort\", \"concept\": \"Reduce discomfort\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"reduce fatigue\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"reduce discomfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduce fatigue\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"reduce discomfort\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

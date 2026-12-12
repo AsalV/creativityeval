@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_10_20261207-030302.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Percussion instrument",
+      "explanation": "Tap the sole, heel, and sides with your hands or sticks to produce different rhythms and tones.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Percussion instrument\"},\n    {\"id\": \"sole\", \"concept\": \"Sole\"},\n    {\"id\": \"heel\", \"concept\": \"Heel\"},\n    {\"id\": \"sides\", \"concept\": \"Sides\"},\n    {\"id\": \"tapping\", \"concept\": \"Tapping\"},\n    {\"id\": \"rhythms\", \"concept\": \"Rhythms\"},\n    {\"id\": \"tones\", \"concept\": \"Tones\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"heel\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"sides\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sole\", \"target\": \"tapping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"heel\", \"target\": \"tapping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sides\", \"target\": \"tapping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"tapping\", \"target\": \"rhythms\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tapping\", \"target\": \"tones\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rhythms\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"tones\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

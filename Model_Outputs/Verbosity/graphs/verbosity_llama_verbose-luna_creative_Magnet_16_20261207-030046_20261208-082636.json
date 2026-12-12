@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_16_20261207-030046.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic board-game pieces",
+      "explanation": "Small magnets can be attached to the undersides of game tokens, while the playing board is backed with metal. When the tokens are placed on the board, the magnets help hold them in position, making it less likely that they will shift during travel or move unintentionally when the board is set on a tilted playing surface.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic board-game pieces\"},\n    {\"id\": \"token_magnets\", \"concept\": \"Magnets attached to game tokens\"},\n    {\"id\": \"metal_backing\", \"concept\": \"Metal backing on the playing board\"},\n    {\"id\": \"magnetic_attraction\", \"concept\": \"Magnetic attraction between tokens and board\"},\n    {\"id\": \"token_stability\", \"concept\": \"Tokens held in position\"},\n    {\"id\": \"reduced_unintentional_movement\", \"concept\": \"Reduced unintentional movement of tokens\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"token_magnets\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"token_magnets\", \"target\": \"magnetic_attraction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_backing\", \"target\": \"magnetic_attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"magnetic_attraction\", \"target\": \"token_stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"token_stability\", \"target\": \"reduced_unintentional_movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_unintentional_movement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

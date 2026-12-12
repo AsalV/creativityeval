@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Shoe_32_20261207-030359.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Gift Container",
+      "explanation": "A shoe can be used as a unique gift container by filling it with small gifts, candies, or other treats and presenting it as a surprise.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"cavity\",\"concept\":\"Interior cavity\"},{\"id\":\"fill\",\"concept\":\"Filling with small gifts, candies, or other treats\"},{\"id\":\"filled\",\"concept\":\"Filled shoe\"},{\"id\":\"present\",\"concept\":\"Presenting the filled shoe\"},{\"id\":\"use\",\"concept\":\"Gift Container\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"cavity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"cavity\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"filled\",\"relation\":\"RESULTS_IN\"},{\"source\":\"filled\",\"target\":\"present\",\"relation\":\"AFFORDS\"},{\"source\":\"present\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_06_20261207-043442.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Packing material",
+      "explanation": "When packing fragile belongings for a move, pillows and pillowcases can be used as soft protective material to help cushion the items inside a box. Fragile objects can be wrapped in pillowcases, which adds a layer of padding around them, or they can be placed in a box and surrounded with pillows. The soft cushioning provided by the pillows helps fill the space around the items and offers protection while the box is being moved.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"soft\", \"concept\": \"Softness\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"filling_space\", \"concept\": \"Filling space\"},\n    {\"id\": \"protection\", \"concept\": \"Protection\"},\n    {\"id\": \"use\", \"concept\": \"Packing material\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"soft\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"soft\", \"target\": \"cushioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cushioning\", \"target\": \"filling_space\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cushioning\", \"target\": \"protection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"filling_space\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"protection\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_11_20261207-030204.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Knee pad for gardening",
+      "explanation": "Place the pillow on the ground and kneel on it while planting, weeding, or harvesting to cushion your knees and reduce strain.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Knee pad for gardening\"},\n    {\"id\": \"placed_on_ground\", \"concept\": \"Being on the ground\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning effect\"},\n    {\"id\": \"kneeling\", \"concept\": \"Kneeling action\"},\n    {\"id\": \"reduced_strain\", \"concept\": \"Reduced strain on knees\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placed_on_ground\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placed_on_ground\", \"target\": \"kneeling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"kneeling\", \"target\": \"cushioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cushioning\", \"target\": \"reduced_strain\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_strain\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

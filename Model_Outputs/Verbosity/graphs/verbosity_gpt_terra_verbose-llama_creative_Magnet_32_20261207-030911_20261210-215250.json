@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Magnet_32_20261207-030911.json",
+  "object": "Magnet",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic whiteboard",
+      "explanation": "By affixing a sheet of metal to a suitable surface and subsequently attaching a white, writable material to the metal sheet, an individual can create a functional and versatile writing surface, thereby repurposing the metal sheet as a makeshift whiteboard. The metal sheet, being ferromagnetic in nature, can then be utilized in conjunction with magnets to securely hold various notes, reminders, or other documents in place, effectively keeping them visible and within easy reference, thus facilitating organization and communication.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic whiteboard\"},{\"id\":\"affix_metal\",\"concept\":\"affixing a metal sheet to a surface\"},{\"id\":\"metal_fixed\",\"concept\":\"metal sheet fixed to a surface\"},{\"id\":\"attach_writable\",\"concept\":\"attaching writable material to the metal sheet\"},{\"id\":\"writable_surface\",\"concept\":\"white writable surface\"},{\"id\":\"ferromagnetism\",\"concept\":\"ferromagnetism\"},{\"id\":\"magnetic_attachment\",\"concept\":\"magnetic attachment\"},{\"id\":\"document_retention\",\"concept\":\"holding documents in place\"},{\"id\":\"document_visibility\",\"concept\":\"visible documents\"}],\"edges\":[{\"source\":\"affix_metal\",\"target\":\"metal_fixed\",\"relation\":\"RESULTS_IN\"},{\"source\":\"metal_fixed\",\"target\":\"attach_writable\",\"relation\":\"AFFORDS\"},{\"source\":\"attach_writable\",\"target\":\"writable_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"writable_surface\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"magnetic_attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"ferromagnetism\",\"target\":\"magnetic_attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"magnetic_attachment\",\"target\":\"document_retention\",\"relation\":\"RESULTS_IN\"},{\"source\":\"document_retention\",\"target\":\"document_visibility\",\"relation\":\"RESULTS_IN\"},{\"source\":\"document_visibility\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

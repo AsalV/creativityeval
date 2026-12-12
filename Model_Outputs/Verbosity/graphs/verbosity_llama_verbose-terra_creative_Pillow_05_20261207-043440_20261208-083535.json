@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_05_20261207-043440.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Photography prop",
+      "explanation": "Use the pillow as a versatile photography prop by incorporating it into the scene as a soft background element, a posing aid, or a supportive surface. It can be arranged behind or around the subject to add softness and visual interest to the composition, or positioned to help products, pets, or portrait subjects rest comfortably and remain supported during the photograph.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"softness\", \"concept\": \"softness\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"arranging\", \"concept\": \"arranging\"},\n    {\"id\": \"positioning\", \"concept\": \"positioning\"},\n    {\"id\": \"visual interest\", \"concept\": \"visual interest\"},\n    {\"id\": \"comfort\", \"concept\": \"comfort\"},\n    {\"id\": \"use\", \"concept\": \"photography prop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"arranging\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"positioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"arranging\", \"target\": \"visual interest\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioning\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visual interest\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

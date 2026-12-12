@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_26_20261207-043354.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic fishing game",
+      "explanation": "To create a simple magnetic fishing game, attach paperclips to cardboard or paper fish so that each fish has a small metal piece that can be attracted by a magnet. Then tie a magnet securely to the end of a string to serve as the fishing hook. Players can lower the magnet toward the fish and lift them when the magnet connects with a paperclip. This allows the fish to be “caught” without using any sharp hooks, making the activity a simple alternative to traditional hook-based fishing games.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic fishing game\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"paperclip_attached\", \"concept\": \"Paperclip attached to fish\"},\n    {\"id\": \"magnet_tied_to_string\", \"concept\": \"Magnet tied to string\"},\n    {\"id\": \"magnet_lowered\", \"concept\": \"Magnet lowered toward fish\"},\n    {\"id\": \"magnetic_connection\", \"concept\": \"Magnetic connection with paperclip\"},\n    {\"id\": \"fish_lifted\", \"concept\": \"Fish lifted\"},\n    {\"id\": \"no_sharp_hooks\", \"concept\": \"No sharp hooks used\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"magnetic_connection\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"paperclip_attached\", \"target\": \"magnetic_connection\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"magnet_tied_to_string\", \"target\": \"magnet_lowered\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"magnet_lowered\", \"target\": \"magnetic_connection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetic_connection\", \"target\": \"fish_lifted\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fish_lifted\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"no_sharp_hooks\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"magnet_tied_to_string\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"no_sharp_hooks\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

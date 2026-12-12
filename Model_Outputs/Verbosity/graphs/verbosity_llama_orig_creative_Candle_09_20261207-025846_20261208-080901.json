@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_09_20261207-025846.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Thread conditioner",
+      "explanation": "Pull sewing thread lightly across a piece of cooled candle wax. The coating reduces tangling, adds strength, and helps the thread pass through fabric more smoothly.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Cooled candle wax\"},\n    {\"id\": \"coating\", \"concept\": \"Wax coating on thread\"},\n    {\"id\": \"reduced_tangling\", \"concept\": \"Reduced tangling\"},\n    {\"id\": \"added_strength\", \"concept\": \"Added strength\"},\n    {\"id\": \"smooth_passage\", \"concept\": \"Smooth passage through fabric\"},\n    {\"id\": \"use\", \"concept\": \"Thread conditioner\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax\", \"target\": \"coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"coating\", \"target\": \"reduced_tangling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"coating\", \"target\": \"added_strength\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"coating\", \"target\": \"smooth_passage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_tangling\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"added_strength\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"smooth_passage\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

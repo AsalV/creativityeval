@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_32_20261207-025945.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency Signal",
+      "explanation": "A candle can be used as a signal for help in emergency situations, especially at night or in low-visibility conditions, as the flame can be seen from a distance.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"visibility\", \"concept\": \"Visibility at a distance\"},\n    {\"id\": \"use\", \"concept\": \"Emergency Signal\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flame\", \"target\": \"visibility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visibility\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

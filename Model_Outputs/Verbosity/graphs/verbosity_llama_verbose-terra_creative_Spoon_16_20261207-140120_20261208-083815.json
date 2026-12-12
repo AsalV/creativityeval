@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_16_20261207-140120.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Book weight",
+      "explanation": "A spoon can be placed across an open page to help keep the page lying flat while you read. Its weight can prevent the page from curling upward or closing on its own, making it useful when you need to keep a particular section visible. This can be especially handy when following a recipe in a cookbook or consulting information in a reference book, since the spoon allows the page to remain open while you work.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"placed_across_page\", \"concept\": \"Placed across page\"},\n    {\"id\": \"page_lies_flat\", \"concept\": \"Page lies flat\"},\n    {\"id\": \"prevents_curling\", \"concept\": \"Prevents curling\"},\n    {\"id\": \"page_remains_open\", \"concept\": \"Page remains open\"},\n    {\"id\": \"use\", \"concept\": \"Book weight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"placed_across_page\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placed_across_page\", \"target\": \"page_lies_flat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"weight\", \"target\": \"prevents_curling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevents_curling\", \"target\": \"page_remains_open\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"page_remains_open\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

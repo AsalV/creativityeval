@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_34_20261207-030404.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Robot Body",
+      "explanation": "A shoe can be used as the body of a DIY robot by decorating it, attaching motors and other components, and programming it to perform various tasks.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Robot Body\"},\n    {\"id\": \"decoration\", \"concept\": \"Decoration\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment of Motors and Components\"},\n    {\"id\": \"programming\", \"concept\": \"Programming\"},\n    {\"id\": \"task performance\", \"concept\": \"Task Performance\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"decoration\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"decoration\", \"target\": \"attachment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attachment\", \"target\": \"programming\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"programming\", \"target\": \"task performance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"task performance\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

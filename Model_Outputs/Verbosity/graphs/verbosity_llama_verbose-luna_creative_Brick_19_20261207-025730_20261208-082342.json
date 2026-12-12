@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_19_20261207-025730.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Furniture leveler",
+      "explanation": "Place a brick beneath the leg or lower portion of a piece of outdoor furniture that sits too low or rests unevenly. The brick provides a firm support that raises the furniture and helps stabilize it when the furniture is positioned on an irregular surface.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"firm_support\", \"concept\": \"firm support\"},\n    {\"id\": \"raised_position\", \"concept\": \"raised position\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"use\", \"concept\": \"Furniture leveler\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"firm_support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"firm_support\", \"target\": \"raised_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"raised_position\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

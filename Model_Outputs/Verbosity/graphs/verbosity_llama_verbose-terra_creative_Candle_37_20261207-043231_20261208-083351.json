@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_37_20261207-043231.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Heat for craft projects",
+      "explanation": "A candle can provide a small, focused source of heat that may be useful for certain craft projects. The flame’s heat can be used to soften or melt materials such as wax, glue, or other heat-responsive substances, making them easier to shape, apply, combine, or manipulate during the creative process. For example, a candle may be used when working on encaustic painting, where melted wax is applied as part of the artwork, or when creating wax sculptures that require the material to be softened and formed into different shapes.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"softening\", \"concept\": \"Softening\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"manipulation\", \"concept\": \"Manipulation\"},\n    {\"id\": \"use\", \"concept\": \"Heat for craft projects\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flame\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"softening\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"melting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"softening\", \"target\": \"manipulation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"manipulation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"manipulation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

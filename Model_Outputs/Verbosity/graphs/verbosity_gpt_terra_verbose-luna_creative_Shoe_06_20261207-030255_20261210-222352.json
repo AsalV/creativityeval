@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_06_20261207-030255.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Improvised phone stand",
+      "explanation": "A shoe can be used as a simple improvised stand for a phone by positioning the device against the shoe’s heel, which can provide support and help keep it upright. Alternatively, the phone may be placed inside the shoe’s opening and angled so that the shoe holds it in a stable viewing position. This allows the screen to remain visible without requiring someone to hold the phone continuously, creating a basic hands-free setup for viewing.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"improvised phone stand\"},{\"id\":\"heel\",\"concept\":\"heel\"},{\"id\":\"phone_against_heel\",\"concept\":\"phone positioning against heel\"},{\"id\":\"phone_support\",\"concept\":\"phone support\"},{\"id\":\"upright_phone\",\"concept\":\"upright phone orientation\"},{\"id\":\"shoe_opening\",\"concept\":\"shoe opening\"},{\"id\":\"phone_inside_opening\",\"concept\":\"phone placement inside opening\"},{\"id\":\"phone_angle\",\"concept\":\"phone angling\"},{\"id\":\"stable_viewing_position\",\"concept\":\"stable phone viewing position\"},{\"id\":\"visible_screen\",\"concept\":\"visible screen\"},{\"id\":\"no_hand_contact\",\"concept\":\"absence of continuous hand contact\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heel\",\"target\":\"phone_against_heel\",\"relation\":\"AFFORDS\"},{\"source\":\"phone_against_heel\",\"target\":\"phone_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"phone_support\",\"target\":\"upright_phone\",\"relation\":\"RESULTS_IN\"},{\"source\":\"upright_phone\",\"target\":\"visible_screen\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"shoe_opening\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"shoe_opening\",\"target\":\"phone_inside_opening\",\"relation\":\"AFFORDS\"},{\"source\":\"shoe_opening\",\"target\":\"phone_angle\",\"relation\":\"AFFORDS\"},{\"source\":\"phone_inside_opening\",\"target\":\"stable_viewing_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"phone_angle\",\"target\":\"stable_viewing_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stable_viewing_position\",\"target\":\"visible_screen\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stable_viewing_position\",\"target\":\"no_hand_contact\",\"relation\":\"RESULTS_IN\"},{\"source\":\"visible_screen\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"no_hand_contact\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

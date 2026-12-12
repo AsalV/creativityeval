@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_16_20261207-030218.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "Position the pillow firmly beneath the bottom edge of a lightweight door, or snugly against one side of it, so that the pillow helps hold the door in an open position. Because the pillow provides a soft barrier between the door and the floor, it can keep the door from moving while also helping to prevent scratches on the flooring.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"n1\",\"concept\":\"softness\"},{\"id\":\"n2\",\"concept\":\"pillow positioned beneath the bottom edge or against one side of the door\"},{\"id\":\"n3\",\"concept\":\"soft barrier between door and floor\"},{\"id\":\"n4\",\"concept\":\"door movement prevented\"},{\"id\":\"n5\",\"concept\":\"flooring scratches prevented\"},{\"id\":\"use\",\"concept\":\"hold door in open position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

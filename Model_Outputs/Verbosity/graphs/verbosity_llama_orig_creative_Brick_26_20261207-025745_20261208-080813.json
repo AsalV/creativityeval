@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_26_20261207-025745.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Cooking surface stabilizer",
+      "explanation": "Place bricks under the legs of a portable grill or outdoor table on uneven ground to level and stabilize it.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"uneven_ground\", \"concept\": \"uneven ground\"},\n    {\"id\": \"portable_grill\", \"concept\": \"portable grill\"},\n    {\"id\": \"legs\", \"concept\": \"legs\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"levelness\", \"concept\": \"levelness\"},\n    {\"id\": \"placement_under_legs\", \"concept\": \"placement under legs\"},\n    {\"id\": \"use\", \"concept\": \"cooking surface stabilizer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement_under_legs\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement_under_legs\", \"target\": \"levelness\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"levelness\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"portable_grill\", \"target\": \"legs\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"legs\", \"target\": \"placement_under_legs\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"uneven_ground\", \"target\": \"placement_under_legs\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

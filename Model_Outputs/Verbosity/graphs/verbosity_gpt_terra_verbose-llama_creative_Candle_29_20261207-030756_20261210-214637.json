@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Candle_29_20261207-030756.json",
+  "object": "Candle",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Air Purifier",
+      "explanation": "The utilization of a candle as a means of air purification is a notion grounded in the inherent properties of certain types of wax from which these candles are crafted, notably those fashioned from the wax produced by bees. Upon being subjected to the combustion process, these particular candles have been observed to emit negative ions into the surrounding atmosphere. The release of these negatively charged particles serves to facilitate the purification of the air by virtue of their electrostatic attraction to various airborne pollutants, which, upon being drawn to and subsequently trapped by the negative ions, are effectively removed from the ambient air, thereby contributing to an overall improvement in air quality.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Air Purifier\"},{\"id\":\"beeswax\",\"concept\":\"beeswax composition\"},{\"id\":\"combustion\",\"concept\":\"combustion\"},{\"id\":\"negative_ion_emission\",\"concept\":\"negative ion emission\"},{\"id\":\"electrostatic_attraction\",\"concept\":\"electrostatic attraction\"},{\"id\":\"pollutant_trapping\",\"concept\":\"pollutant trapping\"},{\"id\":\"pollutant_removal\",\"concept\":\"pollutant removal\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"beeswax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"combustion\",\"relation\":\"AFFORDS\"},{\"source\":\"combustion\",\"target\":\"negative_ion_emission\",\"relation\":\"RESULTS_IN\"},{\"source\":\"negative_ion_emission\",\"target\":\"electrostatic_attraction\",\"relation\":\"AFFORDS\"},{\"source\":\"electrostatic_attraction\",\"target\":\"pollutant_trapping\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pollutant_trapping\",\"target\":\"pollutant_removal\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pollutant_removal\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

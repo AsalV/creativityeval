@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_24_20261207-025740.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden border",
+      "explanation": "Partially bury bricks along the edge of a flower bed or path to create a durable boundary that helps contain soil and mulch.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Garden border\"},\n    {\"id\": \"buried_state\", \"concept\": \"Partially buried\"},\n    {\"id\": \"edge_alignment\", \"concept\": \"Along the edge\"},\n    {\"id\": \"boundary_creation\", \"concept\": \"Create a boundary\"},\n    {\"id\": \"durability\", \"concept\": \"Durable\"},\n    {\"id\": \"soil_containment\", \"concept\": \"Contain soil\"},\n    {\"id\": \"mulch_containment\", \"concept\": \"Contain mulch\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"buried_state\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"buried_state\", \"target\": \"edge_alignment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"edge_alignment\", \"target\": \"boundary_creation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"boundary_creation\", \"target\": \"soil_containment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"boundary_creation\", \"target\": \"mulch_containment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"durability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"durability\", \"target\": \"boundary_creation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"boundary_creation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

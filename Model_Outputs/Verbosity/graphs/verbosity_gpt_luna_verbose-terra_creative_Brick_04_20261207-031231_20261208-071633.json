@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_04_20261207-031231.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant stand",
+      "explanation": "Arrange several bricks in stable stacks to create solid, sturdy supports on either side of the area where the plants will sit. Once the brick supports are positioned securely, place a flat board or tray across the top of them to form an elevated surface. Potted plants can then be placed on this raised platform, using the bricks and board together as a simple plant stand.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"stacking\",\"concept\":\"stable stacking\"},{\"id\":\"supports\",\"concept\":\"solid sturdy supports\"},{\"id\":\"board_placement\",\"concept\":\"placing a flat spanning surface across supports\"},{\"id\":\"elevated_surface\",\"concept\":\"elevated surface\"},{\"id\":\"plant_placement\",\"concept\":\"placing potted plants\"},{\"id\":\"use\",\"concept\":\"Plant stand\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"stacking\",\"relation\":\"AFFORDS\"},{\"source\":\"stacking\",\"target\":\"supports\",\"relation\":\"RESULTS_IN\"},{\"source\":\"supports\",\"target\":\"board_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"board_placement\",\"target\":\"elevated_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"elevated_surface\",\"target\":\"plant_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"plant_placement\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

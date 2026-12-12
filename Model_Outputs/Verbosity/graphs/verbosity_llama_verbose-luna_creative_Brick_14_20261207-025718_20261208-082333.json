@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_14_20261207-025718.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY solar oven support",
+      "explanation": "Bricks can serve as sturdy, heat-resistant supports in a simple DIY solar oven. Arrange them to hold a dark-colored cooking container securely above the base, or use them to support reflective panels at the desired height and angle. Their weight helps keep the setup stable while the container or panels are positioned to make effective use of the available sunlight.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"DIY solar oven support\"},\n    {\"id\": \"sturdiness\", \"concept\": \"sturdiness\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"heat resistance\"},\n    {\"id\": \"weight\", \"concept\": \"weight\"},\n    {\"id\": \"supporting_container\", \"concept\": \"supporting container\"},\n    {\"id\": \"supporting_panels\", \"concept\": \"supporting panels\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"effective_sunlight_use\", \"concept\": \"effective use of sunlight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sturdiness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sturdiness\", \"target\": \"supporting_container\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sturdiness\", \"target\": \"supporting_panels\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"supporting_container\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"supporting_panels\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"weight\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"effective_sunlight_use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"effective_sunlight_use\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

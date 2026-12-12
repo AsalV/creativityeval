@@ -1,0 +1,63 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Spoon_10_20261119-030443.json",
+  "object": "Spoon",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating food",
+      "explanation": "A spoon holds solid or semi-solid food in its bowl so it can be lifted to the mouth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"n1\",\"concept\":\"Concave bowl\"},{\"id\":\"n2\",\"concept\":\"Holding solid or semi-solid food\"},{\"id\":\"n3\",\"concept\":\"Lifting food to the mouth\"},{\"id\":\"use\",\"concept\":\"Eating food\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Eating soup and other liquids",
+      "explanation": "The curved bowl of a spoon contains liquid while it is carried from a bowl or cup to the mouth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Eating soup and other liquids\"},{\"id\":\"bowl\",\"concept\":\"Curved bowl\"},{\"id\":\"contains\",\"concept\":\"Liquid containment\"},{\"id\":\"carried\",\"concept\":\"Carrying liquid from a bowl or cup to the mouth\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"contains\",\"relation\":\"AFFORDS\"},{\"source\":\"contains\",\"target\":\"carried\",\"relation\":\"AFFORDS\"},{\"source\":\"carried\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring beverages",
+      "explanation": "Moving a spoon through a drink mixes ingredients such as sugar, cream, or powdered flavoring evenly.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Stirring beverages\"},{\"id\":\"n1\",\"concept\":\"Moving through a drink\"},{\"id\":\"n2\",\"concept\":\"Mixing ingredients evenly\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "Measuring spoons have standardized volumes, allowing ingredients to be added in consistent quantities.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"p1\",\"concept\":\"standardized volume\"},{\"id\":\"a1\",\"concept\":\"adding ingredients in consistent quantities\"},{\"id\":\"use\",\"concept\":\"Measuring ingredients\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Serving food",
+      "explanation": "Serving spoons are used to scoop and transfer foods such as vegetables, rice, or sauces from a serving dish to a plate.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Serving food\"},{\"id\":\"n1\",\"concept\":\"Spoon has a bowl-shaped end\"},{\"id\":\"n2\",\"concept\":\"Bowl-shaped end holds food\"},{\"id\":\"n3\",\"concept\":\"Spoon scoops food\"},{\"id\":\"n4\",\"concept\":\"Spoon transfers food from a serving dish to a plate\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Mixing ingredients",
+      "explanation": "A spoon can combine ingredients in a bowl by pushing and folding them together.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"n1\",\"concept\":\"Ingredients in a bowl\"},{\"id\":\"n2\",\"concept\":\"Pushing ingredients\"},{\"id\":\"n3\",\"concept\":\"Folding ingredients\"},{\"id\":\"n4\",\"concept\":\"Combined ingredients\"},{\"id\":\"use\",\"concept\":\"Mixing ingredients\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n1\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n1\",\"relation\":\"MODIFIES\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scooping and portioning",
+      "explanation": "The bowl of a spoon can lift small amounts of foods such as cereal, yogurt, spices, or condiments.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"bowl\",\"concept\":\"concave bowl\"},{\"id\":\"lift\",\"concept\":\"lifting small amounts of food\"},{\"id\":\"use\",\"concept\":\"Scooping and portioning\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"lift\",\"relation\":\"AFFORDS\"},{\"source\":\"lift\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tasting food while cooking",
+      "explanation": "A spoon allows a cook to take a small sample to check flavor, texture, or seasoning.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Tasting food while cooking\"},{\"id\":\"n1\",\"concept\":\"Scooping a small sample of food\"},{\"id\":\"n2\",\"concept\":\"Small food sample held on spoon\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Spreading soft foods",
+      "explanation": "The back of a spoon can smooth and spread soft foods such as butter, jam, frosting, or sauces.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"back_surface\",\"concept\":\"back surface\"},{\"id\":\"smooth_soft_foods\",\"concept\":\"smoothing soft foods\"},{\"id\":\"use\",\"concept\":\"Spreading soft foods\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"back_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"back_surface\",\"target\":\"smooth_soft_foods\",\"relation\":\"AFFORDS\"},{\"source\":\"smooth_soft_foods\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

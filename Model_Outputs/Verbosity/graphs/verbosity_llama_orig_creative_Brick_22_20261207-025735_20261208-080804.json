@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_22_20261207-025735.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Birdbath Pedestal",
+      "explanation": "Stack stable bricks beneath a shallow bowl to raise it into a simple birdbath, ensuring the stack is level and secure.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Birdbath Pedestal\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"stack\", \"concept\": \"stacking\"},\n    {\"id\": \"levelness\", \"concept\": \"levelness\"},\n    {\"id\": \"security\", \"concept\": \"security\"},\n    {\"id\": \"height\", \"concept\": \"height\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"stability\", \"target\": \"stack\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stack\", \"target\": \"height\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stack\", \"target\": \"levelness\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stack\", \"target\": \"security\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"levelness\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"height\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"security\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_07_20261207-030258.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Weighted bookend",
+      "explanation": "Fill the shoe with sand, pebbles, or another suitably heavy material so that it gains enough weight and stability to serve as a bookend. Once filled, place the shoe beside a row of books, where its added weight can help hold the books upright and prevent them from tipping over.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Weighted bookend\"},{\"id\":\"n1\",\"concept\":\"Filling shoe with heavy material\"},{\"id\":\"n2\",\"concept\":\"Filled shoe\"},{\"id\":\"n3\",\"concept\":\"Added weight\"},{\"id\":\"n4\",\"concept\":\"Added stability\"},{\"id\":\"n5\",\"concept\":\"Placing shoe beside row of books\"},{\"id\":\"n6\",\"concept\":\"Books held upright\"},{\"id\":\"n7\",\"concept\":\"Books prevented from tipping over\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n7\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n7\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_05_20261207-025656.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Outdoor cooking weight",
+      "explanation": "A clean brick can be repurposed as a simple outdoor cooking weight by wrapping it securely in foil or placing it inside a heat-safe container. Once prepared in this way, it can be set on top of sandwiches to press them while they cook, used to flatten other food, or placed on a grill cover to help weigh it down.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"clean\", \"concept\": \"clean\"},\n    {\"id\": \"wrapped\", \"concept\": \"wrapped in foil\"},\n    {\"id\": \"in_container\", \"concept\": \"inside a heat-safe container\"},\n    {\"id\": \"prepared\", \"concept\": \"prepared for cooking weight use\"},\n    {\"id\": \"weight\", \"concept\": \"heavy\"},\n    {\"id\": \"pressing\", \"concept\": \"pressing down\"},\n    {\"id\": \"flattening\", \"concept\": \"flattening food\"},\n    {\"id\": \"holding_down\", \"concept\": \"holding down grill cover\"},\n    {\"id\": \"use\", \"concept\": \"outdoor cooking weight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"clean\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"clean\", \"target\": \"wrapped\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"clean\", \"target\": \"in_container\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wrapped\", \"target\": \"prepared\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"in_container\", \"target\": \"prepared\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"prepared\", \"target\": \"pressing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"prepared\", \"target\": \"flattening\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"prepared\", \"target\": \"holding_down\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pressing\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"flattening\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"holding_down\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

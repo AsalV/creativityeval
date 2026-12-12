@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Spoon_15_20261119-030513.json",
+  "object": "Spoon",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating food",
+      "explanation": "A spoon holds small or liquid foods so they can be lifted from a bowl or plate and brought to the mouth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"bowl_shape\",\"concept\":\"Bowl-shaped cavity\"},{\"id\":\"holding_food\",\"concept\":\"Holding small or liquid food\"},{\"id\":\"lifting_food\",\"concept\":\"Lifting food from a bowl or plate\"},{\"id\":\"bringing_food\",\"concept\":\"Bringing food to the mouth\"},{\"id\":\"use\",\"concept\":\"Eating food\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl_shape\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl_shape\",\"target\":\"holding_food\",\"relation\":\"AFFORDS\"},{\"source\":\"holding_food\",\"target\":\"lifting_food\",\"relation\":\"AFFORDS\"},{\"source\":\"lifting_food\",\"target\":\"bringing_food\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bringing_food\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Eating soup",
+      "explanation": "Its bowl-shaped end collects broth and pieces of food, allowing them to be consumed without spilling.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Eating soup\"},{\"id\":\"n1\",\"concept\":\"Bowl-shaped end\"},{\"id\":\"n2\",\"concept\":\"Collects broth and pieces of food\"},{\"id\":\"n3\",\"concept\":\"Broth and pieces of food held without spilling\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring beverages",
+      "explanation": "Moving the spoon through a drink circulates the liquid and evenly distributes ingredients such as sugar, milk, or cream.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"move\",\"concept\":\"Moving the spoon through the drink\"},{\"id\":\"circulate\",\"concept\":\"Circulation of the liquid\"},{\"id\":\"distribute\",\"concept\":\"Even distribution of ingredients\"},{\"id\":\"use\",\"concept\":\"Stirring beverages\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"move\",\"relation\":\"AFFORDS\"},{\"source\":\"move\",\"target\":\"circulate\",\"relation\":\"RESULTS_IN\"},{\"source\":\"circulate\",\"target\":\"distribute\",\"relation\":\"RESULTS_IN\"},{\"source\":\"distribute\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "Measuring spoons provide standardized amounts, such as a teaspoon or tablespoon, for cooking and baking.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"p1\",\"concept\":\"standardized volume capacity\"},{\"id\":\"use\",\"concept\":\"Measuring ingredients\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Serving food",
+      "explanation": "A larger serving spoon carries portions of food from a shared dish to an individual plate.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"n1\",\"concept\":\"larger size\"},{\"id\":\"n2\",\"concept\":\"carrying portions of food\"},{\"id\":\"n3\",\"concept\":\"food transfer from a shared dish to an individual plate\"},{\"id\":\"use\",\"concept\":\"Serving food\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scooping ingredients",
+      "explanation": "The concave surface gathers loose or semi-liquid ingredients such as flour, sugar, sauces, or yogurt.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Scooping ingredients\"},{\"id\":\"n1\",\"concept\":\"Concave surface\"},{\"id\":\"n2\",\"concept\":\"Gathering ingredients\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Mixing ingredients",
+      "explanation": "A spoon can combine ingredients in a bowl by pushing and folding them together.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Mixing ingredients\"},{\"id\":\"push\",\"concept\":\"Pushing ingredients together\"},{\"id\":\"fold\",\"concept\":\"Folding ingredients together\"},{\"id\":\"combined\",\"concept\":\"Ingredients combined\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"push\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"fold\",\"relation\":\"AFFORDS\"},{\"source\":\"push\",\"target\":\"combined\",\"relation\":\"RESULTS_IN\"},{\"source\":\"fold\",\"target\":\"combined\",\"relation\":\"RESULTS_IN\"},{\"source\":\"combined\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tasting food",
+      "explanation": "A small amount of food can be placed on the spoon to check its flavor, texture, or seasoning.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"p1\",\"concept\":\"Concave food-holding surface\"},{\"id\":\"a1\",\"concept\":\"Placing a small amount of food on the spoon\"},{\"id\":\"s1\",\"concept\":\"Food positioned on the spoon\"},{\"id\":\"a2\",\"concept\":\"Checking flavor, texture, or seasoning\"},{\"id\":\"use\",\"concept\":\"Tasting food\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Feeding infants or others",
+      "explanation": "The small bowl of a spoon delivers manageable portions of soft or liquid food to another person.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"bowl\",\"concept\":\"small bowl\"},{\"id\":\"delivery\",\"concept\":\"delivering manageable portions of soft or liquid food to another person\"},{\"id\":\"use\",\"concept\":\"Feeding infants or others\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"delivery\",\"relation\":\"AFFORDS\"},{\"source\":\"delivery\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scraping food from containers",
+      "explanation": "The edge of a spoon can remove soft food, sauces, or residue from the sides and bottom of bowls or jars.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Scraping food from containers\"},{\"id\":\"edge\",\"concept\":\"Edge\"},{\"id\":\"soft_food\",\"concept\":\"Soft food\"},{\"id\":\"sauces\",\"concept\":\"Sauces\"},{\"id\":\"residue\",\"concept\":\"Residue\"},{\"id\":\"container_surfaces\",\"concept\":\"Sides and bottom of bowls or jars\"},{\"id\":\"remove\",\"concept\":\"Remove\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"edge\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"edge\",\"target\":\"remove\",\"relation\":\"AFFORDS\"},{\"source\":\"remove\",\"target\":\"soft_food\",\"relation\":\"MODIFIES\"},{\"source\":\"remove\",\"target\":\"sauces\",\"relation\":\"MODIFIES\"},{\"source\":\"remove\",\"target\":\"residue\",\"relation\":\"MODIFIES\"},{\"source\":\"container_surfaces\",\"target\":\"remove\",\"relation\":\"AFFORDS\"},{\"source\":\"remove\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

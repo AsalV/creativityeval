@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_01_20261207-025828.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wax seal maker",
+      "explanation": "Melt a small amount of wax from the candle and carefully place it onto the surface of an envelope, tag, or other craft project. While the wax is still soft and workable, press a textured object or stamp into it, allowing the texture to leave an impression. Once the wax has been pressed and shaped, it forms a decorative seal on the chosen surface.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"n1\",\"concept\":\"Meltable wax\"},{\"id\":\"n2\",\"concept\":\"Melt wax\"},{\"id\":\"n3\",\"concept\":\"Soft workable wax\"},{\"id\":\"n4\",\"concept\":\"Place wax on surface\"},{\"id\":\"n5\",\"concept\":\"Wax on craft surface\"},{\"id\":\"n6\",\"concept\":\"Press textured object into wax\"},{\"id\":\"n7\",\"concept\":\"Texture impression\"},{\"id\":\"n8\",\"concept\":\"Wax seal\"},{\"id\":\"use\",\"concept\":\"Wax seal maker\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"n5\",\"relation\":\"MODIFIES\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n7\",\"target\":\"n8\",\"relation\":\"MODIFIES\"},{\"source\":\"n5\",\"target\":\"n8\",\"relation\":\"MODIFIES\"},{\"source\":\"n8\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

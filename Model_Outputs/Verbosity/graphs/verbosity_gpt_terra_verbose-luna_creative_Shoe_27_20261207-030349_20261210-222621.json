@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_27_20261207-030349.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pet Toy",
+      "explanation": "A clean, old shoe can serve as a supervised chew toy or scent-based toy for certain pets. Its use should be monitored, and it may be made more engaging by placing a pet-safe treat or a piece of cloth inside it.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Pet Toy\"},{\"id\":\"clean_surface\",\"concept\":\"clean surface\"},{\"id\":\"material_wear\",\"concept\":\"material wear\"},{\"id\":\"internal_cavity\",\"concept\":\"internal cavity\"},{\"id\":\"pet_chewing\",\"concept\":\"pet chewing\"},{\"id\":\"treat_placement\",\"concept\":\"placing a pet-safe treat inside the shoe\"},{\"id\":\"cloth_placement\",\"concept\":\"placing a piece of cloth inside the shoe\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"material_wear\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"internal_cavity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"pet_chewing\",\"relation\":\"AFFORDS\"},{\"source\":\"pet_chewing\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"internal_cavity\",\"target\":\"treat_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"treat_placement\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"internal_cavity\",\"target\":\"cloth_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"cloth_placement\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

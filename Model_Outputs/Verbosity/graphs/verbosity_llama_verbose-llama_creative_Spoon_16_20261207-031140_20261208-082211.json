@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Spoon_16_20261207-031140.json",
+  "object": "Spoon",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Book weight",
+      "explanation": "By positioning a spoon upon the surface of an open page, one can effectively maintain the page in a flat and stable configuration, thereby facilitating an uninterrupted reading experience, particularly in situations where the text being consulted is of a utilitarian nature, such as a culinary recipe or a technical reference tome, whose contents are being actively referenced and applied in a practical context.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Book weight\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"surface contact\", \"concept\": \"Surface contact\"},\n    {\"id\": \"page stability\", \"concept\": \"Page stability\"},\n    {\"id\": \"flat configuration\", \"concept\": \"Flat configuration\"},\n    {\"id\": \"uninterrupted reading\", \"concept\": \"Uninterrupted reading\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"surface contact\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"surface contact\", \"target\": \"page stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"page stability\", \"target\": \"flat configuration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flat configuration\", \"target\": \"uninterrupted reading\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"uninterrupted reading\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

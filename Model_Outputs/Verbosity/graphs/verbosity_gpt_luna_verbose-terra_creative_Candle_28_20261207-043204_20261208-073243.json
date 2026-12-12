@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_28_20261207-043204.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pest Control",
+      "explanation": "A burning candle can help deter certain pests, particularly insects such as mosquitoes and moths, from remaining in or approaching a specific area. The heat produced by the flame, along with the smoke that may rise from the candle as it burns, can make the immediate surroundings less appealing to these insects. By placing and lighting a candle near an area where pests are unwanted, its smoke and warmth may help encourage them to stay away from that nearby space.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Pest Control\"},{\"id\":\"burning\",\"concept\":\"burning state\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"heat\",\"concept\":\"heat\"},{\"id\":\"smoke\",\"concept\":\"smoke\"},{\"id\":\"rising\",\"concept\":\"upward smoke movement\"},{\"id\":\"placement\",\"concept\":\"placement near target area\"},{\"id\":\"surroundings\",\"concept\":\"nearby surroundings\"},{\"id\":\"departure\",\"concept\":\"insect departure\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"burning\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"burning\",\"target\":\"flame\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flame\",\"target\":\"heat\",\"relation\":\"RESULTS_IN\"},{\"source\":\"burning\",\"target\":\"smoke\",\"relation\":\"RESULTS_IN\"},{\"source\":\"smoke\",\"target\":\"rising\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"surroundings\",\"relation\":\"RESULTS_IN\"},{\"source\":\"heat\",\"target\":\"surroundings\",\"relation\":\"MODIFIES\"},{\"source\":\"smoke\",\"target\":\"surroundings\",\"relation\":\"MODIFIES\"},{\"source\":\"surroundings\",\"target\":\"departure\",\"relation\":\"AFFORDS\"},{\"source\":\"departure\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

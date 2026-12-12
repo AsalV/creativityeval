@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Spoon_05_20261207-030420.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Cable organizer",
+      "explanation": "Wrap thin charging cables around the handle and secure them with a twist tie to prevent tangling.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"handle\", \"concept\": \"handle\"},\n    {\"id\": \"wrap\", \"concept\": \"wrapping\"},\n    {\"id\": \"cables\", \"concept\": \"thin charging cables\"},\n    {\"id\": \"twist_tie\", \"concept\": \"twist tie\"},\n    {\"id\": \"secure\", \"concept\": \"securing\"},\n    {\"id\": \"prevent_tangling\", \"concept\": \"prevent tangling\"},\n    {\"id\": \"use\", \"concept\": \"Cable organizer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"handle\", \"target\": \"wrap\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wrap\", \"target\": \"cables\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"cables\", \"target\": \"secure\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"twist_tie\", \"target\": \"secure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"secure\", \"target\": \"prevent_tangling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevent_tangling\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

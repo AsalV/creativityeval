@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_12_20261207-043610.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "To use a shoe as a simple doorstop, place it on the floor directly in front of the door so that the door rests against it rather than closing completely. Position the shoe firmly enough that it helps keep the door propped open. A heavier shoe is generally more effective for this purpose, since its added weight can provide better resistance and make it less likely to move when the door presses against it.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"doorstop\"},{\"id\":\"floor\",\"concept\":\"floor placement\"},{\"id\":\"front\",\"concept\":\"position in front of door\"},{\"id\":\"contact\",\"concept\":\"door contact with shoe\"},{\"id\":\"open\",\"concept\":\"door held open\"},{\"id\":\"weight\",\"concept\":\"added weight\"},{\"id\":\"resistance\",\"concept\":\"resistance to movement\"},{\"id\":\"press\",\"concept\":\"door pressing against shoe\"},{\"id\":\"movement\",\"concept\":\"shoe movement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"floor\",\"relation\":\"AFFORDS\"},{\"source\":\"floor\",\"target\":\"front\",\"relation\":\"RESULTS_IN\"},{\"source\":\"front\",\"target\":\"contact\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contact\",\"target\":\"open\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"weight\",\"target\":\"resistance\",\"relation\":\"RESULTS_IN\"},{\"source\":\"press\",\"target\":\"movement\",\"relation\":\"MODIFIES\"},{\"source\":\"resistance\",\"target\":\"movement\",\"relation\":\"MODIFIES\"},{\"source\":\"open\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

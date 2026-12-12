@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "llama_creative_Brick_02_20261118-190116.json",
+  "object": "Brick",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "A brick can be used as a bookend by placing it on either side of a row of books to keep them upright and organized.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Bookend\"},{\"id\":\"n1\",\"concept\":\"placed on either side of a row of books\"},{\"id\":\"n2\",\"concept\":\"books kept upright\"},{\"id\":\"n3\",\"concept\":\"books kept organized\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pest control",
+      "explanation": "In some gardens, a brick can be used to deter pests like slugs and snails by creating a barrier around plants that these pests don't like to cross.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Pest control\"},{\"id\":\"barrier\",\"concept\":\"barrier around plants\"},{\"id\":\"crossing\",\"concept\":\"pest crossing\"},{\"id\":\"deterrence\",\"concept\":\"pest deterrence\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"barrier\",\"relation\":\"AFFORDS\"},{\"source\":\"barrier\",\"target\":\"crossing\",\"relation\":\"MODIFIES\"},{\"source\":\"crossing\",\"target\":\"deterrence\",\"relation\":\"RESULTS_IN\"},{\"source\":\"deterrence\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop",
+      "explanation": "A brick can be used as a doorstop by placing it at the base of a door to prevent it from closing or to keep it open.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Doorstop\"},{\"id\":\"place_base\",\"concept\":\"placing at the base of a door\"},{\"id\":\"door_position\",\"concept\":\"door prevented from closing or kept open\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place_base\",\"relation\":\"AFFORDS\"},{\"source\":\"place_base\",\"target\":\"door_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"door_position\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Improvised dumbbell",
+      "explanation": "A brick can be used as a makeshift dumbbell for exercising by lifting it repeatedly to work out arm and hand muscles.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Improvised dumbbell\"},{\"id\":\"lift\",\"concept\":\"repeated lifting\"},{\"id\":\"muscle_load\",\"concept\":\"arm and hand muscle loading\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"lift\",\"relation\":\"AFFORDS\"},{\"source\":\"lift\",\"target\":\"muscle_load\",\"relation\":\"RESULTS_IN\"},{\"source\":\"muscle_load\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Edging for gardens",
+      "explanation": "Bricks can be used to create decorative edging for gardens and flower beds by arranging them along the borders.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"edging for gardens\"},{\"id\":\"arrange\",\"concept\":\"arranging along borders\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pathway material",
+      "explanation": "Bricks can be used to create pathways in gardens or yards by laying them out in a pattern and filling the gaps with sand or gravel.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Pathway material\"},{\"id\":\"action_laying\",\"concept\":\"laying bricks in a pattern\"},{\"id\":\"state_gaps\",\"concept\":\"gaps between bricks\"},{\"id\":\"action_filling\",\"concept\":\"filling gaps with sand or gravel\"},{\"id\":\"state_pathway\",\"concept\":\"pathway\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"action_laying\",\"relation\":\"AFFORDS\"},{\"source\":\"action_laying\",\"target\":\"state_gaps\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state_gaps\",\"target\":\"action_filling\",\"relation\":\"AFFORDS\"},{\"source\":\"action_filling\",\"target\":\"state_pathway\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state_pathway\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Anchor for outdoor furniture",
+      "explanation": "A brick can be used to weigh down outdoor furniture like picnic tables or umbrellas by tying or attaching the furniture to the brick.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Anchor for outdoor furniture\"},{\"id\":\"n1\",\"concept\":\"weight\"},{\"id\":\"n2\",\"concept\":\"tying or attaching furniture to brick\"},{\"id\":\"n3\",\"concept\":\"weighing down outdoor furniture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY art project material",
+      "explanation": "Bricks can be used as a material for creating art projects like mosaics or sculptures by painting or arranging them in creative ways.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"DIY art project material\"},{\"id\":\"material\",\"concept\":\"material\"},{\"id\":\"painting\",\"concept\":\"painting\"},{\"id\":\"arranging\",\"concept\":\"arranging\"},{\"id\":\"mosaics\",\"concept\":\"mosaics\"},{\"id\":\"sculptures\",\"concept\":\"sculptures\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"material\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"material\",\"target\":\"painting\",\"relation\":\"AFFORDS\"},{\"source\":\"material\",\"target\":\"arranging\",\"relation\":\"AFFORDS\"},{\"source\":\"painting\",\"target\":\"mosaics\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arranging\",\"target\":\"mosaics\",\"relation\":\"RESULTS_IN\"},{\"source\":\"painting\",\"target\":\"sculptures\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arranging\",\"target\":\"sculptures\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mosaics\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sculptures\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Support for plants",
+      "explanation": "A brick can be used to support plants that need staking by placing the brick near the base of the plant and tying the stem to it.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Support for plants\"},{\"id\":\"place\",\"concept\":\"placing near the base of the plant\"},{\"id\":\"position\",\"concept\":\"position near the base of the plant\"},{\"id\":\"tie\",\"concept\":\"tying the stem to the brick\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"place\",\"target\":\"position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"position\",\"target\":\"tie\",\"relation\":\"AFFORDS\"},{\"source\":\"tie\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fire pit component",
+      "explanation": "Bricks can be used to build a fire pit by arranging them in a circle and using them to contain the fire.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Fire pit component\"},{\"id\":\"n1\",\"concept\":\"arranging bricks in a circle\"},{\"id\":\"n2\",\"concept\":\"circular brick arrangement\"},{\"id\":\"n3\",\"concept\":\"containing fire\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_11_20261207-025708.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary workout weight",
+      "explanation": "Place a brick inside a sturdy bag or use it for controlled lifting exercises as a makeshift hand weight.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Temporary workout weight\"},\n    {\"id\": \"mass\", \"concept\": \"Mass\"},\n    {\"id\": \"lifting\", \"concept\": \"Lifting\"},\n    {\"id\": \"bag\", \"concept\": \"Bag\"},\n    {\"id\": \"containment\", \"concept\": \"Containment\"},\n    {\"id\": \"controlled_lifting\", \"concept\": \"Controlled lifting exercises\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"mass\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"mass\", \"target\": \"lifting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"lifting\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"containment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"bag\", \"target\": \"containment\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"containment\", \"target\": \"controlled_lifting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"controlled_lifting\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

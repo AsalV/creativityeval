@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_36_20261207-031359.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary anchor",
+      "explanation": "A brick can serve as a simple temporary anchor when there is a need to secure a rope, cord, or other line in place. Because it is relatively heavy and stable, a rope can be tied around or otherwise fastened to the brick so that the brick provides resistance against pulling or movement. This allows the brick to function as a convenient weighted object for holding a line in position for a short period of time.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Temporary anchor\"},{\"id\":\"heavy\",\"concept\":\"relative heaviness\"},{\"id\":\"stable\",\"concept\":\"stability\"},{\"id\":\"fasten_line\",\"concept\":\"fastening a line to the brick\"},{\"id\":\"resistance\",\"concept\":\"resistance to pulling or movement\"},{\"id\":\"hold_position\",\"concept\":\"holding a line in position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heavy\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"stable\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heavy\",\"target\":\"fasten_line\",\"relation\":\"AFFORDS\"},{\"source\":\"stable\",\"target\":\"fasten_line\",\"relation\":\"AFFORDS\"},{\"source\":\"fasten_line\",\"target\":\"resistance\",\"relation\":\"RESULTS_IN\"},{\"source\":\"resistance\",\"target\":\"hold_position\",\"relation\":\"AFFORDS\"},{\"source\":\"hold_position\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

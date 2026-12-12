@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_16_20261207-025905.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Creating temporary drawer dividers",
+      "explanation": "Melt the candle wax and pour it into shallow molds or into channels formed by folding pieces of foil. Allow the wax to cool and harden completely. Once solid, the resulting lightweight wax strips can be placed inside a drawer and used as temporary dividers to separate and organize small items.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"molten_wax\", \"concept\": \"Molten Wax\"},\n    {\"id\": \"pouring\", \"concept\": \"Pouring\"},\n    {\"id\": \"cooling\", \"concept\": \"Cooling\"},\n    {\"id\": \"solid_wax\", \"concept\": \"Solid Wax\"},\n    {\"id\": \"placement\", \"concept\": \"Placement\"},\n    {\"id\": \"dividing\", \"concept\": \"Dividing\"},\n    {\"id\": \"use\", \"concept\": \"Creating temporary drawer dividers\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"molten_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"molten_wax\", \"target\": \"pouring\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pouring\", \"target\": \"cooling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cooling\", \"target\": \"solid_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"solid_wax\", \"target\": \"placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement\", \"target\": \"dividing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"dividing\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

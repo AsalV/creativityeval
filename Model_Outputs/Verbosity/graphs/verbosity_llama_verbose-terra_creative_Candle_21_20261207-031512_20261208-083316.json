@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_21_20261207-031512.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Scented room freshener",
+      "explanation": "A scented candle can be used as a room freshener because, when it is warmed or lit and burned as intended, it releases its fragrance into the surrounding air. As the candle warms, the scent gradually spreads through the room, helping to make the space smell more pleasant. For safety, the candle should only be used according to its intended instructions, and a candle that is burning should never be left unattended.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Scented room freshener\"},\n    {\"id\": \"being_lit\", \"concept\": \"Being lit\"},\n    {\"id\": \"releasing_fragrance\", \"concept\": \"Releasing fragrance\"},\n    {\"id\": \"fragrance_in_air\", \"concept\": \"Fragrance in air\"},\n    {\"id\": \"scent_spreading\", \"concept\": \"Scent spreading\"},\n    {\"id\": \"pleasant_smell\", \"concept\": \"Pleasant smell\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"being_lit\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"being_lit\", \"target\": \"releasing_fragrance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"releasing_fragrance\", \"target\": \"fragrance_in_air\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fragrance_in_air\", \"target\": \"scent_spreading\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scent_spreading\", \"target\": \"pleasant_smell\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pleasant_smell\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

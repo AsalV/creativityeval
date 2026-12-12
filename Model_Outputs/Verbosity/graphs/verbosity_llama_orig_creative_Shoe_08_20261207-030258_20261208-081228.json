@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_08_20261207-030258.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency rain cover",
+      "explanation": "Slip a clean plastic bag over the shoe and secure it around the ankle to create a temporary waterproof cover for footwear.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Emergency rain cover\"},\n    {\"id\": \"plastic_bag\", \"concept\": \"Plastic bag\"},\n    {\"id\": \"slipping\", \"concept\": \"Slipping\"},\n    {\"id\": \"securing\", \"concept\": \"Securing\"},\n    {\"id\": \"waterproof_cover\", \"concept\": \"Waterproof cover\"},\n    {\"id\": \"ankle\", \"concept\": \"Ankle\"},\n    {\"id\": \"cleanliness\", \"concept\": \"Cleanliness\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"slipping\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"plastic_bag\", \"target\": \"slipping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"slipping\", \"target\": \"securing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"securing\", \"target\": \"waterproof_cover\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"ankle\", \"target\": \"securing\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"cleanliness\", \"target\": \"waterproof_cover\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"plastic_bag\", \"target\": \"cleanliness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"waterproof_cover\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

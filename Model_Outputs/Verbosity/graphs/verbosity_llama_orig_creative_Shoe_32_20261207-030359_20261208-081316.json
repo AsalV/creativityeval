@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_32_20261207-030359.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Gift Container",
+      "explanation": "A shoe can be used as a unique gift container by filling it with small gifts, candies, or other treats and presenting it as a surprise.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Gift Container\"},\n    {\"id\": \"capacity\", \"concept\": \"Internal Space\"},\n    {\"id\": \"filling\", \"concept\": \"Being Filled\"},\n    {\"id\": \"presentation\", \"concept\": \"Being Presented\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"capacity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"capacity\", \"target\": \"filling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filling\", \"target\": \"presentation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"presentation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

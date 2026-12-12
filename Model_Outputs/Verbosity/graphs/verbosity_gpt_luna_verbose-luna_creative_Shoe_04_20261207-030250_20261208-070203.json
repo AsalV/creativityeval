@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_04_20261207-030250.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden kneeling pad",
+      "explanation": "Use the padded sole or cushioned upper portion of the shoe as a small, convenient support beneath your knees while gardening, planting, weeding, or carrying out low-level repairs. Position the shoe on the ground with the padded section facing upward, then kneel on it to provide a modest layer of cushioning between your knees and the hard or uneven surface.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Garden kneeling pad\"},{\"id\":\"padded_sole\",\"concept\":\"Padded sole\"},{\"id\":\"cushioned_upper\",\"concept\":\"Cushioned upper portion\"},{\"id\":\"place_on_ground\",\"concept\":\"Place shoe on ground\"},{\"id\":\"shoe_on_ground\",\"concept\":\"Shoe on ground\"},{\"id\":\"orient_padded_section\",\"concept\":\"Orient padded section upward\"},{\"id\":\"padded_section_upward\",\"concept\":\"Padded section facing upward\"},{\"id\":\"kneel_on_shoe\",\"concept\":\"Kneel on shoe\"},{\"id\":\"cushioning_between_knees_and_surface\",\"concept\":\"Cushioning between knees and surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"padded_sole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"cushioned_upper\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"place_on_ground\",\"relation\":\"AFFORDS\"},{\"source\":\"place_on_ground\",\"target\":\"shoe_on_ground\",\"relation\":\"RESULTS_IN\"},{\"source\":\"shoe_on_ground\",\"target\":\"orient_padded_section\",\"relation\":\"AFFORDS\"},{\"source\":\"orient_padded_section\",\"target\":\"padded_section_upward\",\"relation\":\"RESULTS_IN\"},{\"source\":\"padded_section_upward\",\"target\":\"kneel_on_shoe\",\"relation\":\"AFFORDS\"},{\"source\":\"kneel_on_shoe\",\"target\":\"cushioning_between_knees_and_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cushioning_between_knees_and_surface\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

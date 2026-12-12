@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_31_20261207-030359.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Key Holder",
+      "explanation": "A shoe can be repurposed into a simple key holder by attaching it securely to a wall or placing it on a suitable hook. Once positioned in this way, the shoe can serve as a convenient place to store keys, bags, or other small accessories, giving the item a practical use beyond its original purpose.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Key Holder\"},\n    {\"id\": \"attached_to_wall\", \"concept\": \"Attached to wall\"},\n    {\"id\": \"placed_on_hook\", \"concept\": \"Placed on hook\"},\n    {\"id\": \"positioned\", \"concept\": \"Positioned\"},\n    {\"id\": \"stores_keys\", \"concept\": \"Stores keys\"},\n    {\"id\": \"secure_attachment\", \"concept\": \"Secure attachment\"},\n    {\"id\": \"suitable_hook\", \"concept\": \"Suitable hook\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"secure_attachment\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"secure_attachment\", \"target\": \"attached_to_wall\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"suitable_hook\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"suitable_hook\", \"target\": \"placed_on_hook\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attached_to_wall\", \"target\": \"positioned\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placed_on_hook\", \"target\": \"positioned\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioned\", \"target\": \"stores_keys\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stores_keys\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

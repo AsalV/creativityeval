@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_07_20261207-140050.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Ice scraper for small surfaces",
+      "explanation": "A sturdy spoon can be used as a simple improvised ice scraper for small, limited areas where frost or thin ice needs to be loosened. Hold the spoon securely and use the edge of its bowl to gently scrape at the frost on a small section of a windshield, along a freezer shelf, or around an outdoor lock. Work gradually over the affected area, using the spoon’s edge to break up and lift away the frost.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Ice scraper for small surfaces\"},\n    {\"id\": \"sturdiness\", \"concept\": \"Sturdiness\"},\n    {\"id\": \"edge\", \"concept\": \"Edge of bowl\"},\n    {\"id\": \"scraping\", \"concept\": \"Scraping action\"},\n    {\"id\": \"frost_removal\", \"concept\": \"Frost removal\"},\n    {\"id\": \"breaking_frost\", \"concept\": \"Breaking up frost\"},\n    {\"id\": \"lifting_frost\", \"concept\": \"Lifting away frost\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sturdiness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sturdiness\", \"target\": \"scraping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"edge\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"edge\", \"target\": \"scraping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scraping\", \"target\": \"breaking_frost\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"scraping\", \"target\": \"lifting_frost\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"breaking_frost\", \"target\": \"frost_removal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lifting_frost\", \"target\": \"frost_removal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"frost_removal\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

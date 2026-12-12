@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_02_20261207-031225.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "Place a brick at the end of a row of books, either standing upright or resting on one of its sides. The brick acts as a firm support that helps hold the books in place, preventing them from leaning too far or tipping over at the end of the row.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Bookend\"},\n    {\"id\": \"placement\", \"concept\": \"Placed at the end of a row of books\"},\n    {\"id\": \"orientation\", \"concept\": \"Standing upright or resting on one of its sides\"},\n    {\"id\": \"firm_support\", \"concept\": \"Firm support\"},\n    {\"id\": \"holding_books\", \"concept\": \"Holding books in place\"},\n    {\"id\": \"preventing_tip\", \"concept\": \"Preventing books from leaning too far or tipping over\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement\", \"target\": \"orientation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"orientation\", \"target\": \"firm_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"firm_support\", \"target\": \"holding_books\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_books\", \"target\": \"preventing_tip\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"preventing_tip\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

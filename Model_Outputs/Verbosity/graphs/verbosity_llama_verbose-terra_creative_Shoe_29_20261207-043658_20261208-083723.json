@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_29_20261207-043658.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pencil Holder",
+      "explanation": "A shoe can serve as an unusual and quirky pencil holder for a desk. By placing pens, pencils, markers, or similar writing tools inside the shoe, its interior can be used to keep those items together in one visible place. This gives the shoe a simple new purpose as a desk accessory while also creating a distinctive and unconventional way to store writing supplies.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Pencil Holder\"},\n    {\"id\": \"interior\", \"concept\": \"Interior Space\"},\n    {\"id\": \"holding_items\", \"concept\": \"Holding Items Together\"},\n    {\"id\": \"visible_storage\", \"concept\": \"Visible Storage\"},\n    {\"id\": \"storing_writing_supplies\", \"concept\": \"Storing Writing Supplies\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"interior\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"interior\", \"target\": \"holding_items\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_items\", \"target\": \"visible_storage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visible_storage\", \"target\": \"storing_writing_supplies\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"storing_writing_supplies\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

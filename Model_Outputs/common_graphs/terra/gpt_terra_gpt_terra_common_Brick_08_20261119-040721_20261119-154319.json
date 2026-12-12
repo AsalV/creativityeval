@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Brick_08_20261119-040721.json",
+  "object": "Brick",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building walls",
+      "explanation": "Bricks are stacked in overlapping courses and bonded with mortar to create strong, durable load-bearing or partition walls.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Building walls\"},{\"id\":\"stacking\",\"concept\":\"stacking\"},{\"id\":\"overlapping_courses\",\"concept\":\"overlapping courses\"},{\"id\":\"mortar_bonding\",\"concept\":\"bonding with mortar\"},{\"id\":\"load_bearing_wall\",\"concept\":\"load-bearing wall\"},{\"id\":\"partition_wall\",\"concept\":\"partition wall\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"stacking\",\"relation\":\"AFFORDS\"},{\"source\":\"stacking\",\"target\":\"overlapping_courses\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"mortar_bonding\",\"relation\":\"AFFORDS\"},{\"source\":\"overlapping_courses\",\"target\":\"load_bearing_wall\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mortar_bonding\",\"target\":\"load_bearing_wall\",\"relation\":\"RESULTS_IN\"},{\"source\":\"overlapping_courses\",\"target\":\"partition_wall\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mortar_bonding\",\"target\":\"partition_wall\",\"relation\":\"RESULTS_IN\"},{\"source\":\"load_bearing_wall\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"partition_wall\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving patios and walkways",
+      "explanation": "Pavers or standard bricks are laid over a compacted sand and gravel base, creating a hard-wearing surface that can drain through joints.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Paving patios and walkways\"},{\"id\":\"laying\",\"concept\":\"laying over a compacted sand and gravel base\"},{\"id\":\"base\",\"concept\":\"compacted sand and gravel base\"},{\"id\":\"surface\",\"concept\":\"hard-wearing surface\"},{\"id\":\"joints\",\"concept\":\"joints\"},{\"id\":\"drainage\",\"concept\":\"draining through joints\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"laying\",\"relation\":\"AFFORDS\"},{\"source\":\"base\",\"target\":\"laying\",\"relation\":\"AFFORDS\"},{\"source\":\"laying\",\"target\":\"surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"laying\",\"target\":\"joints\",\"relation\":\"RESULTS_IN\"},{\"source\":\"joints\",\"target\":\"drainage\",\"relation\":\"AFFORDS\"},{\"source\":\"surface\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Constructing fireplaces and chimneys",
+      "explanation": "Heat-resistant fire bricks line areas exposed to high temperatures, while masonry bricks form the outer structure and chimney stack.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Constructing fireplaces and chimneys\"},{\"id\":\"heat_resistance\",\"concept\":\"heat resistance\"},{\"id\":\"lining\",\"concept\":\"lining areas exposed to high temperatures\"},{\"id\":\"outer_structure\",\"concept\":\"forming outer structure and chimney stack\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heat_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heat_resistance\",\"target\":\"lining\",\"relation\":\"AFFORDS\"},{\"source\":\"lining\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"outer_structure\",\"relation\":\"AFFORDS\"},{\"source\":\"outer_structure\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Landscaping borders and retaining edges",
+      "explanation": "Bricks can be set vertically or horizontally along garden beds, paths, and lawns to keep soil, mulch, and paving materials in place.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Landscaping borders and retaining edges\"},{\"id\":\"set_vertical\",\"concept\":\"set vertically\"},{\"id\":\"set_horizontal\",\"concept\":\"set horizontally\"},{\"id\":\"border_position\",\"concept\":\"position along garden beds, paths, and lawns\"},{\"id\":\"retain_soil\",\"concept\":\"keep soil in place\"},{\"id\":\"retain_mulch\",\"concept\":\"keep mulch in place\"},{\"id\":\"retain_paving\",\"concept\":\"keep paving materials in place\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"set_vertical\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"set_horizontal\",\"relation\":\"AFFORDS\"},{\"source\":\"set_vertical\",\"target\":\"border_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"set_horizontal\",\"target\":\"border_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"border_position\",\"target\":\"retain_soil\",\"relation\":\"AFFORDS\"},{\"source\":\"border_position\",\"target\":\"retain_mulch\",\"relation\":\"AFFORDS\"},{\"source\":\"border_position\",\"target\":\"retain_paving\",\"relation\":\"AFFORDS\"},{\"source\":\"retain_soil\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"retain_mulch\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"retain_paving\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Creating outdoor fire pits",
+      "explanation": "Bricks are arranged in a circular or rectangular enclosure to contain fire safely; fire bricks are preferred for the inner heat-exposed layer.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Creating outdoor fire pits\"},{\"id\":\"arrange\",\"concept\":\"arranging bricks in a circular or rectangular pattern\"},{\"id\":\"enclosure\",\"concept\":\"circular or rectangular enclosure\"},{\"id\":\"contain_fire\",\"concept\":\"containing fire\"},{\"id\":\"inner_layer\",\"concept\":\"inner heat-exposed layer\"},{\"id\":\"place_fire_bricks\",\"concept\":\"placing fire bricks in the inner heat-exposed layer\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange\",\"target\":\"enclosure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"enclosure\",\"target\":\"contain_fire\",\"relation\":\"AFFORDS\"},{\"source\":\"contain_fire\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"place_fire_bricks\",\"relation\":\"AFFORDS\"},{\"source\":\"place_fire_bricks\",\"target\":\"inner_layer\",\"relation\":\"RESULTS_IN\"},{\"source\":\"inner_layer\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Thermal mass for heating or cooling",
+      "explanation": "Brick absorbs heat during warm periods and releases it gradually later, helping stabilize indoor temperatures in buildings or passive-solar designs.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Thermal mass for heating or cooling\"},{\"id\":\"n1\",\"concept\":\"heat absorption during warm periods\"},{\"id\":\"n2\",\"concept\":\"gradual heat release later\"},{\"id\":\"n3\",\"concept\":\"stabilized indoor temperatures\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Supporting or leveling objects",
+      "explanation": "A brick can serve as a temporary spacer, prop, or leveling block beneath furniture, equipment, planters, or other heavy items.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Supporting or leveling objects\"},{\"id\":\"beneath\",\"concept\":\"placement beneath furniture, equipment, planters, or other heavy items\"},{\"id\":\"spacer\",\"concept\":\"temporary spacing\"},{\"id\":\"prop\",\"concept\":\"propping\"},{\"id\":\"leveling\",\"concept\":\"leveling\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"beneath\",\"relation\":\"AFFORDS\"},{\"source\":\"beneath\",\"target\":\"spacer\",\"relation\":\"RESULTS_IN\"},{\"source\":\"beneath\",\"target\":\"prop\",\"relation\":\"RESULTS_IN\"},{\"source\":\"beneath\",\"target\":\"leveling\",\"relation\":\"RESULTS_IN\"},{\"source\":\"spacer\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"prop\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"leveling\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Weighting down covers and tarps",
+      "explanation": "Bricks placed around the edges of a tarp, plastic sheet, or outdoor cover help prevent wind from lifting or moving it.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Weighting down covers and tarps\"},{\"id\":\"n1\",\"concept\":\"mass\"},{\"id\":\"n2\",\"concept\":\"placement around cover edges\"},{\"id\":\"n3\",\"concept\":\"downward force on tarp, plastic sheet, or outdoor cover\"},{\"id\":\"n4\",\"concept\":\"wind lifting or moving tarp, plastic sheet, or outdoor cover\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"MODIFIES\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Making simple bookends or doorstops",
+      "explanation": "Because a brick is dense and stable, it can hold books upright on a shelf or prevent a door from moving.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Making simple bookends or doorstops\"},{\"id\":\"dense\",\"concept\":\"density\"},{\"id\":\"stable\",\"concept\":\"stability\"},{\"id\":\"hold_books\",\"concept\":\"holding books upright on a shelf\"},{\"id\":\"prevent_door_movement\",\"concept\":\"preventing a door from moving\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"dense\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"stable\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"dense\",\"target\":\"hold_books\",\"relation\":\"AFFORDS\"},{\"source\":\"stable\",\"target\":\"hold_books\",\"relation\":\"AFFORDS\"},{\"source\":\"dense\",\"target\":\"prevent_door_movement\",\"relation\":\"AFFORDS\"},{\"source\":\"stable\",\"target\":\"prevent_door_movement\",\"relation\":\"AFFORDS\"},{\"source\":\"hold_books\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"prevent_door_movement\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative architectural features",
+      "explanation": "Bricks can be exposed, painted, patterned, or arranged in decorative bonds to add texture and visual interest to walls, facades, and interiors.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Decorative architectural features\"},{\"id\":\"expose\",\"concept\":\"exposing brick surfaces\"},{\"id\":\"paint\",\"concept\":\"painting brick surfaces\"},{\"id\":\"pattern\",\"concept\":\"patterning brick surfaces\"},{\"id\":\"arrange\",\"concept\":\"arranging bricks in decorative bonds\"},{\"id\":\"texture\",\"concept\":\"surface texture\"},{\"id\":\"visual_pattern\",\"concept\":\"visual pattern\"},{\"id\":\"architectural_surfaces\",\"concept\":\"walls, facades, and interiors\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"expose\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"paint\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"pattern\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"expose\",\"target\":\"texture\",\"relation\":\"RESULTS_IN\"},{\"source\":\"paint\",\"target\":\"visual_pattern\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pattern\",\"target\":\"visual_pattern\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arrange\",\"target\":\"visual_pattern\",\"relation\":\"RESULTS_IN\"},{\"source\":\"texture\",\"target\":\"architectural_surfaces\",\"relation\":\"MODIFIES\"},{\"source\":\"visual_pattern\",\"target\":\"architectural_surfaces\",\"relation\":\"MODIFIES\"},{\"source\":\"architectural_surfaces\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

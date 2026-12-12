@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_02_20261207-025828.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency zipper lubricant",
+      "explanation": "Rub a small amount of cooled, clean candle wax along the teeth of a stubborn zipper. The wax reduces friction and helps the zipper slide more smoothly.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Emergency zipper lubricant\"},\n    {\"id\": \"wax\", \"concept\": \"Candle wax\"},\n    {\"id\": \"friction_reduction\", \"concept\": \"Reduced friction\"},\n    {\"id\": \"smooth_movement\", \"concept\": \"Smooth zipper movement\"},\n    {\"id\": \"application\", \"concept\": \"Applying wax to zipper teeth\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"application\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"application\", \"target\": \"friction_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"friction_reduction\", \"target\": \"smooth_movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smooth_movement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

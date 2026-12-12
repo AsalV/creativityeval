@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_15_20261207-025903.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Protecting garden tool handles",
+      "explanation": "Rub the candle wax thoroughly over the clean, exposed wooden surfaces of the garden tool handles, covering them with an even layer. This wax coating forms a moisture-resistant surface on the wood, helping to limit the amount of water absorbed by the handles. By reducing moisture absorption, the coating also helps lessen drying and may help reduce the formation of splinters, thereby providing the wooden handles with a simple protective treatment.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"candle\"},{\"id\":\"use\",\"concept\":\"protecting garden tool handles\"},{\"id\":\"wax\",\"concept\":\"candle wax\"},{\"id\":\"rubbing\",\"concept\":\"rubbing wax over wooden surfaces\"},{\"id\":\"coating\",\"concept\":\"even wax coating on wood\"},{\"id\":\"moisture_surface\",\"concept\":\"moisture-resistant surface\"},{\"id\":\"reduced_absorption\",\"concept\":\"reduced water absorption\"},{\"id\":\"reduced_drying\",\"concept\":\"reduced drying\"},{\"id\":\"reduced_splinters\",\"concept\":\"reduced splinter formation\"},{\"id\":\"protective_treatment\",\"concept\":\"protective treatment for wooden handles\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"rubbing\",\"relation\":\"AFFORDS\"},{\"source\":\"rubbing\",\"target\":\"coating\",\"relation\":\"RESULTS_IN\"},{\"source\":\"coating\",\"target\":\"moisture_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"moisture_surface\",\"target\":\"reduced_absorption\",\"relation\":\"AFFORDS\"},{\"source\":\"reduced_absorption\",\"target\":\"reduced_drying\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_absorption\",\"target\":\"reduced_splinters\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_drying\",\"target\":\"protective_treatment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_splinters\",\"target\":\"protective_treatment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"protective_treatment\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-llama_creative_Magnet_16_20261207-030843.json",
+  "object": "Magnet",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic board-game pieces",
+      "explanation": "By affixing diminutive magnets to the underside of game tokens, one can create a ingenious system wherein these tokens, now imbued with magnetic properties, can be utilized in conjunction with a specially designed board featuring a metallic backing, thereby allowing the tokens to remain steadfastly in place, even when subjected to the rigors of transportation or when situated upon a playing surface that is not perfectly level, thus ensuring a stable and uninterrupted gaming experience.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"property1\",\"concept\":\"magnetic attraction\"},{\"id\":\"action1\",\"concept\":\"affixing magnets to game-token undersides\"},{\"id\":\"state1\",\"concept\":\"game tokens with magnetic properties\"},{\"id\":\"board\",\"concept\":\"game board\"},{\"id\":\"property2\",\"concept\":\"metallic backing\"},{\"id\":\"state2\",\"concept\":\"magnetic attraction between tokens and metallic backing\"},{\"id\":\"state3\",\"concept\":\"tokens remaining in place during transportation\"},{\"id\":\"state4\",\"concept\":\"tokens remaining in place on a non-level playing surface\"},{\"id\":\"use\",\"concept\":\"keeping game tokens in place during play\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"property1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"property1\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"state1\",\"relation\":\"MODIFIES\"},{\"source\":\"board\",\"target\":\"property2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"state1\",\"target\":\"state2\",\"relation\":\"AFFORDS\"},{\"source\":\"property2\",\"target\":\"state2\",\"relation\":\"AFFORDS\"},{\"source\":\"state2\",\"target\":\"state3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state2\",\"target\":\"state4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

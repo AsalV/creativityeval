@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_creative_Candle_03_20261118-210547.json",
+  "object": "Candle",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pest control",
+      "explanation": "The smoke and heat from a candle can be used to deter insects and other pests, especially when combined with certain essential oils.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Pest control\"},\n    {\"id\": \"smoke\", \"concept\": \"Smoke\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"essential_oils\", \"concept\": \"Essential oils\"},\n    {\"id\": \"deter_insects\", \"concept\": \"Deter insects\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"smoke\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smoke\", \"target\": \"deter_insects\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"heat\", \"target\": \"deter_insects\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"essential_oils\", \"target\": \"deter_insects\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"deter_insects\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Air purifier",
+      "explanation": "Some candles, especially those made from soy wax or beeswax, can help purify the air by releasing negative ions that attract and trap pollutants.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"negative_ions\", \"concept\": \"Negative ions\"},\n    {\"id\": \"attracts_pollutants\", \"concept\": \"Attracts pollutants\"},\n    {\"id\": \"traps_pollutants\", \"concept\": \"Traps pollutants\"},\n    {\"id\": \"air_purification\", \"concept\": \"Air purification\"},\n    {\"id\": \"use\", \"concept\": \"Air purifier\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"negative_ions\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"negative_ions\", \"target\": \"attracts_pollutants\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attracts_pollutants\", \"target\": \"traps_pollutants\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"traps_pollutants\", \"target\": \"air_purification\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"air_purification\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Mold detector",
+      "explanation": "A candle can be used to detect mold in a room. The moisture from the mold will cause the flame to flicker or produce soot.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"flicker\", \"concept\": \"Flickering\"},\n    {\"id\": \"soot\", \"concept\": \"Soot production\"},\n    {\"id\": \"moisture\", \"concept\": \"Moisture presence\"},\n    {\"id\": \"mold\", \"concept\": \"Mold\"},\n    {\"id\": \"use\", \"concept\": \"Mold detector\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flame\", \"target\": \"flicker\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flame\", \"target\": \"soot\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"mold\", \"target\": \"moisture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"moisture\", \"target\": \"flicker\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"moisture\", \"target\": \"soot\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"flicker\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"soot\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wax sealant",
+      "explanation": "Melted candle wax can be used as a sealant for envelopes, packages, or other items that need a tamper-evident seal.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax_melting\", \"concept\": \"Melting\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"sealing\", \"concept\": \"Sealing\"},\n    {\"id\": \"tamper_evident_seal\", \"concept\": \"Tamper-evident seal\"},\n    {\"id\": \"use\", \"concept\": \"Wax sealant\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax_melting\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax_melting\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"sealing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sealing\", \"target\": \"tamper_evident_seal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tamper_evident_seal\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fire starter",
+      "explanation": "A candle can be used to start a fire in a fire pit, fireplace, or wood stove. The flame can be used to ignite kindling and larger logs.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"igniting kindling\", \"concept\": \"Igniting kindling\"},\n    {\"id\": \"igniting larger logs\", \"concept\": \"Igniting larger logs\"},\n    {\"id\": \"use\", \"concept\": \"Fire starter\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flame\", \"target\": \"igniting kindling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"igniting kindling\", \"target\": \"igniting larger logs\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"igniting larger logs\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Melting glue",
+      "explanation": "The heat from a candle can be used to melt glue sticks, allowing for a makeshift glue gun or adhesive applicator.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"glue_sticks\", \"concept\": \"Glue Sticks\"},\n    {\"id\": \"use\", \"concept\": \"Melting Glue\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heat\", \"target\": \"melting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melting\", \"target\": \"glue_sticks\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"glue_sticks\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scent diffuser",
+      "explanation": "A candle can be used to diffuse scents into the air. As the wax melts, the fragrance is released, creating a pleasant aroma.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax_melting\", \"concept\": \"Wax melting\"},\n    {\"id\": \"fragrance_release\", \"concept\": \"Fragrance release\"},\n    {\"id\": \"aroma_creation\", \"concept\": \"Pleasant aroma creation\"},\n    {\"id\": \"use\", \"concept\": \"Scent diffuser\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax_melting\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax_melting\", \"target\": \"fragrance_release\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fragrance_release\", \"target\": \"aroma_creation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"aroma_creation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lubricant for squeaky doors",
+      "explanation": "Candle wax can be melted and applied to squeaky door hinges to reduce friction and silence the squeak.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Lubricant for squeaky doors\"},\n    {\"id\": \"wax\", \"concept\": \"Candle wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"application\", \"concept\": \"Application to hinges\"},\n    {\"id\": \"friction_reduction\", \"concept\": \"Reduction of friction\"},\n    {\"id\": \"silence\", \"concept\": \"Silence of squeak\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melting\", \"target\": \"application\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"application\", \"target\": \"friction_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"friction_reduction\", \"target\": \"silence\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"silence\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Protection from power surges",
+      "explanation": "Some people use candles as a backup light source during power outages, but they can also be used to symbolically ward off negative energy or electrical surges.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Protection from power surges\"},\n    {\"id\": \"symbolic_meaning\", \"concept\": \"Symbolic meaning\"},\n    {\"id\": \"negative_energy\", \"concept\": \"Negative energy\"},\n    {\"id\": \"warding_off\", \"concept\": \"Warding off\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"symbolic_meaning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"symbolic_meaning\", \"target\": \"warding_off\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"warding_off\", \"target\": \"negative_energy\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"negative_energy\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Furniture polish",
+      "explanation": "Candle wax can be melted and used to polish and protect wood furniture, leaving a smooth and glossy finish.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Candle wax\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"polish\", \"concept\": \"Polish furniture\"},\n    {\"id\": \"protect\", \"concept\": \"Protect wood\"},\n    {\"id\": \"smooth_finish\", \"concept\": \"Smooth finish\"},\n    {\"id\": \"glossy_finish\", \"concept\": \"Glossy finish\"},\n    {\"id\": \"use\", \"concept\": \"Furniture polish\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"polish\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"protect\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"polish\", \"target\": \"smooth_finish\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"polish\", \"target\": \"glossy_finish\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"protect\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smooth_finish\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"glossy_finish\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

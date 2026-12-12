@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_04_20261207-043437.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary window-seat cushion",
+      "explanation": "Place the pillow on a sturdy window ledge or bench to provide a softer surface for sitting. By using it as a temporary cushion, the window area can become a more comfortable spot to sit while reading.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Temporary window-seat cushion\"},\n    {\"id\": \"softness\", \"concept\": \"Softness\"},\n    {\"id\": \"sturdy ledge\", \"concept\": \"Sturdy window ledge\"},\n    {\"id\": \"placement\", \"concept\": \"Placement on ledge\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfortable sitting surface\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sturdy ledge\", \"target\": \"placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"placement\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

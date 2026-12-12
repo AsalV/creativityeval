@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_32_20261207-025759.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Rustic Candle Display",
+      "explanation": "Use a brick as a heat-resistant base for candles, small lanterns, or decorative outdoor lighting.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"heat resistance\"},\n    {\"id\": \"base\", \"concept\": \"base\"},\n    {\"id\": \"use\", \"concept\": \"Rustic Candle Display\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heat_resistance\", \"target\": \"base\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"base\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

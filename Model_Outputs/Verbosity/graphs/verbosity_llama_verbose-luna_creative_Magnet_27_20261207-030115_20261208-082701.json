@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_27_20261207-030115.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Metallic pattern maker",
+      "explanation": "Place the magnet beneath a sheet of paper or another thin plastic surface. Then sprinkle iron filings evenly over the top of the sheet. Gently tap or lightly vibrate the surface so that the filings can move into position. As they respond to the magnet beneath them, the filings arrange themselves into visible patterns, making the shape and direction of the magnetic field apparent.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"shape_and_direction\", \"concept\": \"Shape and direction\"},\n    {\"id\": \"iron_filings\", \"concept\": \"Iron filings\"},\n    {\"id\": \"movement\", \"concept\": \"Movement\"},\n    {\"id\": \"pattern_formation\", \"concept\": \"Pattern formation\"},\n    {\"id\": \"visibility\", \"concept\": \"Visibility\"},\n    {\"id\": \"use\", \"concept\": \"Metallic pattern maker\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"shape_and_direction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"shape_and_direction\", \"target\": \"pattern_formation\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"iron_filings\", \"target\": \"movement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"movement\", \"target\": \"pattern_formation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pattern_formation\", \"target\": \"visibility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visibility\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

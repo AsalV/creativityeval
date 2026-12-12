@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_14_20261207-025857.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Waterproofing shoelaces",
+      "explanation": "Rub cooled candle wax along the length of clean shoelaces, then gently warm or flex them so the wax coats the fibers and helps repel water.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"cooled_wax\", \"concept\": \"Cooled wax\"},\n    {\"id\": \"rubbing\", \"concept\": \"Rubbing\"},\n    {\"id\": \"wax_on_laces\", \"concept\": \"Wax on shoelaces\"},\n    {\"id\": \"warming\", \"concept\": \"Warming\"},\n    {\"id\": \"flexing\", \"concept\": \"Flexing\"},\n    {\"id\": \"wax_coating\", \"concept\": \"Wax coating fibers\"},\n    {\"id\": \"water_repelled\", \"concept\": \"Water repelled\"},\n    {\"id\": \"use\", \"concept\": \"Waterproofing shoelaces\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"cooled_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cooled_wax\", \"target\": \"rubbing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rubbing\", \"target\": \"wax_on_laces\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_on_laces\", \"target\": \"warming\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wax_on_laces\", \"target\": \"flexing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"warming\", \"target\": \"wax_coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flexing\", \"target\": \"wax_coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_coating\", \"target\": \"water_repelled\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"water_repelled\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

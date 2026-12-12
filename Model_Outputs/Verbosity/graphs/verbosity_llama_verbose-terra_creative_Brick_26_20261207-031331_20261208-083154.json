@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_26_20261207-031331.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Cooking surface stabilizer",
+      "explanation": "On uneven outdoor ground, bricks can be placed beneath the legs of a portable grill or outdoor table to help bring the surface into a more level position. By positioning individual bricks under the lower legs as needed, the grill or table can be supported more evenly, reducing wobbling and helping it remain stable while it is being used.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"uneven_ground\", \"concept\": \"Uneven ground\"},\n    {\"id\": \"placed_beneath\", \"concept\": \"Placed beneath\"},\n    {\"id\": \"level_position\", \"concept\": \"Level position\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"use\", \"concept\": \"Cooking surface stabilizer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placed_beneath\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"uneven_ground\", \"target\": \"placed_beneath\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placed_beneath\", \"target\": \"level_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"level_position\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

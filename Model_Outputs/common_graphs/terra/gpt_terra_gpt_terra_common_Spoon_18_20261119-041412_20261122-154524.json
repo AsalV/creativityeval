@@ -1,0 +1,81 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Spoon_18_20261119-041412.json",
+  "object": "Spoon",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating soups and liquids",
+      "explanation": "The bowl of the spoon scoops up broth, soup, or other liquids and carries them to the mouth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Eating soups and liquids\"},{\"id\":\"bowl\",\"concept\":\"bowl-shaped end\"},{\"id\":\"scooping\",\"concept\":\"scooping liquid\"},{\"id\":\"carrying\",\"concept\":\"carrying liquid to the mouth\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"scooping\",\"relation\":\"AFFORDS\"},{\"source\":\"scooping\",\"target\":\"carrying\",\"relation\":\"RESULTS_IN\"},{\"source\":\"carrying\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Eating soft foods",
+      "explanation": "A spoon can lift foods such as yogurt, cereal, ice cream, mashed potatoes, pudding, and oatmeal without needing to cut them.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Eating soft foods\"},{\"id\":\"p1\",\"concept\":\"concave bowl\"},{\"id\":\"a1\",\"concept\":\"lifting soft foods\"},{\"id\":\"p2\",\"concept\":\"soft food consistency\"},{\"id\":\"a2\",\"concept\":\"not cutting foods\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring drinks",
+      "explanation": "Moving a spoon around inside a cup mixes ingredients such as sugar, milk, cream, or powdered drink mix into the liquid.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Stirring drinks\"},{\"id\":\"move\",\"concept\":\"moving around inside a cup\"},{\"id\":\"mix\",\"concept\":\"mixing ingredients into liquid\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"move\",\"relation\":\"AFFORDS\"},{\"source\":\"move\",\"target\":\"mix\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mix\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring cooking ingredients",
+      "explanation": "A spoon can move ingredients around a bowl, pot, or pan so they combine evenly and are less likely to stick or burn.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Stirring cooking ingredients\"},{\"id\":\"action_move\",\"concept\":\"moving ingredients around a bowl, pot, or pan\"},{\"id\":\"state_combine\",\"concept\":\"ingredients combining evenly\"},{\"id\":\"state_stick_burn\",\"concept\":\"ingredients sticking or burning less often\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"action_move\",\"relation\":\"AFFORDS\"},{\"source\":\"action_move\",\"target\":\"state_combine\",\"relation\":\"RESULTS_IN\"},{\"source\":\"action_move\",\"target\":\"state_stick_burn\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state_combine\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "Standard measuring spoons hold fixed volumes, such as teaspoons and tablespoons, for adding accurate amounts of spices, baking powder, salt, or liquids.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Measuring ingredients\"},{\"id\":\"fixed_volumes\",\"concept\":\"fixed volumes\"},{\"id\":\"teaspoon_tablespoon_sizes\",\"concept\":\"teaspoon and tablespoon volumes\"},{\"id\":\"holding_volume\",\"concept\":\"holding a volume\"},{\"id\":\"adding_amounts\",\"concept\":\"adding amounts of ingredients\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fixed_volumes\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"fixed_volumes\",\"target\":\"teaspoon_tablespoon_sizes\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"teaspoon_tablespoon_sizes\",\"target\":\"holding_volume\",\"relation\":\"AFFORDS\"},{\"source\":\"holding_volume\",\"target\":\"adding_amounts\",\"relation\":\"RESULTS_IN\"},{\"source\":\"adding_amounts\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Serving food",
+      "explanation": "Larger serving spoons transfer portions of foods such as rice, vegetables, sauces, and casseroles from a shared dish to individual plates.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Serving food\"},{\"id\":\"prop1\",\"concept\":\"large size\"},{\"id\":\"action1\",\"concept\":\"transfer portions of food\"},{\"id\":\"state1\",\"concept\":\"food moved from a shared dish to individual plates\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"prop1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"prop1\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"state1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scooping ingredients",
+      "explanation": "A spoon can pick up loose or soft ingredients, such as sugar, flour, coffee grounds, spices, or pet food, and move them to another container.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"scooping ingredients\"},{\"id\":\"p1\",\"concept\":\"concave bowl\"},{\"id\":\"a1\",\"concept\":\"picking up loose or soft ingredients\"},{\"id\":\"a2\",\"concept\":\"moving ingredients to another container\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Basting food",
+      "explanation": "A spoon can collect juices, butter, or sauce from a pan and pour it over roasting meat or vegetables to keep the surface moist and flavorful.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Basting food\"},{\"id\":\"collect\",\"concept\":\"collecting juices, butter, or sauce\"},{\"id\":\"pour\",\"concept\":\"pouring liquid over roasting meat or vegetables\"},{\"id\":\"moist_surface\",\"concept\":\"surface moisture\"},{\"id\":\"surface_flavor\",\"concept\":\"surface flavor\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"collect\",\"relation\":\"AFFORDS\"},{\"source\":\"collect\",\"target\":\"pour\",\"relation\":\"AFFORDS\"},{\"source\":\"pour\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pour\",\"target\":\"moist_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pour\",\"target\":\"surface_flavor\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tasting food while cooking",
+      "explanation": "A clean spoon can hold a small sample of food so the cook can check seasoning, temperature, and texture.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Tasting food while cooking\"},{\"id\":\"clean\",\"concept\":\"clean surface\"},{\"id\":\"holds_sample\",\"concept\":\"holds a small sample of food\"},{\"id\":\"sample\",\"concept\":\"small sample of food\"},{\"id\":\"checking\",\"concept\":\"checking seasoning, temperature, and texture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"clean\",\"target\":\"holds_sample\",\"relation\":\"AFFORDS\"},{\"source\":\"holds_sample\",\"target\":\"sample\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sample\",\"target\":\"checking\",\"relation\":\"AFFORDS\"},{\"source\":\"checking\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Portioning batter or dough",
+      "explanation": "A spoon can divide soft mixtures such as cookie dough, muffin batter, or pancake batter into roughly equal amounts.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"portioning batter or dough\"},{\"id\":\"p1\",\"concept\":\"concave bowl\"},{\"id\":\"p2\",\"concept\":\"soft mixtures\"},{\"id\":\"a1\",\"concept\":\"scooping amounts\"},{\"id\":\"s1\",\"concept\":\"roughly equal amounts\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"a1\",\"relation\":\"MODIFIES\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Removing foam or fat",
+      "explanation": "A spoon can skim floating foam, oil, or fat from the surface of soups, stocks, and sauces.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"removing foam or fat\"},{\"id\":\"p1\",\"concept\":\"bowl-shaped end\"},{\"id\":\"a1\",\"concept\":\"skimming floating foam, oil, or fat\"},{\"id\":\"s1\",\"concept\":\"surface of soups, stocks, and sauces\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"s1\",\"target\":\"a1\",\"relation\":\"MODIFIES\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Opening or prying small items",
+      "explanation": "The handle or edge of a sturdy spoon can sometimes provide leverage for lifting a lid, opening a tab, or prying apart lightly stuck objects.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Opening or prying small items\"},{\"id\":\"handle\",\"concept\":\"handle\"},{\"id\":\"edge\",\"concept\":\"edge\"},{\"id\":\"sturdy\",\"concept\":\"sturdy construction\"},{\"id\":\"leverage\",\"concept\":\"leverage\"},{\"id\":\"lift_lid\",\"concept\":\"lifting a lid\"},{\"id\":\"open_tab\",\"concept\":\"opening a tab\"},{\"id\":\"pry_stuck_objects\",\"concept\":\"prying apart lightly stuck objects\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"edge\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"sturdy\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"leverage\",\"relation\":\"AFFORDS\"},{\"source\":\"edge\",\"target\":\"leverage\",\"relation\":\"AFFORDS\"},{\"source\":\"sturdy\",\"target\":\"leverage\",\"relation\":\"AFFORDS\"},{\"source\":\"leverage\",\"target\":\"lift_lid\",\"relation\":\"AFFORDS\"},{\"source\":\"leverage\",\"target\":\"open_tab\",\"relation\":\"AFFORDS\"},{\"source\":\"leverage\",\"target\":\"pry_stuck_objects\",\"relation\":\"AFFORDS\"},{\"source\":\"lift_lid\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"open_tab\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pry_stuck_objects\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

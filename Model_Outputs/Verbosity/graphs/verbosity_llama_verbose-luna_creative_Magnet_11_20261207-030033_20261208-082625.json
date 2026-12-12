@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_11_20261207-030033.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY refrigerator herb garden",
+      "explanation": "Glue magnets securely to the backs or sides of small, lightweight containers, and then attach those containers to the side of a refrigerator or another metal surface. Once positioned there, the containers can serve as a compact planter display for growing and arranging small herbs, making use of the available vertical surface.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"DIY refrigerator herb garden\"},\n    {\"id\": \"magnetic_force\", \"concept\": \"Magnetic force\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"attachment_to_metal\", \"concept\": \"Attachment to metal\"},\n    {\"id\": \"containers_attached\", \"concept\": \"Containers attached to refrigerator\"},\n    {\"id\": \"display_for_herbs\", \"concept\": \"Display for herbs\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_force\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_force\", \"target\": \"attracts_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attracts_metal\", \"target\": \"attachment_to_metal\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attachment_to_metal\", \"target\": \"containers_attached\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"containers_attached\", \"target\": \"display_for_herbs\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"display_for_herbs\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

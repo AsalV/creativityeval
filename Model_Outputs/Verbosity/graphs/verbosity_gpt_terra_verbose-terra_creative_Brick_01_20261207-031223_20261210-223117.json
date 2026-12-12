@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_01_20261207-031223.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden edging",
+      "explanation": "Arrange the bricks in a continuous line along the outer border of a flower bed, garden area, or pathway to form a clear and durable edge. This brick border creates a distinct visual boundary between the planted area and the surrounding lawn, walkway, or other surface. In addition to defining the shape of the bed or path, the solid row of bricks helps contain loose soil and mulch, reducing the likelihood that these materials will spread or wash into adjacent areas.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Garden edging\"},{\"id\":\"arrange\",\"concept\":\"arranging bricks in a continuous line\"},{\"id\":\"border\",\"concept\":\"placement along an outer border\"},{\"id\":\"row\",\"concept\":\"solid row of bricks\"},{\"id\":\"boundary\",\"concept\":\"visual boundary between planted and surrounding areas\"},{\"id\":\"contain\",\"concept\":\"containing loose soil and mulch\"},{\"id\":\"reduced_movement\",\"concept\":\"reduced soil and mulch movement into adjacent areas\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange\",\"target\":\"border\",\"relation\":\"RESULTS_IN\"},{\"source\":\"border\",\"target\":\"row\",\"relation\":\"RESULTS_IN\"},{\"source\":\"row\",\"target\":\"boundary\",\"relation\":\"RESULTS_IN\"},{\"source\":\"row\",\"target\":\"contain\",\"relation\":\"AFFORDS\"},{\"source\":\"contain\",\"target\":\"reduced_movement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"boundary\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"contain\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

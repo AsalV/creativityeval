@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_21_20261207-030056.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Retrieve objects from tight spaces",
+      "explanation": "Tape or tie a magnet to a stick, string, or flexible wire to pull metal items such as screws or keys out of drains, gaps, or behind furniture.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Retrieve objects from tight spaces\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"attached_to_extension\", \"concept\": \"Attached to extension\"},\n    {\"id\": \"extension\", \"concept\": \"Extension\"},\n    {\"id\": \"reaches_tight_spaces\", \"concept\": \"Reaches tight spaces\"},\n    {\"id\": \"pulls_metal\", \"concept\": \"Pulls metal\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"pulls_metal\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"attached_to_extension\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attached_to_extension\", \"target\": \"reaches_tight_spaces\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"extension\", \"target\": \"reaches_tight_spaces\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"reaches_tight_spaces\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pulls_metal\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Spoon_14_20261119-041341.json",
+  "object": "Spoon",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating soup or stew",
+      "explanation": "The bowl-shaped end holds liquid and small food pieces so they can be lifted from a bowl to the mouth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"eating soup or stew\"},{\"id\":\"prop1\",\"concept\":\"bowl-shaped end\"},{\"id\":\"action1\",\"concept\":\"holding liquid and small food pieces\"},{\"id\":\"action2\",\"concept\":\"lifting liquid and small food pieces from a bowl to the mouth\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"prop1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"prop1\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"action2\",\"relation\":\"AFFORDS\"},{\"source\":\"action2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring drinks",
+      "explanation": "Moving the spoon through a drink mixes ingredients such as sugar, milk, or flavoring into the liquid.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Stirring drinks\"},{\"id\":\"action_move\",\"concept\":\"moving through a drink\"},{\"id\":\"action_mix\",\"concept\":\"mixing ingredients into liquid\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"action_move\",\"relation\":\"AFFORDS\"},{\"source\":\"action_move\",\"target\":\"action_mix\",\"relation\":\"RESULTS_IN\"},{\"source\":\"action_mix\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "Standard measuring spoons hold fixed volumes, allowing ingredients like salt, spices, or baking powder to be portioned accurately.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Measuring ingredients\"},{\"id\":\"p1\",\"concept\":\"fixed volumes\"},{\"id\":\"a1\",\"concept\":\"holding ingredients\"},{\"id\":\"s1\",\"concept\":\"portioned ingredients\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Serving food",
+      "explanation": "A larger serving spoon scoops portions of foods such as rice, vegetables, mashed potatoes, or sauces onto a plate.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Serving food\"},{\"id\":\"n1\",\"concept\":\"larger size\"},{\"id\":\"n2\",\"concept\":\"scooping portions of food\"},{\"id\":\"n3\",\"concept\":\"placing food onto a plate\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scooping soft foods",
+      "explanation": "The curved bowl can scoop foods such as yogurt, ice cream, pudding, or oatmeal without cutting them.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Scooping soft foods\"},{\"id\":\"n1\",\"concept\":\"curved bowl\"},{\"id\":\"n2\",\"concept\":\"scooping foods\"},{\"id\":\"n3\",\"concept\":\"not cutting foods\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tasting while cooking",
+      "explanation": "A spoon can collect a small sample of food so a cook can check seasoning, temperature, or texture.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"tasting while cooking\"},{\"id\":\"p1\",\"concept\":\"concave bowl\"},{\"id\":\"a1\",\"concept\":\"collecting a small sample of food\"},{\"id\":\"o1\",\"concept\":\"small sample of food\"},{\"id\":\"a2\",\"concept\":\"checking seasoning, temperature, or texture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"o1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"o1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Adding toppings or condiments",
+      "explanation": "A spoon transfers controlled amounts of items such as sugar, jam, sauces, or chopped toppings.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Adding toppings or condiments\"},{\"id\":\"p1\",\"concept\":\"concave bowl\"},{\"id\":\"a1\",\"concept\":\"transferring controlled amounts of items\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Mixing small amounts of ingredients",
+      "explanation": "The spoon can combine ingredients in a cup, bowl, or jar by pressing and moving them together.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"mixing small amounts of ingredients\"},{\"id\":\"action_press_move\",\"concept\":\"pressing and moving ingredients together\"},{\"id\":\"outcome_combine\",\"concept\":\"combined ingredients\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"action_press_move\",\"relation\":\"AFFORDS\"},{\"source\":\"action_press_move\",\"target\":\"outcome_combine\",\"relation\":\"RESULTS_IN\"},{\"source\":\"outcome_combine\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scraping food from containers",
+      "explanation": "The edge of a spoon can loosen and gather soft food from the sides or bottom of a bowl, jar, or pan.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"scraping food from containers\"},{\"id\":\"n1\",\"concept\":\"edge\"},{\"id\":\"n2\",\"concept\":\"loosening soft food\"},{\"id\":\"n3\",\"concept\":\"gathering soft food\"},{\"id\":\"n4\",\"concept\":\"sides or bottom of a container\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n2\",\"relation\":\"MODIFIES\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Crushing soft ingredients",
+      "explanation": "Pressing the back of a spoon against soft foods such as garlic, berries, or cooked vegetables breaks them down.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"crushing soft ingredients\"},{\"id\":\"n1\",\"concept\":\"back surface\"},{\"id\":\"n2\",\"concept\":\"pressing against soft foods\"},{\"id\":\"n3\",\"concept\":\"breaking down soft foods\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

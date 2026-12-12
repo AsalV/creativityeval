@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_30_20261207-025757.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Painted Garden Marker",
+      "explanation": "Paint the names of herbs, flowers, or vegetables directly onto individual bricks, using one brick for each type of plant. Once the paint has dried, place the labeled bricks in the garden near the corresponding plants so they can serve as simple, durable markers identifying what is growing in each area.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"identifying what is growing in each garden area\"},{\"id\":\"surface\",\"concept\":\"outer surface\"},{\"id\":\"paint_names\",\"concept\":\"painting plant names onto the brick\"},{\"id\":\"painted_names\",\"concept\":\"painted plant-name markings\"},{\"id\":\"dried_paint\",\"concept\":\"dried paint\"},{\"id\":\"place_near_plants\",\"concept\":\"placing the brick near corresponding plants\"},{\"id\":\"near_plants\",\"concept\":\"position near corresponding plants\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"surface\",\"target\":\"paint_names\",\"relation\":\"AFFORDS\"},{\"source\":\"paint_names\",\"target\":\"painted_names\",\"relation\":\"RESULTS_IN\"},{\"source\":\"painted_names\",\"target\":\"dried_paint\",\"relation\":\"RESULTS_IN\"},{\"source\":\"dried_paint\",\"target\":\"place_near_plants\",\"relation\":\"AFFORDS\"},{\"source\":\"place_near_plants\",\"target\":\"near_plants\",\"relation\":\"RESULTS_IN\"},{\"source\":\"near_plants\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

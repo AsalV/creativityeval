@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Candle_32_20261207-030801.json",
+  "object": "Candle",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency Signal",
+      "explanation": "In situations of utmost distress and peril, where the circumstances are dire and the need for assistance is paramount, a candle can serve as a beacon of hope, its gentle flame piercing through the darkness to convey a desperate plea for aid to potential rescuers situated at a considerable remove, thereby facilitating the provision of timely succor and relief, particularly during the nocturnal hours or in environments characterized by severely impaired visibility, where the luminosity emanating from the candle assumes a heightened significance, rendering it an invaluable asset in the quest for salvation.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"luminosity\", \"concept\": \"Luminosity\"},\n    {\"id\": \"visibility\", \"concept\": \"Visibility\"},\n    {\"id\": \"signal\", \"concept\": \"Signal\"},\n    {\"id\": \"use\", \"concept\": \"Emergency Signal\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flame\", \"target\": \"luminosity\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"luminosity\", \"target\": \"visibility\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"visibility\", \"target\": \"signal\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"signal\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

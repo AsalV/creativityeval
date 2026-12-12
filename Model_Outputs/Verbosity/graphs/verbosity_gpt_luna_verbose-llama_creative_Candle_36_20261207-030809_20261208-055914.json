@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-llama_creative_Candle_36_20261207-030809.json",
+  "object": "Candle",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Draft detector",
+      "explanation": "The luminous emanation produced by a candle, typically characterized by a steady and serene glow, can be harnessed to identify the presence of subtle air currents or leaks within a given spatial environment, as the flame's otherwise stable and consistent combustion process is susceptible to perturbation by even the most gentle of breezes, thereby causing the flame to oscillate or exhibit an irregular, dancing motion in response to the movement of air around it, thus providing a simple yet effective means of detecting the presence of drafts or air leaks.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"detect air drafts\"},{\"id\":\"flame\",\"concept\":\"luminous flame\"},{\"id\":\"combustion\",\"concept\":\"steady combustion\"},{\"id\":\"air_current\",\"concept\":\"air current\"},{\"id\":\"oscillation\",\"concept\":\"flame oscillation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"combustion\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"air_current\",\"target\":\"flame\",\"relation\":\"MODIFIES\"},{\"source\":\"flame\",\"target\":\"oscillation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"oscillation\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

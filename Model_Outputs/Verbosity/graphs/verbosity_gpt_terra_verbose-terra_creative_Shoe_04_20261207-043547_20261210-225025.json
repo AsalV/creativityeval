@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_04_20261207-043547.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden kneeling pad",
+      "explanation": "A shoe can be repurposed as a small improvised kneeling cushion when gardening or carrying out repairs close to the ground. Position the padded sole or a cushioned section of the upper beneath your knees to create a softer layer between your knees and the hard or uneven surface below. This can provide a compact bit of padding while you work at ground level.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Garden kneeling pad\"},{\"id\":\"padded_sole\",\"concept\":\"Padded sole\"},{\"id\":\"cushioned_upper\",\"concept\":\"Cushioned upper section\"},{\"id\":\"position_under_knees\",\"concept\":\"Positioning beneath knees\"},{\"id\":\"softer_layer\",\"concept\":\"Softer layer between knees and ground\"},{\"id\":\"ground_padding\",\"concept\":\"Compact padding\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"padded_sole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"cushioned_upper\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"padded_sole\",\"target\":\"position_under_knees\",\"relation\":\"AFFORDS\"},{\"source\":\"cushioned_upper\",\"target\":\"position_under_knees\",\"relation\":\"AFFORDS\"},{\"source\":\"position_under_knees\",\"target\":\"softer_layer\",\"relation\":\"RESULTS_IN\"},{\"source\":\"softer_layer\",\"target\":\"ground_padding\",\"relation\":\"RESULTS_IN\"},{\"source\":\"ground_padding\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

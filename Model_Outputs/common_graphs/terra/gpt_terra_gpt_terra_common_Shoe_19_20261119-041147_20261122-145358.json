@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Shoe_19_20261119-041147.json",
+  "object": "Shoe",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Foot protection",
+      "explanation": "A shoe covers the foot with durable materials that help protect skin and toes from sharp objects, hot surfaces, dirt, and minor impacts.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"foot protection\"},{\"id\":\"p1\",\"concept\":\"durable materials\"},{\"id\":\"a1\",\"concept\":\"covering the foot\"},{\"id\":\"p2\",\"concept\":\"skin and toes\"},{\"id\":\"p3\",\"concept\":\"sharp objects\"},{\"id\":\"p4\",\"concept\":\"hot surfaces\"},{\"id\":\"p5\",\"concept\":\"dirt\"},{\"id\":\"p6\",\"concept\":\"minor impacts\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"p2\",\"relation\":\"MODIFIES\"},{\"source\":\"p1\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"p3\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"p4\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"p5\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"p6\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Traction while walking",
+      "explanation": "The outsole has tread or textured rubber that grips the ground, reducing slipping on surfaces such as pavement, grass, or wet floors.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Traction while walking\"},{\"id\":\"outsole\",\"concept\":\"outsole\"},{\"id\":\"tread\",\"concept\":\"tread or textured rubber\"},{\"id\":\"grip\",\"concept\":\"grips the ground\"},{\"id\":\"slipping\",\"concept\":\"reduced slipping\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"outsole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"outsole\",\"target\":\"tread\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"tread\",\"target\":\"grip\",\"relation\":\"AFFORDS\"},{\"source\":\"grip\",\"target\":\"slipping\",\"relation\":\"RESULTS_IN\"},{\"source\":\"slipping\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cushioning and comfort",
+      "explanation": "Padding, foam midsoles, and insoles absorb some of the force created when the foot strikes the ground, making standing and walking more comfortable.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Cushioning and comfort\"},{\"id\":\"padding\",\"concept\":\"Padding\"},{\"id\":\"foam_midsoles\",\"concept\":\"Foam midsoles\"},{\"id\":\"insoles\",\"concept\":\"Insoles\"},{\"id\":\"force_absorption\",\"concept\":\"Absorption of foot-strike force\"},{\"id\":\"standing_walking_comfort\",\"concept\":\"Comfort during standing and walking\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"padding\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"foam_midsoles\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"insoles\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"padding\",\"target\":\"force_absorption\",\"relation\":\"AFFORDS\"},{\"source\":\"foam_midsoles\",\"target\":\"force_absorption\",\"relation\":\"AFFORDS\"},{\"source\":\"insoles\",\"target\":\"force_absorption\",\"relation\":\"AFFORDS\"},{\"source\":\"force_absorption\",\"target\":\"standing_walking_comfort\",\"relation\":\"RESULTS_IN\"},{\"source\":\"standing_walking_comfort\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Support and stability",
+      "explanation": "The shoe's upper, heel counter, and sole help hold the foot in position and can reduce excessive movement during walking or running.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Support and stability\"},{\"id\":\"n1\",\"concept\":\"upper\"},{\"id\":\"n2\",\"concept\":\"heel counter\"},{\"id\":\"n3\",\"concept\":\"sole\"},{\"id\":\"n4\",\"concept\":\"foot position\"},{\"id\":\"n5\",\"concept\":\"walking or running movement\"},{\"id\":\"n6\",\"concept\":\"excessive foot movement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n6\",\"relation\":\"MODIFIES\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sports performance",
+      "explanation": "Specialized shoes are designed for activities such as running, hiking, soccer, or basketball, using features like spikes, ankle support, or responsive cushioning.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Sports performance\"},{\"id\":\"p1\",\"concept\":\"spikes\"},{\"id\":\"p2\",\"concept\":\"ankle support\"},{\"id\":\"p3\",\"concept\":\"responsive cushioning\"},{\"id\":\"a1\",\"concept\":\"running\"},{\"id\":\"a2\",\"concept\":\"hiking\"},{\"id\":\"a3\",\"concept\":\"soccer\"},{\"id\":\"a4\",\"concept\":\"basketball\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"p1\",\"target\":\"a3\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"a4\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Weather protection",
+      "explanation": "Boots and water-resistant shoes use insulating, waterproof, or breathable materials to help keep feet warm, dry, or cool in different conditions.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Weather protection\"},{\"id\":\"insulating\",\"concept\":\"insulating material\"},{\"id\":\"waterproof\",\"concept\":\"waterproof material\"},{\"id\":\"breathable\",\"concept\":\"breathable material\"},{\"id\":\"warm_feet\",\"concept\":\"feet remain warm\"},{\"id\":\"dry_feet\",\"concept\":\"feet remain dry\"},{\"id\":\"cool_feet\",\"concept\":\"feet remain cool\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"insulating\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"waterproof\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"breathable\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"insulating\",\"target\":\"warm_feet\",\"relation\":\"AFFORDS\"},{\"source\":\"waterproof\",\"target\":\"dry_feet\",\"relation\":\"AFFORDS\"},{\"source\":\"breathable\",\"target\":\"cool_feet\",\"relation\":\"AFFORDS\"},{\"source\":\"warm_feet\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"dry_feet\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cool_feet\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fashion and self-expression",
+      "explanation": "Shoes can complement clothing and communicate personal style through their color, shape, brand, material, and design.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Fashion and self-expression\"},{\"id\":\"color\",\"concept\":\"color\"},{\"id\":\"shape\",\"concept\":\"shape\"},{\"id\":\"brand_marking\",\"concept\":\"brand marking\"},{\"id\":\"material\",\"concept\":\"material\"},{\"id\":\"design\",\"concept\":\"design\"},{\"id\":\"complement_clothing\",\"concept\":\"complementing clothing\"},{\"id\":\"communicate_style\",\"concept\":\"communicating personal style\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"color\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"shape\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"brand_marking\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"material\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"design\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"color\",\"target\":\"complement_clothing\",\"relation\":\"AFFORDS\"},{\"source\":\"shape\",\"target\":\"complement_clothing\",\"relation\":\"AFFORDS\"},{\"source\":\"material\",\"target\":\"complement_clothing\",\"relation\":\"AFFORDS\"},{\"source\":\"design\",\"target\":\"complement_clothing\",\"relation\":\"AFFORDS\"},{\"source\":\"color\",\"target\":\"communicate_style\",\"relation\":\"AFFORDS\"},{\"source\":\"shape\",\"target\":\"communicate_style\",\"relation\":\"AFFORDS\"},{\"source\":\"brand_marking\",\"target\":\"communicate_style\",\"relation\":\"AFFORDS\"},{\"source\":\"material\",\"target\":\"communicate_style\",\"relation\":\"AFFORDS\"},{\"source\":\"design\",\"target\":\"communicate_style\",\"relation\":\"AFFORDS\"},{\"source\":\"complement_clothing\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"communicate_style\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Workplace safety",
+      "explanation": "Safety shoes may include reinforced toes, slip-resistant soles, electrical protection, or puncture-resistant layers to reduce hazards in workplaces.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Workplace safety\"},{\"id\":\"reinforced_toes\",\"concept\":\"reinforced toes\"},{\"id\":\"slip_resistant_soles\",\"concept\":\"slip-resistant soles\"},{\"id\":\"electrical_protection\",\"concept\":\"electrical protection\"},{\"id\":\"puncture_resistant_layers\",\"concept\":\"puncture-resistant layers\"},{\"id\":\"reduced_hazards\",\"concept\":\"reduced workplace hazards\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"reinforced_toes\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"slip_resistant_soles\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"electrical_protection\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"puncture_resistant_layers\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"reinforced_toes\",\"target\":\"reduced_hazards\",\"relation\":\"RESULTS_IN\"},{\"source\":\"slip_resistant_soles\",\"target\":\"reduced_hazards\",\"relation\":\"RESULTS_IN\"},{\"source\":\"electrical_protection\",\"target\":\"reduced_hazards\",\"relation\":\"RESULTS_IN\"},{\"source\":\"puncture_resistant_layers\",\"target\":\"reduced_hazards\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_hazards\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Medical or orthopedic support",
+      "explanation": "Some shoes and inserts are designed to accommodate foot conditions, improve alignment, distribute pressure, or support recovery from injury.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Medical or orthopedic support\"},{\"id\":\"n1\",\"concept\":\"accommodation of foot conditions\"},{\"id\":\"n2\",\"concept\":\"improved alignment\"},{\"id\":\"n3\",\"concept\":\"pressure distribution\"},{\"id\":\"n4\",\"concept\":\"support for recovery from injury\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary doorstop",
+      "explanation": "A shoe can be placed against the bottom of a door to create friction with the floor and prevent the door from swinging shut.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Temporary doorstop\"},{\"id\":\"action_place\",\"concept\":\"placing against the bottom of a door\"},{\"id\":\"friction\",\"concept\":\"friction with the floor\"},{\"id\":\"prevent_swinging\",\"concept\":\"preventing the door from swinging shut\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"action_place\",\"relation\":\"AFFORDS\"},{\"source\":\"action_place\",\"target\":\"friction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"friction\",\"target\":\"prevent_swinging\",\"relation\":\"RESULTS_IN\"},{\"source\":\"prevent_swinging\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

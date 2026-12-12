@@ -1,0 +1,57 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Magnet_03_20261118-210407.json",
+  "object": "Magnet",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Holding and lifting objects",
+      "explanation": "Magnets can attract certain metals, such as iron and steel, allowing them to be used for holding and lifting heavy objects. The magnetic field created by the magnet interacts with the metal object, generating a force that attracts the object to the magnet.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Holding and lifting objects\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"force_generation\", \"concept\": \"Force generation\"},\n    {\"id\": \"attraction\", \"concept\": \"Attraction\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"force_generation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"force_generation\", \"target\": \"attraction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attraction\", \"target\": \"attracts_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attracts_metal\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Separation of metals",
+      "explanation": "Magnets can be used to separate metals from non-metals or to separate different types of metals. The magnet attracts the metal objects, allowing them to be separated from other materials. This is commonly used in recycling facilities to separate ferrous metals from non-ferrous metals and other waste.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"attracts metal objects\"},\n    {\"id\": \"metal_attraction\", \"concept\": \"magnetic attraction\"},\n    {\"id\": \"separation\", \"concept\": \"separation of materials\"},\n    {\"id\": \"use\", \"concept\": \"Separation of metals\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"metal_attraction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"metal_attraction\", \"target\": \"attracts_metal\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attracts_metal\", \"target\": \"separation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"separation\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic resonance imaging (MRI)",
+      "explanation": "In MRI machines, strong magnetic fields are used to align the hydrogen nuclei in the body. Radio waves are then used to disturb these nuclei, and the resulting signals are used to create detailed images of the body's internal structures.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"strong_magnetic_field\", \"concept\": \"strong magnetic field\"},\n    {\"id\": \"align_hydrogen_nuclei\", \"concept\": \"align hydrogen nuclei\"},\n    {\"id\": \"disturb_nuclei\", \"concept\": \"disturb nuclei\"},\n    {\"id\": \"signals\", \"concept\": \"signals\"},\n    {\"id\": \"create_images\", \"concept\": \"create images\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic resonance imaging (MRI)\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"strong_magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"strong_magnetic_field\", \"target\": \"align_hydrogen_nuclei\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"align_hydrogen_nuclei\", \"target\": \"disturb_nuclei\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"disturb_nuclei\", \"target\": \"signals\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"signals\", \"target\": \"create_images\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"create_images\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Electric motors",
+      "explanation": "Magnets are used in electric motors to convert electrical energy into mechanical energy. The interaction between the magnetic field created by the magnet and the electrical current flowing through a coil generates a force that drives the motor's rotation.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"magnetic field\"},\n    {\"id\": \"electrical_current\", \"concept\": \"electrical current\"},\n    {\"id\": \"interaction\", \"concept\": \"interaction\"},\n    {\"id\": \"force\", \"concept\": \"force\"},\n    {\"id\": \"rotation\", \"concept\": \"rotation\"},\n    {\"id\": \"use\", \"concept\": \"Electric motors\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"interaction\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"electrical_current\", \"target\": \"interaction\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"interaction\", \"target\": \"force\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"force\", \"target\": \"rotation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rotation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic storage",
+      "explanation": "Magnets are used in hard disk drives and magnetic strips to store data. The magnetic field is used to magnetize tiny areas on a disk or strip, representing binary data. The data can be read by detecting the changes in the magnetic field.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic storage\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"magnetize_areas\", \"concept\": \"Magnetize tiny areas\"},\n    {\"id\": \"represent_data\", \"concept\": \"Represent binary data\"},\n    {\"id\": \"detect_changes\", \"concept\": \"Detect changes in magnetic field\"},\n    {\"id\": \"read_data\", \"concept\": \"Read data\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"magnetize_areas\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"magnetize_areas\", \"target\": \"represent_data\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"represent_data\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetic_field\", \"target\": \"detect_changes\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"detect_changes\", \"target\": \"read_data\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"read_data\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lifting and moving scrap metal",
+      "explanation": "Electromagnets are used in scrap yards to lift and move heavy metal objects. The electromagnet is turned on, generating a strong magnetic field that attracts the metal object, allowing it to be lifted and moved.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Lifting and moving scrap metal\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"lifting\", \"concept\": \"Lifting metal object\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"attracts_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attracts_metal\", \"target\": \"lifting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lifting\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic hooks and fasteners",
+      "explanation": "Magnets are used in hooks and fasteners to hang or attach objects to metal surfaces. The magnetic field created by the magnet interacts with the metal surface, generating a force that holds the object in place.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic hooks and fasteners\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"interaction_with_metal\", \"concept\": \"Interaction with metal surface\"},\n    {\"id\": \"force\", \"concept\": \"Force\"},\n    {\"id\": \"holding_object\", \"concept\": \"Holding object in place\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetic_field\", \"target\": \"interaction_with_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"interaction_with_metal\", \"target\": \"force\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"force\", \"target\": \"holding_object\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_object\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic sensors",
+      "explanation": "Magnets are used in sensors to detect changes in the magnetic field, which can be used to measure position, speed, or direction. The sensor detects the changes in the magnetic field and converts them into an electrical signal.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"magnetic field\"},\n    {\"id\": \"changes_in_magnetic_field\", \"concept\": \"changes in magnetic field\"},\n    {\"id\": \"detection_of_changes\", \"concept\": \"detection of changes\"},\n    {\"id\": \"electrical_signal\", \"concept\": \"electrical signal\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic sensors\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"changes_in_magnetic_field\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"changes_in_magnetic_field\", \"target\": \"detection_of_changes\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"detection_of_changes\", \"target\": \"electrical_signal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"electrical_signal\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

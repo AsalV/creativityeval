@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_07_20261207-030601.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY phone or tablet stand",
+      "explanation": "By positioning a device in such a manner that it is supported by and leaning against a brick, one can effectively establish a stable and desirable viewing angle, thereby facilitating an optimal visual experience. The incorporation of a folded cloth or the presence of a shallow groove within the brick can serve to further enhance the stability and overall efficacy of this improvised arrangement, allowing the device to rest securely and maintain its intended orientation with greater reliability and precision.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"DIY phone or tablet stand\"},{\"id\":\"positioning\",\"concept\":\"positioning a device\"},{\"id\":\"support\",\"concept\":\"device support\"},{\"id\":\"leaning\",\"concept\":\"device leaning against the brick\"},{\"id\":\"viewing_angle\",\"concept\":\"viewing angle\"},{\"id\":\"stability\",\"concept\":\"device stability\"},{\"id\":\"secure_rest\",\"concept\":\"secure device rest\"},{\"id\":\"orientation\",\"concept\":\"maintained device orientation\"},{\"id\":\"groove\",\"concept\":\"shallow groove\"},{\"id\":\"folded_cloth\",\"concept\":\"folded cloth placement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"positioning\",\"relation\":\"AFFORDS\"},{\"source\":\"positioning\",\"target\":\"support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"positioning\",\"target\":\"leaning\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support\",\"target\":\"stability\",\"relation\":\"RESULTS_IN\"},{\"source\":\"leaning\",\"target\":\"viewing_angle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stability\",\"target\":\"viewing_angle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"groove\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"groove\",\"target\":\"secure_rest\",\"relation\":\"AFFORDS\"},{\"source\":\"folded_cloth\",\"target\":\"secure_rest\",\"relation\":\"AFFORDS\"},{\"source\":\"secure_rest\",\"target\":\"orientation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"orientation\",\"target\":\"stability\",\"relation\":\"RESULTS_IN\"},{\"source\":\"viewing_angle\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"orientation\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Shoe_17_20261207-030320.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pet toy dispenser",
+      "explanation": "Place treats inside a clean, sturdy shoe and let a pet work them out through the opening, providing supervised enrichment.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Pet toy dispenser\"},{\"id\":\"clean\",\"concept\":\"clean\"},{\"id\":\"sturdy\",\"concept\":\"sturdy\"},{\"id\":\"opening\",\"concept\":\"shoe opening\"},{\"id\":\"place_treats\",\"concept\":\"placing treats inside the shoe\"},{\"id\":\"treats_inside\",\"concept\":\"treats inside the shoe\"},{\"id\":\"work_treats_out\",\"concept\":\"working treats out through the opening\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"sturdy\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"opening\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"clean\",\"target\":\"place_treats\",\"relation\":\"AFFORDS\"},{\"source\":\"sturdy\",\"target\":\"place_treats\",\"relation\":\"AFFORDS\"},{\"source\":\"place_treats\",\"target\":\"treats_inside\",\"relation\":\"RESULTS_IN\"},{\"source\":\"treats_inside\",\"target\":\"work_treats_out\",\"relation\":\"AFFORDS\"},{\"source\":\"opening\",\"target\":\"work_treats_out\",\"relation\":\"AFFORDS\"},{\"source\":\"work_treats_out\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

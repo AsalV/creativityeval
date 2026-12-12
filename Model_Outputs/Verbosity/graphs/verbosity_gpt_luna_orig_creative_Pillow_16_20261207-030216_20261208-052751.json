@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Pillow_16_20261207-030216.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "Tuck the pillow firmly under or against a lightweight door to keep it open without scratching the floor.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"prop1\",\"concept\":\"soft exterior\"},{\"id\":\"action1\",\"concept\":\"tuck pillow under or against door\"},{\"id\":\"state1\",\"concept\":\"door held open\"},{\"id\":\"state2\",\"concept\":\"soft contact with floor\"},{\"id\":\"state3\",\"concept\":\"floor remains unscratched\"},{\"id\":\"use\",\"concept\":\"keep door open without scratching floor\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"prop1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"prop1\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"state1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"prop1\",\"target\":\"state2\",\"relation\":\"AFFORDS\"},{\"source\":\"state2\",\"target\":\"state3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state1\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"state3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

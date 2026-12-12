@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Magnet_06_20261119-042034.json",
+  "object": "Magnet",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Holding objects together",
+      "explanation": "Magnets attract ferromagnetic materials such as iron and steel, allowing them to hold doors, cabinet latches, tool holders, and refrigerator notes in place.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Holding objects together\"},{\"id\":\"p1\",\"concept\":\"magnetic attraction to ferromagnetic materials\"},{\"id\":\"p2\",\"concept\":\"iron and steel\"},{\"id\":\"a1\",\"concept\":\"holding objects in place\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"p2\",\"relation\":\"AFFORDS\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Finding or collecting metal objects",
+      "explanation": "A magnet can attract iron or steel items such as nails, pins, screws, and paper clips, making it useful for picking up or separating these objects.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Finding or collecting metal objects\"},{\"id\":\"attraction\",\"concept\":\"attraction of iron or steel items\"},{\"id\":\"iron_steel_items\",\"concept\":\"iron or steel items\"},{\"id\":\"picking_up\",\"concept\":\"picking up objects\"},{\"id\":\"separating\",\"concept\":\"separating objects\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"attraction\",\"relation\":\"AFFORDS\"},{\"source\":\"attraction\",\"target\":\"iron_steel_items\",\"relation\":\"MODIFIES\"},{\"source\":\"attraction\",\"target\":\"picking_up\",\"relation\":\"AFFORDS\"},{\"source\":\"attraction\",\"target\":\"separating\",\"relation\":\"AFFORDS\"},{\"source\":\"picking_up\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"separating\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Compasses",
+      "explanation": "A freely rotating magnet aligns with Earth's magnetic field, so the marked end of a compass needle points approximately toward magnetic north.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Compasses\"},{\"id\":\"free_rotation\",\"concept\":\"freely rotating\"},{\"id\":\"alignment\",\"concept\":\"alignment with Earth's magnetic field\"},{\"id\":\"marked_end_direction\",\"concept\":\"marked end pointing approximately toward magnetic north\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"free_rotation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"free_rotation\",\"target\":\"alignment\",\"relation\":\"AFFORDS\"},{\"source\":\"alignment\",\"target\":\"marked_end_direction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"marked_end_direction\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Electric motors",
+      "explanation": "Motors use magnetic fields from permanent magnets and electromagnets. The interaction between the fields creates a force that turns a shaft.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Electric motors\"},{\"id\":\"magnetic_field\",\"concept\":\"magnetic field\"},{\"id\":\"electromagnet_field\",\"concept\":\"electromagnet magnetic field\"},{\"id\":\"field_interaction\",\"concept\":\"magnetic field interaction\"},{\"id\":\"force\",\"concept\":\"force\"},{\"id\":\"shaft_rotation\",\"concept\":\"shaft rotation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_field\",\"target\":\"field_interaction\",\"relation\":\"AFFORDS\"},{\"source\":\"electromagnet_field\",\"target\":\"field_interaction\",\"relation\":\"AFFORDS\"},{\"source\":\"field_interaction\",\"target\":\"force\",\"relation\":\"RESULTS_IN\"},{\"source\":\"force\",\"target\":\"shaft_rotation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"shaft_rotation\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Electric generators",
+      "explanation": "When coils of wire move through a magnetic field, or when a magnet moves near coils, an electric current is induced. Generators use this effect to produce electricity.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"produce electricity\"},{\"id\":\"field\",\"concept\":\"magnetic field\"},{\"id\":\"coil_motion\",\"concept\":\"coils moving through a magnetic field\"},{\"id\":\"magnet_motion\",\"concept\":\"magnet moving near coils\"},{\"id\":\"current\",\"concept\":\"induced electric current\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"field\",\"target\":\"coil_motion\",\"relation\":\"AFFORDS\"},{\"source\":\"coil_motion\",\"target\":\"current\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"magnet_motion\",\"relation\":\"AFFORDS\"},{\"source\":\"magnet_motion\",\"target\":\"current\",\"relation\":\"RESULTS_IN\"},{\"source\":\"current\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Speakers and headphones",
+      "explanation": "An electrical audio signal passes through a coil near a magnet. The changing magnetic force moves the coil and attached diaphragm, producing sound waves.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"sound production in speakers and headphones\"},{\"id\":\"magnetic_force\",\"concept\":\"magnetic force\"},{\"id\":\"audio_signal\",\"concept\":\"electrical audio signal\"},{\"id\":\"coil_near_magnet\",\"concept\":\"coil near magnet\"},{\"id\":\"coil_motion\",\"concept\":\"coil motion\"},{\"id\":\"coil_attached_to_diaphragm\",\"concept\":\"coil attached to diaphragm\"},{\"id\":\"diaphragm_motion\",\"concept\":\"diaphragm motion\"},{\"id\":\"sound_waves\",\"concept\":\"sound waves\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_force\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_force\",\"target\":\"coil_near_magnet\",\"relation\":\"AFFORDS\"},{\"source\":\"audio_signal\",\"target\":\"magnetic_force\",\"relation\":\"MODIFIES\"},{\"source\":\"magnetic_force\",\"target\":\"coil_motion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"coil_attached_to_diaphragm\",\"target\":\"diaphragm_motion\",\"relation\":\"AFFORDS\"},{\"source\":\"coil_motion\",\"target\":\"diaphragm_motion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"diaphragm_motion\",\"target\":\"sound_waves\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sound_waves\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic locks and latches",
+      "explanation": "Permanent magnets can keep a door, case, or cabinet closed by attracting a metal plate or another magnet until enough force pulls it open.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"magnetic locks and latches\"},{\"id\":\"n1\",\"concept\":\"permanent magnetism\"},{\"id\":\"n2\",\"concept\":\"magnetic attraction\"},{\"id\":\"n3\",\"concept\":\"metal plate or another magnet\"},{\"id\":\"n4\",\"concept\":\"closed door, case, or cabinet\"},{\"id\":\"n5\",\"concept\":\"pulling force\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n4\",\"relation\":\"MODIFIES\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Data storage",
+      "explanation": "Devices such as hard disk drives and magnetic stripe cards store information by arranging tiny magnetic regions in different directions that represent data.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Data storage\"},{\"id\":\"regions\",\"concept\":\"tiny magnetic regions\"},{\"id\":\"arrangement\",\"concept\":\"arranging magnetic regions\"},{\"id\":\"directions\",\"concept\":\"different magnetic directions\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"regions\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"regions\",\"target\":\"arrangement\",\"relation\":\"AFFORDS\"},{\"source\":\"arrangement\",\"target\":\"directions\",\"relation\":\"RESULTS_IN\"},{\"source\":\"directions\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Medical imaging",
+      "explanation": "MRI machines use very strong magnets to align particles in the body. Radio waves disturb this alignment, and the returning signals are used to create detailed images.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Medical imaging\"},{\"id\":\"n1\",\"concept\":\"strong magnetic field\"},{\"id\":\"n2\",\"concept\":\"particle alignment\"},{\"id\":\"n3\",\"concept\":\"radio-wave disturbance\"},{\"id\":\"n4\",\"concept\":\"returning signals\"},{\"id\":\"n5\",\"concept\":\"image creation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Separating metals in recycling and industry",
+      "explanation": "Powerful magnets remove iron and steel from mixed waste, crushed vehicles, food-processing materials, or mined rock because those metals are attracted to the magnetic field.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Separating metals in recycling and industry\"},{\"id\":\"field\",\"concept\":\"magnetic field\"},{\"id\":\"attraction\",\"concept\":\"attraction of iron and steel\"},{\"id\":\"removal\",\"concept\":\"removal of iron and steel from mixed materials\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"field\",\"target\":\"attraction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"attraction\",\"target\":\"removal\",\"relation\":\"AFFORDS\"},{\"source\":\"removal\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

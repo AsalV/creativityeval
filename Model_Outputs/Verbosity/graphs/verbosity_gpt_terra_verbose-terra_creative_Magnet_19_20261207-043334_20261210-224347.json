@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_19_20261207-043334.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Homemade magnetic stirrer",
+      "explanation": "A simple homemade magnetic stirrer can be made by placing a small magnet with a protective coating inside a container that is safe for contact with liquids. A second magnet is positioned underneath the container and then rotated. As the magnet below turns, it produces a changing magnetic field that acts on the magnet inside the container. The internal magnet follows this rotating magnetic field by spinning in place, and its motion circulates and stirs the liquid in the container.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"homemade magnetic stirrer\"},{\"id\":\"small_size\",\"concept\":\"small size\"},{\"id\":\"protective_coating\",\"concept\":\"protective coating\"},{\"id\":\"inside_container_position\",\"concept\":\"position inside container\"},{\"id\":\"under_container_position\",\"concept\":\"position underneath container\"},{\"id\":\"lower_magnet_rotation\",\"concept\":\"rotation of lower magnet\"},{\"id\":\"changing_magnetic_field\",\"concept\":\"changing magnetic field\"},{\"id\":\"magnetic_interaction\",\"concept\":\"magnetic interaction\"},{\"id\":\"internal_magnet_spinning\",\"concept\":\"spinning in place\"},{\"id\":\"liquid_circulation\",\"concept\":\"liquid circulation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"small_size\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"protective_coating\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"protective_coating\",\"target\":\"inside_container_position\",\"relation\":\"AFFORDS\"},{\"source\":\"inside_container_position\",\"target\":\"under_container_position\",\"relation\":\"AFFORDS\"},{\"source\":\"under_container_position\",\"target\":\"lower_magnet_rotation\",\"relation\":\"AFFORDS\"},{\"source\":\"lower_magnet_rotation\",\"target\":\"changing_magnetic_field\",\"relation\":\"RESULTS_IN\"},{\"source\":\"changing_magnetic_field\",\"target\":\"magnetic_interaction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"magnetic_interaction\",\"relation\":\"AFFORDS\"},{\"source\":\"magnetic_interaction\",\"target\":\"internal_magnet_spinning\",\"relation\":\"RESULTS_IN\"},{\"source\":\"internal_magnet_spinning\",\"target\":\"liquid_circulation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"liquid_circulation\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

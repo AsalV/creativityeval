@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_05_20261207-030250.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Cable organizer",
+      "explanation": "Thread chargers, extension cords, or other cables through the shoe and tie them together to keep them contained and untangled.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Cable organizer\"},\n    {\"id\": \"openings\", \"concept\": \"Openings\"},\n    {\"id\": \"threading\", \"concept\": \"Threading cables\"},\n    {\"id\": \"tying\", \"concept\": \"Tying cables together\"},\n    {\"id\": \"containment\", \"concept\": \"Cables contained\"},\n    {\"id\": \"untangled\", \"concept\": \"Cables untangled\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"openings\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"openings\", \"target\": \"threading\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"threading\", \"target\": \"tying\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tying\", \"target\": \"containment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"containment\", \"target\": \"untangled\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"untangled\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

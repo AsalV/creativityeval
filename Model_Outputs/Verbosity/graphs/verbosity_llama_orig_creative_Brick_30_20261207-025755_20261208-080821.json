@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_30_20261207-025755.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Painted Garden Marker",
+      "explanation": "Paint the names of herbs, flowers, or vegetables onto bricks and place them near the corresponding plants.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"painted\", \"concept\": \"Painted surface\"},\n    {\"id\": \"name_on_surface\", \"concept\": \"Name on surface\"},\n    {\"id\": \"identification\", \"concept\": \"Plant identification\"},\n    {\"id\": \"placement_near_plant\", \"concept\": \"Placement near plant\"},\n    {\"id\": \"use\", \"concept\": \"Painted Garden Marker\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"painted\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"painted\", \"target\": \"name_on_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"name_on_surface\", \"target\": \"identification\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"placement_near_plant\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement_near_plant\", \"target\": \"identification\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"identification\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

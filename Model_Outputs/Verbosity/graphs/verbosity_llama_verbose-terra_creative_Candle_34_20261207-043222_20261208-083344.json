@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_34_20261207-043222.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Melting Wax for Crafts",
+      "explanation": "The wax contained in a candle can be melted and collected for reuse in a variety of craft-related projects. Once melted, the wax may be used to create new candles, allowing leftover or existing candle wax to be formed into a different candle shape or style. It can also be used for making wax sculptures or other decorative creations, providing a reusable material for a range of artistic and craft purposes.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"contains_wax\", \"concept\": \"Contains Wax\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted Wax\"},\n    {\"id\": \"reforming\", \"concept\": \"Reforming\"},\n    {\"id\": \"new_shape\", \"concept\": \"New Shape\"},\n    {\"id\": \"use\", \"concept\": \"Melting Wax for Crafts\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"contains_wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"contains_wax\", \"target\": \"wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"reforming\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"reforming\", \"target\": \"new_shape\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"new_shape\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

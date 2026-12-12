@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_01_20261207-030243.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant pot",
+      "explanation": "An old shoe can be repurposed as a small, unconventional plant pot. Begin by filling the inside of the shoe with an appropriate amount of soil, making sure there is enough room for the plant’s roots. If the shoe does not already allow excess water to escape, add drainage holes as needed. Once the soil is in place, plant small flowers, herbs, or succulents inside the shoe, creating a simple decorative container for growing them.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Plant pot\"},{\"id\":\"n1\",\"concept\":\"interior cavity\"},{\"id\":\"n2\",\"concept\":\"filling the interior with soil\"},{\"id\":\"n3\",\"concept\":\"soil space for roots\"},{\"id\":\"n4\",\"concept\":\"adding drainage holes\"},{\"id\":\"n5\",\"concept\":\"drainage holes\"},{\"id\":\"n6\",\"concept\":\"excess water escape\"},{\"id\":\"n7\",\"concept\":\"planting small plants inside\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n7\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n7\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

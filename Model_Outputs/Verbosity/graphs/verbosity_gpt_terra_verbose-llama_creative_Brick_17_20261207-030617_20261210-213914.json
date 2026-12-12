@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_17_20261207-030617.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Rainwater diverter",
+      "explanation": "By strategically situating a brick in a particular location directly beneath the terminus of a downspout or at the outlet of a gutter system, one can effectively redirect the flow of rainwater that would otherwise potentially accumulate in undesirable areas, thereby protecting the structural integrity of a building's foundation or preventing the formation of unsightly and potentially hazardous muddy patches.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Rainwater diverter\"},{\"id\":\"n1\",\"concept\":\"placement beneath a downspout terminus\"},{\"id\":\"n2\",\"concept\":\"placement at a gutter outlet\"},{\"id\":\"n3\",\"concept\":\"rainwater flow redirection\"},{\"id\":\"n4\",\"concept\":\"reduced rainwater accumulation near a building foundation\"},{\"id\":\"n5\",\"concept\":\"reduced muddy patch formation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_14_20261207-030211.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Picnic seat",
+      "explanation": "Place the pillow on the ground as a portable cushion that keeps you more comfortable and insulated during an outdoor picnic.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Picnic seat\"},\n    {\"id\": \"portability\", \"concept\": \"Portability\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"insulation\", \"concept\": \"Insulation\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"placement_on_ground\", \"concept\": \"Placement on ground\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"portability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"portability\", \"target\": \"placement_on_ground\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"insulation\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"placement_on_ground\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"insulation\", \"target\": \"comfort\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

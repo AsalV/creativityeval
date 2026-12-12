@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_18_20261207-031037.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Improvised dustpan",
+      "explanation": "By leveraging the inherent flexibility of the shoe's sole or the expansive surface area presented by its broad toe, one can effectively manipulate and corral small accumulations of dirt, sand, or other detritus, thereby facilitating their relocation into a designated container, thus achieving a satisfactory and efficient means of tidying and cleanup.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"flexibility\", \"concept\": \"flexibility\"},\n    {\"id\": \"surface area\", \"concept\": \"surface area\"},\n    {\"id\": \"manipulation\", \"concept\": \"manipulation\"},\n    {\"id\": \"corraling\", \"concept\": \"corraling\"},\n    {\"id\": \"relocation\", \"concept\": \"relocation\"},\n    {\"id\": \"use\", \"concept\": \"dustpan\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flexibility\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"surface area\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flexibility\", \"target\": \"manipulation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"surface area\", \"target\": \"manipulation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"manipulation\", \"target\": \"corraling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"corraling\", \"target\": \"relocation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"relocation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

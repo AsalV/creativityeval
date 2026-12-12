@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_33_20261207-043219.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant Care",
+      "explanation": "A candle can provide a small source of heat that may be useful for supporting plants when conditions are cold. Placing a candle nearby can help create a warmer surrounding environment, which may assist plants that need protection from low temperatures. The warmth produced by the candle can also be used when germinating seeds, since maintaining a consistently warm environment can help provide the conditions needed for seeds to begin growing.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Plant Care\"},{\"id\":\"n1\",\"concept\":\"Small heat output\"},{\"id\":\"n2\",\"concept\":\"Placing candle nearby\"},{\"id\":\"n3\",\"concept\":\"Warmer surrounding environment\"},{\"id\":\"n4\",\"concept\":\"Protecting plants from low temperatures\"},{\"id\":\"n5\",\"concept\":\"Consistently warm environment\"},{\"id\":\"n6\",\"concept\":\"Seed germination\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

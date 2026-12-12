@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_22_20261207-025738.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Birdbath Pedestal",
+      "explanation": "Arrange several stable bricks in a carefully balanced stack to serve as a sturdy pedestal, then place a shallow bowl on top of the stack to create a simple raised birdbath. Make sure the bricks are positioned securely and that the finished stack is level, so the bowl rests evenly and remains stable.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"stack\", \"concept\": \"stack\"},\n    {\"id\": \"balance\", \"concept\": \"balance\"},\n    {\"id\": \"levelness\", \"concept\": \"levelness\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"bowl_placement\", \"concept\": \"bowl placement\"},\n    {\"id\": \"sturdiness\", \"concept\": \"sturdiness\"},\n    {\"id\": \"use\", \"concept\": \"Birdbath Pedestal\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"stability\", \"target\": \"stack\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stack\", \"target\": \"balance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"balance\", \"target\": \"levelness\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"levelness\", \"target\": \"bowl_placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stack\", \"target\": \"sturdiness\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sturdiness\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"bowl_placement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

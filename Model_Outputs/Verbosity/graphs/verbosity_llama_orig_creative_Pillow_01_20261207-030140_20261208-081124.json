@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_01_20261207-030140.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Laptop stand",
+      "explanation": "Place the pillow under a laptop to raise the screen and improve viewing comfort, especially when working from a bed or sofa.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"height\", \"concept\": \"Height\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"laptop_position\", \"concept\": \"Laptop position\"},\n    {\"id\": \"screen_height\", \"concept\": \"Screen height\"},\n    {\"id\": \"viewing_angle\", \"concept\": \"Viewing angle\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"use\", \"concept\": \"Laptop stand\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"height\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"height\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"laptop_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"laptop_position\", \"target\": \"screen_height\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"screen_height\", \"target\": \"viewing_angle\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"viewing_angle\", \"target\": \"comfort\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_04_20261207-025832.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Waterproofing for cotton cord",
+      "explanation": "Coat cotton string, shoelaces, or thread with melted wax and allow it to cool. The wax helps repel moisture and makes the cord stiffer and easier to thread.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Waterproofing for cotton cord\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"wax_coating\", \"concept\": \"Wax coating on cotton cord\"},\n    {\"id\": \"moisture_repelled\", \"concept\": \"Moisture repelled\"},\n    {\"id\": \"stiffened_cord\", \"concept\": \"Stiffened cotton cord\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"cooling\", \"concept\": \"Cooling\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"melting\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"melting\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"wax_coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_coating\", \"target\": \"cooling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cooling\", \"target\": \"stiffened_cord\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_coating\", \"target\": \"moisture_repelled\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"moisture_repelled\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stiffened_cord\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

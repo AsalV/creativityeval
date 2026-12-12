@@ -1,0 +1,45 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Shoe_12_20261118-210104.json",
+  "object": "Shoe",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Protecting feet from rough surfaces",
+      "explanation": "A shoe protects the feet by providing a barrier between the foot and the ground, shielding it from rough or sharp objects that could cause injury or discomfort.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Protecting feet from rough surfaces\"},\n    {\"id\": \"barrier\", \"concept\": \"Barrier between foot and ground\"},\n    {\"id\": \"shielding\", \"concept\": \"Shielding from rough objects\"},\n    {\"id\": \"rough_objects\", \"concept\": \"Rough or sharp objects\"},\n    {\"id\": \"injury_prevention\", \"concept\": \"Prevention of injury or discomfort\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"barrier\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"barrier\", \"target\": \"shielding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"shielding\", \"target\": \"injury_prevention\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rough_objects\", \"target\": \"injury_prevention\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"injury_prevention\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Providing traction",
+      "explanation": "Shoes have soles with tread patterns that grip various surfaces, reducing the risk of slipping or falling by increasing the friction between the shoe and the ground.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Providing traction\"},\n    {\"id\": \"sole\", \"concept\": \"Sole\"},\n    {\"id\": \"tread_pattern\", \"concept\": \"Tread pattern\"},\n    {\"id\": \"friction\", \"concept\": \"Friction\"},\n    {\"id\": \"gripping\", \"concept\": \"Gripping surface\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sole\", \"target\": \"tread_pattern\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"tread_pattern\", \"target\": \"gripping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"gripping\", \"target\": \"friction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"friction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Supporting foot health",
+      "explanation": "Shoes can be designed to support the arch and provide cushioning, helping to distribute the pressure of each step and reduce the risk of foot pain or injury.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"arch_support\", \"concept\": \"arch support\"},\n    {\"id\": \"cushioning\", \"concept\": \"cushioning\"},\n    {\"id\": \"pressure_distribution\", \"concept\": \"pressure distribution\"},\n    {\"id\": \"reduced_risk\", \"concept\": \"reduced risk of foot pain or injury\"},\n    {\"id\": \"use\", \"concept\": \"supporting foot health\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arch_support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"arch_support\", \"target\": \"pressure_distribution\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cushioning\", \"target\": \"pressure_distribution\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pressure_distribution\", \"target\": \"reduced_risk\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_risk\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Making a fashion statement",
+      "explanation": "Shoes come in a wide range of styles, colors, and designs, allowing wearers to express their personal taste and complement their outfits.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Making a fashion statement\"},\n    {\"id\": \"style\", \"concept\": \"styles\"},\n    {\"id\": \"color\", \"concept\": \"colors\"},\n    {\"id\": \"design\", \"concept\": \"designs\"},\n    {\"id\": \"expression\", \"concept\": \"express personal taste\"},\n    {\"id\": \"complement\", \"concept\": \"complement outfits\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"design\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"style\", \"target\": \"expression\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"color\", \"target\": \"expression\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"design\", \"target\": \"expression\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"expression\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"style\", \"target\": \"complement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"color\", \"target\": \"complement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"design\", \"target\": \"complement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"complement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Enhancing athletic performance",
+      "explanation": "Specialized shoes for different sports and activities are designed to provide support, stability, and traction, helping athletes perform at their best and reduce the risk of injury.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"traction\", \"concept\": \"traction\"},\n    {\"id\": \"reduce_injury\", \"concept\": \"reduce injury risk\"},\n    {\"id\": \"perform_best\", \"concept\": \"perform at best\"},\n    {\"id\": \"use\", \"concept\": \"Enhancing athletic performance\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"traction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"perform_best\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stability\", \"target\": \"perform_best\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"traction\", \"target\": \"perform_best\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"reduce_injury\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stability\", \"target\": \"reduce_injury\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"traction\", \"target\": \"reduce_injury\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"perform_best\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduce_injury\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Signaling occupation or affiliation",
+      "explanation": "Certain types of shoes, such as work boots or uniforms, can indicate a person's profession or affiliation with a particular group or organization.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Signaling occupation or affiliation\"},\n    {\"id\": \"type\", \"concept\": \"Type\"},\n    {\"id\": \"indication\", \"concept\": \"Indication of profession or affiliation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"type\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"type\", \"target\": \"indication\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"indication\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_17_20261207-030322.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pet toy dispenser",
+      "explanation": "Place treats inside a clean, sturdy shoe, using the shoe’s existing opening as the access point. Allow the pet to work on getting the treats out through that opening, making the process an engaging activity that provides enrichment while remaining supervised.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Dispense treats to a pet\"},{\"id\":\"clean\",\"concept\":\"Clean\"},{\"id\":\"sturdy\",\"concept\":\"Sturdy\"},{\"id\":\"opening\",\"concept\":\"Existing opening\"},{\"id\":\"treats_inside\",\"concept\":\"Treats inside the shoe\"},{\"id\":\"access\",\"concept\":\"Access through the opening\"},{\"id\":\"pet_removal\",\"concept\":\"Pet removes treats\"},{\"id\":\"treats_outside\",\"concept\":\"Treats outside the shoe\"},{\"id\":\"enrichment\",\"concept\":\"Pet enrichment\"},{\"id\":\"supervision\",\"concept\":\"Supervised activity\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"sturdy\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"opening\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"treats_inside\",\"relation\":\"MODIFIES\"},{\"source\":\"opening\",\"target\":\"access\",\"relation\":\"AFFORDS\"},{\"source\":\"access\",\"target\":\"pet_removal\",\"relation\":\"AFFORDS\"},{\"source\":\"pet_removal\",\"target\":\"treats_outside\",\"relation\":\"RESULTS_IN\"},{\"source\":\"treats_outside\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pet_removal\",\"target\":\"enrichment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pet_removal\",\"target\":\"supervision\",\"relation\":\"MODIFIES\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

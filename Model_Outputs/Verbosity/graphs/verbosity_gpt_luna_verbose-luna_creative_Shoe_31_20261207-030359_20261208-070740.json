@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_31_20261207-030359.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Key Holder",
+      "explanation": "A shoe can be repurposed into a simple key holder by attaching it securely to a wall or placing it on a suitable hook. Once positioned in this way, the shoe can serve as a convenient place to store keys, bags, or other small accessories, giving the item a practical use beyond its original purpose.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"attach_wall\",\"concept\":\"attaching shoe securely to wall\"},{\"id\":\"attached_wall\",\"concept\":\"shoe attached to wall\"},{\"id\":\"place_hook\",\"concept\":\"placing shoe on hook\"},{\"id\":\"positioned_hook\",\"concept\":\"shoe positioned on hook\"},{\"id\":\"store_keys\",\"concept\":\"storing keys\"},{\"id\":\"use\",\"concept\":\"Key Holder\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"attach_wall\",\"relation\":\"AFFORDS\"},{\"source\":\"attach_wall\",\"target\":\"attached_wall\",\"relation\":\"RESULTS_IN\"},{\"source\":\"attached_wall\",\"target\":\"store_keys\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"place_hook\",\"relation\":\"AFFORDS\"},{\"source\":\"place_hook\",\"target\":\"positioned_hook\",\"relation\":\"RESULTS_IN\"},{\"source\":\"positioned_hook\",\"target\":\"store_keys\",\"relation\":\"AFFORDS\"},{\"source\":\"store_keys\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

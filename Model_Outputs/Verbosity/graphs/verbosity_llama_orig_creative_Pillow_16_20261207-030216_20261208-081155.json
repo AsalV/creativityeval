@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_16_20261207-030216.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "Tuck the pillow firmly under or against a lightweight door to keep it open without scratching the floor.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop\"},\n    {\"id\": \"firmlyPlaced\", \"concept\": \"Firm Placement\"},\n    {\"id\": \"lightweightDoor\", \"concept\": \"Lightweight Door\"},\n    {\"id\": \"doorRemainingOpen\", \"concept\": \"Door Remaining Open\"},\n    {\"id\": \"notScratchingFloor\", \"concept\": \"Not Scratching Floor\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"firmlyPlaced\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"firmlyPlaced\", \"target\": \"doorRemainingOpen\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lightweightDoor\", \"target\": \"doorRemainingOpen\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"notScratchingFloor\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"doorRemainingOpen\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"notScratchingFloor\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"lightweightDoor\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

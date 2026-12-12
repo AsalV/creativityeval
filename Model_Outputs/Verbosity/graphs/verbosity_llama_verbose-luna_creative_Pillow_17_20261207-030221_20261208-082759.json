@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_17_20261207-030221.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency flotation aid",
+      "explanation": "A sealed pillow that remains buoyant in water may offer limited, temporary support to a person who is in the water during an emergency. It can provide something to hold onto and may help with short-term flotation, but its usefulness is limited and may depend on its construction and condition. It should not be treated as a dependable flotation device or used as a substitute for a certified life jacket, personal flotation device, or other appropriate water-safety equipment.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"buoyancy\", \"concept\": \"buoyancy\"},\n    {\"id\": \"sealed\", \"concept\": \"sealed\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"holding\", \"concept\": \"holding onto\"},\n    {\"id\": \"flotation\", \"concept\": \"flotation\"},\n    {\"id\": \"use\", \"concept\": \"Emergency flotation aid\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sealed\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sealed\", \"target\": \"buoyancy\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"buoyancy\", \"target\": \"flotation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flotation\", \"target\": \"support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"holding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

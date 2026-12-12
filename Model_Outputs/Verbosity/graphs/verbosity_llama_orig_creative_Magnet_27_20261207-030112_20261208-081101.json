@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_27_20261207-030112.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Metallic pattern maker",
+      "explanation": "Place a magnet beneath paper or a thin plastic sheet, sprinkle iron filings on top, and gently tap the surface. The filings form visible patterns that reveal the magnetic field.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Metallic pattern maker\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"iron_filings\", \"concept\": \"Iron filings\"},\n    {\"id\": \"attraction\", \"concept\": \"Attraction to magnetic field\"},\n    {\"id\": \"pattern_formation\", \"concept\": \"Pattern formation\"},\n    {\"id\": \"visibility\", \"concept\": \"Visibility of pattern\"},\n    {\"id\": \"paper_or_sheet\", \"concept\": \"Paper or thin plastic sheet\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attraction\", \"target\": \"pattern_formation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pattern_formation\", \"target\": \"visibility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"iron_filings\", \"target\": \"pattern_formation\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"paper_or_sheet\", \"target\": \"visibility\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"visibility\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

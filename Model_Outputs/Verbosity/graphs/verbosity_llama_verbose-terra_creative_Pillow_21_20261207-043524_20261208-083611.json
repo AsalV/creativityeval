@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_21_20261207-043524.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Movie Night Backrest",
+      "explanation": "Arrange several pillows along the base of a wall, stacking or positioning them so they create a soft, supportive surface to lean against. This simple setup can make an area of the floor feel more like a temporary lounge, providing a more comfortable place to sit back and relax during movie night.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Movie Night Backrest\"},\n    {\"id\": \"arrangement\", \"concept\": \"Pillows arranged along the base of a wall\"},\n    {\"id\": \"softness\", \"concept\": \"Soft surface\"},\n    {\"id\": \"support\", \"concept\": \"Supportive surface\"},\n    {\"id\": \"leaning\", \"concept\": \"Leaning against the pillows\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfortable place to sit back and relax\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arrangement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"arrangement\", \"target\": \"softness\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"arrangement\", \"target\": \"support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"softness\", \"target\": \"leaning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"leaning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"leaning\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

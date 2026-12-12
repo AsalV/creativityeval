@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_17_20261207-030046.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY compass",
+      "explanation": "Stroke a small magnet along a sewing needle in one direction several times, then float the needle on a bit of foam or cork in water. The magnetized needle aligns with Earth's magnetic field and points approximately north-south.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"magnetized_needle\", \"concept\": \"Magnetized Needle\"},\n    {\"id\": \"needle_floats\", \"concept\": \"Needle Floats on Water\"},\n    {\"id\": \"aligned_needle\", \"concept\": \"Needle Aligns with Earth's Magnetic Field\"},\n    {\"id\": \"north_south_direction\", \"concept\": \"Points North-South\"},\n    {\"id\": \"use\", \"concept\": \"DIY Compass\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetized_needle\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetized_needle\", \"target\": \"aligned_needle\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"needle_floats\", \"target\": \"aligned_needle\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"aligned_needle\", \"target\": \"north_south_direction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"north_south_direction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

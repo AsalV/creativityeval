@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_12_20261207-030441.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency zipper pull",
+      "explanation": "Tie a short length of cord securely around the handle of the spoon, then fasten the other end of the cord to the broken zipper slider. The spoon handle can then serve as a temporary replacement, giving you something to hold and pull when operating the zipper.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Emergency zipper pull\"},{\"id\":\"handle\",\"concept\":\"handle\"},{\"id\":\"tie_cord\",\"concept\":\"tying cord around handle\"},{\"id\":\"cord_on_handle\",\"concept\":\"cord secured around handle\"},{\"id\":\"fasten_cord\",\"concept\":\"fastening cord to broken zipper slider\"},{\"id\":\"cord_on_slider\",\"concept\":\"cord secured to broken zipper slider\"},{\"id\":\"hold_pull\",\"concept\":\"holding and pulling spoon handle\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"tie_cord\",\"relation\":\"AFFORDS\"},{\"source\":\"tie_cord\",\"target\":\"cord_on_handle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cord_on_handle\",\"target\":\"fasten_cord\",\"relation\":\"AFFORDS\"},{\"source\":\"fasten_cord\",\"target\":\"cord_on_slider\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cord_on_slider\",\"target\":\"hold_pull\",\"relation\":\"AFFORDS\"},{\"source\":\"hold_pull\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

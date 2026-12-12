@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Spoon_16_20261207-031140.json",
+  "object": "Spoon",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Book weight",
+      "explanation": "By positioning a spoon upon the surface of an open page, one can effectively maintain the page in a flat and stable configuration, thereby facilitating an uninterrupted reading experience, particularly in situations where the text being consulted is of a utilitarian nature, such as a culinary recipe or a technical reference tome, whose contents are being actively referenced and applied in a practical context.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"book weight\"},{\"id\":\"positioning\",\"concept\":\"positioning spoon on open page surface\"},{\"id\":\"page_flat_stable\",\"concept\":\"page flat and stable configuration\"},{\"id\":\"reading\",\"concept\":\"uninterrupted reading\"},{\"id\":\"reference_application\",\"concept\":\"active reference and application of text\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"positioning\",\"relation\":\"AFFORDS\"},{\"source\":\"positioning\",\"target\":\"page_flat_stable\",\"relation\":\"RESULTS_IN\"},{\"source\":\"page_flat_stable\",\"target\":\"reading\",\"relation\":\"AFFORDS\"},{\"source\":\"reading\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reference_application\",\"target\":\"reading\",\"relation\":\"MODIFIES\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

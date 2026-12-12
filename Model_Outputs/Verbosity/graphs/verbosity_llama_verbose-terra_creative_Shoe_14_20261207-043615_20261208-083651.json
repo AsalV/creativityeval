@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_14_20261207-043615.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted organizer",
+      "explanation": "Secure the shoe to a wall or pegboard so that it functions as a compact wall-mounted storage pocket. Once fastened in place, the interior of the shoe can be used to hold and organize a variety of small items, including tools, scarves, mail, or craft supplies. This turns the shoe into a simple organizer that keeps these belongings contained and readily accessible on the wall.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Wall-mounted organizer\"},\n    {\"id\": \"fastened\", \"concept\": \"Fastened to wall\"},\n    {\"id\": \"interior_space\", \"concept\": \"Interior space\"},\n    {\"id\": \"holding_items\", \"concept\": \"Holding small items\"},\n    {\"id\": \"organized\", \"concept\": \"Organized state\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"fastened\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fastened\", \"target\": \"holding_items\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"interior_space\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"interior_space\", \"target\": \"holding_items\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_items\", \"target\": \"organized\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"organized\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

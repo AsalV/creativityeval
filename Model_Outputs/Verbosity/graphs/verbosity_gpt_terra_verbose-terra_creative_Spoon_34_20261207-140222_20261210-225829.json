@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_34_20261207-140222.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Soap or Lotions Scoop",
+      "explanation": "A spoon can be repurposed as a simple scoop for dispensing soap or lotion. It may be attached to the inside wall of the container so that it remains available for repeated use, or it can be kept as a separate utensil alongside the container. By using the spoon to scoop out the product, it is easier to remove and dispense an appropriate amount of soap or lotion as needed.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"dispensing soap or lotion\"},{\"id\":\"p1\",\"concept\":\"scoop shape\"},{\"id\":\"a1\",\"concept\":\"scooping soap or lotion\"},{\"id\":\"o1\",\"concept\":\"removing soap or lotion\"},{\"id\":\"o2\",\"concept\":\"dispensing an amount of soap or lotion\"},{\"id\":\"a2\",\"concept\":\"attachment to the inside wall of a container\"},{\"id\":\"s1\",\"concept\":\"availability for repeated use\"},{\"id\":\"s2\",\"concept\":\"separate utensil alongside a container\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"o1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"o1\",\"target\":\"o2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"o2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"s2\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

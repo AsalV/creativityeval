@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_41_20261207-025822.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Erosion control",
+      "explanation": "Bricks can be used to help control erosion on slopes or embankments by creating a barrier that prevents soil from washing away.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Erosion control\"},\n    {\"id\": \"barrier\", \"concept\": \"Barrier\"},\n    {\"id\": \"prevents_soil_erosion\", \"concept\": \"Prevents soil erosion\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"barrier\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"barrier\", \"target\": \"prevents_soil_erosion\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevents_soil_erosion\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

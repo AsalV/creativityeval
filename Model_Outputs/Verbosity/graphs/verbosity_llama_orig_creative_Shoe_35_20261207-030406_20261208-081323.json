@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_35_20261207-030406.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Photo Display",
+      "explanation": "A shoe can be repurposed as a photo display by gluing photos to the inside or outside of the shoe and hanging it on a wall as a unique decorative piece.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Photo Display\"},\n    {\"id\": \"adhesion\", \"concept\": \"Gluing\"},\n    {\"id\": \"photos_attached\", \"concept\": \"Photos Attached\"},\n    {\"id\": \"hanging\", \"concept\": \"Hanging\"},\n    {\"id\": \"wall\", \"concept\": \"Wall\"},\n    {\"id\": \"decoration\", \"concept\": \"Decorative Piece\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"adhesion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"adhesion\", \"target\": \"photos_attached\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"photos_attached\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"hanging\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hanging\", \"target\": \"wall\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"decoration\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

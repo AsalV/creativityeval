@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Shoe_01_20261207-030241.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant pot",
+      "explanation": "Fill an old shoe with soil, add drainage holes if needed, and plant small flowers, herbs, or succulents inside it.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Plant pot\"},{\"id\":\"soil\",\"concept\":\"soil containment\"},{\"id\":\"fill\",\"concept\":\"filling with soil\"},{\"id\":\"drainage\",\"concept\":\"drainage holes\"},{\"id\":\"add_drainage\",\"concept\":\"adding drainage holes\"},{\"id\":\"plants\",\"concept\":\"small flowers, herbs, or succulents\"},{\"id\":\"planting\",\"concept\":\"planting inside\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"soil\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"soil\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"obj\",\"relation\":\"MODIFIES\"},{\"source\":\"obj\",\"target\":\"drainage\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"drainage\",\"target\":\"add_drainage\",\"relation\":\"AFFORDS\"},{\"source\":\"add_drainage\",\"target\":\"obj\",\"relation\":\"MODIFIES\"},{\"source\":\"obj\",\"target\":\"planting\",\"relation\":\"AFFORDS\"},{\"source\":\"plants\",\"target\":\"planting\",\"relation\":\"MODIFIES\"},{\"source\":\"planting\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

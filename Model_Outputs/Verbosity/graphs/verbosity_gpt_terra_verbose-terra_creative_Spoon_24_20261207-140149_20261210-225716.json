@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_24_20261207-140149.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Tight-space scraper",
+      "explanation": "A spoon can be used as a simple scraper for reaching residue in confined or awkward spaces. Its edge can be drawn along the inside of jars, around corners, or across the curved surfaces of mixing bowls to loosen and collect material that remains stuck to the sides. The spoon is also useful for narrow containers where a larger scraping tool may not fit easily, allowing residue to be gathered from areas that are otherwise difficult to reach.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Tight-space scraper\"},{\"id\":\"edge\",\"concept\":\"Edge\"},{\"id\":\"confined_spaces\",\"concept\":\"Confined spaces\"},{\"id\":\"narrow_containers\",\"concept\":\"Narrow containers\"},{\"id\":\"draw_edge\",\"concept\":\"Drawing the edge along surfaces\"},{\"id\":\"loosen_residue\",\"concept\":\"Loosening stuck residue\"},{\"id\":\"collect_material\",\"concept\":\"Collecting material\"},{\"id\":\"gather_residue\",\"concept\":\"Gathering residue from difficult-to-reach areas\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"edge\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"edge\",\"target\":\"draw_edge\",\"relation\":\"AFFORDS\"},{\"source\":\"confined_spaces\",\"target\":\"draw_edge\",\"relation\":\"MODIFIES\"},{\"source\":\"draw_edge\",\"target\":\"loosen_residue\",\"relation\":\"RESULTS_IN\"},{\"source\":\"draw_edge\",\"target\":\"collect_material\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"narrow_containers\",\"relation\":\"AFFORDS\"},{\"source\":\"narrow_containers\",\"target\":\"gather_residue\",\"relation\":\"AFFORDS\"},{\"source\":\"gather_residue\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

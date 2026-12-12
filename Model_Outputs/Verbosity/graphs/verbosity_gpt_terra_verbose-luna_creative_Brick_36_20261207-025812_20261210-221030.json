@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_36_20261207-025812.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary anchor",
+      "explanation": "A brick can serve as a temporary anchor when a rope or line needs to be secured in place for a limited period of time. Its weight and solid, stable form provide a dependable object around which the rope or line can be tied, helping to keep it from moving freely. In this way, the brick functions as a simple temporary point of attachment for securing ropes or lines.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"brick\"},{\"id\":\"use\",\"concept\":\"temporary anchor\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"solid_stable_form\",\"concept\":\"solid stable form\"},{\"id\":\"tie_rope\",\"concept\":\"tying rope or line around brick\"},{\"id\":\"rope_restrained\",\"concept\":\"rope or line prevented from moving freely\"},{\"id\":\"attachment_point\",\"concept\":\"temporary point of attachment\"},{\"id\":\"secure_rope\",\"concept\":\"securing ropes or lines\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"solid_stable_form\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"weight\",\"target\":\"tie_rope\",\"relation\":\"AFFORDS\"},{\"source\":\"solid_stable_form\",\"target\":\"tie_rope\",\"relation\":\"AFFORDS\"},{\"source\":\"tie_rope\",\"target\":\"rope_restrained\",\"relation\":\"RESULTS_IN\"},{\"source\":\"rope_restrained\",\"target\":\"attachment_point\",\"relation\":\"RESULTS_IN\"},{\"source\":\"attachment_point\",\"target\":\"secure_rope\",\"relation\":\"AFFORDS\"},{\"source\":\"secure_rope\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_19_20261207-025914.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Preserving a pressed leaf",
+      "explanation": "Place the dry, pressed leaf carefully between two sheets of wax paper, positioning it so that it remains flat and properly enclosed between the layers. Then apply gentle heat through the wax paper, allowing the candle wax to soften and bond the two sheets together around the leaf. This creates a sealed layer of wax paper surrounding the pressed leaf and helps preserve it in place.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Preserving a pressed leaf\"},\n    {\"id\": \"wax\", \"concept\": \"Candle wax\"},\n    {\"id\": \"softening\", \"concept\": \"Softening\"},\n    {\"id\": \"bonding\", \"concept\": \"Bonding\"},\n    {\"id\": \"sealed_layer\", \"concept\": \"Sealed layer\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"wax_paper\", \"concept\": \"Wax paper\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"softening\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"softening\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"softening\", \"target\": \"bonding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"bonding\", \"target\": \"sealed_layer\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_paper\", \"target\": \"sealed_layer\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"sealed_layer\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

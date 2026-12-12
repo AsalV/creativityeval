@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_35_20261207-140226.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "To turn spoons into an unusual decorative bookend, several spoons can be glued together into a sturdy clustered shape, or attached firmly to a sufficiently heavy base. Once the adhesive has set and the structure is stable, the combined weight and shape of the spoons can be used to support the end of a row of books. Placed at the side of books on a shelf, this spoon-based structure can help keep the books upright and prevent them from falling or spreading out.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Bookend\"},\n    {\"id\": \"clustered_shape\", \"concept\": \"Clustered Shape\"},\n    {\"id\": \"adhesive\", \"concept\": \"Adhesive\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"combined_weight\", \"concept\": \"Combined Weight\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"heavy_base\", \"concept\": \"Heavy Base\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"clustered_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"clustered_shape\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"heavy_base\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"heavy_base\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"adhesive\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"combined_weight\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"clustered_shape\", \"target\": \"combined_weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_32_20261207-140216.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bird Feeder",
+      "explanation": "Fill the bowl of a spoon with birdseed, creating a small and simple feeding surface for visiting birds. Once the spoon has been filled, use a piece of string or twine to attach it securely to a tree, positioning it where birds can easily reach it. After it has been hung in place, the spoon can serve as a small bird feeder, allowing you to watch as birds discover and visit their new feeding spot.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"bowl\", \"concept\": \"bowl shape\"},\n    {\"id\": \"filled_with_birdseed\", \"concept\": \"filled with birdseed\"},\n    {\"id\": \"simple_feeding_surface\", \"concept\": \"simple feeding surface\"},\n    {\"id\": \"attached_to_tree\", \"concept\": \"attached to tree\"},\n    {\"id\": \"positioned_for_birds\", \"concept\": \"positioned for birds\"},\n    {\"id\": \"hung_in_place\", \"concept\": \"hung in place\"},\n    {\"id\": \"use\", \"concept\": \"Bird Feeder\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"bowl\", \"target\": \"filled_with_birdseed\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"filled_with_birdseed\", \"target\": \"simple_feeding_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"simple_feeding_surface\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"attached_to_tree\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attached_to_tree\", \"target\": \"positioned_for_birds\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioned_for_birds\", \"target\": \"hung_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hung_in_place\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

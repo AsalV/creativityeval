@@ -1,0 +1,45 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Shoe_09_20261118-210056.json",
+  "object": "Shoe",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Protection",
+      "explanation": "A shoe protects the foot from rough or sharp surfaces, providing a barrier between the foot and the ground to prevent injuries.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Protection\"},\n    {\"id\": \"barrier\", \"concept\": \"Barrier\"},\n    {\"id\": \"rough_surface\", \"concept\": \"Rough Surface\"},\n    {\"id\": \"sharp_surface\", \"concept\": \"Sharp Surface\"},\n    {\"id\": \"prevents_injuries\", \"concept\": \"Prevents Injuries\"},\n    {\"id\": \"between_foot_ground\", \"concept\": \"Between Foot and Ground\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"barrier\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"barrier\", \"target\": \"between_foot_ground\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"between_foot_ground\", \"target\": \"prevents_injuries\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rough_surface\", \"target\": \"prevents_injuries\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"sharp_surface\", \"target\": \"prevents_injuries\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"prevents_injuries\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Comfort",
+      "explanation": "Shoes can provide cushioning, support, and stability to the foot, making it more comfortable to walk, run, or engage in other activities.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"cushioning\", \"concept\": \"cushioning\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"comfort\", \"concept\": \"comfort\"},\n    {\"id\": \"use\", \"concept\": \"Comfort\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Traction",
+      "explanation": "The soles of shoes are designed to provide traction on various surfaces, helping to prevent slipping and falling by increasing friction between the shoe and the ground.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Traction\"},\n    {\"id\": \"sole\", \"concept\": \"Sole\"},\n    {\"id\": \"friction\", \"concept\": \"Friction\"},\n    {\"id\": \"surface\", \"concept\": \"Surface\"},\n    {\"id\": \"ground\", \"concept\": \"Ground\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sole\", \"target\": \"friction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"friction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sole\", \"target\": \"surface\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"surface\", \"target\": \"ground\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fashion",
+      "explanation": "Shoes can be worn as a fashion statement, with various styles, colors, and designs available to match or complement an outfit, express personal style, or follow current trends.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"style\", \"concept\": \"style\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"design\", \"concept\": \"design\"},\n    {\"id\": \"wearing\", \"concept\": \"wearing\"},\n    {\"id\": \"outfit\", \"concept\": \"outfit\"},\n    {\"id\": \"expressing\", \"concept\": \"expressing\"},\n    {\"id\": \"personal style\", \"concept\": \"personal style\"},\n    {\"id\": \"following trends\", \"concept\": \"following trends\"},\n    {\"id\": \"use\", \"concept\": \"Fashion\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"design\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"style\", \"target\": \"wearing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"color\", \"target\": \"wearing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"design\", \"target\": \"wearing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wearing\", \"target\": \"outfit\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"wearing\", \"target\": \"expressing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"expressing\", \"target\": \"personal style\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"expressing\", \"target\": \"following trends\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"personal style\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"following trends\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Performance Enhancement",
+      "explanation": "Specialized shoes, such as running shoes or athletic shoes, are designed to enhance performance by providing features like support, stability, and propulsion, helping athletes to perform at their best.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"propulsion\", \"concept\": \"propulsion\"},\n    {\"id\": \"use\", \"concept\": \"Performance Enhancement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"propulsion\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"propulsion\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Safety",
+      "explanation": "Certain shoes, like steel-toed boots or safety shoes, are designed to protect the foot from specific hazards, such as heavy objects or electrical hazards, in workplaces or other environments.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Safety\"},\n    {\"id\": \"steel-toed\", \"concept\": \"Steel-toed design\"},\n    {\"id\": \"protection\", \"concept\": \"Protection from heavy objects\"},\n    {\"id\": \"electrical_protection\", \"concept\": \"Protection from electrical hazards\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"steel-toed\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"steel-toed\", \"target\": \"protection\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"steel-toed\", \"target\": \"electrical_protection\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"protection\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"electrical_protection\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

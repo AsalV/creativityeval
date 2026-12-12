@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_18_20261207-031309.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Outdoor cooking support",
+      "explanation": "Arrange suitable heat-resistant bricks in a stable, level configuration so that they can safely support a grill grate, cooking pan, or other cooking surface above a small, carefully controlled fire. The bricks should be positioned securely enough to hold the cooking equipment without shifting, while leaving appropriate space beneath the grate or pan for the fire. This use should be limited to bricks that are appropriate for exposure to heat, and it should be carried out with proper fire-safety precautions in place.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"heat resistance\"},\n    {\"id\": \"stable_configuration\", \"concept\": \"stable configuration\"},\n    {\"id\": \"supporting_grate\", \"concept\": \"supporting grate or pan\"},\n    {\"id\": \"space_for_fire\", \"concept\": \"space for fire\"},\n    {\"id\": \"secure_positioning\", \"concept\": \"secure positioning\"},\n    {\"id\": \"use\", \"concept\": \"outdoor cooking support\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heat_resistance\", \"target\": \"stable_configuration\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stable_configuration\", \"target\": \"supporting_grate\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stable_configuration\", \"target\": \"space_for_fire\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"supporting_grate\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"space_for_fire\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"secure_positioning\", \"target\": \"supporting_grate\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"secure_positioning\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

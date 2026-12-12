@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Shoe_28_20261207-030349.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Water Scoop",
+      "explanation": "Use a waterproof shoe or boot to scoop and move water from a puddle, bucket, or small flooded area.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"waterproof\",\"concept\":\"Waterproof\"},{\"id\":\"scoop_water\",\"concept\":\"Scoop water\"},{\"id\":\"contained_water\",\"concept\":\"Water contained in shoe\"},{\"id\":\"move_water\",\"concept\":\"Move water\"},{\"id\":\"use\",\"concept\":\"Water Scoop\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"waterproof\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"waterproof\",\"target\":\"scoop_water\",\"relation\":\"AFFORDS\"},{\"source\":\"scoop_water\",\"target\":\"contained_water\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contained_water\",\"target\":\"move_water\",\"relation\":\"AFFORDS\"},{\"source\":\"move_water\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

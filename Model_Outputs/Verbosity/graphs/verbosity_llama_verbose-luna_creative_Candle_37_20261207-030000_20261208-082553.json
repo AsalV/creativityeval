@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_37_20261207-030000.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Heat for craft projects",
+      "explanation": "The heat produced by a candle can serve as a simple heat source for certain craft projects. It may be used to soften or melt materials such as wax, glue, or other substances, allowing them to be shaped, applied, or combined as part of the creative process. For example, candle heat can be used in projects such as encaustic painting, where wax is worked as an artistic medium, or in the creation of wax sculptures, where melted wax is formed into a desired shape.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"softening\", \"concept\": \"Softening materials\"},\n    {\"id\": \"melting\", \"concept\": \"Melting materials\"},\n    {\"id\": \"shaping\", \"concept\": \"Shaping materials\"},\n    {\"id\": \"use\", \"concept\": \"Heat for craft projects\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"softening\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"melting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"softening\", \"target\": \"shaping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"shaping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"shaping\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

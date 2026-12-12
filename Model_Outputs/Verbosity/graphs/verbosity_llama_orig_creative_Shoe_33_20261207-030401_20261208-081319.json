@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_33_20261207-030401.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wind Chime",
+      "explanation": "A shoe can be used to create a wind chime by filling it with metal washers, keys, or other noise-making objects and hanging it from a tree or a structure.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"has_cavity\", \"concept\": \"Cavity\"},\n    {\"id\": \"fillable\", \"concept\": \"Fillable\"},\n    {\"id\": \"filled_with_noise_makers\", \"concept\": \"Filled with noise-making objects\"},\n    {\"id\": \"noise_making_objects\", \"concept\": \"Noise-making objects\"},\n    {\"id\": \"hangable\", \"concept\": \"Hangable\"},\n    {\"id\": \"hung\", \"concept\": \"Hung\"},\n    {\"id\": \"produces_sound\", \"concept\": \"Produces sound\"},\n    {\"id\": \"use\", \"concept\": \"Wind Chime\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"has_cavity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"has_cavity\", \"target\": \"fillable\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"fillable\", \"target\": \"filled_with_noise_makers\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"filled_with_noise_makers\", \"target\": \"produces_sound\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"hangable\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"hangable\", \"target\": \"hung\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hung\", \"target\": \"produces_sound\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"produces_sound\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

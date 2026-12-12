@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_10_20261207-025708.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Candle or lantern base",
+      "explanation": "A brick can be used as a simple, sturdy base for a candle or lantern. Place the candle securely in an appropriate holder, or set the lantern directly on top of the brick, so that the light source is raised above the ground. The brick provides a stable, heat-resistant platform that helps keep the candle or lantern upright while elevating it from the surrounding surface.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"p1\",\"concept\":\"stability\"},{\"id\":\"p2\",\"concept\":\"heat resistance\"},{\"id\":\"p3\",\"concept\":\"supporting surface\"},{\"id\":\"a1\",\"concept\":\"placing the candle in a holder or setting the lantern on the brick\"},{\"id\":\"s1\",\"concept\":\"light source elevated above the ground\"},{\"id\":\"s2\",\"concept\":\"light source upright\"},{\"id\":\"use\",\"concept\":\"providing a stable, heat-resistant base for a candle or lantern\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p3\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p1\",\"target\":\"s2\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"s2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

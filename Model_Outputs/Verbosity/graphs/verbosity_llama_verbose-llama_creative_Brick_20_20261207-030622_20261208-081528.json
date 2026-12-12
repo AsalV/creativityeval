@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_20_20261207-030622.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstep shoe scraper",
+      "explanation": "By situating a brick in close proximity to an entrance, one can effectively utilize its rugged, uneven surface to remove dirt and mud that has accumulated on the soles of one's shoes, thereby facilitating a cleaner transition into the indoor environment, as the brick's textured surface serves to scrape away unwanted debris, allowing individuals to enter their homes with a greater degree of cleanliness and reduced risk of tracking unwanted substances across the floor.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Doorstep shoe scraper\"},\n    {\"id\": \"proximity_to_entrance\", \"concept\": \"Proximity to entrance\"},\n    {\"id\": \"rugged_surface\", \"concept\": \"Rugged surface\"},\n    {\"id\": \"scraping_action\", \"concept\": \"Scraping action\"},\n    {\"id\": \"dirt_removal\", \"concept\": \"Dirt removal\"},\n    {\"id\": \"cleaner_transition\", \"concept\": \"Cleaner transition\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"proximity_to_entrance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"proximity_to_entrance\", \"target\": \"scraping_action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"rugged_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"rugged_surface\", \"target\": \"scraping_action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scraping_action\", \"target\": \"dirt_removal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"dirt_removal\", \"target\": \"cleaner_transition\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cleaner_transition\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Spoon_17_20261207-030451.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant mister support",
+      "explanation": "Place a spoon beneath a small plant stem or leaf while misting to catch excess water and gently direct it toward the soil.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Plant mister support\"},\n    {\"id\": \"placement\", \"concept\": \"Placement beneath plant stem or leaf\"},\n    {\"id\": \"catching\", \"concept\": \"Catching excess water\"},\n    {\"id\": \"directing\", \"concept\": \"Directing water toward soil\"},\n    {\"id\": \"curvature\", \"concept\": \"Curvature of spoon\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"curvature\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curvature\", \"target\": \"catching\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement\", \"target\": \"catching\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"catching\", \"target\": \"directing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"directing\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_19_20261207-030054.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Homemade magnetic stirrer",
+      "explanation": "Place a small, coated magnet inside a container that is safe for use with the liquid being stirred. Position a second magnet beneath the container, outside of it, and rotate that external magnet. As the magnet underneath turns, it produces a rotating magnetic field that interacts with the magnet inside the container. The internal magnet responds by spinning as well, and its movement stirs and mixes the liquid.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Homemade magnetic stirrer\"},\n    {\"id\": \"coated_magnet\", \"concept\": \"Coated magnet\"},\n    {\"id\": \"container\", \"concept\": \"Container safe for liquid\"},\n    {\"id\": \"external_magnet\", \"concept\": \"External magnet\"},\n    {\"id\": \"rotating_magnetic_field\", \"concept\": \"Rotating magnetic field\"},\n    {\"id\": \"internal_magnet_rotation\", \"concept\": \"Internal magnet rotation\"},\n    {\"id\": \"liquid_mixture\", \"concept\": \"Liquid mixture\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"coated_magnet\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"coated_magnet\", \"target\": \"internal_magnet_rotation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"container\", \"target\": \"coated_magnet\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"external_magnet\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"external_magnet\", \"target\": \"rotating_magnetic_field\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rotating_magnetic_field\", \"target\": \"internal_magnet_rotation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"internal_magnet_rotation\", \"target\": \"liquid_mixture\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"liquid_mixture\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

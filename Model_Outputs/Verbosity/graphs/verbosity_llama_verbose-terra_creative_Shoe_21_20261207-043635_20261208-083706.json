@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_21_20261207-043635.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Cable holder",
+      "explanation": "A clean, unused shoe can serve as a simple container for charging cables, extension cords, and similar lengths of wire. After coiling the cable neatly, place it inside the shoe so that the sides and opening help keep the coil together. This keeps the cable contained in one place and can help prevent it from becoming loose, tangled, or mixed in with other items.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Cable holder\"},\n    {\"id\": \"sides_and_opening\", \"concept\": \"Sides and opening\"},\n    {\"id\": \"containment\", \"concept\": \"Containment\"},\n    {\"id\": \"coiled_cable\", \"concept\": \"Coiled cable\"},\n    {\"id\": \"cable_organization\", \"concept\": \"Cable organization\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sides_and_opening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sides_and_opening\", \"target\": \"containment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"coiled_cable\", \"target\": \"containment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"containment\", \"target\": \"cable_organization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cable_organization\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

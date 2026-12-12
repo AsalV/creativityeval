@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_20_20261207-030331.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency hammer",
+      "explanation": "A shoe with a firm, solid heel can serve as a makeshift emergency hammer when a proper hammer is not available. By gripping the shoe securely and using the heel as the striking surface, it may be used to tap stakes into place, loosen objects that are only lightly stuck, or carry out other similarly gentle hammering tasks. Its usefulness is limited to light-duty impacts, so it is best suited to simple situations that do not require substantial force.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"heel\", \"concept\": \"firm, solid heel\"},\n    {\"id\": \"grip\", \"concept\": \"gripping the shoe securely\"},\n    {\"id\": \"striking\", \"concept\": \"using the heel as the striking surface\"},\n    {\"id\": \"impact\", \"concept\": \"light-duty impacts\"},\n    {\"id\": \"use\", \"concept\": \"emergency hammer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heel\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heel\", \"target\": \"striking\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"grip\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"grip\", \"target\": \"striking\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"striking\", \"target\": \"impact\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"impact\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

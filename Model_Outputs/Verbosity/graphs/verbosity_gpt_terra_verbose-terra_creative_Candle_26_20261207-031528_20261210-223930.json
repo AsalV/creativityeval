@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_26_20261207-031528.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Camping light reflector",
+      "explanation": "To make a candle’s small flame more effective as a source of campsite illumination, place the candle in front of a curved sheet of aluminum foil or another smooth, shiny metal surface. Position the reflective surface behind the candle so that it catches some of the light that would otherwise spread behind or to the sides of the flame. The curved reflector can then direct that light forward into the area in front of the candle. By concentrating more of the available candlelight in a useful direction, this simple arrangement can make the flame provide more noticeable illumination than the candle would on its own.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Camping light reflector\"},{\"id\":\"flame\",\"concept\":\"small flame\"},{\"id\":\"light\",\"concept\":\"candlelight\"},{\"id\":\"position\",\"concept\":\"reflective surface positioned behind the candle\"},{\"id\":\"shiny\",\"concept\":\"shiny metal surface\"},{\"id\":\"curved\",\"concept\":\"curved surface\"},{\"id\":\"caught_light\",\"concept\":\"light caught behind or beside the flame\"},{\"id\":\"directing\",\"concept\":\"directing light forward\"},{\"id\":\"forward_light\",\"concept\":\"light concentrated in front of the candle\"},{\"id\":\"illumination\",\"concept\":\"noticeable illumination\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"light\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"position\",\"relation\":\"AFFORDS\"},{\"source\":\"position\",\"target\":\"caught_light\",\"relation\":\"RESULTS_IN\"},{\"source\":\"shiny\",\"target\":\"caught_light\",\"relation\":\"AFFORDS\"},{\"source\":\"curved\",\"target\":\"directing\",\"relation\":\"AFFORDS\"},{\"source\":\"caught_light\",\"target\":\"directing\",\"relation\":\"AFFORDS\"},{\"source\":\"directing\",\"target\":\"forward_light\",\"relation\":\"RESULTS_IN\"},{\"source\":\"forward_light\",\"target\":\"illumination\",\"relation\":\"RESULTS_IN\"},{\"source\":\"illumination\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Shoe_08_20261118-210053.json",
+  "object": "Shoe",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Protecting feet",
+      "explanation": "A shoe protects the feet from rough or sharp objects on the ground by providing a barrier between the foot and the ground, thus preventing injuries.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Protecting feet\"},\n    {\"id\": \"barrier\", \"concept\": \"Barrier\"},\n    {\"id\": \"prevents_injuries\", \"concept\": \"Preventing injuries\"},\n    {\"id\": \"rough_objects\", \"concept\": \"Rough or sharp objects\"},\n    {\"id\": \"ground\", \"concept\": \"Ground\"},\n    {\"id\": \"foot\", \"concept\": \"Foot\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"barrier\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"barrier\", \"target\": \"prevents_injuries\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevents_injuries\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rough_objects\", \"target\": \"prevents_injuries\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"ground\", \"target\": \"rough_objects\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"foot\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"barrier\", \"target\": \"foot\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"foot\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Comfort",
+      "explanation": "Shoes provide comfort by cushioning the feet and providing support to the arches and ankles, making it easier to walk or engage in various activities.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"ease_of_walking\", \"concept\": \"Ease of Walking\"},\n    {\"id\": \"use\", \"concept\": \"Comfort\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"ease_of_walking\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"ease_of_walking\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"ease_of_walking\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fashion statement",
+      "explanation": "Shoes can be used as a fashion statement by adding a stylish touch to an outfit, with various designs, colors, and materials available to suit different tastes and occasions.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Fashion statement\"},\n    {\"id\": \"designs\", \"concept\": \"Designs\"},\n    {\"id\": \"colors\", \"concept\": \"Colors\"},\n    {\"id\": \"materials\", \"concept\": \"Materials\"},\n    {\"id\": \"stylish_touch\", \"concept\": \"Stylish touch\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"designs\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"colors\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"materials\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"designs\", \"target\": \"stylish_touch\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"colors\", \"target\": \"stylish_touch\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"materials\", \"target\": \"stylish_touch\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stylish_touch\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Traction",
+      "explanation": "Shoes with different types of soles can provide traction on various surfaces, such as rubber soles for grip on smooth surfaces or cleats for grip on grass or mud.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Traction\"},\n    {\"id\": \"sole\", \"concept\": \"Sole Type\"},\n    {\"id\": \"grip\", \"concept\": \"Grip\"},\n    {\"id\": \"rubberSole\", \"concept\": \"Rubber Sole\"},\n    {\"id\": \"cleats\", \"concept\": \"Cleats\"},\n    {\"id\": \"smoothSurface\", \"concept\": \"Smooth Surface\"},\n    {\"id\": \"grassOrMud\", \"concept\": \"Grass or Mud\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sole\", \"target\": \"rubberSole\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"sole\", \"target\": \"cleats\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"rubberSole\", \"target\": \"grip\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cleats\", \"target\": \"grip\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"grip\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smoothSurface\", \"target\": \"rubberSole\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"grassOrMud\", \"target\": \"cleats\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Support for athletic activities",
+      "explanation": "Specialized shoes for athletic activities, such as running or basketball, provide support and stability to the feet and ankles, helping to prevent injuries and improve performance.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"prevent_injuries\", \"concept\": \"prevent injuries\"},\n    {\"id\": \"improve_performance\", \"concept\": \"improve performance\"},\n    {\"id\": \"use\", \"concept\": \"Support for athletic activities\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"prevent_injuries\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stability\", \"target\": \"prevent_injuries\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"improve_performance\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stability\", \"target\": \"improve_performance\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"prevent_injuries\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"improve_performance\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Identifying profession or affiliation",
+      "explanation": "Certain types of shoes, such as uniforms or specialty shoes, can identify a person's profession or affiliation, such as a police officer's boots or a chef's non-slip shoes.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Identifying profession or affiliation\"},\n    {\"id\": \"type\", \"concept\": \"Certain types\"},\n    {\"id\": \"uniform\", \"concept\": \"Uniforms\"},\n    {\"id\": \"specialty\", \"concept\": \"Specialty shoes\"},\n    {\"id\": \"identification\", \"concept\": \"Identify a person's profession or affiliation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"type\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"type\", \"target\": \"uniform\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"type\", \"target\": \"specialty\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"uniform\", \"target\": \"identification\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"specialty\", \"target\": \"identification\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"identification\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

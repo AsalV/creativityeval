@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_26_20261207-025932.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Camping light reflector",
+      "explanation": "Place the candle in front of a curved piece of aluminum foil or another shiny metal surface, positioning the reflective material so that it faces toward the area you want to illuminate. The curved surface reflects and directs a greater portion of the candlelight forward instead of allowing as much of the light to spread in other directions. In this way, the small flame becomes more useful as a source of illumination for the surrounding camping area.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Camping light reflector\"},{\"id\":\"flame\",\"concept\":\"small flame\"},{\"id\":\"candlelight\",\"concept\":\"candlelight\"},{\"id\":\"reflective_surface\",\"concept\":\"curved shiny metal surface\"},{\"id\":\"forward_light\",\"concept\":\"forward-directed candlelight\"},{\"id\":\"area_illumination\",\"concept\":\"illumination of surrounding camping area\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"candlelight\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reflective_surface\",\"target\":\"candlelight\",\"relation\":\"MODIFIES\"},{\"source\":\"candlelight\",\"target\":\"forward_light\",\"relation\":\"RESULTS_IN\"},{\"source\":\"forward_light\",\"target\":\"area_illumination\",\"relation\":\"RESULTS_IN\"},{\"source\":\"area_illumination\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

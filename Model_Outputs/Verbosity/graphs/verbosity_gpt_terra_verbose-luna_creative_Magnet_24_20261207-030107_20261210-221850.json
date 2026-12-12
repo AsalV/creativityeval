@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_24_20261207-030107.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Secret latch for a box",
+      "explanation": "Install a magnet inside the lid of the small box and place a metal washer inside the box’s base so that the two components are positioned opposite one another when the lid is closed. The attraction between the magnet and the washer keeps the lid held against the base, allowing the box to remain closed without using a clasp that would be visible from the outside.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"secret latch for a box\"},{\"id\":\"n1\",\"concept\":\"installation inside the lid\"},{\"id\":\"n2\",\"concept\":\"placement of a metal washer inside the base\"},{\"id\":\"n3\",\"concept\":\"opposite positioning when the lid is closed\"},{\"id\":\"n4\",\"concept\":\"magnetic attraction to the metal washer\"},{\"id\":\"n5\",\"concept\":\"lid held against the base\"},{\"id\":\"n6\",\"concept\":\"closed lid\"},{\"id\":\"n7\",\"concept\":\"absence of an externally visible clasp\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n7\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

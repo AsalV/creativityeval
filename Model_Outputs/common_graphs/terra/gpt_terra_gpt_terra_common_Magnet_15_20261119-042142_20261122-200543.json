@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Magnet_15_20261119-042142.json",
+  "object": "Magnet",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Holding objects together",
+      "explanation": "Magnets attract ferromagnetic materials such as iron and steel, allowing them to hold doors, cabinet latches, tool holders, and refrigerator notes in place.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Holding objects together\"},{\"id\":\"n1\",\"concept\":\"magnetic attraction to ferromagnetic materials\"},{\"id\":\"n2\",\"concept\":\"holding doors, cabinet latches, tool holders, and refrigerator notes in place\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Compasses and navigation",
+      "explanation": "A freely rotating magnet aligns with Earth's magnetic field, so a compass needle points approximately north and south.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Compasses and navigation\"},{\"id\":\"rotation\",\"concept\":\"free rotation\"},{\"id\":\"alignment\",\"concept\":\"alignment with Earth's magnetic field\"},{\"id\":\"pointing\",\"concept\":\"north-south pointing\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"rotation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"rotation\",\"target\":\"alignment\",\"relation\":\"AFFORDS\"},{\"source\":\"alignment\",\"target\":\"pointing\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pointing\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Electric motors",
+      "explanation": "Motors use magnetic fields from permanent magnets and electromagnets. The interaction between these fields creates a force that turns the motor shaft.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Electric motors\"},{\"id\":\"magnetic_field\",\"concept\":\"magnetic field\"},{\"id\":\"electromagnetic_field\",\"concept\":\"magnetic field from electromagnets\"},{\"id\":\"field_interaction\",\"concept\":\"interaction between magnetic fields\"},{\"id\":\"force\",\"concept\":\"force\"},{\"id\":\"shaft_rotation\",\"concept\":\"motor shaft rotation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_field\",\"target\":\"field_interaction\",\"relation\":\"AFFORDS\"},{\"source\":\"electromagnetic_field\",\"target\":\"field_interaction\",\"relation\":\"AFFORDS\"},{\"source\":\"field_interaction\",\"target\":\"force\",\"relation\":\"RESULTS_IN\"},{\"source\":\"force\",\"target\":\"shaft_rotation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"shaft_rotation\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Generators",
+      "explanation": "When a magnet moves near a wire coil, or a coil moves through a magnetic field, it induces an electric current. Generators use this effect to produce electricity.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"field\",\"concept\":\"magnetic field\"},{\"id\":\"move_magnet\",\"concept\":\"moving near a wire coil\"},{\"id\":\"move_coil\",\"concept\":\"moving a coil through a magnetic field\"},{\"id\":\"current\",\"concept\":\"induced electric current\"},{\"id\":\"electricity\",\"concept\":\"electricity production\"},{\"id\":\"use\",\"concept\":\"produce electricity\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"move_magnet\",\"relation\":\"AFFORDS\"},{\"source\":\"field\",\"target\":\"move_coil\",\"relation\":\"AFFORDS\"},{\"source\":\"move_magnet\",\"target\":\"current\",\"relation\":\"RESULTS_IN\"},{\"source\":\"move_coil\",\"target\":\"current\",\"relation\":\"RESULTS_IN\"},{\"source\":\"current\",\"target\":\"electricity\",\"relation\":\"RESULTS_IN\"},{\"source\":\"electricity\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Speakers and headphones",
+      "explanation": "An electrical audio signal flows through a coil near a magnet. The changing magnetic force moves the coil and attached diaphragm, creating sound waves.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"creating sound waves\"},{\"id\":\"magnetic_force\",\"concept\":\"magnetic force\"},{\"id\":\"audio_signal\",\"concept\":\"electrical audio signal flowing through a coil\"},{\"id\":\"changing_force\",\"concept\":\"changing magnetic force\"},{\"id\":\"coil_motion\",\"concept\":\"coil movement\"},{\"id\":\"diaphragm_motion\",\"concept\":\"attached diaphragm movement\"},{\"id\":\"sound_waves\",\"concept\":\"sound waves\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_force\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"audio_signal\",\"target\":\"changing_force\",\"relation\":\"MODIFIES\"},{\"source\":\"magnetic_force\",\"target\":\"changing_force\",\"relation\":\"MODIFIES\"},{\"source\":\"changing_force\",\"target\":\"coil_motion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"coil_motion\",\"target\":\"diaphragm_motion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"diaphragm_motion\",\"target\":\"sound_waves\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sound_waves\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic storage",
+      "explanation": "Hard drives and some magnetic cards store information by magnetizing tiny regions of material in different directions to represent data.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic storage\"},{\"id\":\"n1\",\"concept\":\"magnetic field\"},{\"id\":\"n2\",\"concept\":\"magnetizing tiny material regions\"},{\"id\":\"n3\",\"concept\":\"different magnetization directions\"},{\"id\":\"n4\",\"concept\":\"data representation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sorting and lifting metal",
+      "explanation": "Powerful magnets can attract and separate iron or steel from other materials. They are used in recycling facilities, scrap yards, and industrial lifting equipment.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Sorting and lifting metal\"},{\"id\":\"p1\",\"concept\":\"magnetic field strength\"},{\"id\":\"a1\",\"concept\":\"attraction of iron or steel\"},{\"id\":\"a2\",\"concept\":\"separation of iron or steel from other materials\"},{\"id\":\"a3\",\"concept\":\"lifting of iron or steel\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a1\",\"target\":\"a3\",\"relation\":\"AFFORDS\"},{\"source\":\"a3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Medical imaging",
+      "explanation": "MRI machines use very strong magnetic fields and radio waves to align and detect signals from atoms in the body, producing detailed internal images.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Medical imaging\"},{\"id\":\"field\",\"concept\":\"Strong magnetic fields\"},{\"id\":\"radio\",\"concept\":\"Radio waves\"},{\"id\":\"align\",\"concept\":\"Aligning atoms in the body\"},{\"id\":\"detect\",\"concept\":\"Detecting signals from atoms in the body\"},{\"id\":\"images\",\"concept\":\"Detailed internal images\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"field\",\"target\":\"align\",\"relation\":\"AFFORDS\"},{\"source\":\"radio\",\"target\":\"detect\",\"relation\":\"AFFORDS\"},{\"source\":\"align\",\"target\":\"detect\",\"relation\":\"RESULTS_IN\"},{\"source\":\"detect\",\"target\":\"images\",\"relation\":\"RESULTS_IN\"},{\"source\":\"images\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic locks and sensors",
+      "explanation": "Magnetic switches and sensors detect the presence or movement of a magnet. They are commonly used in alarm systems, door sensors, and some electronic devices.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic locks and sensors\"},{\"id\":\"n1\",\"concept\":\"magnetic field\"},{\"id\":\"n2\",\"concept\":\"magnet presence\"},{\"id\":\"n3\",\"concept\":\"magnet movement\"},{\"id\":\"n4\",\"concept\":\"magnetic switch detection\"},{\"id\":\"n5\",\"concept\":\"sensor detection\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic levitation",
+      "explanation": "Magnetic forces can support or stabilize an object without direct contact. This principle is used in some high-speed trains, bearings, and demonstration devices.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic levitation\"},{\"id\":\"n1\",\"concept\":\"magnetic forces\"},{\"id\":\"n2\",\"concept\":\"supporting an object without direct contact\"},{\"id\":\"n3\",\"concept\":\"stabilizing an object without direct contact\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

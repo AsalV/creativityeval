@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_30_20261207-030354.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY Drum",
+      "explanation": "A shoe can be used as a makeshift drum by filling it with beads, rice, or small pebbles and shaking or tapping it to create sounds.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"DIY Drum\"},\n    {\"id\": \"fillable\", \"concept\": \"cavity\"},\n    {\"id\": \"filling\", \"concept\": \"small objects inside\"},\n    {\"id\": \"shaking\", \"concept\": \"shaking motion\"},\n    {\"id\": \"tapping\", \"concept\": \"tapping action\"},\n    {\"id\": \"sound production\", \"concept\": \"sound\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"fillable\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"fillable\", \"target\": \"filling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"filling\", \"target\": \"shaking\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filling\", \"target\": \"tapping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"shaking\", \"target\": \"sound production\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tapping\", \"target\": \"sound production\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sound production\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

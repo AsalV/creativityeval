@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_33_20261207-025948.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant Care",
+      "explanation": "The heat from a candle can be used to warm plants in cold conditions or to help germinate seeds by maintaining a warm environment.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"warm environment\", \"concept\": \"Warm Environment\"},\n    {\"id\": \"germination\", \"concept\": \"Seed Germination\"},\n    {\"id\": \"use\", \"concept\": \"Plant Care\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"warm environment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"warm environment\", \"target\": \"germination\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"germination\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

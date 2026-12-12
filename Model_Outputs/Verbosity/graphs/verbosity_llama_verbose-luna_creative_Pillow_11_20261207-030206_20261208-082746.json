@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_11_20261207-030206.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Knee pad for gardening",
+      "explanation": "Place the pillow on the ground in the area where you will be working, positioning it beneath your knees before you begin planting, weeding, or harvesting. Kneel on the pillow as you carry out these gardening tasks so that it provides cushioning between your knees and the ground, helping to make kneeling more comfortable and reduce strain on your knees while you work.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Knee pad for gardening\"},\n    {\"id\": \"placement_on_ground\", \"concept\": \"Placement on ground\"},\n    {\"id\": \"positioning_under_knees\", \"concept\": \"Positioning under knees\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"reduced_strain\", \"concept\": \"Reduced strain on knees\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement_on_ground\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement_on_ground\", \"target\": \"positioning_under_knees\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"positioning_under_knees\", \"target\": \"cushioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cushioning\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"reduced_strain\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_strain\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

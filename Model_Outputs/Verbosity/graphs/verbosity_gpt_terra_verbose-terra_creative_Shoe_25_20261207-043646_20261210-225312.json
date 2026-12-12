@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_25_20261207-043646.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Draft Blocker",
+      "explanation": "Place one or more shoes lengthwise along the bottom edge of a door or window where a noticeable draft is entering. By positioning the shoes directly over or against the gaps near the floor or sill, they can help obstruct some of the cold air that would otherwise flow through the opening. Using several shoes side by side may provide broader coverage along a wider gap and reduce the amount of cold air entering the room.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Draft Blocker\"},{\"id\":\"n1\",\"concept\":\"placing shoes lengthwise along a bottom edge\"},{\"id\":\"n2\",\"concept\":\"positioning shoes over or against gaps\"},{\"id\":\"n3\",\"concept\":\"obstruction of gaps near a floor or sill\"},{\"id\":\"n4\",\"concept\":\"reduced cold air flow through an opening\"},{\"id\":\"n5\",\"concept\":\"placing several shoes side by side\"},{\"id\":\"n6\",\"concept\":\"broader coverage along a wider gap\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

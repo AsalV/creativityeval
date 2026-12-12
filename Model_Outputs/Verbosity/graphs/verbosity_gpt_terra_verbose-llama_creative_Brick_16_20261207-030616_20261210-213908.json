@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_16_20261207-030616.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paperweight",
+      "explanation": "By strategically positioning the brick upon a collection of papers, a tablecloth, or other similarly lightweight outdoor materials, one can effectively prevent these items from being displaced or otherwise disturbed by the vagaries of the wind, thereby maintaining their stability and ensuring they remain in their intended location, secured firmly in place beneath the weighty presence of the brick.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Paperweight\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"positioning\",\"concept\":\"positioning the brick on lightweight materials\"},{\"id\":\"materials_beneath\",\"concept\":\"lightweight materials beneath the brick\"},{\"id\":\"wind_displacement_prevention\",\"concept\":\"prevention of wind displacement\"},{\"id\":\"stable_location\",\"concept\":\"materials remaining in their intended location\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"positioning\",\"relation\":\"AFFORDS\"},{\"source\":\"positioning\",\"target\":\"materials_beneath\",\"relation\":\"RESULTS_IN\"},{\"source\":\"weight\",\"target\":\"wind_displacement_prevention\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wind_displacement_prevention\",\"target\":\"stable_location\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stable_location\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

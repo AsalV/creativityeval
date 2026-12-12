@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_05_20261207-030149.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Photography prop",
+      "explanation": "Arrange the pillow as a background element, posing aid, or soft support for products, pets, or portrait subjects.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Photography prop\"},\n    {\"id\": \"arrangement\", \"concept\": \"Arrangement as background element\"},\n    {\"id\": \"posing_aid\", \"concept\": \"Posing aid\"},\n    {\"id\": \"soft_support\", \"concept\": \"Soft support\"},\n    {\"id\": \"shape\", \"concept\": \"Shape\"},\n    {\"id\": \"softness\", \"concept\": \"Softness\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"shape\", \"target\": \"arrangement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"softness\", \"target\": \"soft_support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"arrangement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"posing_aid\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soft_support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Magnet_03_20261207-030820.json",
+  "object": "Magnet",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Fridge-based recipe display",
+      "explanation": "By employing decorative magnets, one can effectively suspend recipe cards, assorted grocery lists, or detailed cooking instructions at a conveniently visible height on the surface of a refrigerator or a specially designated magnetic board, thereby facilitating easy reference and access to the displayed information while engaged in culinary activities.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Fridge-based recipe display\"},\n    {\"id\": \"magnetic_property\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"attraction\", \"concept\": \"Attracts ferromagnetic materials\"},\n    {\"id\": \"suspension\", \"concept\": \"Suspends objects\"},\n    {\"id\": \"visibility\", \"concept\": \"Visible position\"},\n    {\"id\": \"accessibility\", \"concept\": \"Easy access to information\"},\n    {\"id\": \"fridge_surface\", \"concept\": \"Ferromagnetic surface\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_property\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_property\", \"target\": \"attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attraction\", \"target\": \"fridge_surface\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"attraction\", \"target\": \"suspension\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"suspension\", \"target\": \"visibility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visibility\", \"target\": \"accessibility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"accessibility\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

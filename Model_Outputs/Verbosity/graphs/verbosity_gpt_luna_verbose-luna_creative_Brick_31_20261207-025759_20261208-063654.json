@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_31_20261207-025759.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Umbrella Stand Weight",
+      "explanation": "Place one or more bricks on the base of a patio umbrella stand to increase its weight and help keep the stand more stable when breezy conditions might otherwise cause it to shift.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Stabilize patio umbrella stand\"},{\"id\":\"place\",\"concept\":\"Place brick on patio umbrella stand base\"},{\"id\":\"load\",\"concept\":\"Increased load on stand base\"},{\"id\":\"weight\",\"concept\":\"Increased patio umbrella stand weight\"},{\"id\":\"stability\",\"concept\":\"Increased patio umbrella stand stability\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"place\",\"target\":\"load\",\"relation\":\"RESULTS_IN\"},{\"source\":\"load\",\"target\":\"weight\",\"relation\":\"RESULTS_IN\"},{\"source\":\"weight\",\"target\":\"stability\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stability\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

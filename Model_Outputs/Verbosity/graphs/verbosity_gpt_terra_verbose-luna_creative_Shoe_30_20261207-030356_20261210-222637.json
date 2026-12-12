@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_30_20261207-030356.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY Drum",
+      "explanation": "A shoe can be repurposed as a simple, makeshift drum by placing beads, rice, or small pebbles inside it. Once the shoe has been filled with one of these materials, it can be shaken or tapped, causing the contents to move and produce sounds. Through varying the movement, such as shaking it or tapping it, the shoe can function as an improvised percussion instrument.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"DIY Drum\"},{\"id\":\"interior\",\"concept\":\"interior space\"},{\"id\":\"fill\",\"concept\":\"filling with beads, rice, or small pebbles\"},{\"id\":\"contents\",\"concept\":\"beads, rice, or small pebbles inside the shoe\"},{\"id\":\"shake\",\"concept\":\"shaking\"},{\"id\":\"tap\",\"concept\":\"tapping\"},{\"id\":\"move\",\"concept\":\"movement of contents\"},{\"id\":\"sound\",\"concept\":\"sound production\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"interior\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"interior\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"contents\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contents\",\"target\":\"shake\",\"relation\":\"AFFORDS\"},{\"source\":\"contents\",\"target\":\"tap\",\"relation\":\"AFFORDS\"},{\"source\":\"shake\",\"target\":\"move\",\"relation\":\"RESULTS_IN\"},{\"source\":\"tap\",\"target\":\"move\",\"relation\":\"RESULTS_IN\"},{\"source\":\"move\",\"target\":\"sound\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sound\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

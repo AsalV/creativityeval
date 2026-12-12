@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_33_20261207-030404.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wind Chime",
+      "explanation": "A shoe can be repurposed as a simple wind chime by placing metal washers, keys, or other objects capable of making noise inside it. Once the shoe has been filled with these items, it can be hung from a tree or another suitable structure, allowing it to serve as a suspended arrangement of sound-producing objects.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"cavity\",\"concept\":\"Interior cavity\"},{\"id\":\"holding\",\"concept\":\"Holding metal washers, keys, or other noise-producing objects\"},{\"id\":\"filled\",\"concept\":\"Shoe filled with noise-producing objects\"},{\"id\":\"hanging\",\"concept\":\"Hanging from a tree or another structure\"},{\"id\":\"suspended\",\"concept\":\"Suspended arrangement of sound-producing objects\"},{\"id\":\"use\",\"concept\":\"Wind chime\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"cavity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"cavity\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"holding\",\"target\":\"filled\",\"relation\":\"RESULTS_IN\"},{\"source\":\"filled\",\"target\":\"hanging\",\"relation\":\"AFFORDS\"},{\"source\":\"hanging\",\"target\":\"suspended\",\"relation\":\"RESULTS_IN\"},{\"source\":\"suspended\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

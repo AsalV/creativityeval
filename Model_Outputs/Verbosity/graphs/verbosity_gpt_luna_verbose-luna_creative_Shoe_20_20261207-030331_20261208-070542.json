@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_20_20261207-030331.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency hammer",
+      "explanation": "A shoe with a firm, solid heel can serve as a makeshift emergency hammer when a proper hammer is not available. By gripping the shoe securely and using the heel as the striking surface, it may be used to tap stakes into place, loosen objects that are only lightly stuck, or carry out other similarly gentle hammering tasks. Its usefulness is limited to light-duty impacts, so it is best suited to simple situations that do not require substantial force.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"heel_firmness\",\"concept\":\"firm heel\"},{\"id\":\"heel_solidity\",\"concept\":\"solid heel\"},{\"id\":\"secure_grip\",\"concept\":\"secure gripping\"},{\"id\":\"heel_striking_surface\",\"concept\":\"heel striking surface\"},{\"id\":\"striking_with_heel\",\"concept\":\"striking with heel\"},{\"id\":\"light_duty_impacts\",\"concept\":\"light-duty impacts\"},{\"id\":\"tap_stakes\",\"concept\":\"tap stakes into place\"},{\"id\":\"loosen_objects\",\"concept\":\"loosen lightly stuck objects\"},{\"id\":\"use\",\"concept\":\"Emergency hammer\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heel_firmness\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"heel_solidity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"secure_grip\",\"relation\":\"AFFORDS\"},{\"source\":\"heel_firmness\",\"target\":\"heel_striking_surface\",\"relation\":\"AFFORDS\"},{\"source\":\"heel_solidity\",\"target\":\"heel_striking_surface\",\"relation\":\"AFFORDS\"},{\"source\":\"secure_grip\",\"target\":\"striking_with_heel\",\"relation\":\"AFFORDS\"},{\"source\":\"heel_striking_surface\",\"target\":\"striking_with_heel\",\"relation\":\"AFFORDS\"},{\"source\":\"striking_with_heel\",\"target\":\"light_duty_impacts\",\"relation\":\"RESULTS_IN\"},{\"source\":\"light_duty_impacts\",\"target\":\"tap_stakes\",\"relation\":\"AFFORDS\"},{\"source\":\"light_duty_impacts\",\"target\":\"loosen_objects\",\"relation\":\"AFFORDS\"},{\"source\":\"tap_stakes\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"loosen_objects\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

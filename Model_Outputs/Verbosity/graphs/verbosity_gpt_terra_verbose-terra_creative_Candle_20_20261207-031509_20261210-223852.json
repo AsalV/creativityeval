@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_20_20261207-031509.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Making decorative wax ornaments",
+      "explanation": "Collect any leftover wax from used candles and melt it carefully until it becomes liquid. Once the wax has melted, pour it into heat-resistant molds in the desired ornament shapes. Before the wax begins to set, place a small loop of string into each mold so that the finished piece can later be hung. Allow the poured wax to cool completely and harden inside the molds. After it has solidified, the wax pieces can be removed and used as decorative ornaments for seasonal displays.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Making decorative wax ornaments\"},{\"id\":\"wax\",\"concept\":\"leftover wax\"},{\"id\":\"collect\",\"concept\":\"collecting\"},{\"id\":\"melt\",\"concept\":\"melting\"},{\"id\":\"liquid_wax\",\"concept\":\"liquid wax\"},{\"id\":\"pour\",\"concept\":\"pouring\"},{\"id\":\"mold_shape\",\"concept\":\"ornament-shaped mold cavity\"},{\"id\":\"wax_in_mold\",\"concept\":\"wax inside molds\"},{\"id\":\"string_loop\",\"concept\":\"string loop\"},{\"id\":\"place_loop\",\"concept\":\"placing\"},{\"id\":\"embedded_loop\",\"concept\":\"string loop in wax\"},{\"id\":\"cool\",\"concept\":\"cooling\"},{\"id\":\"solid_wax\",\"concept\":\"solidified wax\"},{\"id\":\"remove\",\"concept\":\"removing\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"collect\",\"relation\":\"AFFORDS\"},{\"source\":\"collect\",\"target\":\"melt\",\"relation\":\"RESULTS_IN\"},{\"source\":\"melt\",\"target\":\"liquid_wax\",\"relation\":\"RESULTS_IN\"},{\"source\":\"liquid_wax\",\"target\":\"pour\",\"relation\":\"AFFORDS\"},{\"source\":\"mold_shape\",\"target\":\"pour\",\"relation\":\"AFFORDS\"},{\"source\":\"pour\",\"target\":\"wax_in_mold\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_in_mold\",\"target\":\"place_loop\",\"relation\":\"AFFORDS\"},{\"source\":\"string_loop\",\"target\":\"place_loop\",\"relation\":\"AFFORDS\"},{\"source\":\"place_loop\",\"target\":\"embedded_loop\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_in_mold\",\"target\":\"cool\",\"relation\":\"AFFORDS\"},{\"source\":\"cool\",\"target\":\"solid_wax\",\"relation\":\"RESULTS_IN\"},{\"source\":\"solid_wax\",\"target\":\"remove\",\"relation\":\"AFFORDS\"},{\"source\":\"remove\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"embedded_loop\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

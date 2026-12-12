@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_16_20261207-043621.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Shoe-shaped door decoration",
+      "explanation": "Transform the shoe into an unusual door decoration by embellishing it with paint, fabric, or materials that suit a particular season. For example, its surface can be painted in decorative colors or patterns, covered with fabric accents, or dressed with seasonal items to give it a more festive appearance. Once decorated, hang the shoe on a door so that it functions as a quirky alternative to a traditional wreath or as a playful decorative sign.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"shoe-shaped door decoration\"},{\"id\":\"surface\",\"concept\":\"shoe surface\"},{\"id\":\"paint_application\",\"concept\":\"paint application\"},{\"id\":\"painted_surface\",\"concept\":\"painted surface\"},{\"id\":\"fabric_attachment\",\"concept\":\"fabric attachment\"},{\"id\":\"fabric_accents\",\"concept\":\"fabric accents on the shoe\"},{\"id\":\"seasonal_item_attachment\",\"concept\":\"seasonal item attachment\"},{\"id\":\"seasonal_items\",\"concept\":\"seasonal items on the shoe\"},{\"id\":\"hanging\",\"concept\":\"hanging action\"},{\"id\":\"shoe_on_door\",\"concept\":\"shoe suspended from a door\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"surface\",\"target\":\"paint_application\",\"relation\":\"AFFORDS\"},{\"source\":\"paint_application\",\"target\":\"painted_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"surface\",\"target\":\"fabric_attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"fabric_attachment\",\"target\":\"fabric_accents\",\"relation\":\"RESULTS_IN\"},{\"source\":\"surface\",\"target\":\"seasonal_item_attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"seasonal_item_attachment\",\"target\":\"seasonal_items\",\"relation\":\"RESULTS_IN\"},{\"source\":\"painted_surface\",\"target\":\"hanging\",\"relation\":\"AFFORDS\"},{\"source\":\"fabric_accents\",\"target\":\"hanging\",\"relation\":\"AFFORDS\"},{\"source\":\"seasonal_items\",\"target\":\"hanging\",\"relation\":\"AFFORDS\"},{\"source\":\"hanging\",\"target\":\"shoe_on_door\",\"relation\":\"RESULTS_IN\"},{\"source\":\"shoe_on_door\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

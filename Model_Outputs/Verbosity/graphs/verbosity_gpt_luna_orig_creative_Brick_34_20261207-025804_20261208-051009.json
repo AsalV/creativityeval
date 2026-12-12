@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Brick_34_20261207-025804.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY drum",
+      "explanation": "A brick can be used to create a DIY drum or shaker instrument by filling a container with beads or pebbles and placing the brick on top to alter the sound.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"fill_container\",\"concept\":\"filling a container with beads or pebbles\"},{\"id\":\"filled_container\",\"concept\":\"container filled with beads or pebbles\"},{\"id\":\"place_brick\",\"concept\":\"placing the brick on top of the container\"},{\"id\":\"altered_sound\",\"concept\":\"altered sound\"},{\"id\":\"use\",\"concept\":\"DIY drum or shaker instrument\"}],\"edges\":[{\"source\":\"fill_container\",\"target\":\"filled_container\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"place_brick\",\"relation\":\"AFFORDS\"},{\"source\":\"place_brick\",\"target\":\"altered_sound\",\"relation\":\"RESULTS_IN\"},{\"source\":\"filled_container\",\"target\":\"altered_sound\",\"relation\":\"MODIFIES\"},{\"source\":\"altered_sound\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

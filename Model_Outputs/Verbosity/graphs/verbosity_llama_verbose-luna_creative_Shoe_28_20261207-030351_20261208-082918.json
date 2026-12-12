@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_28_20261207-030351.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Water Scoop",
+      "explanation": "A waterproof shoe or boot can be used as a simple container for scooping up water and carrying it from one place to another. It may be used to collect water from a puddle, take water out of a bucket, or help move water away from a small flooded area.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"waterproof\", \"concept\": \"waterproof\"},\n    {\"id\": \"container\", \"concept\": \"container\"},\n    {\"id\": \"scooping\", \"concept\": \"scooping\"},\n    {\"id\": \"carrying\", \"concept\": \"carrying\"},\n    {\"id\": \"use\", \"concept\": \"Water Scoop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"waterproof\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"waterproof\", \"target\": \"container\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"container\", \"target\": \"scooping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping\", \"target\": \"carrying\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"carrying\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

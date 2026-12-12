@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_32_20261207-031347.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Rustic Candle Display",
+      "explanation": "A brick can serve as a sturdy, rustic-looking base for arranging candles, small lanterns, or other decorative outdoor lights. Its heat-resistant surface helps provide a suitable foundation beneath these items while also adding a simple, weathered visual element to the display. Place the brick on a stable surface and use it as the central support for a small grouping of lighting, creating an understated outdoor decoration with a practical base.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"sturdy\", \"concept\": \"Sturdiness\"},\n    {\"id\": \"rustic_look\", \"concept\": \"Rustic Appearance\"},\n    {\"id\": \"heat_resistant_surface\", \"concept\": \"Heat Resistance\"},\n    {\"id\": \"stable_surface\", \"concept\": \"Stable Surface\"},\n    {\"id\": \"central_support\", \"concept\": \"Central Support\"},\n    {\"id\": \"use\", \"concept\": \"Rustic Candle Display\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sturdy\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"rustic_look\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"heat_resistant_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heat_resistant_surface\", \"target\": \"central_support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sturdy\", \"target\": \"central_support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stable_surface\", \"target\": \"central_support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"central_support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rustic_look\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

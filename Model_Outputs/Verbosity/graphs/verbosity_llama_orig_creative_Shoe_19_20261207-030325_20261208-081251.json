@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_19_20261207-030325.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted organizer",
+      "explanation": "Secure shoes to a wall or pegboard and use them to hold tools, art supplies, scarves, or other small items.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"has_hole_or_hook\", \"concept\": \"has hole or hook\"},\n    {\"id\": \"being_secured\", \"concept\": \"being secured\"},\n    {\"id\": \"wall_or_pegboard\", \"concept\": \"wall or pegboard\"},\n    {\"id\": \"holding_items\", \"concept\": \"holding items\"},\n    {\"id\": \"use\", \"concept\": \"wall-mounted organizer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"has_hole_or_hook\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"has_hole_or_hook\", \"target\": \"being_secured\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"being_secured\", \"target\": \"wall_or_pegboard\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"holding_items\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_items\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

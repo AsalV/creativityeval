@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_18_20261207-025725.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Outdoor cooking support",
+      "explanation": "Arrange heat-resistant bricks to support a grill grate or cooking pan above a small, controlled fire, using only suitable bricks and proper safety precautions.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"heat resistance\"},\n    {\"id\": \"arrangement\", \"concept\": \"arrangement\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"grate_or_pan\", \"concept\": \"grill grate or cooking pan\"},\n    {\"id\": \"elevation\", \"concept\": \"elevation above fire\"},\n    {\"id\": \"controlled_fire\", \"concept\": \"controlled fire\"},\n    {\"id\": \"use\", \"concept\": \"outdoor cooking support\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heat_resistance\", \"target\": \"arrangement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"arrangement\", \"target\": \"support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"elevation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"elevation\", \"target\": \"grate_or_pan\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"grate_or_pan\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"controlled_fire\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

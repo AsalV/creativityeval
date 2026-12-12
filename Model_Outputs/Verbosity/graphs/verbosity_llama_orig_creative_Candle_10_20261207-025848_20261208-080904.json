@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_10_20261207-025848.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Miniature mold material",
+      "explanation": "Melt candle wax and pour it into small heat-safe molds to create temporary decorative shapes, charms, ornaments, or practice models that can be reshaped or remelted.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"molten_wax\", \"concept\": \"Molten Wax\"},\n    {\"id\": \"pouring\", \"concept\": \"Pouring\"},\n    {\"id\": \"mold_filling\", \"concept\": \"Mold Filling\"},\n    {\"id\": \"heat_safe_mold\", \"concept\": \"Heat-Safe Mold\"},\n    {\"id\": \"solidifying\", \"concept\": \"Solidifying\"},\n    {\"id\": \"solid_wax_shape\", \"concept\": \"Solid Wax Shape\"},\n    {\"id\": \"use\", \"concept\": \"Miniature Mold Material\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"molten_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"molten_wax\", \"target\": \"pouring\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pouring\", \"target\": \"mold_filling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"mold_filling\", \"target\": \"heat_safe_mold\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"molten_wax\", \"target\": \"solidifying\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"solidifying\", \"target\": \"solid_wax_shape\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"solid_wax_shape\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

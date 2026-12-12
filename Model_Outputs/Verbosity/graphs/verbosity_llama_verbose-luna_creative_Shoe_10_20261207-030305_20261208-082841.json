@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_10_20261207-030305.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Percussion instrument",
+      "explanation": "Use the shoe as a simple percussion instrument by striking different parts of it with your hands or with suitable sticks. Tapping the sole, heel, and side sections can produce contrasting sounds, allowing each area to contribute its own tone and rhythmic character. By varying the location, force, and timing of the taps, you can create different rhythms and combinations of tones.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Percussion instrument\"},\n    {\"id\": \"sole\", \"concept\": \"Sole\"},\n    {\"id\": \"heel\", \"concept\": \"Heel\"},\n    {\"id\": \"side\", \"concept\": \"Side sections\"},\n    {\"id\": \"sound_production\", \"concept\": \"Sound production\"},\n    {\"id\": \"contrasting_sounds\", \"concept\": \"Contrasting sounds\"},\n    {\"id\": \"tapping\", \"concept\": \"Tapping\"},\n    {\"id\": \"varying_location\", \"concept\": \"Varying location\"},\n    {\"id\": \"varying_force\", \"concept\": \"Varying force\"},\n    {\"id\": \"varying_timing\", \"concept\": \"Varying timing\"},\n    {\"id\": \"rhythms\", \"concept\": \"Rhythms\"},\n    {\"id\": \"combinations_of_tones\", \"concept\": \"Combinations of tones\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"heel\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"side\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sole\", \"target\": \"sound_production\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"heel\", \"target\": \"sound_production\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"side\", \"target\": \"sound_production\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sound_production\", \"target\": \"contrasting_sounds\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"contrasting_sounds\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tapping\", \"target\": \"sound_production\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"varying_location\", \"target\": \"tapping\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"varying_force\", \"target\": \"tapping\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"varying_timing\", \"target\": \"tapping\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"tapping\", \"target\": \"rhythms\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tapping\", \"target\": \"combinations_of_tones\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

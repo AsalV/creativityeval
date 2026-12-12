@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_21_20261207-025735.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Tablecloth Anchor",
+      "explanation": "Wrap the brick securely in a piece of cloth, and then place the cloth-covered brick on each corner of an outdoor tablecloth. The added weight at the corners helps prevent the wind from lifting the tablecloth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Tablecloth Anchor\"},{\"id\":\"n1\",\"concept\":\"weight\"},{\"id\":\"n2\",\"concept\":\"wrapping cloth around the brick\"},{\"id\":\"n3\",\"concept\":\"cloth-covered brick\"},{\"id\":\"n4\",\"concept\":\"placing the cloth-covered brick on a tablecloth corner\"},{\"id\":\"n5\",\"concept\":\"weight at tablecloth corners\"},{\"id\":\"n6\",\"concept\":\"preventing wind from lifting the tablecloth\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

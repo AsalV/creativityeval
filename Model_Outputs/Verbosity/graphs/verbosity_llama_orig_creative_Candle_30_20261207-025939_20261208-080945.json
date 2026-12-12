@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_30_20261207-025939.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Mold Test",
+      "explanation": "By placing a candle in a room and observing the soot patterns on a piece of aluminum foil or a white surface nearby, one can potentially identify air circulation patterns and areas where mold might be growing.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Mold Test\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"soot\", \"concept\": \"Soot\"},\n    {\"id\": \"air_circulation\", \"concept\": \"Air Circulation\"},\n    {\"id\": \"soot_patterns\", \"concept\": \"Soot Patterns\"},\n    {\"id\": \"observation\", \"concept\": \"Observation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"soot\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soot\", \"target\": \"soot_patterns\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"air_circulation\", \"target\": \"soot_patterns\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"soot_patterns\", \"target\": \"observation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"observation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"air_circulation\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

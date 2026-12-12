@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_30_20261207-030123.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY photo display",
+      "explanation": "Magnets can be used to create a simple, attractive DIY photo display by holding photographs against a metal surface, such as a refrigerator door or a metal display board. The magnet keeps each photo in place without requiring permanent attachment, allowing the pictures to be arranged, removed, or replaced easily whenever desired. This makes it possible to create a display that is both distinctive and convenient to change over time.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"DIY photo display\"},\n    {\"id\": \"magnetic_force\", \"concept\": \"Magnetic force\"},\n    {\"id\": \"metal_surface\", \"concept\": \"Metal surface\"},\n    {\"id\": \"attraction\", \"concept\": \"Attraction\"},\n    {\"id\": \"holding_photos\", \"concept\": \"Holding photos in place\"},\n    {\"id\": \"non_permanent_attachment\", \"concept\": \"Non-permanent attachment\"},\n    {\"id\": \"easy_arrangement\", \"concept\": \"Easy arrangement\"},\n    {\"id\": \"easy_removal\", \"concept\": \"Easy removal\"},\n    {\"id\": \"easy_replacement\", \"concept\": \"Easy replacement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_force\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_force\", \"target\": \"attraction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attraction\", \"target\": \"holding_photos\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_surface\", \"target\": \"attraction\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"holding_photos\", \"target\": \"non_permanent_attachment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"non_permanent_attachment\", \"target\": \"easy_arrangement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"non_permanent_attachment\", \"target\": \"easy_removal\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"non_permanent_attachment\", \"target\": \"easy_replacement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"easy_arrangement\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"easy_removal\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"easy_replacement\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"holding_photos\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

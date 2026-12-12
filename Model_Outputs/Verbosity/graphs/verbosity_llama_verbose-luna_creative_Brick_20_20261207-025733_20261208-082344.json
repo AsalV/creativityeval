@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_20_20261207-025733.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstep shoe scraper",
+      "explanation": "Place the brick near an entrance so that it is readily available before someone goes indoors. Its textured surface can then be used as a simple shoe scraper: rub the mud-covered soles of the shoes against the brick to scrape away the mud before entering.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Doorstep shoe scraper\"},\n    {\"id\": \"position\", \"concept\": \"Placed near entrance\"},\n    {\"id\": \"availability\", \"concept\": \"Readily available\"},\n    {\"id\": \"surface_texture\", \"concept\": \"Textured surface\"},\n    {\"id\": \"rubbing_action\", \"concept\": \"Rubbing shoe soles against brick\"},\n    {\"id\": \"mud_removal\", \"concept\": \"Mud scraped away\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"position\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"position\", \"target\": \"availability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"surface_texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"surface_texture\", \"target\": \"rubbing_action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rubbing_action\", \"target\": \"mud_removal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"mud_removal\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

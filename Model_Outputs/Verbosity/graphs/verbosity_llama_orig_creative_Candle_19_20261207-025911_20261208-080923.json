@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_19_20261207-025911.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Preserving a pressed leaf",
+      "explanation": "Place a dry pressed leaf between sheets of wax paper and apply gentle heat through the paper so the candle wax bonds the layers around the leaf.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Preserving a pressed leaf\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"wax_melting\", \"concept\": \"Melting of wax\"},\n    {\"id\": \"bonding\", \"concept\": \"Bonding of layers\"},\n    {\"id\": \"wax_paper\", \"concept\": \"Wax paper\"},\n    {\"id\": \"leaf_encasement\", \"concept\": \"Encasement of leaf\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"wax_melting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_melting\", \"target\": \"bonding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"bonding\", \"target\": \"leaf_encasement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_paper\", \"target\": \"bonding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"leaf_encasement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

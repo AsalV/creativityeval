@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_21_20261207-031317.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Tablecloth Anchor",
+      "explanation": "To use a brick as an anchor for an outdoor tablecloth, first wrap the brick in cloth so that the hard surface is covered. Then place the wrapped brick on the corners of the tablecloth. The weight of the brick helps hold the corners down, reducing the chance that wind will catch the fabric and lift or blow the tablecloth away.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Tablecloth Anchor\"},\n    {\"id\": \"wrapped_brick\", \"concept\": \"Cloth Wrapped Brick\"},\n    {\"id\": \"hard_surface\", \"concept\": \"Hard Surface\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"corner_placement\", \"concept\": \"Corner Placement\"},\n    {\"id\": \"held_corners\", \"concept\": \"Held Corners\"},\n    {\"id\": \"reduced_lift\", \"concept\": \"Reduced Lift\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"hard_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"hard_surface\", \"target\": \"wrapped_brick\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wrapped_brick\", \"target\": \"corner_placement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"corner_placement\", \"target\": \"held_corners\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"weight\", \"target\": \"held_corners\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"held_corners\", \"target\": \"reduced_lift\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_lift\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

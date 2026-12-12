@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Spoon_08_20261207-030428.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Jewelry holder",
+      "explanation": "Hang earrings, rings, or bracelets from the handle, or place small jewelry pieces in the bowl while getting ready.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Jewelry holder\"},{\"id\":\"handle\",\"concept\":\"Handle\"},{\"id\":\"bowl\",\"concept\":\"Bowl\"},{\"id\":\"hang_jewelry\",\"concept\":\"Hanging jewelry from handle\"},{\"id\":\"place_jewelry\",\"concept\":\"Placing jewelry in bowl\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"hang_jewelry\",\"relation\":\"AFFORDS\"},{\"source\":\"bowl\",\"target\":\"place_jewelry\",\"relation\":\"AFFORDS\"},{\"source\":\"hang_jewelry\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"place_jewelry\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

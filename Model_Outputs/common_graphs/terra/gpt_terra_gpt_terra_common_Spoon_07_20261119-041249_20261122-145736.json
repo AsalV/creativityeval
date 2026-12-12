@@ -1,0 +1,81 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Spoon_07_20261119-041249.json",
+  "object": "Spoon",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating soups and stews",
+      "explanation": "The bowl of the spoon holds liquid and small pieces of food so they can be lifted from a bowl to the mouth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"eating soups and stews\"},{\"id\":\"n1\",\"concept\":\"bowl-shaped end\"},{\"id\":\"n2\",\"concept\":\"holding liquid and small pieces of food\"},{\"id\":\"n3\",\"concept\":\"lifting liquid and small pieces of food from a bowl to the mouth\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Eating soft foods",
+      "explanation": "A spoon can scoop foods such as yogurt, cereal, ice cream, oatmeal, pudding, and mashed potatoes.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Eating soft foods\"},{\"id\":\"action1\",\"concept\":\"scooping soft foods\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring drinks",
+      "explanation": "Moving the spoon through a drink mixes ingredients such as sugar, milk, syrup, or powdered flavoring into the liquid.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Stirring drinks\"},{\"id\":\"action_move\",\"concept\":\"moving through a drink\"},{\"id\":\"outcome_mix\",\"concept\":\"mixing ingredients into liquid\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"action_move\",\"relation\":\"AFFORDS\"},{\"source\":\"action_move\",\"target\":\"outcome_mix\",\"relation\":\"RESULTS_IN\"},{\"source\":\"outcome_mix\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring cooking ingredients",
+      "explanation": "A spoon can move ingredients around in a pot, pan, or bowl to combine them and help prevent sticking or uneven heating.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Stirring cooking ingredients\"},{\"id\":\"move_ingredients\",\"concept\":\"moving ingredients around\"},{\"id\":\"container\",\"concept\":\"pot, pan, or bowl\"},{\"id\":\"combine_ingredients\",\"concept\":\"combining ingredients\"},{\"id\":\"prevent_sticking\",\"concept\":\"preventing sticking\"},{\"id\":\"prevent_uneven_heating\",\"concept\":\"preventing uneven heating\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"move_ingredients\",\"relation\":\"AFFORDS\"},{\"source\":\"move_ingredients\",\"target\":\"container\",\"relation\":\"MODIFIES\"},{\"source\":\"move_ingredients\",\"target\":\"combine_ingredients\",\"relation\":\"RESULTS_IN\"},{\"source\":\"move_ingredients\",\"target\":\"prevent_sticking\",\"relation\":\"RESULTS_IN\"},{\"source\":\"move_ingredients\",\"target\":\"prevent_uneven_heating\",\"relation\":\"RESULTS_IN\"},{\"source\":\"move_ingredients\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "Measuring spoons have standardized volumes, allowing small amounts of spices, baking powder, extracts, and other ingredients to be measured accurately.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Measuring ingredients\"},{\"id\":\"p1\",\"concept\":\"standardized volumes\"},{\"id\":\"a1\",\"concept\":\"measuring small amounts of ingredients\"},{\"id\":\"r1\",\"concept\":\"measured ingredient amounts\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"r1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"r1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Serving food",
+      "explanation": "Larger serving spoons transfer portions of foods such as rice, vegetables, sauces, or side dishes from a shared container to a plate.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"serving food\"},{\"id\":\"prop1\",\"concept\":\"larger size\"},{\"id\":\"action1\",\"concept\":\"transferring portions of food\"},{\"id\":\"state1\",\"concept\":\"food moved from a shared container to a plate\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"prop1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"prop1\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"state1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scooping and portioning",
+      "explanation": "A spoon can divide ingredients into roughly equal amounts, such as cookie dough, coffee grounds, or pet food.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Scooping and portioning\"},{\"id\":\"n1\",\"concept\":\"bowl-shaped head\"},{\"id\":\"n2\",\"concept\":\"ingredient volume\"},{\"id\":\"n3\",\"concept\":\"roughly equal amounts\"},{\"id\":\"n4\",\"concept\":\"dividing ingredients\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tasting food while cooking",
+      "explanation": "A clean spoon can collect a small sample of food so the cook can check seasoning, texture, or temperature.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"tasting food while cooking\"},{\"id\":\"clean\",\"concept\":\"clean surface\"},{\"id\":\"collect\",\"concept\":\"collecting a small food sample\"},{\"id\":\"sample\",\"concept\":\"small food sample\"},{\"id\":\"check\",\"concept\":\"checking seasoning, texture, or temperature\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"clean\",\"target\":\"collect\",\"relation\":\"AFFORDS\"},{\"source\":\"collect\",\"target\":\"sample\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sample\",\"target\":\"check\",\"relation\":\"AFFORDS\"},{\"source\":\"check\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scraping bowls and jars",
+      "explanation": "The curved edge of a spoon can scrape soft foods from the sides of bowls, containers, and jars.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"scraping bowls and jars\"},{\"id\":\"prop1\",\"concept\":\"curved edge\"},{\"id\":\"act1\",\"concept\":\"scraping soft foods from sides of bowls, containers, and jars\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"prop1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"prop1\",\"target\":\"act1\",\"relation\":\"AFFORDS\"},{\"source\":\"act1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Serving sauces and condiments",
+      "explanation": "A spoon can lift and pour small amounts of gravy, salad dressing, salsa, sugar, or other toppings onto food.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"serving sauces and condiments\"},{\"id\":\"p1\",\"concept\":\"concave bowl\"},{\"id\":\"a1\",\"concept\":\"lifting small amounts of gravy, salad dressing, salsa, sugar, or toppings\"},{\"id\":\"a2\",\"concept\":\"pouring small amounts of gravy, salad dressing, salsa, sugar, or toppings onto food\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Crushing soft ingredients",
+      "explanation": "The back of a sturdy spoon can press foods such as garlic, berries, bananas, or cooked vegetables against a surface to mash them.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Crushing soft ingredients\"},{\"id\":\"n1\",\"concept\":\"back surface\"},{\"id\":\"n2\",\"concept\":\"sturdiness\"},{\"id\":\"n3\",\"concept\":\"pressing food against a surface\"},{\"id\":\"n4\",\"concept\":\"mashing food\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Opening or levering small items",
+      "explanation": "In some situations, the handle can be used as a gentle lever for tasks such as lifting a jar lid edge, though this may bend or damage the spoon.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"opening or levering small items\"},{\"id\":\"n1\",\"concept\":\"handle\"},{\"id\":\"n2\",\"concept\":\"levering\"},{\"id\":\"n3\",\"concept\":\"lifting a jar lid edge\"},{\"id\":\"n4\",\"concept\":\"bending or damage\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

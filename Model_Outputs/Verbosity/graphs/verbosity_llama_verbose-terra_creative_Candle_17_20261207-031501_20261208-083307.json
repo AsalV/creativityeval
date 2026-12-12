@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_17_20261207-031501.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Making a hidden-message craft",
+      "explanation": "To create a hidden-message craft, use an unlit white candle to write or draw directly on a sheet of paper. Press the candle firmly enough that it leaves a layer of wax behind, even though the marks may be difficult or impossible to see at first. Once the message has been written, lightly brush diluted watercolor paint across the page. The watercolor will color the exposed paper, but it will not adhere to the areas covered with candle wax. As the paint spreads over the page, the wax-resist marks will remain lighter than the surrounding painted surface, gradually revealing the concealed message or drawing.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Making a hidden-message craft\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"writing\", \"concept\": \"Writing or drawing on paper\"},\n    {\"id\": \"wax_on_paper\", \"concept\": \"Wax on paper\"},\n    {\"id\": \"paint_application\", \"concept\": \"Applying watercolor paint\"},\n    {\"id\": \"wax_resist\", \"concept\": \"Wax resisting paint\"},\n    {\"id\": \"visible_message\", \"concept\": \"Visible hidden message\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"writing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"writing\", \"target\": \"wax_on_paper\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_on_paper\", \"target\": \"paint_application\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"paint_application\", \"target\": \"wax_resist\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_resist\", \"target\": \"visible_message\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visible_message\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

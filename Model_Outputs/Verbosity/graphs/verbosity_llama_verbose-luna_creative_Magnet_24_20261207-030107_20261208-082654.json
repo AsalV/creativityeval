@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_24_20261207-030107.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Secret latch for a box",
+      "explanation": "Install a magnet inside the lid of the small box and place a metal washer inside the box’s base so that the two components are positioned opposite one another when the lid is closed. The attraction between the magnet and the washer keeps the lid held against the base, allowing the box to remain closed without using a clasp that would be visible from the outside.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Secret latch for a box\"},\n    {\"id\": \"attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"washer\", \"concept\": \"Metal washer\"},\n    {\"id\": \"lid_closed\", \"concept\": \"Lid closed\"},\n    {\"id\": \"lid_held\", \"concept\": \"Lid held against base\"},\n    {\"id\": \"box_closed\", \"concept\": \"Box remaining closed\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attraction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attraction\", \"target\": \"lid_held\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lid_held\", \"target\": \"box_closed\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"attraction\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"washer\", \"target\": \"attraction\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"lid_closed\", \"target\": \"attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"box_closed\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

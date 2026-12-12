@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Brick_10_20261207-025706.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Candle or lantern base",
+      "explanation": "Set a candle in a holder or place a lantern on top of a brick to raise it from the ground and provide a stable, heat-resistant platform.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Raise a candle or lantern from the ground and provide a stable, heat-resistant platform\"},{\"id\":\"p1\",\"concept\":\"Thermal resistance\"},{\"id\":\"p2\",\"concept\":\"Load-bearing stability\"},{\"id\":\"p3\",\"concept\":\"Raised upper surface\"},{\"id\":\"a1\",\"concept\":\"Supporting a candle or lantern\"},{\"id\":\"a2\",\"concept\":\"Raising a candle or lantern from the ground\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p2\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p3\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_20_20261207-140135.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop shim",
+      "explanation": "A spoon can be used as a simple makeshift doorstop for a lightweight door by sliding either the handle or the edge of the bowl underneath the bottom of the door. Once positioned beneath the door, the spoon creates a small obstruction that can help prevent the door from swinging shut on its own.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop shim\"},\n    {\"id\": \"slimness\", \"concept\": \"Slim profile\"},\n    {\"id\": \"sliding\", \"concept\": \"Sliding under door\"},\n    {\"id\": \"obstruction\", \"concept\": \"Obstruction under door\"},\n    {\"id\": \"door_stopped\", \"concept\": \"Door stopped from moving\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"slimness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"slimness\", \"target\": \"sliding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sliding\", \"target\": \"obstruction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obstruction\", \"target\": \"door_stopped\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"door_stopped\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

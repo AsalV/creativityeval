@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_40_20261207-043240.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Furniture polish",
+      "explanation": "Candle wax can be melted down and applied to wooden furniture as a simple form of furniture polish. When spread over the wood and worked into the surface, the melted wax can help create a protective coating while also smoothing the appearance of the furniture. After it has been applied, the wax can leave the wood with a more polished, glossy-looking finish.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Furniture polish\"},{\"id\":\"wax\",\"concept\":\"wax material\"},{\"id\":\"melting\",\"concept\":\"melting\"},{\"id\":\"melted_wax\",\"concept\":\"melted wax\"},{\"id\":\"application\",\"concept\":\"application to wooden furniture\"},{\"id\":\"wax_on_wood\",\"concept\":\"wax on wood surface\"},{\"id\":\"spreading\",\"concept\":\"spreading over wood\"},{\"id\":\"working\",\"concept\":\"working into wood surface\"},{\"id\":\"coating\",\"concept\":\"protective coating\"},{\"id\":\"surface_smoothing\",\"concept\":\"surface smoothing\"},{\"id\":\"glossy_finish\",\"concept\":\"glossy finish\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"melting\",\"relation\":\"AFFORDS\"},{\"source\":\"melting\",\"target\":\"melted_wax\",\"relation\":\"RESULTS_IN\"},{\"source\":\"melted_wax\",\"target\":\"application\",\"relation\":\"AFFORDS\"},{\"source\":\"application\",\"target\":\"wax_on_wood\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_on_wood\",\"target\":\"spreading\",\"relation\":\"AFFORDS\"},{\"source\":\"spreading\",\"target\":\"working\",\"relation\":\"AFFORDS\"},{\"source\":\"working\",\"target\":\"coating\",\"relation\":\"RESULTS_IN\"},{\"source\":\"working\",\"target\":\"surface_smoothing\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_on_wood\",\"target\":\"glossy_finish\",\"relation\":\"RESULTS_IN\"},{\"source\":\"coating\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"surface_smoothing\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"glossy_finish\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_02_20261207-031008.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "By positioning a robust and substantial shoe in a strategic location behind a door, one can effectively maintain the door in a state of openness or, conversely, prevent it from swinging shut with unimpeded motion, thereby achieving a desired level of control over the door's movement and ensuring a stable and predictable environment.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Maintain door in open state\"},{\"id\":\"mass\",\"concept\":\"High mass\"},{\"id\":\"rigidity\",\"concept\":\"Rigid structure\"},{\"id\":\"placement\",\"concept\":\"Placement behind door\"},{\"id\":\"contact\",\"concept\":\"Contact with door\"},{\"id\":\"resistance\",\"concept\":\"Resistance to door closing\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"rigidity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"contact\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mass\",\"target\":\"resistance\",\"relation\":\"AFFORDS\"},{\"source\":\"rigidity\",\"target\":\"resistance\",\"relation\":\"AFFORDS\"},{\"source\":\"contact\",\"target\":\"resistance\",\"relation\":\"AFFORDS\"},{\"source\":\"resistance\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

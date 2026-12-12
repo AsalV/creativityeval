@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_08_20261207-025846.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Decorative texture tool",
+      "explanation": "Soften the candle wax and apply it by allowing small amounts to drip onto, or by gently pressing it against, paper, fabric, or another craft surface. As the wax is placed on the surface, it can be arranged to form raised lines, marks, patterns, or other textured effects. The resulting wax shapes may also serve as resist designs, creating areas that interact differently when paint is added over the surface.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"soft_wax\", \"concept\": \"Softness\"},\n    {\"id\": \"dripping\", \"concept\": \"Dripping\"},\n    {\"id\": \"pressing\", \"concept\": \"Pressing\"},\n    {\"id\": \"wax_on_surface\", \"concept\": \"Wax on surface\"},\n    {\"id\": \"arranging\", \"concept\": \"Arranging\"},\n    {\"id\": \"raised_textures\", \"concept\": \"Raised textures\"},\n    {\"id\": \"resist_designs\", \"concept\": \"Resist designs\"},\n    {\"id\": \"interaction_with_paint\", \"concept\": \"Interaction with paint\"},\n    {\"id\": \"use\", \"concept\": \"Decorative texture tool\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"soft_wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"soft_wax\", \"target\": \"dripping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"soft_wax\", \"target\": \"pressing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"dripping\", \"target\": \"wax_on_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pressing\", \"target\": \"wax_on_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_on_surface\", \"target\": \"arranging\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"arranging\", \"target\": \"raised_textures\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"raised_textures\", \"target\": \"resist_designs\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"resist_designs\", \"target\": \"interaction_with_paint\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"raised_textures\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

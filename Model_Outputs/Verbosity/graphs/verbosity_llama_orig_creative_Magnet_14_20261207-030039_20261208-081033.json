@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_14_20261207-030039.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary cabinet latch",
+      "explanation": "Mount one magnet inside a cabinet door and a metal plate on the cabinet frame so magnetic attraction keeps the door closed without a mechanical catch.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Temporary cabinet latch\"},\n    {\"id\": \"magnetic_attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"mounted_magnet\", \"concept\": \"Mounted inside cabinet door\"},\n    {\"id\": \"metal_plate\", \"concept\": \"Metal plate on cabinet frame\"},\n    {\"id\": \"door_closed\", \"concept\": \"Door closed\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_attraction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_attraction\", \"target\": \"door_closed\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"mounted_magnet\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"mounted_magnet\", \"target\": \"magnetic_attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"metal_plate\", \"target\": \"magnetic_attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"door_closed\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

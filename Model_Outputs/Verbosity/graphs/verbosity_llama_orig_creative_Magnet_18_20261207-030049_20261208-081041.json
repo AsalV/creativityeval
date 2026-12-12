@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_18_20261207-030049.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Stabilizing a craft or model",
+      "explanation": "Embed magnets in a model's base and its removable parts so the pieces stay aligned while remaining detachable for storage or rearrangement.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Stabilizing a craft or model\"},\n    {\"id\": \"magnetic_force\", \"concept\": \"Magnetic force\"},\n    {\"id\": \"attraction\", \"concept\": \"Attraction between magnets\"},\n    {\"id\": \"alignment\", \"concept\": \"Alignment of parts\"},\n    {\"id\": \"embedded_magnets\", \"concept\": \"Magnets embedded in model's base and parts\"},\n    {\"id\": \"detachability\", \"concept\": \"Detachability of parts\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_force\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_force\", \"target\": \"attraction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"embedded_magnets\", \"target\": \"attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attraction\", \"target\": \"alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"alignment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"embedded_magnets\", \"target\": \"detachability\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"embedded_magnets\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

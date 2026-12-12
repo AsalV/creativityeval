@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_16_20261207-025720.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paperweight",
+      "explanation": "Put the brick on papers, tablecloths, or lightweight outdoor materials to keep them from blowing away.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Paperweight\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"friction\", \"concept\": \"Friction\"},\n    {\"id\": \"holding_down\", \"concept\": \"Holding down\"},\n    {\"id\": \"papers\", \"concept\": \"Papers\"},\n    {\"id\": \"tablecloths\", \"concept\": \"Tablecloths\"},\n    {\"id\": \"outdoor_materials\", \"concept\": \"Lightweight outdoor materials\"},\n    {\"id\": \"not_blowing_away\", \"concept\": \"Not blowing away\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"holding_down\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_down\", \"target\": \"not_blowing_away\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_down\", \"target\": \"papers\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"holding_down\", \"target\": \"tablecloths\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"holding_down\", \"target\": \"outdoor_materials\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"papers\", \"target\": \"not_blowing_away\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tablecloths\", \"target\": \"not_blowing_away\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"outdoor_materials\", \"target\": \"not_blowing_away\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"not_blowing_away\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

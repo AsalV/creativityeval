@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Candle_36_20261207-030809.json",
+  "object": "Candle",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Draft detector",
+      "explanation": "The luminous emanation produced by a candle, typically characterized by a steady and serene glow, can be harnessed to identify the presence of subtle air currents or leaks within a given spatial environment, as the flame's otherwise stable and consistent combustion process is susceptible to perturbation by even the most gentle of breezes, thereby causing the flame to oscillate or exhibit an irregular, dancing motion in response to the movement of air around it, thus providing a simple yet effective means of detecting the presence of drafts or air leaks.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"flame\", \"concept\": \"Luminous emanation\"},\n    {\"id\": \"stable_combustion\", \"concept\": \"Stable combustion process\"},\n    {\"id\": \"air_movement\", \"concept\": \"Movement of air\"},\n    {\"id\": \"flame_oscillation\", \"concept\": \"Oscillation of flame\"},\n    {\"id\": \"draft_presence\", \"concept\": \"Presence of drafts\"},\n    {\"id\": \"use\", \"concept\": \"Draft detector\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flame\", \"target\": \"stable_combustion\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stable_combustion\", \"target\": \"flame_oscillation\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"air_movement\", \"target\": \"stable_combustion\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"flame_oscillation\", \"target\": \"draft_presence\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"draft_presence\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_29_20261207-043658.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pencil Holder",
+      "explanation": "A shoe can serve as an unusual and quirky pencil holder for a desk. By placing pens, pencils, markers, or similar writing tools inside the shoe, its interior can be used to keep those items together in one visible place. This gives the shoe a simple new purpose as a desk accessory while also creating a distinctive and unconventional way to store writing supplies.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"pencil holder\"},{\"id\":\"interior\",\"concept\":\"interior space\"},{\"id\":\"placing\",\"concept\":\"placing writing tools inside\"},{\"id\":\"tools_inside\",\"concept\":\"writing tools inside the shoe\"},{\"id\":\"tools_together\",\"concept\":\"writing tools kept together\"},{\"id\":\"visible_location\",\"concept\":\"writing tools in one visible place\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"interior\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"interior\",\"target\":\"placing\",\"relation\":\"AFFORDS\"},{\"source\":\"placing\",\"target\":\"tools_inside\",\"relation\":\"RESULTS_IN\"},{\"source\":\"tools_inside\",\"target\":\"tools_together\",\"relation\":\"RESULTS_IN\"},{\"source\":\"tools_inside\",\"target\":\"visible_location\",\"relation\":\"RESULTS_IN\"},{\"source\":\"tools_together\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"visible_location\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_26_20261207-025929.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Camping light reflector",
+      "explanation": "Place a candle in front of a curved piece of foil or a shiny metal surface. The reflector directs more of the candlelight forward, making the small flame more useful for illumination.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Camping light reflector\"},\n    {\"id\": \"flame\", \"concept\": \"Candlelight\"},\n    {\"id\": \"reflector\", \"concept\": \"Curved shiny surface\"},\n    {\"id\": \"direction\", \"concept\": \"Direction of light\"},\n    {\"id\": \"illumination\", \"concept\": \"Illumination\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flame\", \"target\": \"illumination\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reflector\", \"target\": \"direction\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"direction\", \"target\": \"illumination\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"illumination\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

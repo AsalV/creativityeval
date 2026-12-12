@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_28_20261207-025752.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Art stamp or sculpture base",
+      "explanation": "A brick can be used as a simple art-making tool or as a supportive foundation for a small sculpture. To create repeating patterns, dip the brick’s textured face into washable paint, making sure the surface receives a coating of paint, and then press that painted face onto paper or another suitable surface. Repeating this process can produce a series of textured impressions. Alternatively, the brick can serve as a sturdy base for a small outdoor sculpture, providing a stable support on which the sculpture can rest.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Art stamp or sculpture base\"},\n    {\"id\": \"textured_face\", \"concept\": \"Textured face\"},\n    {\"id\": \"paint_coating\", \"concept\": \"Paint coating\"},\n    {\"id\": \"pressing_action\", \"concept\": \"Pressing action\"},\n    {\"id\": \"textured_impression\", \"concept\": \"Textured impression\"},\n    {\"id\": \"sturdy_base\", \"concept\": \"Sturdy base\"},\n    {\"id\": \"stable_support\", \"concept\": \"Stable support\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"textured_face\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"textured_face\", \"target\": \"paint_coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"paint_coating\", \"target\": \"pressing_action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pressing_action\", \"target\": \"textured_impression\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"sturdy_base\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sturdy_base\", \"target\": \"stable_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stable_support\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"textured_impression\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_28_20261207-025936.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pest Control",
+      "explanation": "The smoke and heat produced by a candle can be used as a simple means of deterring certain pests, including mosquitoes and moths. When the candle is placed in or near a particular area, these effects may help discourage such pests from remaining there, helping to keep them away from that space.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Pest Control\"},{\"id\":\"smoke\",\"concept\":\"Smoke\"},{\"id\":\"heat\",\"concept\":\"Heat\"},{\"id\":\"placement\",\"concept\":\"Placement in or near an area\"},{\"id\":\"smoke_in_area\",\"concept\":\"Smoke in the area\"},{\"id\":\"heat_in_area\",\"concept\":\"Heat in the area\"},{\"id\":\"pest_presence\",\"concept\":\"Pests remaining in the area\"},{\"id\":\"pest_deterrence\",\"concept\":\"Pests leaving the area\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"smoke\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"heat\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"smoke_in_area\",\"relation\":\"RESULTS_IN\"},{\"source\":\"placement\",\"target\":\"heat_in_area\",\"relation\":\"RESULTS_IN\"},{\"source\":\"smoke_in_area\",\"target\":\"pest_presence\",\"relation\":\"MODIFIES\"},{\"source\":\"heat_in_area\",\"target\":\"pest_presence\",\"relation\":\"MODIFIES\"},{\"source\":\"pest_presence\",\"target\":\"pest_deterrence\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pest_deterrence\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

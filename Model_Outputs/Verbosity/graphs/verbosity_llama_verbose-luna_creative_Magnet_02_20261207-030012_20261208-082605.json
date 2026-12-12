@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_02_20261207-030012.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Hidden key holder",
+      "explanation": "Place a strong magnet on the underside of a table, shelf, or cabinet, where it can remain concealed from view. The magnet can then hold a metal key ring or a small metal key box securely against the hidden surface, providing a discreet location for keeping the key ring or box out of sight.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Hidden key holder\"},\n    {\"id\": \"magnet_strength\", \"concept\": \"Strong magnetic field\"},\n    {\"id\": \"concealment\", \"concept\": \"Concealed location\"},\n    {\"id\": \"attraction\", \"concept\": \"Attracts metal objects\"},\n    {\"id\": \"key_ring\", \"concept\": \"Metal key ring\"},\n    {\"id\": \"securing\", \"concept\": \"Secured against surface\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnet_strength\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnet_strength\", \"target\": \"attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attraction\", \"target\": \"securing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"concealment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"securing\", \"target\": \"concealment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"key_ring\", \"target\": \"securing\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"concealment\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

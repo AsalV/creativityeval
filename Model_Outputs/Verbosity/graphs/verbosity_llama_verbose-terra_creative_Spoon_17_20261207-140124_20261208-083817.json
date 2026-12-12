@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_17_20261207-140124.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant mister support",
+      "explanation": "When misting a small plant, position a spoon carefully beneath a delicate stem or leaf before spraying. The spoon can catch some of the excess water that would otherwise drip away from the plant, while also providing gentle support for the part of the plant above it. As water collects in the spoon, its curved surface can help guide the runoff downward toward the soil, allowing the moisture to reach the base of the plant rather than falling elsewhere.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"curved surface\", \"concept\": \"curved surface\"},\n    {\"id\": \"catching water\", \"concept\": \"catching water\"},\n    {\"id\": \"guiding runoff\", \"concept\": \"guiding runoff downward\"},\n    {\"id\": \"supporting plant part\", \"concept\": \"supporting plant part\"},\n    {\"id\": \"water collection\", \"concept\": \"water collection\"},\n    {\"id\": \"use\", \"concept\": \"plant mister support\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"curved surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curved surface\", \"target\": \"guiding runoff\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"catching water\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"catching water\", \"target\": \"water collection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"guiding runoff\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"supporting plant part\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"supporting plant part\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

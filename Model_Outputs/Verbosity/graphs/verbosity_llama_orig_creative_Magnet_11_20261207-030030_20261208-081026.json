@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_11_20261207-030030.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY refrigerator herb garden",
+      "explanation": "Glue magnets to small lightweight containers and attach them to the side of a refrigerator or another metal surface to create a compact planter display for small herbs.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"DIY refrigerator herb garden\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"metal_surface\", \"concept\": \"Metal surface\"},\n    {\"id\": \"adhesion_to_container\", \"concept\": \"Adhesion to container\"},\n    {\"id\": \"container_attached\", \"concept\": \"Container attached to metal surface\"},\n    {\"id\": \"compact_planter\", \"concept\": \"Compact planter display\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"container_attached\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_surface\", \"target\": \"container_attached\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"adhesion_to_container\", \"target\": \"container_attached\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"adhesion_to_container\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"container_attached\", \"target\": \"compact_planter\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"compact_planter\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

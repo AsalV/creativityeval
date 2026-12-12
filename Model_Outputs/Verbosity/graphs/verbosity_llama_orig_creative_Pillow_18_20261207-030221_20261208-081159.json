@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_18_20261207-030221.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Knee support during sleep",
+      "explanation": "Place a pillow between your knees when sleeping on your side, or under your knees when sleeping on your back, to improve alignment and comfort.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Knee support during sleep\"},\n    {\"id\": \"placement_between_knees\", \"concept\": \"Placement between knees\"},\n    {\"id\": \"sleeping_on_side\", \"concept\": \"Sleeping on side\"},\n    {\"id\": \"placement_under_knees\", \"concept\": \"Placement under knees\"},\n    {\"id\": \"sleeping_on_back\", \"concept\": \"Sleeping on back\"},\n    {\"id\": \"improved_alignment\", \"concept\": \"Improved alignment\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement_between_knees\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"sleeping_on_side\", \"target\": \"placement_between_knees\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"placement_under_knees\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"sleeping_on_back\", \"target\": \"placement_under_knees\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement_between_knees\", \"target\": \"improved_alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement_under_knees\", \"target\": \"improved_alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"improved_alignment\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

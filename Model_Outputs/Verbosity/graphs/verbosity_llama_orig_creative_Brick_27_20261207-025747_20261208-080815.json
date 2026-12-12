@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_27_20261207-025747.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Natural pest barrier",
+      "explanation": "Arrange bricks around a garden bed to form a dry, rough edge that can make it harder for some crawling pests to reach plants.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Natural pest barrier\"},\n    {\"id\": \"arrangement\", \"concept\": \"Arranged around garden bed\"},\n    {\"id\": \"edge\", \"concept\": \"Dry edge\"},\n    {\"id\": \"roughness\", \"concept\": \"Rough edge\"},\n    {\"id\": \"pest_movement\", \"concept\": \"Crawling pests hindered\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arrangement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"arrangement\", \"target\": \"edge\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"edge\", \"target\": \"roughness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"roughness\", \"target\": \"pest_movement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pest_movement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_04_20261207-030420.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paint-mixing tool",
+      "explanation": "Use the spoon to stir small amounts of paint, using the rounded bowl of the spoon to combine and blend the colors together. The handle can then be used to scrape paint from the sides of the container, helping bring that paint back into the mixture.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Paint-mixing tool\"},{\"id\":\"bowl\",\"concept\":\"rounded bowl\"},{\"id\":\"stir\",\"concept\":\"stirring small amounts of paint\"},{\"id\":\"combine\",\"concept\":\"combining paint colors\"},{\"id\":\"blend\",\"concept\":\"blending paint colors\"},{\"id\":\"handle\",\"concept\":\"handle\"},{\"id\":\"scrape\",\"concept\":\"scraping paint from container sides\"},{\"id\":\"return\",\"concept\":\"returning paint to mixture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"stir\",\"relation\":\"AFFORDS\"},{\"source\":\"stir\",\"target\":\"combine\",\"relation\":\"RESULTS_IN\"},{\"source\":\"combine\",\"target\":\"blend\",\"relation\":\"RESULTS_IN\"},{\"source\":\"blend\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"scrape\",\"relation\":\"AFFORDS\"},{\"source\":\"scrape\",\"target\":\"return\",\"relation\":\"RESULTS_IN\"},{\"source\":\"return\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

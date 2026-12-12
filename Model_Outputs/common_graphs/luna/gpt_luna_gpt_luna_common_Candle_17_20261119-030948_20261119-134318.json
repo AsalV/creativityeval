@@ -1,0 +1,57 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Candle_17_20261119-030948.json",
+  "object": "Candle",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Providing light",
+      "explanation": "A wick draws liquid wax upward by capillary action. The flame melts and vaporizes the wax, and the wax vapor burns to produce light.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Providing light\"},{\"id\":\"n1\",\"concept\":\"Wick capillary structure\"},{\"id\":\"n2\",\"concept\":\"Liquid wax upward transport\"},{\"id\":\"n3\",\"concept\":\"Wax positioned in flame\"},{\"id\":\"n4\",\"concept\":\"Flame-induced wax melting\"},{\"id\":\"n5\",\"concept\":\"Flame-induced wax vaporization\"},{\"id\":\"n6\",\"concept\":\"Wax vapor combustion\"},{\"id\":\"n7\",\"concept\":\"Light emission\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n7\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Creating ambiance",
+      "explanation": "The warm, flickering light from the flame provides a soft visual glow that can make a room feel calm, cozy, or festive.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"flame_light\",\"concept\":\"warm light\"},{\"id\":\"flickering_light\",\"concept\":\"flickering light\"},{\"id\":\"soft_glow\",\"concept\":\"soft visual glow\"},{\"id\":\"use\",\"concept\":\"Creating ambiance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame_light\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"flickering_light\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame_light\",\"target\":\"soft_glow\",\"relation\":\"AFFORDS\"},{\"source\":\"flickering_light\",\"target\":\"soft_glow\",\"relation\":\"AFFORDS\"},{\"source\":\"soft_glow\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Adding fragrance",
+      "explanation": "Fragrance oils mixed into the wax are released as the wax melts and evaporate near the heated wick, spreading scent through the air.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Adding fragrance\"},{\"id\":\"n1\",\"concept\":\"Wax containing fragrance oils\"},{\"id\":\"n2\",\"concept\":\"Wax melting\"},{\"id\":\"n3\",\"concept\":\"Fragrance oil release\"},{\"id\":\"n4\",\"concept\":\"Heated wick\"},{\"id\":\"n5\",\"concept\":\"Fragrance oil evaporation\"},{\"id\":\"n6\",\"concept\":\"Scent spreading through air\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Marking celebrations",
+      "explanation": "Candles can symbolize events or milestones, such as birthdays, weddings, religious ceremonies, and memorials, while their flames provide a visible focal point.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"flame\",\"concept\":\"Flame\"},{\"id\":\"focal_point\",\"concept\":\"Visible focal point\"},{\"id\":\"use\",\"concept\":\"Marking celebrations\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"focal_point\",\"relation\":\"AFFORDS\"},{\"source\":\"focal_point\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency lighting",
+      "explanation": "During a power outage, a candle provides a small, portable source of illumination because its wax fuel can continue feeding a flame without electricity.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"wax_fuel\",\"concept\":\"wax fuel\"},{\"id\":\"feeding_action\",\"concept\":\"feeding a flame without electricity\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"illumination\",\"concept\":\"illumination\"},{\"id\":\"small_size\",\"concept\":\"small size\"},{\"id\":\"portability\",\"concept\":\"portability\"},{\"id\":\"use\",\"concept\":\"Emergency lighting\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax_fuel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax_fuel\",\"target\":\"feeding_action\",\"relation\":\"AFFORDS\"},{\"source\":\"feeding_action\",\"target\":\"flame\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flame\",\"target\":\"illumination\",\"relation\":\"RESULTS_IN\"},{\"source\":\"illumination\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"small_size\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"portability\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"portability\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Religious or spiritual rituals",
+      "explanation": "A lit candle may represent prayer, remembrance, hope, devotion, or sacred presence, with the flame serving as a symbolic focus.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"lit_flame\",\"concept\":\"lit flame\"},{\"id\":\"visual_focus\",\"concept\":\"visual focus\"},{\"id\":\"use\",\"concept\":\"Religious or spiritual rituals\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"lit_flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"lit_flame\",\"target\":\"visual_focus\",\"relation\":\"AFFORDS\"},{\"source\":\"visual_focus\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative display",
+      "explanation": "Candles can be designed with different colors, shapes, holders, and arrangements to enhance interior decoration or event settings.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Decorative display\"},{\"id\":\"color_variation\",\"concept\":\"Color variation\"},{\"id\":\"shape_variation\",\"concept\":\"Shape variation\"},{\"id\":\"holder_compatibility\",\"concept\":\"Holder compatibility\"},{\"id\":\"arranged_placement\",\"concept\":\"Arranged placement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"color_variation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"color_variation\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"shape_variation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"shape_variation\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"holder_compatibility\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"holder_compatibility\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"arranged_placement\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"arranged_placement\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Signaling",
+      "explanation": "A candle flame can act as a simple visual signal, such as indicating a location, ceremony, or request for attention, especially in low-light conditions.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"flame\",\"concept\":\"Flame\"},{\"id\":\"light\",\"concept\":\"Visible light emission\"},{\"id\":\"visibility\",\"concept\":\"Visibility in low-light conditions\"},{\"id\":\"signal\",\"concept\":\"Visual signal\"},{\"id\":\"use\",\"concept\":\"Signaling\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"light\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"light\",\"target\":\"visibility\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"visibility\",\"target\":\"signal\",\"relation\":\"AFFORDS\"},{\"source\":\"signal\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_02_20261207-030012.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Hidden key holder",
+      "explanation": "Place a strong magnet on the underside of a table, shelf, or cabinet, where it can remain concealed from view. The magnet can then hold a metal key ring or a small metal key box securely against the hidden surface, providing a discreet location for keeping the key ring or box out of sight.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Hidden key holder\"},{\"id\":\"magnetic_force\",\"concept\":\"strong magnetic force\"},{\"id\":\"underside_placement\",\"concept\":\"placement on underside surface\"},{\"id\":\"concealed_position\",\"concept\":\"concealed position\"},{\"id\":\"metal_key_item\",\"concept\":\"metal key ring or metal key box\"},{\"id\":\"holding_action\",\"concept\":\"holding metal key item against surface\"},{\"id\":\"out_of_sight_storage\",\"concept\":\"out-of-sight storage\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_force\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"underside_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"underside_placement\",\"target\":\"concealed_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnetic_force\",\"target\":\"holding_action\",\"relation\":\"AFFORDS\"},{\"source\":\"metal_key_item\",\"target\":\"holding_action\",\"relation\":\"AFFORDS\"},{\"source\":\"holding_action\",\"target\":\"out_of_sight_storage\",\"relation\":\"RESULTS_IN\"},{\"source\":\"concealed_position\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"out_of_sight_storage\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

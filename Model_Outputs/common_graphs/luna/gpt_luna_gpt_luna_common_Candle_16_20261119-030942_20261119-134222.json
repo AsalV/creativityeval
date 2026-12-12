@@ -1,0 +1,57 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Candle_16_20261119-030942.json",
+  "object": "Candle",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Providing light",
+      "explanation": "A wick draws melted wax upward by capillary action, and the flame burns the wax vapor to produce light.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"n1\",\"concept\":\"wick structure\"},{\"id\":\"n2\",\"concept\":\"capillary action\"},{\"id\":\"n3\",\"concept\":\"upward movement of melted wax\"},{\"id\":\"n4\",\"concept\":\"wax vapor combustion\"},{\"id\":\"use\",\"concept\":\"Providing light\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Creating ambiance",
+      "explanation": "The warm, flickering light of a candle creates a soft and relaxing atmosphere in homes, restaurants, and events.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"warm_light\",\"concept\":\"warm light\"},{\"id\":\"flickering_light\",\"concept\":\"flickering light\"},{\"id\":\"soft_atmosphere\",\"concept\":\"soft atmosphere\"},{\"id\":\"use\",\"concept\":\"Creating ambiance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"warm_light\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"flickering_light\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"warm_light\",\"target\":\"soft_atmosphere\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flickering_light\",\"target\":\"soft_atmosphere\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soft_atmosphere\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Adding fragrance",
+      "explanation": "Scented candles contain fragrance oils that evaporate and disperse into the air when the wax is heated by the flame.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Adding fragrance\"},{\"id\":\"n1\",\"concept\":\"Contained fragrance oils\"},{\"id\":\"n2\",\"concept\":\"Wax content\"},{\"id\":\"n3\",\"concept\":\"Flame heating wax\"},{\"id\":\"n4\",\"concept\":\"Evaporation of fragrance oils\"},{\"id\":\"n5\",\"concept\":\"Dispersal of fragrance oils into air\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Religious or ceremonial purposes",
+      "explanation": "Candles are lit in many religious services, rituals, memorials, and celebrations to symbolize devotion, remembrance, hope, or guidance.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"flammability\",\"concept\":\"flammability\"},{\"id\":\"lighting\",\"concept\":\"lighting\"},{\"id\":\"lit_state\",\"concept\":\"lit state\"},{\"id\":\"use\",\"concept\":\"Religious or ceremonial purposes\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flammability\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flammability\",\"target\":\"lighting\",\"relation\":\"AFFORDS\"},{\"source\":\"lighting\",\"target\":\"lit_state\",\"relation\":\"RESULTS_IN\"},{\"source\":\"lit_state\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency lighting",
+      "explanation": "A candle can provide temporary illumination during a power outage because its wax fuel burns without requiring electricity.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Emergency lighting\"},{\"id\":\"wax_fuel\",\"concept\":\"Wax fuel\"},{\"id\":\"burning\",\"concept\":\"Wax fuel burning\"},{\"id\":\"electricity_independent\",\"concept\":\"Burning without electricity\"},{\"id\":\"illumination\",\"concept\":\"Temporary illumination\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax_fuel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax_fuel\",\"target\":\"burning\",\"relation\":\"AFFORDS\"},{\"source\":\"burning\",\"target\":\"electricity_independent\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"burning\",\"target\":\"illumination\",\"relation\":\"RESULTS_IN\"},{\"source\":\"illumination\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Marking time",
+      "explanation": "A candle can function as a simple timer because a known amount of wax burns at an approximately predictable rate.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Marking time\"},{\"id\":\"n1\",\"concept\":\"Known amount of wax\"},{\"id\":\"n2\",\"concept\":\"Wax burning\"},{\"id\":\"n3\",\"concept\":\"Approximately predictable burn rate\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Celebrating birthdays",
+      "explanation": "Birthday candles are placed on a cake and lit as part of a traditional celebration before being blown out.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Celebrating birthdays\"},{\"id\":\"n1\",\"concept\":\"Placement on a cake\"},{\"id\":\"n2\",\"concept\":\"Position on a cake\"},{\"id\":\"n3\",\"concept\":\"Lighting\"},{\"id\":\"n4\",\"concept\":\"Flame\"},{\"id\":\"n5\",\"concept\":\"Blowing out\"},{\"id\":\"n6\",\"concept\":\"Extinguished flame\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Repelling insects",
+      "explanation": "Some candles contain citronella or other scents that can help discourage certain insects from approaching nearby areas.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"p1\",\"concept\":\"Citronella or other scent-containing composition\"},{\"id\":\"a1\",\"concept\":\"Scent dispersal\"},{\"id\":\"use\",\"concept\":\"Repelling insects\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

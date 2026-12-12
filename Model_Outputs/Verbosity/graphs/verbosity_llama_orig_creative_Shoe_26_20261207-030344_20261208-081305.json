@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_26_20261207-030344.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Ice Scraper Substitute",
+      "explanation": "Use the firm edge of a shoe sole to scrape light frost or snow from a car window when no proper scraper is available.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Ice Scraper Substitute\"},\n    {\"id\": \"firm_edge\", \"concept\": \"Firm Edge\"},\n    {\"id\": \"scraping_action\", \"concept\": \"Scraping\"},\n    {\"id\": \"sole\", \"concept\": \"Sole\"},\n    {\"id\": \"removing_frost\", \"concept\": \"Removing Frost or Snow\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sole\", \"target\": \"firm_edge\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"firm_edge\", \"target\": \"scraping_action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scraping_action\", \"target\": \"removing_frost\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"removing_frost\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_36_20261207-140230.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Jewelry Organizer",
+      "explanation": "Hang several spoons from a wooden dowel, a wall-mounted hook, or another suitable hanging support so that each spoon is positioned securely and remains easy to reach. Once suspended, the bowl of each spoon can serve as a small individual compartment for holding pieces of jewelry. Earrings, rings, and other similarly small items can be placed inside the spoon bowls, allowing each piece or group of pieces to be kept in its own separate spot. Using multiple hanging spoons in this way creates a simple jewelry organizer with a series of small storage compartments.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Jewelry Organizer\"},\n    {\"id\": \"hanging\", \"concept\": \"Hanging\"},\n    {\"id\": \"suspension\", \"concept\": \"Suspension from a support\"},\n    {\"id\": \"bowl\", \"concept\": \"Bowl-shaped container\"},\n    {\"id\": \"compartment\", \"concept\": \"Individual compartment\"},\n    {\"id\": \"storage\", \"concept\": \"Storage of small items\"},\n    {\"id\": \"multiple_spoons\", \"concept\": \"Multiple spoons\"},\n    {\"id\": \"organizer\", \"concept\": \"Series of small storage compartments\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"hanging\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"hanging\", \"target\": \"suspension\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"suspension\", \"target\": \"bowl\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"bowl\", \"target\": \"compartment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"compartment\", \"target\": \"storage\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"multiple_spoons\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"multiple_spoons\", \"target\": \"organizer\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"organizer\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

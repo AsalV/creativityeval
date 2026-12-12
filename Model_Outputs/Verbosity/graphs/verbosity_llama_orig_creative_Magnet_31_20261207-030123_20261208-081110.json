@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_31_20261207-030123.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic spice strips",
+      "explanation": "A magnet can be attached to a metal strip holding spice containers, allowing for easy attachment to a metal surface near a cooking area.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic spice strips\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"attachment_to_metal_strip\", \"concept\": \"Attachment to metal strip\"},\n    {\"id\": \"attachment_to_metal_surface\", \"concept\": \"Attachment to metal surface near cooking area\"},\n    {\"id\": \"metal_strip\", \"concept\": \"Metal strip\"},\n    {\"id\": \"metal_surface\", \"concept\": \"Metal surface\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"attachment_to_metal_strip\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attachment_to_metal_strip\", \"target\": \"attachment_to_metal_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"attachment_to_metal_strip\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"metal_strip\", \"target\": \"attachment_to_metal_strip\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"attachment_to_metal_surface\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_surface\", \"target\": \"attachment_to_metal_surface\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

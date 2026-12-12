@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_09_20261207-030028.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary tool holder",
+      "explanation": "Mount the magnet securely on a workshop wall or on the underside of a shelf. Once in place, it can temporarily hold compatible metal tools, including wrenches, scissors, and screwdrivers, keeping them positioned within easy reach while they are needed.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Temporary tool holder\"},{\"id\":\"p1\",\"concept\":\"magnetic attraction to compatible metal\"},{\"id\":\"a1\",\"concept\":\"secure mounting on a wall or shelf underside\"},{\"id\":\"s1\",\"concept\":\"fixed position on a wall or shelf underside\"},{\"id\":\"a2\",\"concept\":\"temporary holding of compatible metal tools\"},{\"id\":\"s2\",\"concept\":\"tools positioned within easy reach\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"s1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

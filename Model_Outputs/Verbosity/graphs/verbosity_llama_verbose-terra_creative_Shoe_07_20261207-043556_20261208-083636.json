@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_07_20261207-043556.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Weighted bookend",
+      "explanation": "To use a shoe as a weighted bookend, fill the inside of the shoe with a heavy material such as sand, small pebbles, or another similarly weighty substance. Once the shoe has enough weight inside it, position it at the end of a row of books on a shelf or other flat surface. The added weight will help the shoe stay in place and provide support against the books, helping to keep them upright rather than allowing them to tip or fall over.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Weighted bookend\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"heavy material\", \"concept\": \"Heavy material\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"books upright\", \"concept\": \"Books upright\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heavy material\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"heavy material\", \"target\": \"weight\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"books upright\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"books upright\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

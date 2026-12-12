@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_36_20261207-030138.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY Magnetic Hooks",
+      "explanation": "Use a strong magnet to create a simple DIY hook by attaching the magnet to a suitable metal object or to a screw. Once secured in this way, the magnet can provide a point from which items may be hung, such as keys, bags, or utensils.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"DIY Magnetic Hooks\"},\n    {\"id\": \"strong_magnetic_field\", \"concept\": \"Strong Magnetic Field\"},\n    {\"id\": \"attaching_to_metal\", \"concept\": \"Attaching to Metal\"},\n    {\"id\": \"secured_magnet\", \"concept\": \"Secured Magnet\"},\n    {\"id\": \"hanging_items\", \"concept\": \"Hanging Items\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"strong_magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"strong_magnetic_field\", \"target\": \"attaching_to_metal\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attaching_to_metal\", \"target\": \"secured_magnet\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"secured_magnet\", \"target\": \"hanging_items\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hanging_items\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

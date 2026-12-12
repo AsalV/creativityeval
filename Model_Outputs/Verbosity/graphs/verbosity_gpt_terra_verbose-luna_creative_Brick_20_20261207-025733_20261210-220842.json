@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_20_20261207-025733.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstep shoe scraper",
+      "explanation": "Place the brick near an entrance so that it is readily available before someone goes indoors. Its textured surface can then be used as a simple shoe scraper: rub the mud-covered soles of the shoes against the brick to scrape away the mud before entering.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Doorstep shoe scraper\"},{\"id\":\"n1\",\"concept\":\"textured surface\"},{\"id\":\"n2\",\"concept\":\"rub mud-covered shoe soles against brick\"},{\"id\":\"n3\",\"concept\":\"mud removed from shoe soles\"},{\"id\":\"n4\",\"concept\":\"position near entrance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"MODIFIES\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

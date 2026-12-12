@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_27_20261207-043357.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Metallic pattern maker",
+      "explanation": "A magnet can be used to create visible metallic patterns by placing it underneath a sheet of paper or a thin piece of plastic. Once the magnet is positioned beneath the surface, lightly sprinkle iron filings across the top. Gently tapping the paper or plastic allows the filings to shift and settle into place. As they move, the iron filings arrange themselves in distinct patterns that follow the magnet’s magnetic field, making the otherwise invisible field visible on the surface.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Metallic pattern maker\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"iron_filings\", \"concept\": \"Iron filings\"},\n    {\"id\": \"surface\", \"concept\": \"Surface\"},\n    {\"id\": \"placement_underneath\", \"concept\": \"Placement underneath\"},\n    {\"id\": \"settling\", \"concept\": \"Settling\"},\n    {\"id\": \"pattern_formation\", \"concept\": \"Pattern formation\"},\n    {\"id\": \"visibility\", \"concept\": \"Visibility\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"pattern_formation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"surface\", \"target\": \"placement_underneath\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"placement_underneath\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement_underneath\", \"target\": \"settling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"iron_filings\", \"target\": \"settling\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"settling\", \"target\": \"pattern_formation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pattern_formation\", \"target\": \"visibility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visibility\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

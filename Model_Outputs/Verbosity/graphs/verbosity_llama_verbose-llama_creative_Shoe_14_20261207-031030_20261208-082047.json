@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_14_20261207-031030.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted organizer",
+      "explanation": "By securely affixing the shoe to a wall or pegboard via a suitable fastening method, an individual can repurpose it as a versatile storage container, thereby enabling the organized retention of a diverse array of items, including, but not limited to, various tools, an assortment of scarves, incoming and outgoing mail, or an array of craft supplies, which can then be neatly arranged within the shoe's original compartmental structure.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Wall-mounted organizer\"},\n    {\"id\": \"fastening\", \"concept\": \"Suitable fastening method\"},\n    {\"id\": \"wall_affixation\", \"concept\": \"Securely affixed to a wall or pegboard\"},\n    {\"id\": \"compartmental_structure\", \"concept\": \"Original compartmental structure\"},\n    {\"id\": \"storage_container\", \"concept\": \"Versatile storage container\"},\n    {\"id\": \"item_retention\", \"concept\": \"Organized retention of items\"},\n    {\"id\": \"item_arrangement\", \"concept\": \"Neatly arranged items\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wall_affixation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fastening\", \"target\": \"wall_affixation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wall_affixation\", \"target\": \"storage_container\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"compartmental_structure\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"compartmental_structure\", \"target\": \"item_arrangement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"storage_container\", \"target\": \"item_retention\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"item_arrangement\", \"target\": \"item_retention\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"item_retention\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

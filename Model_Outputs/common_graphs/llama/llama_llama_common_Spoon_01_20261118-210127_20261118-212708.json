@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Spoon_01_20261118-210127.json",
+  "object": "Spoon",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating soups and cereals",
+      "explanation": "The spoon is used to scoop up liquid or semi-liquid foods, and its curved shape allows for easy transfer to the mouth.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"curved_shape\", \"concept\": \"curved shape\"},\n    {\"id\": \"scooping\", \"concept\": \"scooping\"},\n    {\"id\": \"transfer_to_mouth\", \"concept\": \"transfer to mouth\"},\n    {\"id\": \"use\", \"concept\": \"Eating soups and cereals\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"curved_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curved_shape\", \"target\": \"scooping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping\", \"target\": \"transfer_to_mouth\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"transfer_to_mouth\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "Spoons are often used as a unit of measurement in cooking, with the volume of the spoon being used to accurately measure ingredients.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Measuring ingredients\"},\n    {\"id\": \"volume\", \"concept\": \"Volume\"},\n    {\"id\": \"measurement\", \"concept\": \"Measurement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"volume\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"volume\", \"target\": \"measurement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"measurement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring mixtures",
+      "explanation": "The spoon's shape and size allow it to be easily inserted into mixtures, and its handle provides leverage to stir and mix ingredients.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Stirring mixtures\"},\n    {\"id\": \"shape\", \"concept\": \"shape\"},\n    {\"id\": \"size\", \"concept\": \"size\"},\n    {\"id\": \"handle\", \"concept\": \"handle\"},\n    {\"id\": \"leverage\", \"concept\": \"leverage\"},\n    {\"id\": \"insertion\", \"concept\": \"being inserted into mixtures\"},\n    {\"id\": \"stirring\", \"concept\": \"stirring\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"size\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"shape\", \"target\": \"insertion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"size\", \"target\": \"insertion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"handle\", \"target\": \"leverage\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"leverage\", \"target\": \"stirring\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"insertion\", \"target\": \"stirring\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stirring\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Feeding infants or pets",
+      "explanation": "Spoons are used to portion out small amounts of food, and their gentle curve makes it easy to guide food into the mouth of an infant or pet.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"curve\", \"concept\": \"gentle curve\"},\n    {\"id\": \"guiding\", \"concept\": \"guiding food into the mouth\"},\n    {\"id\": \"portioning\", \"concept\": \"portioning out small amounts of food\"},\n    {\"id\": \"use\", \"concept\": \"Feeding infants or pets\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"portioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"curve\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curve\", \"target\": \"guiding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"guiding\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"portioning\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tasting food while cooking",
+      "explanation": "Spoons are used to sample small amounts of food, allowing the cook to assess the flavor and adjust seasoning as needed.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Tasting food while cooking\"},\n    {\"id\": \"small_volume\", \"concept\": \"Small volume\"},\n    {\"id\": \"sampling\", \"concept\": \"Sampling food\"},\n    {\"id\": \"flavor_assessment\", \"concept\": \"Assessing flavor\"},\n    {\"id\": \"seasoning_adjustment\", \"concept\": \"Adjusting seasoning\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sampling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sampling\", \"target\": \"flavor_assessment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flavor_assessment\", \"target\": \"seasoning_adjustment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"small_volume\", \"relation\": \"HAS_PROPERTY\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

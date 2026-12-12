@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_20_20261207-140135.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop shim",
+      "explanation": "A spoon can be used as a simple makeshift doorstop for a lightweight door by sliding either the handle or the edge of the bowl underneath the bottom of the door. Once positioned beneath the door, the spoon creates a small obstruction that can help prevent the door from swinging shut on its own.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Doorstop shim\"},{\"id\":\"handle\",\"concept\":\"handle\"},{\"id\":\"bowl_edge\",\"concept\":\"edge of the bowl\"},{\"id\":\"sliding_under_door\",\"concept\":\"sliding underneath the bottom of the door\"},{\"id\":\"positioned_beneath_door\",\"concept\":\"positioned beneath the door\"},{\"id\":\"small_obstruction\",\"concept\":\"small obstruction\"},{\"id\":\"preventing_swinging_shut\",\"concept\":\"preventing the door from swinging shut\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"bowl_edge\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"sliding_under_door\",\"relation\":\"AFFORDS\"},{\"source\":\"bowl_edge\",\"target\":\"sliding_under_door\",\"relation\":\"AFFORDS\"},{\"source\":\"sliding_under_door\",\"target\":\"positioned_beneath_door\",\"relation\":\"RESULTS_IN\"},{\"source\":\"positioned_beneath_door\",\"target\":\"small_obstruction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"small_obstruction\",\"target\":\"preventing_swinging_shut\",\"relation\":\"AFFORDS\"},{\"source\":\"preventing_swinging_shut\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

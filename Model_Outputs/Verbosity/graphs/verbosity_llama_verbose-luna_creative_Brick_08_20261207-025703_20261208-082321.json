@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_08_20261207-025703.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paintbrush holder",
+      "explanation": "A perforated brick can be used as a simple paintbrush holder by placing the handles of the paintbrushes into its existing holes. The holes help keep the brushes standing upright and separated from one another, making them easier to access while painting. The same arrangement can also be used while the brushes are drying, providing a stable place to keep them upright between uses.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"perforated\", \"concept\": \"perforated\"},\n    {\"id\": \"holes\", \"concept\": \"holes\"},\n    {\"id\": \"brush_handles_in_holes\", \"concept\": \"brush handles in holes\"},\n    {\"id\": \"brushes_upright\", \"concept\": \"brushes standing upright\"},\n    {\"id\": \"brushes_separated\", \"concept\": \"brushes separated\"},\n    {\"id\": \"easy_access\", \"concept\": \"easy access\"},\n    {\"id\": \"stable_drying\", \"concept\": \"stable drying place\"},\n    {\"id\": \"use\", \"concept\": \"paintbrush holder\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"perforated\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"perforated\", \"target\": \"holes\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"holes\", \"target\": \"brush_handles_in_holes\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"brush_handles_in_holes\", \"target\": \"brushes_upright\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"brush_handles_in_holes\", \"target\": \"brushes_separated\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"brushes_upright\", \"target\": \"easy_access\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"brushes_upright\", \"target\": \"stable_drying\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"easy_access\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stable_drying\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

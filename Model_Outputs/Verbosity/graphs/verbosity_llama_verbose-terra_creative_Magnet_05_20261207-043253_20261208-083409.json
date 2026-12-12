@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_05_20261207-043253.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic screwdriver tip holder",
+      "explanation": "When a screwdriver tip is magnetized, it can attract small metal screws and hold them temporarily in place at the end of the tool. This makes it easier to guide and position a screw accurately, particularly when working in narrow, confined, elevated, or otherwise awkward spaces where it may be difficult to hold the screw with fingers while turning the screwdriver.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic screwdriver tip holder\"},\n    {\"id\": \"magnetized_tip\", \"concept\": \"Magnetized screwdriver tip\"},\n    {\"id\": \"attracts_screws\", \"concept\": \"Attracts small metal screws\"},\n    {\"id\": \"holds_screws\", \"concept\": \"Holds screws temporarily in place\"},\n    {\"id\": \"guides_screw\", \"concept\": \"Guides screw accurately\"},\n    {\"id\": \"positions_screw\", \"concept\": \"Positions screw accurately\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetized_tip\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetized_tip\", \"target\": \"attracts_screws\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attracts_screws\", \"target\": \"holds_screws\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holds_screws\", \"target\": \"guides_screw\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holds_screws\", \"target\": \"positions_screw\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"guides_screw\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"positions_screw\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

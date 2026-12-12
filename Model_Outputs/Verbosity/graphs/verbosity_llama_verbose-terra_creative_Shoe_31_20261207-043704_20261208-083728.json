@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_31_20261207-043704.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Key Holder",
+      "explanation": "A shoe can be repurposed into an unconventional key holder by securing it to a wall, hanging it from a hook, or otherwise positioning it where it can be easily reached near an entryway. Once mounted or hung in place, the shoe can serve as a convenient storage spot for keys, small bags, and other lightweight accessories. Its interior and openings provide a simple place to keep these items together, helping create a designated location for belongings that might otherwise be misplaced.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Key Holder\"},\n    {\"id\": \"n1\", \"concept\": \"Interior\"},\n    {\"id\": \"n2\", \"concept\": \"Openings\"},\n    {\"id\": \"n3\", \"concept\": \"Mounting or Hanging\"},\n    {\"id\": \"n4\", \"concept\": \"Storage Spot\"},\n    {\"id\": \"n5\", \"concept\": \"Designated Location\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"n1\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"n2\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"n1\", \"target\": \"n4\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"n2\", \"target\": \"n4\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"n3\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"n3\", \"target\": \"n4\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"n4\", \"target\": \"n5\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"n5\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Candle_39_20261207-030814.json",
+  "object": "Candle",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Protection from power surges",
+      "explanation": "The ingenious utilization of candles as a safeguard against the potentially deleterious effects of power surges is a notion that, upon initial consideration, may seem unorthodox, yet it is rooted in a multifaceted understanding of the candle's role in providing illumination during periods of electrical outage, as well as its symbolic capacity to ward off malevolent energies or, more figuratively, the destabilizing influences of electrical surges; in this context, the candle serves not only as a literal source of light, but also as a metaphorical bulwark against the disruptions caused by power surges, thereby providing a sense of comfort and security to those who employ it in this manner.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Protection from power surges\"},\n    {\"id\": \"illumination\", \"concept\": \"Illumination\"},\n    {\"id\": \"electrical_outage\", \"concept\": \"Electrical outage\"},\n    {\"id\": \"symbolic_capacity\", \"concept\": \"Symbolic capacity to ward off malevolent energies\"},\n    {\"id\": \"comfort_and_security\", \"concept\": \"Comfort and security\"},\n    {\"id\": \"literal_source_of_light\", \"concept\": \"Literal source of light\"},\n    {\"id\": \"metaphorical_bulwark\", \"concept\": \"Metaphorical bulwark against disruptions\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"literal_source_of_light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"literal_source_of_light\", \"target\": \"illumination\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"illumination\", \"target\": \"comfort_and_security\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"electrical_outage\", \"target\": \"illumination\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"symbolic_capacity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"symbolic_capacity\", \"target\": \"metaphorical_bulwark\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"metaphorical_bulwark\", \"target\": \"comfort_and_security\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort_and_security\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

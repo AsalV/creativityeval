@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_33_20261207-043709.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wind Chime",
+      "explanation": "A shoe can be repurposed into an unusual homemade wind chime by placing metal washers, old keys, or other small objects that make noise inside it. Once the shoe has been filled with these items, it can be hung from a tree branch, porch beam, or another suitable structure. As the wind moves the hanging shoe and the objects inside it, the washers, keys, or similar materials can shift and strike against one another, producing chime-like sounds.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"has_hollow_interior\", \"concept\": \"Hollow Interior\"},\n    {\"id\": \"can_be_filled\", \"concept\": \"Can Be Filled\"},\n    {\"id\": \"filled_with_noise_making_objects\", \"concept\": \"Filled with Noise Making Objects\"},\n    {\"id\": \"can_be_hung\", \"concept\": \"Can Be Hung\"},\n    {\"id\": \"is_moved_by_wind\", \"concept\": \"Is Moved by Wind\"},\n    {\"id\": \"objects_inside_move\", \"concept\": \"Objects Inside Move\"},\n    {\"id\": \"objects_strike_each_other\", \"concept\": \"Objects Strike Each Other\"},\n    {\"id\": \"produces_sound\", \"concept\": \"Produces Sound\"},\n    {\"id\": \"use\", \"concept\": \"Wind Chime\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"has_hollow_interior\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"has_hollow_interior\", \"target\": \"can_be_filled\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"can_be_filled\", \"target\": \"filled_with_noise_making_objects\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"can_be_hung\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"can_be_hung\", \"target\": \"is_moved_by_wind\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"is_moved_by_wind\", \"target\": \"objects_inside_move\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"objects_inside_move\", \"target\": \"objects_strike_each_other\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"objects_strike_each_other\", \"target\": \"produces_sound\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"produces_sound\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

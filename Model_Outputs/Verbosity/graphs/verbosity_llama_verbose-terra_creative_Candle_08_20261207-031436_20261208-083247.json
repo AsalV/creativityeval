@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_08_20261207-031436.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Decorative texture tool",
+      "explanation": "A candle can be used as a simple decorative texture tool by softening or melting a small amount of its wax and then allowing the wax to drip onto paper, fabric, or another suitable craft surface. The wax may also be pressed directly onto the surface while it is softened to form raised lines, dots, ridges, or other patterned marks. Once the wax has created these textured areas, paint can be added over or around the surface. The wax patterns can provide a raised decorative effect or act as a resist, helping create contrasting designs where the paint interacts differently with the wax-covered areas.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax_softening\", \"concept\": \"Wax softening\"},\n    {\"id\": \"wax_dripping\", \"concept\": \"Wax dripping\"},\n    {\"id\": \"wax_pressing\", \"concept\": \"Wax pressing onto surface\"},\n    {\"id\": \"textured_surface\", \"concept\": \"Textured surface\"},\n    {\"id\": \"wax_hardening\", \"concept\": \"Wax hardening\"},\n    {\"id\": \"paint_application\", \"concept\": \"Paint application\"},\n    {\"id\": \"decorative_effect\", \"concept\": \"Decorative effect\"},\n    {\"id\": \"use\", \"concept\": \"Decorative texture tool\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax_softening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax_softening\", \"target\": \"wax_dripping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wax_softening\", \"target\": \"wax_pressing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wax_dripping\", \"target\": \"textured_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_pressing\", \"target\": \"textured_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"textured_surface\", \"target\": \"wax_hardening\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wax_hardening\", \"target\": \"decorative_effect\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"paint_application\", \"target\": \"decorative_effect\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"decorative_effect\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

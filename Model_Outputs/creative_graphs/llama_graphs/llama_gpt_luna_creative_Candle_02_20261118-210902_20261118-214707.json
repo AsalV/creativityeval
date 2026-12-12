@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "gpt_luna_creative_Candle_02_20261118-210902.json",
+  "object": "Candle",
+  "generator_model": "gpt_luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency light",
+      "explanation": "Place the candle in a stable, heat-resistant holder to provide temporary illumination during a power outage.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Emergency light\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"heatResistance\", \"concept\": \"Heat resistance\"},\n    {\"id\": \"holder\", \"concept\": \"Holder\"},\n    {\"id\": \"illumination\", \"concept\": \"Illumination\"},\n    {\"id\": \"placement\", \"concept\": \"Placement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"illumination\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement\", \"target\": \"holder\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"holder\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"holder\", \"target\": \"heatResistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"illumination\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wax seal maker",
+      "explanation": "Drip a small amount of melted wax onto an envelope or craft project, then press a stamp or textured object into it before it hardens.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax_melting\", \"concept\": \"Melting wax\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"dripping\", \"concept\": \"Dripping\"},\n    {\"id\": \"wax_on_surface\", \"concept\": \"Wax on surface\"},\n    {\"id\": \"pressing\", \"concept\": \"Pressing\"},\n    {\"id\": \"texture_transfer\", \"concept\": \"Texture transfer\"},\n    {\"id\": \"use\", \"concept\": \"Wax seal maker\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax_melting\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax_melting\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"dripping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"dripping\", \"target\": \"wax_on_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_on_surface\", \"target\": \"pressing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pressing\", \"target\": \"texture_transfer\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"texture_transfer\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Drawer and zipper lubricant",
+      "explanation": "Rub a small amount of solid candle wax along sticky drawer runners or zipper teeth to reduce friction and help them move more smoothly.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Drawer and zipper lubricant\"},\n    {\"id\": \"wax\", \"concept\": \"Solid candle wax\"},\n    {\"id\": \"application\", \"concept\": \"Rubbing wax on surface\"},\n    {\"id\": \"friction_reduction\", \"concept\": \"Reduced friction\"},\n    {\"id\": \"smooth_movement\", \"concept\": \"Smooth movement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"application\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"application\", \"target\": \"friction_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"friction_reduction\", \"target\": \"smooth_movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smooth_movement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Thread conditioner",
+      "explanation": "Pull sewing thread lightly across a block of candle wax to coat it, helping prevent tangles and reducing fraying.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Thread conditioner\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"coating_thread\", \"concept\": \"Thread coated with wax\"},\n    {\"id\": \"prevent_tangles\", \"concept\": \"Prevention of tangles\"},\n    {\"id\": \"reduce_fraying\", \"concept\": \"Reduction of fraying\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"coating_thread\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"coating_thread\", \"target\": \"prevent_tangles\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"coating_thread\", \"target\": \"reduce_fraying\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevent_tangles\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"reduce_fraying\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Waterproofing for paper",
+      "explanation": "Rub cooled candle wax over the surface or edges of labels, notes, or handmade paper crafts to make them more resistant to splashes.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"cooled_wax\", \"concept\": \"Cooled wax\"},\n    {\"id\": \"rubbing\", \"concept\": \"Rubbing\"},\n    {\"id\": \"surface_coverage\", \"concept\": \"Surface coverage\"},\n    {\"id\": \"water_resistance\", \"concept\": \"Water resistance\"},\n    {\"id\": \"use\", \"concept\": \"Waterproofing for paper\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"cooled_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cooled_wax\", \"target\": \"rubbing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rubbing\", \"target\": \"surface_coverage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"surface_coverage\", \"target\": \"water_resistance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"water_resistance\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary furniture scratch filler",
+      "explanation": "Choose a candle wax color close to the furniture, rub it into a shallow scratch, and buff the area gently with a soft cloth.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Temporary furniture scratch filler\"},\n    {\"id\": \"wax_color\", \"concept\": \"Wax color\"},\n    {\"id\": \"rubbing\", \"concept\": \"Rubbing wax into scratch\"},\n    {\"id\": \"buffing\", \"concept\": \"Buffing with soft cloth\"},\n    {\"id\": \"shallow_scratch\", \"concept\": \"Shallow scratch\"},\n    {\"id\": \"soft_cloth\", \"concept\": \"Soft cloth\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax_color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax_color\", \"target\": \"rubbing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"shallow_scratch\", \"target\": \"rubbing\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"rubbing\", \"target\": \"buffing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soft_cloth\", \"target\": \"buffing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"buffing\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY fire starter",
+      "explanation": "Soak cotton balls, cardboard strips, or sawdust in melted wax, let them cool, and use them as compact fire starters where fires are permitted.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"DIY fire starter\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"wax_soaking_material\", \"concept\": \"Wax soaking material\"},\n    {\"id\": \"compact_fire_starter\", \"concept\": \"Compact fire starter\"},\n    {\"id\": \"fire\", \"concept\": \"Fire\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"wax_soaking_material\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"wax_soaking_material\", \"target\": \"compact_fire_starter\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"compact_fire_starter\", \"target\": \"fire\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fire\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant-label preservative",
+      "explanation": "Dip the written end of a wooden garden label in melted wax to help protect the ink and wood from moisture.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Plant-label preservative\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"wooden_label\", \"concept\": \"Wooden garden label\"},\n    {\"id\": \"written_end\", \"concept\": \"Written end\"},\n    {\"id\": \"ink_protection\", \"concept\": \"Ink protection from moisture\"},\n    {\"id\": \"wood_protection\", \"concept\": \"Wood protection from moisture\"},\n    {\"id\": \"dipping\", \"concept\": \"Dipping in melted wax\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"dipping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wooden_label\", \"target\": \"written_end\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"written_end\", \"target\": \"dipping\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"dipping\", \"target\": \"ink_protection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"dipping\", \"target\": \"wood_protection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"ink_protection\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wood_protection\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bottle or jar stopper",
+      "explanation": "For short-term storage, drip melted wax around the outside of a cork or cap to create a simple moisture-resistant seal.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Bottle or jar stopper\"},\n    {\"id\": \"wax\", \"concept\": \"melted wax\"},\n    {\"id\": \"seal\", \"concept\": \"moisture-resistant seal\"},\n    {\"id\": \"cork_or_cap\", \"concept\": \"cork or cap\"},\n    {\"id\": \"dripping\", \"concept\": \"drip wax around cork or cap\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax\", \"target\": \"dripping\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"dripping\", \"target\": \"cork_or_cap\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"cork_or_cap\", \"target\": \"seal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"seal\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative texture tool",
+      "explanation": "Drip or carve candle wax onto cardstock, fabric, or other craft surfaces to create raised patterns and textured designs.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"dripping\", \"concept\": \"Dripping\"},\n    {\"id\": \"carving\", \"concept\": \"Carving\"},\n    {\"id\": \"raised patterns\", \"concept\": \"Raised patterns\"},\n    {\"id\": \"textured designs\", \"concept\": \"Textured designs\"},\n    {\"id\": \"use\", \"concept\": \"Decorative texture tool\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melting\", \"target\": \"dripping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wax\", \"target\": \"carving\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"dripping\", \"target\": \"raised patterns\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"carving\", \"target\": \"raised patterns\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"raised patterns\", \"target\": \"textured designs\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"textured designs\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

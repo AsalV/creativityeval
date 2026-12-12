@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Magnet_23_20261207-030855.json",
+  "object": "Magnet",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY refrigerator poetry board",
+      "explanation": "To create a DIY refrigerator poetry board, one must first affix small magnets to the rear surfaces of various word tiles, bottle caps, or letter pieces, thereby enabling these disparate components to be repositioned at will upon the metallic expanse of a refrigerator, whereupon they may be rearranged into an assortment of poems, messages, or games, as the creative inclinations of the individual may dictate.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"DIY refrigerator poetry board\"},\n    {\"id\": \"magnetic_property\", \"concept\": \"Magnetic Attraction\"},\n    {\"id\": \"adhesion_to_tiles\", \"concept\": \"Adhesion to Rear Surfaces\"},\n    {\"id\": \"repositioning\", \"concept\": \"Repositioning on Metal Surface\"},\n    {\"id\": \"metallic_surface\", \"concept\": \"Metallic Surface\"},\n    {\"id\": \"rearrangement\", \"concept\": \"Rearrangement of Components\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_property\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_property\", \"target\": \"adhesion_to_tiles\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"adhesion_to_tiles\", \"target\": \"repositioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"repositioning\", \"target\": \"rearrangement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metallic_surface\", \"target\": \"repositioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rearrangement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

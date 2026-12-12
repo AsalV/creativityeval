@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_17_20261207-025908.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Making a hidden-message craft",
+      "explanation": "Use an unlit white candle as a writing tool by gently rubbing or drawing its wax onto a sheet of paper to form the hidden message. Because the wax is white and blends into the paper, the writing remains difficult to see at first. Next, brush diluted watercolor across the entire page. The watercolor will color the exposed paper, while the wax-covered areas resist the paint, causing the letters and words to stand out and reveal the concealed message.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"unlit\", \"concept\": \"Unlit state\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"white_wax\", \"concept\": \"White color\"},\n    {\"id\": \"rubbing\", \"concept\": \"Rubbing action\"},\n    {\"id\": \"wax_on_paper\", \"concept\": \"Wax on paper\"},\n    {\"id\": \"hidden_message\", \"concept\": \"Hidden message\"},\n    {\"id\": \"watercolor\", \"concept\": \"Watercolor paint\"},\n    {\"id\": \"brushing\", \"concept\": \"Brushing action\"},\n    {\"id\": \"colored_paper\", \"concept\": \"Colored paper\"},\n    {\"id\": \"revealed_message\", \"concept\": \"Revealed message\"},\n    {\"id\": \"use\", \"concept\": \"Making a hidden-message craft\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"unlit\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"white_wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"unlit\", \"target\": \"rubbing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"white_wax\", \"target\": \"hidden_message\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rubbing\", \"target\": \"wax_on_paper\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_on_paper\", \"target\": \"hidden_message\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_on_paper\", \"target\": \"brushing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"brushing\", \"target\": \"colored_paper\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"colored_paper\", \"target\": \"revealed_message\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"revealed_message\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

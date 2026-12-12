@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Magnet_10_20261207-030833.json",
+  "object": "Magnet",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic bookmark",
+      "explanation": "To create a most ingenious and effective magnetic bookmark, one need only fold a slender strip of either paper or fabric around two diminutive magnets, carefully positioning them such that they are drawn to one another through the intervening pages of the book, thereby securing the bookmark firmly in place and preventing it from slipping out or becoming dislodged, thus allowing the reader to mark their place with utmost precision and reliability.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic bookmark\"},\n    {\"id\": \"attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"securing\", \"concept\": \"Securing the bookmark\"},\n    {\"id\": \"stability\", \"concept\": \"Stability of the bookmark\"},\n    {\"id\": \"folding\", \"concept\": \"Folding a strip around magnets\"},\n    {\"id\": \"positioning\", \"concept\": \"Positioning magnets to attract\"},\n    {\"id\": \"strip\", \"concept\": \"Slender strip\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attraction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attraction\", \"target\": \"positioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"positioning\", \"target\": \"securing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"securing\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"strip\", \"target\": \"folding\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"folding\", \"target\": \"positioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

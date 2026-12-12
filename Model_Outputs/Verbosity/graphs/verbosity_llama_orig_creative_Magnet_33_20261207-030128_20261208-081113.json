@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_33_20261207-030128.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency flashlight holder",
+      "explanation": "A magnet can be attached to a flashlight or a flashlight holder, allowing it to be secured to a metal surface in emergency situations.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Emergency flashlight holder\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"attached_to_metal_surface\", \"concept\": \"Attached to metal surface\"},\n    {\"id\": \"secured_flashlight\", \"concept\": \"Secured flashlight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"attached_to_metal_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attached_to_metal_surface\", \"target\": \"secured_flashlight\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"secured_flashlight\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

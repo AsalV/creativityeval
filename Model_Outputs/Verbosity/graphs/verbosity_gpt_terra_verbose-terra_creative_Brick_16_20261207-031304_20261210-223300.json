@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_16_20261207-031304.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paperweight",
+      "explanation": "A brick can be placed directly on top of loose papers, tablecloths, or other lightweight materials, particularly when they are being used outdoors. Its weight helps hold these items in place so that wind does not lift, shift, or blow them away.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"brick\"},{\"id\":\"use\",\"concept\":\"paperweight\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"placement\",\"concept\":\"placement on lightweight materials\"},{\"id\":\"holding\",\"concept\":\"holding lightweight materials in place\"},{\"id\":\"wind_lifting\",\"concept\":\"wind lifting, shifting, or blowing away lightweight materials\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"holding\",\"relation\":\"RESULTS_IN\"},{\"source\":\"weight\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"holding\",\"target\":\"wind_lifting\",\"relation\":\"MODIFIES\"},{\"source\":\"holding\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

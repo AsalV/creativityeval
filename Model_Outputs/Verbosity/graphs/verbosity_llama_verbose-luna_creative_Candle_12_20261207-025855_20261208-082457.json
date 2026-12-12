@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_12_20261207-025855.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Waterproofing for paper",
+      "explanation": "After the candle has cooled and the wax has hardened, gently rub the wax over the surface or along the edges of labels, notes, or handmade paper crafts. Applying the wax in this way creates a coating that makes the paper more resistant to splashes and helps protect it from brief contact with water.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Waterproofing for paper\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"hardened_wax\", \"concept\": \"Hardened wax\"},\n    {\"id\": \"rubbing\", \"concept\": \"Rubbing wax on paper\"},\n    {\"id\": \"coating\", \"concept\": \"Wax coating on paper\"},\n    {\"id\": \"resistance_to_splashes\", \"concept\": \"Resistance to splashes\"},\n    {\"id\": \"protection_from_water\", \"concept\": \"Protection from brief contact with water\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"hardened_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hardened_wax\", \"target\": \"rubbing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rubbing\", \"target\": \"coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"coating\", \"target\": \"resistance_to_splashes\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"coating\", \"target\": \"protection_from_water\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"resistance_to_splashes\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"protection_from_water\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

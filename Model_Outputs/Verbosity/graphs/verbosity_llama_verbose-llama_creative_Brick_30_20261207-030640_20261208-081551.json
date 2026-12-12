@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_30_20261207-030640.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Painted Garden Marker",
+      "explanation": "By applying a coat of paint to the surface of a brick, thereby inscribing the nomenclature of a particular herb, flower, or vegetable, one can create a durable and rustic marker that can be strategically positioned in proximity to the corresponding botanical specimen, thus facilitating the identification and organization of one's garden or cultivated plot.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"surface\", \"concept\": \"Surface\"},\n    {\"id\": \"paint\", \"concept\": \"Paint\"},\n    {\"id\": \"inscription\", \"concept\": \"Inscription\"},\n    {\"id\": \"nomenclature\", \"concept\": \"Nomenclature\"},\n    {\"id\": \"position\", \"concept\": \"Position\"},\n    {\"id\": \"proximity\", \"concept\": \"Proximity\"},\n    {\"id\": \"identification\", \"concept\": \"Identification\"},\n    {\"id\": \"organization\", \"concept\": \"Organization\"},\n    {\"id\": \"use\", \"concept\": \"Painted Garden Marker\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"surface\", \"target\": \"paint\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"paint\", \"target\": \"inscription\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"inscription\", \"target\": \"nomenclature\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"position\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"position\", \"target\": \"proximity\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"proximity\", \"target\": \"identification\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"identification\", \"target\": \"organization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"organization\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

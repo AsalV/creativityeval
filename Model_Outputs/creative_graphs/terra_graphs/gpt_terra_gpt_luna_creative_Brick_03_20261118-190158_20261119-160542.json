@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_luna_creative_Brick_03_20261118-190158.json",
+  "object": "Brick",
+  "generator_model": "gpt_luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "Place the brick at either end of a row of books to keep them upright and prevent them from sliding.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Bookend\"},{\"id\":\"n1\",\"concept\":\"placement at either end of a row of books\"},{\"id\":\"n2\",\"concept\":\"upright books\"},{\"id\":\"n3\",\"concept\":\"sliding books\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden doorstop",
+      "explanation": "Set the brick against a gate or shed door to hold it open or keep it from moving in the wind.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Garden doorstop\"},{\"id\":\"n1\",\"concept\":\"placement against a gate or shed door\"},{\"id\":\"n2\",\"concept\":\"gate or shed door held open\"},{\"id\":\"n3\",\"concept\":\"gate or shed door prevented from moving in the wind\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant stand",
+      "explanation": "Use one or more bricks as a sturdy platform to raise plant pots, improving drainage and display height.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Plant stand\"},{\"id\":\"support\",\"concept\":\"supporting plant pots\"},{\"id\":\"raised_pots\",\"concept\":\"raised plant pots\"},{\"id\":\"drainage\",\"concept\":\"increased drainage\"},{\"id\":\"display_height\",\"concept\":\"increased display height\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"support\",\"relation\":\"AFFORDS\"},{\"source\":\"support\",\"target\":\"raised_pots\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised_pots\",\"target\":\"drainage\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised_pots\",\"target\":\"display_height\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised_pots\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paperweight",
+      "explanation": "Put the brick on papers, tablecloths, or lightweight outdoor materials to keep them from blowing away.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"keeping papers, tablecloths, or lightweight outdoor materials from blowing away\"},{\"id\":\"n1\",\"concept\":\"placing the brick on papers, tablecloths, or lightweight outdoor materials\"},{\"id\":\"n2\",\"concept\":\"holding the materials in place\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Workout weight",
+      "explanation": "Grip the brick for simple exercises such as curls, presses, or carries, provided it is intact and handled safely.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Workout weight\"},{\"id\":\"intact\",\"concept\":\"intact structure\"},{\"id\":\"grip\",\"concept\":\"gripping\"},{\"id\":\"curls\",\"concept\":\"curls\"},{\"id\":\"presses\",\"concept\":\"presses\"},{\"id\":\"carries\",\"concept\":\"carries\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"intact\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"intact\",\"target\":\"grip\",\"relation\":\"AFFORDS\"},{\"source\":\"grip\",\"target\":\"curls\",\"relation\":\"AFFORDS\"},{\"source\":\"grip\",\"target\":\"presses\",\"relation\":\"AFFORDS\"},{\"source\":\"grip\",\"target\":\"carries\",\"relation\":\"AFFORDS\"},{\"source\":\"curls\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"presses\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"carries\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden edging",
+      "explanation": "Lay bricks in a line around flower beds or paths to create a visible boundary that helps contain soil and mulch.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Garden edging\"},{\"id\":\"action_lay\",\"concept\":\"laying bricks in a line around flower beds or paths\"},{\"id\":\"boundary\",\"concept\":\"visible boundary\"},{\"id\":\"containment\",\"concept\":\"containing soil and mulch\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"action_lay\",\"relation\":\"AFFORDS\"},{\"source\":\"action_lay\",\"target\":\"boundary\",\"relation\":\"RESULTS_IN\"},{\"source\":\"boundary\",\"target\":\"containment\",\"relation\":\"AFFORDS\"},{\"source\":\"boundary\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Rainwater diverter",
+      "explanation": "Position the brick beneath a downspout or gutter outlet to guide flowing water away from a foundation or muddy area.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Rainwater diverter\"},{\"id\":\"n1\",\"concept\":\"positioning beneath a downspout or gutter outlet\"},{\"id\":\"n2\",\"concept\":\"guiding flowing water away from a foundation or muddy area\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Outdoor cooking support",
+      "explanation": "Arrange heat-resistant bricks to support a grill grate or cooking pan above a small, controlled fire, using only suitable bricks and proper safety precautions.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Outdoor cooking support\"},{\"id\":\"heat_resistance\",\"concept\":\"heat resistance\"},{\"id\":\"arrange_bricks\",\"concept\":\"arranging bricks\"},{\"id\":\"support_grate_pan\",\"concept\":\"supporting a grill grate or cooking pan\"},{\"id\":\"above_fire\",\"concept\":\"position above a small controlled fire\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heat_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heat_resistance\",\"target\":\"arrange_bricks\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange_bricks\",\"target\":\"support_grate_pan\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support_grate_pan\",\"target\":\"above_fire\",\"relation\":\"RESULTS_IN\"},{\"source\":\"above_fire\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Furniture leveler",
+      "explanation": "Place a brick beneath a low or uneven piece of outdoor furniture to raise it and stabilize it on an irregular surface.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Furniture leveler\"},{\"id\":\"place_beneath\",\"concept\":\"placement beneath outdoor furniture\"},{\"id\":\"raise_furniture\",\"concept\":\"raising furniture\"},{\"id\":\"stabilize_furniture\",\"concept\":\"stabilizing furniture on an irregular surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place_beneath\",\"relation\":\"AFFORDS\"},{\"source\":\"place_beneath\",\"target\":\"raise_furniture\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raise_furniture\",\"target\":\"stabilize_furniture\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stabilize_furniture\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstep shoe scraper",
+      "explanation": "Set the brick near an entrance and use its textured surface to scrape mud from shoe soles before going indoors.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Doorstep shoe scraper\"},{\"id\":\"n1\",\"concept\":\"textured surface\"},{\"id\":\"n2\",\"concept\":\"scraping shoe soles\"},{\"id\":\"n3\",\"concept\":\"mud removal from shoe soles\"},{\"id\":\"n4\",\"concept\":\"placement near an entrance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"MODIFIES\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

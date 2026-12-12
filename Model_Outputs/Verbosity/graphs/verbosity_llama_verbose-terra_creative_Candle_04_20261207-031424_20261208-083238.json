@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_04_20261207-031424.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Waterproofing for cotton cord",
+      "explanation": "Melt a small amount of candle wax and carefully apply it along the length of cotton string, shoelaces, thread, or similar cotton cord. Once the wax has been spread over the fibers, allow the cord to cool completely so that the wax hardens. The resulting wax coating helps the cotton repel moisture, while also making the cord somewhat stiffer. This added stiffness can make the cord easier to handle and can help when threading it through small openings or tight spaces.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"application\", \"concept\": \"Application\"},\n    {\"id\": \"cooling\", \"concept\": \"Cooling\"},\n    {\"id\": \"hardening\", \"concept\": \"Hardening\"},\n    {\"id\": \"wax_coating\", \"concept\": \"Wax Coating\"},\n    {\"id\": \"moisture_repelled\", \"concept\": \"Moisture Repelled\"},\n    {\"id\": \"stiffness\", \"concept\": \"Stiffness\"},\n    {\"id\": \"ease_of_handling\", \"concept\": \"Ease of Handling\"},\n    {\"id\": \"threading\", \"concept\": \"Threading\"},\n    {\"id\": \"use\", \"concept\": \"Waterproofing for cotton cord\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melting\", \"target\": \"application\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"application\", \"target\": \"cooling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cooling\", \"target\": \"hardening\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hardening\", \"target\": \"wax_coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_coating\", \"target\": \"moisture_repelled\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_coating\", \"target\": \"stiffness\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stiffness\", \"target\": \"ease_of_handling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stiffness\", \"target\": \"threading\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"moisture_repelled\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"ease_of_handling\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"threading\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

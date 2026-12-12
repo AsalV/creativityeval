@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_08_20261207-030159.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Makeshift meditation cushion",
+      "explanation": "Fold the pillow or stack it as needed to create a raised surface beneath your hips while you sit cross-legged. This added elevation can make the seated position more comfortable and help you maintain a more comfortable posture during meditation.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Makeshift meditation cushion\"},\n    {\"id\": \"foldability\", \"concept\": \"Foldability\"},\n    {\"id\": \"stackability\", \"concept\": \"Stackability\"},\n    {\"id\": \"raised_surface\", \"concept\": \"Raised surface\"},\n    {\"id\": \"elevation\", \"concept\": \"Elevation\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"posture\", \"concept\": \"Posture\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"foldability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"stackability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"foldability\", \"target\": \"raised_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stackability\", \"target\": \"raised_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"raised_surface\", \"target\": \"elevation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"elevation\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"posture\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"posture\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

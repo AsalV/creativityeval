@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_18_20261207-030051.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Stabilizing a craft or model",
+      "explanation": "Magnets can be embedded within the base of a model and within its removable sections to help keep the individual pieces properly aligned when they are assembled. The magnetic connection holds the parts in their intended positions while still allowing them to be detached whenever necessary. This makes it possible to take the model apart for storage or to rearrange its removable components without permanently joining the pieces together.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"embedded_in_base\", \"concept\": \"Embedded in base\"},\n    {\"id\": \"embedded_in_sections\", \"concept\": \"Embedded in removable sections\"},\n    {\"id\": \"magnetic_connection\", \"concept\": \"Magnetic connection\"},\n    {\"id\": \"parts_aligned\", \"concept\": \"Parts aligned\"},\n    {\"id\": \"detachable\", \"concept\": \"Detachable\"},\n    {\"id\": \"use\", \"concept\": \"Stabilizing a craft or model\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"embedded_in_base\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"embedded_in_sections\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"embedded_in_base\", \"target\": \"magnetic_connection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"embedded_in_sections\", \"target\": \"magnetic_connection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetic_connection\", \"target\": \"parts_aligned\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetic_connection\", \"target\": \"detachable\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"parts_aligned\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

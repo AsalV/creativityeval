@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_35_20261207-031109.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Photo Display",
+      "explanation": "A shoe, typically relegated to the confines of a pedestrian's foot, can be ingeniously reimagined as a captivating display for cherished photographs, thereby imbuing a mundane, everyday object with an unexpected aesthetic function. By affixing a selection of treasured images to either the interior or exterior surface of the shoe, utilizing a suitable adhesive to ensure a durable and lasting bond, the erstwhile footwear is transformed into a visually striking entity. Subsequently, the shoe, now a veritable cornucopia of memories, can be suspended from a wall, whereupon it assumes the role of a singular decorative piece, injecting a note of whimsy and personality into the surrounding environment, as the juxtaposition of the shoe's utilitarian origins and its novel function as a photo display serves to create a fascinating visual tension.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"surface\", \"concept\": \"Surface\"},\n    {\"id\": \"adhesive\", \"concept\": \"Adhesive\"},\n    {\"id\": \"bond\", \"concept\": \"Durable Bond\"},\n    {\"id\": \"images_attached\", \"concept\": \"Images Attached\"},\n    {\"id\": \"suspension\", \"concept\": \"Suspension from Wall\"},\n    {\"id\": \"decorative_piece\", \"concept\": \"Decorative Piece\"},\n    {\"id\": \"visual_tension\", \"concept\": \"Visual Tension\"},\n    {\"id\": \"use\", \"concept\": \"Photo Display\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"surface\", \"target\": \"images_attached\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"adhesive\", \"target\": \"bond\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"bond\", \"target\": \"images_attached\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"images_attached\", \"target\": \"decorative_piece\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"decorative_piece\", \"target\": \"suspension\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"suspension\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"decorative_piece\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"use\", \"target\": \"visual_tension\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

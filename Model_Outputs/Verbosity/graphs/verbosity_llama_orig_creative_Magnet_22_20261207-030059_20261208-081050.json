@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_22_20261207-030059.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paperclip sculpture builder",
+      "explanation": "Use a magnet as a hidden base or connector to arrange paperclips into small sculptures, geometric shapes, or movable characters.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"attracts metal objects\"},\n    {\"id\": \"paperclip_metal\", \"concept\": \"paperclip is metal\"},\n    {\"id\": \"holds_paperclip\", \"concept\": \"holds paperclip in place\"},\n    {\"id\": \"arrange_paperclips\", \"concept\": \"arrange paperclips\"},\n    {\"id\": \"sculpture\", \"concept\": \"forms sculpture\"},\n    {\"id\": \"use\", \"concept\": \"paperclip sculpture builder\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"holds_paperclip\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"paperclip_metal\", \"target\": \"holds_paperclip\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"holds_paperclip\", \"target\": \"arrange_paperclips\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"arrange_paperclips\", \"target\": \"sculpture\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sculpture\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

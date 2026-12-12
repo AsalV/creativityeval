@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_13_20261207-031449.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bottle or jar stopper",
+      "explanation": "For short-term storage of a bottle or jar, melted candle wax can be used to help reinforce the seal around an existing cork or cap. Allow wax to melt and then carefully drip it around the outside edge where the cork or cap meets the opening of the container. As the wax cools and hardens, it forms a simple outer layer that helps make the closure more resistant to moisture.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"dripping\", \"concept\": \"Dripping\"},\n    {\"id\": \"hardened_wax\", \"concept\": \"Hardened wax\"},\n    {\"id\": \"outer_layer\", \"concept\": \"Outer layer\"},\n    {\"id\": \"resistance_to_moisture\", \"concept\": \"Resistance to moisture\"},\n    {\"id\": \"use\", \"concept\": \"Bottle or jar stopper\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"dripping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"dripping\", \"target\": \"outer_layer\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"outer_layer\", \"target\": \"hardened_wax\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"hardened_wax\", \"target\": \"resistance_to_moisture\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"resistance_to_moisture\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

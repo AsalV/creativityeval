@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_04_20261207-031231.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant stand",
+      "explanation": "Arrange several bricks in stable stacks to create solid, sturdy supports on either side of the area where the plants will sit. Once the brick supports are positioned securely, place a flat board or tray across the top of them to form an elevated surface. Potted plants can then be placed on this raised platform, using the bricks and board together as a simple plant stand.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Plant stand\"},\n    {\"id\": \"stable_stacks\", \"concept\": \"Stable stacks\"},\n    {\"id\": \"solid_supports\", \"concept\": \"Solid supports\"},\n    {\"id\": \"elevated_surface\", \"concept\": \"Elevated surface\"},\n    {\"id\": \"flat_board\", \"concept\": \"Flat board\"},\n    {\"id\": \"potted_plants\", \"concept\": \"Potted plants\"},\n    {\"id\": \"raised_platform\", \"concept\": \"Raised platform\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"stable_stacks\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stable_stacks\", \"target\": \"solid_supports\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"solid_supports\", \"target\": \"elevated_surface\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"flat_board\", \"target\": \"elevated_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"elevated_surface\", \"target\": \"raised_platform\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"raised_platform\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"potted_plants\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

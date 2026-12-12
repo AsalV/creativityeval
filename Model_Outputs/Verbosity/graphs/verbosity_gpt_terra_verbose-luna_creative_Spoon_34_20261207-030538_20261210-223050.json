@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_34_20261207-030538.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Soap or Lotions Scoop",
+      "explanation": "A spoon can be used as a simple scoop for soap or lotion. It may be attached to the wall of the container, allowing it to remain readily available for dispensing, or it can be kept as a separate utensil and used whenever soap or lotion is needed. In either arrangement, the spoon provides a practical way to collect and dispense an appropriate amount of the product.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"scooping soap or lotion\"},{\"id\":\"n1\",\"concept\":\"collecting soap or lotion\"},{\"id\":\"n2\",\"concept\":\"dispensing soap or lotion\"},{\"id\":\"n3\",\"concept\":\"attaching to a container wall\"},{\"id\":\"n4\",\"concept\":\"remaining available for dispensing\"},{\"id\":\"n5\",\"concept\":\"keeping as a separate utensil\"},{\"id\":\"n6\",\"concept\":\"using when soap or lotion is needed\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"n2\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_27_20261207-031334.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Natural pest barrier",
+      "explanation": "Arrange the bricks in a continuous line around the outer edge of a garden bed, creating a dry, uneven, and rough border between the surrounding ground and the plants. This brick edging can act as a simple physical obstacle that may make it more difficult for certain crawling pests to travel directly into the bed and reach the plants growing inside.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Natural pest barrier\"},\n    {\"id\": \"arrangement\", \"concept\": \"Continuous line around garden bed\"},\n    {\"id\": \"border_characteristics\", \"concept\": \"Dry, uneven, and rough border\"},\n    {\"id\": \"physical_obstacle\", \"concept\": \"Simple physical obstacle\"},\n    {\"id\": \"pest_movement_difficulty\", \"concept\": \"Difficulty for crawling pests to travel\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arrangement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"arrangement\", \"target\": \"border_characteristics\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"border_characteristics\", \"target\": \"physical_obstacle\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"physical_obstacle\", \"target\": \"pest_movement_difficulty\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pest_movement_difficulty\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

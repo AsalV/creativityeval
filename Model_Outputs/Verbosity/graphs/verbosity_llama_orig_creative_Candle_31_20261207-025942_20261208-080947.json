@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_31_20261207-025942.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Height Measurement",
+      "explanation": "A candle can be marked with measurements and burned at a consistent rate to measure the passage of time or used as a makeshift ruler if the length is known.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"length\", \"concept\": \"Length\"},\n    {\"id\": \"markings\", \"concept\": \"Measurement Markings\"},\n    {\"id\": \"ruler\", \"concept\": \"Ruler Functionality\"},\n    {\"id\": \"use\", \"concept\": \"Height Measurement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"length\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"markings\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"length\", \"target\": \"ruler\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"markings\", \"target\": \"ruler\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"ruler\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

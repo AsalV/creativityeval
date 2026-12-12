@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_13_20261207-030211.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Reading support",
+      "explanation": "Position the pillow behind your back or place it beneath your arms to provide comfortable support while you read. This arrangement can help create a more comfortable position for reading, whether you are sitting in bed or relaxing on the floor.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Reading support\"},{\"id\":\"position_back\",\"concept\":\"Position pillow behind back\"},{\"id\":\"back_support\",\"concept\":\"Back support\"},{\"id\":\"position_arms\",\"concept\":\"Place pillow beneath arms\"},{\"id\":\"arm_support\",\"concept\":\"Arm support\"},{\"id\":\"supported_position\",\"concept\":\"Supported reading position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"position_back\",\"relation\":\"AFFORDS\"},{\"source\":\"position_back\",\"target\":\"back_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"position_arms\",\"relation\":\"AFFORDS\"},{\"source\":\"position_arms\",\"target\":\"arm_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"back_support\",\"target\":\"supported_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arm_support\",\"target\":\"supported_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"supported_position\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

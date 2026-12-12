@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_29_20261207-140206.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paint palette and mixer",
+      "explanation": "Use the bowl of the spoon as a small, convenient container for holding a limited amount of paint, glue, or dye while working. Once the material has been placed in the spoon, the handle can be used to stir, blend, or mix it as needed, allowing the spoon to serve as a simple makeshift palette and mixing tool.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"bowl\",\"concept\":\"Bowl-shaped depression\"},{\"id\":\"holding\",\"concept\":\"Holding a limited amount of paint, glue, or dye\"},{\"id\":\"material_placed\",\"concept\":\"Material placed in the spoon\"},{\"id\":\"handle\",\"concept\":\"Handle\"},{\"id\":\"stirring\",\"concept\":\"Stirring, blending, or mixing the material\"},{\"id\":\"mixed_material\",\"concept\":\"Mixed paint, glue, or dye\"},{\"id\":\"use\",\"concept\":\"Paint palette and mixer\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"holding\",\"target\":\"material_placed\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"material_placed\",\"target\":\"stirring\",\"relation\":\"AFFORDS\"},{\"source\":\"handle\",\"target\":\"stirring\",\"relation\":\"AFFORDS\"},{\"source\":\"stirring\",\"target\":\"mixed_material\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mixed_material\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

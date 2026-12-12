@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Spoon_12_20261119-030455.json",
+  "object": "Spoon",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating food",
+      "explanation": "A spoon holds small portions of liquid, soft, or bite-sized food so they can be lifted to the mouth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"holds\",\"concept\":\"Holds small portions of liquid, soft, or bite-sized food\"},{\"id\":\"lifted\",\"concept\":\"Lifting held food to the mouth\"},{\"id\":\"use\",\"concept\":\"Eating food\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"holds\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"holds\",\"target\":\"lifted\",\"relation\":\"AFFORDS\"},{\"source\":\"lifted\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring drinks",
+      "explanation": "Moving the spoon around in a beverage mixes ingredients such as sugar, milk, or powdered flavoring throughout the liquid.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Stirring drinks\"},{\"id\":\"n1\",\"concept\":\"movement around in a beverage\"},{\"id\":\"n2\",\"concept\":\"mixing ingredients throughout the liquid\"},{\"id\":\"n3\",\"concept\":\"ingredients such as sugar, milk, or powdered flavoring\"},{\"id\":\"n4\",\"concept\":\"beverage\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n2\",\"relation\":\"MODIFIES\"},{\"source\":\"n4\",\"target\":\"n2\",\"relation\":\"MODIFIES\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Serving food",
+      "explanation": "A larger serving spoon scoops food from a shared dish and transfers it onto an individual plate.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"n1\",\"concept\":\"Larger size\"},{\"id\":\"n2\",\"concept\":\"Scooping food from a shared dish\"},{\"id\":\"n3\",\"concept\":\"Transferring food onto an individual plate\"},{\"id\":\"use\",\"concept\":\"Serving food\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "Measuring spoons hold standardized amounts, such as a teaspoon or tablespoon, to help follow recipes accurately.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"p1\",\"concept\":\"standardized volume\"},{\"id\":\"p2\",\"concept\":\"teaspoon capacity\"},{\"id\":\"p3\",\"concept\":\"tablespoon capacity\"},{\"id\":\"use\",\"concept\":\"Measuring ingredients\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"p2\",\"relation\":\"AFFORDS\"},{\"source\":\"p1\",\"target\":\"p3\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"p3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scooping ingredients",
+      "explanation": "The bowl-shaped end gathers loose or soft ingredients, such as flour, sugar, yogurt, or ice cream.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"bowl_end\",\"concept\":\"bowl-shaped end\"},{\"id\":\"gather\",\"concept\":\"gathering loose or soft ingredients\"},{\"id\":\"use\",\"concept\":\"Scooping ingredients\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl_end\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl_end\",\"target\":\"gather\",\"relation\":\"AFFORDS\"},{\"source\":\"gather\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tasting food while cooking",
+      "explanation": "A small amount of food can be placed on a spoon so its flavor and seasoning can be checked safely.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"p1\",\"concept\":\"Concave bowl\"},{\"id\":\"a1\",\"concept\":\"Placing food on spoon\"},{\"id\":\"s1\",\"concept\":\"Small amount of food held on spoon\"},{\"id\":\"use\",\"concept\":\"Tasting food while cooking\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Feeding infants or people who need assistance",
+      "explanation": "A spoon delivers small, controlled portions of food or liquid to someone who cannot feed themselves easily.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"p1\",\"concept\":\"Small portion capacity\"},{\"id\":\"p2\",\"concept\":\"Controlled food or liquid delivery\"},{\"id\":\"use\",\"concept\":\"Feeding infants or people who need assistance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"p2\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Applying or spreading soft substances",
+      "explanation": "The back or edge of a spoon can spread foods such as butter, frosting, sauce, or mashed ingredients over a surface.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"back\",\"concept\":\"back surface\"},{\"id\":\"edge\",\"concept\":\"edge\"},{\"id\":\"use\",\"concept\":\"Applying or spreading soft substances\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"back\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"edge\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"back\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"edge\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Crushing or mashing soft foods",
+      "explanation": "Pressing with the bowl or back of a sturdy spoon breaks down soft foods such as bananas, avocados, or cooked vegetables.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Crushing or mashing soft foods\"},{\"id\":\"n1\",\"concept\":\"Sturdy construction\"},{\"id\":\"n2\",\"concept\":\"Bowl or back surface\"},{\"id\":\"n3\",\"concept\":\"Pressing\"},{\"id\":\"n4\",\"concept\":\"Soft foods\"},{\"id\":\"n5\",\"concept\":\"Broken-down soft foods\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Opening lids or containers",
+      "explanation": "The edge of a spoon can sometimes provide gentle leverage to lift a loose lid or pry open a tab, when done carefully.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Opening lids or containers\"},{\"id\":\"edge\",\"concept\":\"Edge\"},{\"id\":\"leverage\",\"concept\":\"Leverage\"},{\"id\":\"lift_lid\",\"concept\":\"Lifting a loose lid\"},{\"id\":\"pry_tab\",\"concept\":\"Prying open a tab\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"edge\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"edge\",\"target\":\"leverage\",\"relation\":\"AFFORDS\"},{\"source\":\"leverage\",\"target\":\"lift_lid\",\"relation\":\"AFFORDS\"},{\"source\":\"leverage\",\"target\":\"pry_tab\",\"relation\":\"AFFORDS\"},{\"source\":\"lift_lid\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pry_tab\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

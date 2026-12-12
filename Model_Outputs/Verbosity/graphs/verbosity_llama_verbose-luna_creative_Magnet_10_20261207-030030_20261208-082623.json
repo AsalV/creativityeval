@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_10_20261207-030030.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic bookmark",
+      "explanation": "Create a simple magnetic bookmark by folding a narrow strip of paper or fabric over the page you wish to mark, with two small magnets positioned inside the folded ends. The magnets should be arranged so that they attract one another through the page, holding the two sides of the bookmark together securely. In this way, the bookmark remains in place and marks the selected page without easily slipping out of the book.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic bookmark\"},\n    {\"id\": \"attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"holding\", \"concept\": \"Holding together\"},\n    {\"id\": \"page_marking\", \"concept\": \"Page marking\"},\n    {\"id\": \"strip_folded\", \"concept\": \"Folded strip\"},\n    {\"id\": \"magnets_positioned\", \"concept\": \"Magnets positioned inside folded ends\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attraction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attraction\", \"target\": \"holding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"strip_folded\", \"target\": \"page_marking\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnets_positioned\", \"target\": \"attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding\", \"target\": \"page_marking\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"page_marking\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

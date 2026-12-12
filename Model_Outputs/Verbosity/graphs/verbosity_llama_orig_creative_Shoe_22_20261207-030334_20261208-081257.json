@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_22_20261207-030334.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Makeshift Scoop",
+      "explanation": "A clean shoe can be used to scoop up loose items such as sand, dry leaves, pet food, or small toys.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Makeshift Scoop\"},\n    {\"id\": \"cleanliness\", \"concept\": \"Clean\"},\n    {\"id\": \"containment\", \"concept\": \"Containment Ability\"},\n    {\"id\": \"scooping\", \"concept\": \"Scooping Action\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cleanliness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cleanliness\", \"target\": \"scooping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"containment\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"containment\", \"target\": \"scooping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

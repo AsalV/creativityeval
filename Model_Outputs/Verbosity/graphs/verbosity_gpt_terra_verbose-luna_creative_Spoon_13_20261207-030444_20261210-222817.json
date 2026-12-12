@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_13_20261207-030444.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Drawer or lid pry tool",
+      "explanation": "Use the spoon as a simple pry tool by carefully sliding its rounded edge beneath the edge of a stuck, lightweight drawer or lid. Once the spoon is positioned securely underneath, apply gentle, controlled leverage to help loosen the lid or drawer gradually. The spoon’s rounded edge provides a way to work underneath the edge without introducing sharp metal edges, while the light pressure helps avoid forcing the object unnecessarily.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"prying a drawer or lid\"},{\"id\":\"rounded_edge\",\"concept\":\"rounded edge\"},{\"id\":\"no_sharp_edges\",\"concept\":\"absence of sharp metal edges\"},{\"id\":\"sliding_under_edge\",\"concept\":\"sliding beneath the drawer or lid edge\"},{\"id\":\"positioned_underneath\",\"concept\":\"positioned underneath the drawer or lid edge\"},{\"id\":\"controlled_leverage\",\"concept\":\"gentle controlled leverage\"},{\"id\":\"light_pressure\",\"concept\":\"light pressure\"},{\"id\":\"loosened_drawer_or_lid\",\"concept\":\"loosened drawer or lid\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"rounded_edge\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"no_sharp_edges\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"rounded_edge\",\"target\":\"sliding_under_edge\",\"relation\":\"AFFORDS\"},{\"source\":\"sliding_under_edge\",\"target\":\"positioned_underneath\",\"relation\":\"RESULTS_IN\"},{\"source\":\"positioned_underneath\",\"target\":\"controlled_leverage\",\"relation\":\"AFFORDS\"},{\"source\":\"controlled_leverage\",\"target\":\"light_pressure\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"controlled_leverage\",\"target\":\"loosened_drawer_or_lid\",\"relation\":\"RESULTS_IN\"},{\"source\":\"light_pressure\",\"target\":\"loosened_drawer_or_lid\",\"relation\":\"MODIFIES\"},{\"source\":\"loosened_drawer_or_lid\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

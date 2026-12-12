@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_30_20261207-031342.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Painted Garden Marker",
+      "explanation": "Paint the names of individual herbs, flowers, or vegetables directly onto bricks, using each brick as a simple and durable garden marker. Once the paint has dried, place the labeled bricks near the appropriate plants so that each area of the garden is clearly identified. This allows the bricks to serve as visible markers indicating which herbs, flowers, or vegetables are growing in each location.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"painted_surface\", \"concept\": \"Painted Surface\"},\n    {\"id\": \"dried_paint\", \"concept\": \"Dried Paint\"},\n    {\"id\": \"legibility\", \"concept\": \"Legibility\"},\n    {\"id\": \"placement_near_plants\", \"concept\": \"Placement Near Plants\"},\n    {\"id\": \"identification_of_plants\", \"concept\": \"Identification of Plants\"},\n    {\"id\": \"use\", \"concept\": \"Painted Garden Marker\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"painted_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"painted_surface\", \"target\": \"dried_paint\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"dried_paint\", \"target\": \"legibility\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"placement_near_plants\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"legibility\", \"target\": \"identification_of_plants\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement_near_plants\", \"target\": \"identification_of_plants\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"identification_of_plants\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

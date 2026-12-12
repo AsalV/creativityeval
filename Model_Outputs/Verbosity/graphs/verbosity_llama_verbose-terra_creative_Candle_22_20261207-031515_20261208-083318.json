@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_22_20261207-031515.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Crayon-style art medium",
+      "explanation": "Colored candle wax can be carefully melted and then used as a creative, crayon-like art material. Once the wax has become liquid, it may be dripped, poured in small amounts, or brushed onto paper, canvas, or other surfaces that are suitable for wax application. Different colors of wax can be applied in layers, allowing the artist to build up varied patterns, color combinations, and dimensional effects. As the wax cools and hardens, it can leave behind raised, textured marks and designs, making it useful for creating layered wax artwork with a distinctive surface texture.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Crayon-style art medium\"},\n    {\"id\": \"wax\", \"concept\": \"Colored candle wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"liquid_wax\", \"concept\": \"Liquid wax\"},\n    {\"id\": \"dripping\", \"concept\": \"Dripping\"},\n    {\"id\": \"pouring\", \"concept\": \"Pouring\"},\n    {\"id\": \"brushing\", \"concept\": \"Brushing\"},\n    {\"id\": \"application\", \"concept\": \"Wax application on surface\"},\n    {\"id\": \"layering\", \"concept\": \"Layering different colors\"},\n    {\"id\": \"cooling\", \"concept\": \"Cooling and hardening\"},\n    {\"id\": \"texture\", \"concept\": \"Raised, textured marks\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"liquid_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"liquid_wax\", \"target\": \"dripping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"liquid_wax\", \"target\": \"pouring\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"liquid_wax\", \"target\": \"brushing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"dripping\", \"target\": \"application\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pouring\", \"target\": \"application\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"brushing\", \"target\": \"application\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"application\", \"target\": \"layering\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"layering\", \"target\": \"cooling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cooling\", \"target\": \"texture\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"texture\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

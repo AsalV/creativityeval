@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_luna_creative_Pillow_01_20261118-210835.json",
+  "object": "Pillow",
+  "generator_model": "gpt_luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Laptop stand",
+      "explanation": "Place the pillow under a laptop to raise the screen and improve viewing comfort, especially when working from a bed or sofa.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Laptop stand\"},{\"id\":\"n1\",\"concept\":\"under-laptop placement\"},{\"id\":\"n2\",\"concept\":\"raised laptop screen\"},{\"id\":\"n3\",\"concept\":\"viewing comfort\"},{\"id\":\"n4\",\"concept\":\"bed or sofa work surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n1\",\"relation\":\"MODIFIES\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Knee support during exercise",
+      "explanation": "Use the pillow beneath your knees during floor exercises, stretching, or yoga to cushion joints and reduce pressure.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Knee support during exercise\"},{\"id\":\"n1\",\"concept\":\"compressible padding\"},{\"id\":\"n2\",\"concept\":\"placement beneath knees\"},{\"id\":\"n3\",\"concept\":\"cushioning of knee joints\"},{\"id\":\"n4\",\"concept\":\"reduced pressure on knee joints\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Door draft blocker",
+      "explanation": "Position a long pillow or body pillow along the bottom of a door to help reduce drafts, dust, and outside noise.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Door draft blocker\"},{\"id\":\"n1\",\"concept\":\"long shape\"},{\"id\":\"n2\",\"concept\":\"positioning along the bottom of a door\"},{\"id\":\"n3\",\"concept\":\"gap coverage\"},{\"id\":\"n4\",\"concept\":\"airflow reduction\"},{\"id\":\"n5\",\"concept\":\"dust reduction\"},{\"id\":\"n6\",\"concept\":\"outside noise reduction\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary window-seat cushion",
+      "explanation": "Place the pillow on a sturdy window ledge or bench to create a softer, more comfortable reading spot.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Temporary window-seat cushion\"},{\"id\":\"placement\",\"concept\":\"placing the pillow on a window ledge or bench\"},{\"id\":\"cushioned_surface\",\"concept\":\"cushioned seating surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"cushioned_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cushioned_surface\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Photography prop",
+      "explanation": "Arrange the pillow as a background element, posing aid, or soft support for products, pets, or portrait subjects.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Photography prop\"},{\"id\":\"arrange\",\"concept\":\"arranging\"},{\"id\":\"background_position\",\"concept\":\"background position\"},{\"id\":\"posing_support\",\"concept\":\"posing support\"},{\"id\":\"softness\",\"concept\":\"softness\"},{\"id\":\"subject_support\",\"concept\":\"supporting products, pets, or portrait subjects\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange\",\"target\":\"background_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"background_position\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange\",\"target\":\"posing_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"posing_support\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"softness\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"softness\",\"target\":\"subject_support\",\"relation\":\"AFFORDS\"},{\"source\":\"subject_support\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Packing material",
+      "explanation": "Wrap fragile items in pillowcases or surround them with pillows inside a box to provide cushioning during a move.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Packing material\"},{\"id\":\"pillowcases\",\"concept\":\"pillowcases\"},{\"id\":\"wrap\",\"concept\":\"wrapping fragile items in pillowcases\"},{\"id\":\"surround\",\"concept\":\"surrounding fragile items with pillows inside a box\"},{\"id\":\"cushioning\",\"concept\":\"cushioning during a move\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"pillowcases\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"pillowcases\",\"target\":\"wrap\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"surround\",\"relation\":\"AFFORDS\"},{\"source\":\"wrap\",\"target\":\"cushioning\",\"relation\":\"RESULTS_IN\"},{\"source\":\"surround\",\"target\":\"cushioning\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cushioning\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Camping comfort pad",
+      "explanation": "Use the pillow under your head, lower back, or knees to add comfort inside a tent, provided it stays dry and clean.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Camping comfort pad\"},{\"id\":\"dry\",\"concept\":\"dryness\"},{\"id\":\"clean\",\"concept\":\"cleanliness\"},{\"id\":\"under_head\",\"concept\":\"placement under head\"},{\"id\":\"under_lower_back\",\"concept\":\"placement under lower back\"},{\"id\":\"under_knees\",\"concept\":\"placement under knees\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"dry\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"clean\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"under_head\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"under_lower_back\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"under_knees\",\"relation\":\"AFFORDS\"},{\"source\":\"under_head\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"under_lower_back\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"under_knees\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Makeshift meditation cushion",
+      "explanation": "Fold or stack the pillow to elevate your hips while sitting cross-legged, helping create a more comfortable posture.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"pillow\"},{\"id\":\"use\",\"concept\":\"makeshift meditation cushion\"},{\"id\":\"fold_stack\",\"concept\":\"folding or stacking\"},{\"id\":\"elevated_hips\",\"concept\":\"elevated hips\"},{\"id\":\"cross_legged_sitting\",\"concept\":\"sitting cross-legged\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fold_stack\",\"relation\":\"AFFORDS\"},{\"source\":\"fold_stack\",\"target\":\"elevated_hips\",\"relation\":\"RESULTS_IN\"},{\"source\":\"elevated_hips\",\"target\":\"cross_legged_sitting\",\"relation\":\"AFFORDS\"},{\"source\":\"cross_legged_sitting\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pet bed insert",
+      "explanation": "Place the pillow inside a washable cover or sturdy crate to provide a soft resting surface for a pet.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Pet bed insert\"},{\"id\":\"place_inside\",\"concept\":\"placing inside a washable cover or sturdy crate\"},{\"id\":\"enclosed_pillow\",\"concept\":\"pillow inside a washable cover or sturdy crate\"},{\"id\":\"soft_surface\",\"concept\":\"soft resting surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place_inside\",\"relation\":\"AFFORDS\"},{\"source\":\"place_inside\",\"target\":\"enclosed_pillow\",\"relation\":\"RESULTS_IN\"},{\"source\":\"enclosed_pillow\",\"target\":\"soft_surface\",\"relation\":\"AFFORDS\"},{\"source\":\"soft_surface\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Furniture corner protector",
+      "explanation": "Secure the pillow around a sharp furniture edge with fabric ties or a cover to create temporary padding in areas where children play.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Furniture corner protector\"},{\"id\":\"n1\",\"concept\":\"securing the pillow with fabric ties or a cover\"},{\"id\":\"n2\",\"concept\":\"pillow around a sharp furniture edge\"},{\"id\":\"n3\",\"concept\":\"temporary padding\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_03_20261207-030012.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Fridge-based recipe display",
+      "explanation": "Use decorative magnets to hold recipe cards, grocery lists, or cooking instructions at eye level on a refrigerator or magnetic board.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Fridge-based recipe display\"},\n    {\"id\": \"magnetic_property\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal objects\"},\n    {\"id\": \"holding_recipe_cards\", \"concept\": \"Holding recipe cards\"},\n    {\"id\": \"display_on_fridge\", \"concept\": \"Display on refrigerator\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_property\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_property\", \"target\": \"attracts_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attracts_metal\", \"target\": \"holding_recipe_cards\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_recipe_cards\", \"target\": \"display_on_fridge\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"display_on_fridge\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

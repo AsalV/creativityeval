@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_23_20261207-043641.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Hidden Storage",
+      "explanation": "An old shoe can be used as an unobtrusive place to keep small objects by placing them inside the shoe and leaving it in a familiar storage area, such as a closet or beneath a bed. Because the shoe appears to be an ordinary piece of footwear, it can blend in naturally with other shoes or with the everyday items commonly kept in those locations.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Hidden Storage\"},{\"id\":\"n1\",\"concept\":\"Interior cavity\"},{\"id\":\"n2\",\"concept\":\"Placing small objects inside the shoe\"},{\"id\":\"n3\",\"concept\":\"Small objects located inside the shoe\"},{\"id\":\"n4\",\"concept\":\"Ordinary footwear appearance\"},{\"id\":\"n5\",\"concept\":\"Leaving the shoe in a familiar storage area\"},{\"id\":\"n6\",\"concept\":\"Blending with nearby shoes and everyday items\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n4\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_14_20261207-030312.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted organizer",
+      "explanation": "Fasten the shoe to a wall or pegboard and use it to store items such as tools, scarves, mail, or craft supplies.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"fastened\", \"concept\": \"being fastened\"},\n    {\"id\": \"wall\", \"concept\": \"wall or pegboard\"},\n    {\"id\": \"storage\", \"concept\": \"storage capacity\"},\n    {\"id\": \"use\", \"concept\": \"wall-mounted organizer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"fastened\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fastened\", \"target\": \"storage\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wall\", \"target\": \"fastened\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"storage\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"storage\", \"relation\": \"HAS_PROPERTY\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

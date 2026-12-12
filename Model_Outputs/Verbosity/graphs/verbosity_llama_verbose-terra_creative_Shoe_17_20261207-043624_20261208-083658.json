@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_17_20261207-043624.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pet toy dispenser",
+      "explanation": "Use a clean, durable shoe as a simple treat-dispensing enrichment toy by placing a few pet treats inside it. Position the shoe so that the pet can investigate the opening and work at getting the treats back out. The process of sniffing, pawing, nudging, and reaching into the shoe can give the pet an engaging activity while it attempts to retrieve the treats. This should be done under supervision to help ensure the pet uses the shoe safely while enjoying the enrichment.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Pet toy dispenser\"},\n    {\"id\": \"durability\", \"concept\": \"Durability\"},\n    {\"id\": \"opening\", \"concept\": \"Opening\"},\n    {\"id\": \"treats_inside\", \"concept\": \"Treats inside\"},\n    {\"id\": \"sniffing\", \"concept\": \"Sniffing\"},\n    {\"id\": \"pawing\", \"concept\": \"Pawing\"},\n    {\"id\": \"nudging\", \"concept\": \"Nudging\"},\n    {\"id\": \"reaching_into\", \"concept\": \"Reaching into\"},\n    {\"id\": \"treat_dispensing\", \"concept\": \"Treat dispensing\"},\n    {\"id\": \"investigation\", \"concept\": \"Investigation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"durability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"durability\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"opening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"opening\", \"target\": \"investigation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"treats_inside\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"treats_inside\", \"target\": \"sniffing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"treats_inside\", \"target\": \"pawing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"treats_inside\", \"target\": \"nudging\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"treats_inside\", \"target\": \"reaching_into\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sniffing\", \"target\": \"treat_dispensing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pawing\", \"target\": \"treat_dispensing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"nudging\", \"target\": \"treat_dispensing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reaching_into\", \"target\": \"treat_dispensing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"treat_dispensing\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"investigation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Pillow_08_20261118-210237.json",
+  "object": "Pillow",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Sleeping Support",
+      "explanation": "A pillow provides comfort and support for the head and neck during sleep, promoting proper spinal alignment and reducing strain on the body.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"head_and_neck_support\", \"concept\": \"Head and Neck Support\"},\n    {\"id\": \"spinal_alignment\", \"concept\": \"Spinal Alignment\"},\n    {\"id\": \"reduced_strain\", \"concept\": \"Reduced Strain\"},\n    {\"id\": \"use\", \"concept\": \"Sleeping Support\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"comfort\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"head_and_neck_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"head_and_neck_support\", \"target\": \"spinal_alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"spinal_alignment\", \"target\": \"reduced_strain\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_strain\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative Accent",
+      "explanation": "Pillows can be used as decorative accents on beds, couches, and chairs, adding color, texture, and style to a room's decor.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"texture\", \"concept\": \"texture\"},\n    {\"id\": \"style\", \"concept\": \"style\"},\n    {\"id\": \"decor\", \"concept\": \"room's decor\"},\n    {\"id\": \"use\", \"concept\": \"Decorative Accent\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"color\", \"target\": \"decor\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"texture\", \"target\": \"decor\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"style\", \"target\": \"decor\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"decor\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lumbar Support",
+      "explanation": "A pillow can be used to provide additional support for the lower back while sitting, helping to maintain proper posture and reduce discomfort.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Lumbar Support\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"posture\", \"concept\": \"Proper Posture\"},\n    {\"id\": \"discomfort\", \"concept\": \"Reduced Discomfort\"},\n    {\"id\": \"sitting\", \"concept\": \"Sitting Position\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"posture\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"posture\", \"target\": \"discomfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"sitting\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"sitting\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Propping Up",
+      "explanation": "Pillows can be used to prop up the body while sitting or lying down, providing comfort and support for reading, watching TV, or relaxing.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Propping Up\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"body_position\", \"concept\": \"Body Position\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"comfort\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"body_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"body_position\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Crying or Cuddling",
+      "explanation": "A pillow can provide a comforting object to cry into or cuddle with, offering emotional support and reassurance.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"softness\", \"concept\": \"Softness\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"emotional_support\", \"concept\": \"Emotional Support\"},\n    {\"id\": \"use\", \"concept\": \"Crying or Cuddling\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"comfort\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"comfort\", \"target\": \"emotional_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"emotional_support\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

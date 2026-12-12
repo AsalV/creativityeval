@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_26_20261207-030112.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic fishing game",
+      "explanation": "Attach paperclips to cardboard or paper fish, then tie a magnet securely to the end of a piece of string so that it serves as the fishing hook. Players can lower or move the magnet over the fish and catch them when the magnet connects with the paperclips. This creates a simple magnetic fishing game while avoiding the use of sharp hooks.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic fishing game\"},{\"id\":\"n1\",\"concept\":\"magnetic attraction to paperclips\"},{\"id\":\"n2\",\"concept\":\"secure attachment to string\"},{\"id\":\"n3\",\"concept\":\"paperclips attached to paper fish\"},{\"id\":\"n4\",\"concept\":\"lowering or moving magnet over fish\"},{\"id\":\"n5\",\"concept\":\"connection with paperclips\"},{\"id\":\"n6\",\"concept\":\"catching paper fish\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

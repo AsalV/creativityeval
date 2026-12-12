@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Spoon_28_20261207-031201.json",
+  "object": "Spoon",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Tea bag holder",
+      "explanation": "Upon completion of the steeping process, one may find it prudent to temporarily repose the utilised tea bag upon the spoon, thereby averting the potential for unsightly drips or unseemly drizzles onto the surface of the table or countertop, thus maintaining a state of fastidious cleanliness and order within the surrounding environment.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Tea bag holder\"},\n    {\"id\": \"surface\", \"concept\": \"Surface\"},\n    {\"id\": \"tea_bag\", \"concept\": \"Tea bag\"},\n    {\"id\": \"drips\", \"concept\": \"Drips\"},\n    {\"id\": \"reposing\", \"concept\": \"Reposing\"},\n    {\"id\": \"cleanliness\", \"concept\": \"Cleanliness\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"reposing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"reposing\", \"target\": \"drips\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"drips\", \"target\": \"surface\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"surface\", \"target\": \"cleanliness\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"tea_bag\", \"target\": \"reposing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reposing\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

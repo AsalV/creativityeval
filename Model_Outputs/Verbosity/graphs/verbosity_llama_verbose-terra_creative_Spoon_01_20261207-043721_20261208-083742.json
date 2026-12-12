@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_01_20261207-043721.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant label",
+      "explanation": "Write the name of the plant clearly along the handle of the spoon, using the handle as the visible label portion. Then press the rounded bowl end of the spoon down into the soil beside the plant. With the bowl anchored in the ground and the handle remaining above the surface, the spoon serves as a sturdy, durable marker that identifies the plant in the garden.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"handle\", \"concept\": \"handle\"},\n    {\"id\": \"writing surface\", \"concept\": \"surface for writing\"},\n    {\"id\": \"bowl\", \"concept\": \"rounded bowl end\"},\n    {\"id\": \"anchoring\", \"concept\": \"anchoring in soil\"},\n    {\"id\": \"sturdy marker\", \"concept\": \"sturdy marker\"},\n    {\"id\": \"use\", \"concept\": \"plant label\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"handle\", \"target\": \"writing surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"writing surface\", \"target\": \"anchoring\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"bowl\", \"target\": \"anchoring\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"anchoring\", \"target\": \"sturdy marker\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sturdy marker\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

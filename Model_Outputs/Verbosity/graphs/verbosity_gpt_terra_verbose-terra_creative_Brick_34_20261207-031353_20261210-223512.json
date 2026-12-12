@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_34_20261207-031353.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY drum",
+      "explanation": "A brick can be incorporated into a simple DIY percussion instrument, such as a drum or shaker, by using it together with a container filled with small loose materials like beads or pebbles. The beads or pebbles inside the container create sound when the container is moved or shaken, while placing the brick on top can change the resulting sound. In this way, the brick serves as an added weight or surface that helps alter the character of the homemade instrument’s percussion.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"DIY drum\"},{\"id\":\"mass\",\"concept\":\"mass\"},{\"id\":\"surface\",\"concept\":\"rigid surface\"},{\"id\":\"placement\",\"concept\":\"placing on top of a container\"},{\"id\":\"contact\",\"concept\":\"surface contact\"},{\"id\":\"sound_change\",\"concept\":\"changed sound\"},{\"id\":\"shaking\",\"concept\":\"shaking a container\"},{\"id\":\"particle_motion\",\"concept\":\"motion of loose beads or pebbles\"},{\"id\":\"particle_impact\",\"concept\":\"bead or pebble impacts\"},{\"id\":\"sound\",\"concept\":\"sound\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"mass\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"surface\",\"target\":\"contact\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"contact\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contact\",\"target\":\"sound_change\",\"relation\":\"MODIFIES\"},{\"source\":\"sound_change\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"shaking\",\"target\":\"particle_motion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"particle_motion\",\"target\":\"particle_impact\",\"relation\":\"RESULTS_IN\"},{\"source\":\"particle_impact\",\"target\":\"sound\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sound\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

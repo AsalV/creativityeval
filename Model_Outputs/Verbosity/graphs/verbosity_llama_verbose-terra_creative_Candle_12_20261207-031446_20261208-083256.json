@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_12_20261207-031446.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Waterproofing for paper",
+      "explanation": "Once the candle wax has cooled and hardened, rub it gently over the surface, corners, or exposed edges of paper items such as labels, notes, or handmade paper crafts. Applying a thin layer of the wax can help create a more water-resistant coating, making the paper better able to withstand small splashes or incidental contact with moisture.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"cooled_wax\", \"concept\": \"Cooled wax\"},\n    {\"id\": \"hardened_wax\", \"concept\": \"Hardened wax\"},\n    {\"id\": \"thin_layer\", \"concept\": \"Thin layer\"},\n    {\"id\": \"water_resistant_coating\", \"concept\": \"Water-resistant coating\"},\n    {\"id\": \"withstand_moisture\", \"concept\": \"Withstand moisture\"},\n    {\"id\": \"use\", \"concept\": \"Waterproofing for paper\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"cooled_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cooled_wax\", \"target\": \"hardened_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hardened_wax\", \"target\": \"thin_layer\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"thin_layer\", \"target\": \"water_resistant_coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"water_resistant_coating\", \"target\": \"withstand_moisture\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"withstand_moisture\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

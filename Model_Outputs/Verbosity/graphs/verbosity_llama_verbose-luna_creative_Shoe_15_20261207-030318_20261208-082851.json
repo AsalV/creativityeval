@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_15_20261207-030318.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "Place the shoe at the outer end of a row of books, positioning it so that it presses against the final book and helps keep the entire row standing upright. A boot or another sturdy sneaker is especially suitable for this purpose because it provides additional stability.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Bookend\"},\n    {\"id\": \"sturdiness\", \"concept\": \"Sturdiness\"},\n    {\"id\": \"positioning\", \"concept\": \"Positioning at the end of a row\"},\n    {\"id\": \"pressing\", \"concept\": \"Pressing against the final book\"},\n    {\"id\": \"stability\", \"concept\": \"Stability of the row of books\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sturdiness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sturdiness\", \"target\": \"positioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"positioning\", \"target\": \"pressing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pressing\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

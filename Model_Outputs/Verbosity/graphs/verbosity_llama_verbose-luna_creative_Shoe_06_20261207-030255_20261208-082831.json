@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_06_20261207-030255.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Improvised phone stand",
+      "explanation": "A shoe can be used as a simple improvised stand for a phone by positioning the device against the shoe’s heel, which can provide support and help keep it upright. Alternatively, the phone may be placed inside the shoe’s opening and angled so that the shoe holds it in a stable viewing position. This allows the screen to remain visible without requiring someone to hold the phone continuously, creating a basic hands-free setup for viewing.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"heel\", \"concept\": \"Heel\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"upright\", \"concept\": \"Upright position\"},\n    {\"id\": \"opening\", \"concept\": \"Opening\"},\n    {\"id\": \"angled\", \"concept\": \"Angled position\"},\n    {\"id\": \"stable\", \"concept\": \"Stable viewing position\"},\n    {\"id\": \"visible\", \"concept\": \"Visible screen\"},\n    {\"id\": \"hands-free\", \"concept\": \"Hands-free setup\"},\n    {\"id\": \"use\", \"concept\": \"Improvised phone stand\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heel\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heel\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"upright\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"opening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"opening\", \"target\": \"angled\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"angled\", \"target\": \"stable\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stable\", \"target\": \"visible\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visible\", \"target\": \"hands-free\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hands-free\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

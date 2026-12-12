@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_23_20261207-031045.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Hidden Storage",
+      "explanation": "One may utilize a shoe as a clandestine repository for storing diminutive items by placing them within the vacuous interior of an antiquated footwear specimen, subsequently positioning it within a closet or beneath a bed, where it seamlessly integrates with the surrounding environment, its presence rendered inconspicuous by virtue of its resemblance to other, ordinarily utilized shoes, thereby effectively concealing its novel function as a covert storage container.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Hidden Storage\"},\n    {\"id\": \"vacuous_interior\", \"concept\": \"vacuous interior\"},\n    {\"id\": \"placement_in_closet\", \"concept\": \"placement in closet\"},\n    {\"id\": \"placement_under_bed\", \"concept\": \"placement under bed\"},\n    {\"id\": \"resemblance_to_other_shoes\", \"concept\": \"resemblance to other shoes\"},\n    {\"id\": \"inconspicuous_presence\", \"concept\": \"inconspicuous presence\"},\n    {\"id\": \"concealment_of_novel_function\", \"concept\": \"concealment of novel function\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"vacuous_interior\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"vacuous_interior\", \"target\": \"placement_in_closet\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"vacuous_interior\", \"target\": \"placement_under_bed\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"resemblance_to_other_shoes\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"resemblance_to_other_shoes\", \"target\": \"inconspicuous_presence\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"inconspicuous_presence\", \"target\": \"concealment_of_novel_function\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"concealment_of_novel_function\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement_in_closet\", \"target\": \"inconspicuous_presence\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement_under_bed\", \"target\": \"inconspicuous_presence\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

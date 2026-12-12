@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_25_20261207-030514.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Ice cream softener",
+      "explanation": "Run a metal spoon under hot water for a short time so that the spoon becomes warm. Then dry the spoon thoroughly before using it. Press the warmed spoon into the hard ice cream, allowing it to make serving the ice cream easier.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Ice cream softener\"},\n    {\"id\": \"spoon_material\", \"concept\": \"Metal\"},\n    {\"id\": \"hot_water\", \"concept\": \"Hot water\"},\n    {\"id\": \"warming\", \"concept\": \"Warming\"},\n    {\"id\": \"warm_spoon\", \"concept\": \"Warm\"},\n    {\"id\": \"drying\", \"concept\": \"Drying\"},\n    {\"id\": \"dry_spoon\", \"concept\": \"Dry\"},\n    {\"id\": \"pressing\", \"concept\": \"Pressing\"},\n    {\"id\": \"softened_ice_cream\", \"concept\": \"Softened\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"spoon_material\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"spoon_material\", \"target\": \"warming\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hot_water\", \"target\": \"warming\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"warming\", \"target\": \"warm_spoon\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"drying\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"drying\", \"target\": \"dry_spoon\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"warm_spoon\", \"target\": \"pressing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"dry_spoon\", \"target\": \"pressing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pressing\", \"target\": \"softened_ice_cream\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"softened_ice_cream\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

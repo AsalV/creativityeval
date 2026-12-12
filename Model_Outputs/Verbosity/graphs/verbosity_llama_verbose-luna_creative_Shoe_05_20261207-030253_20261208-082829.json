@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_05_20261207-030253.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Cable organizer",
+      "explanation": "Use the shoe as a simple cable organizer by threading chargers, extension cords, or other cables through the opening and interior of the shoe. Once the cables have been passed through, gather them together and tie them as a group so they remain contained in one place rather than being left loose and scattered. This helps keep the cables together and reduces the likelihood of their becoming tangled.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Cable organizer\"},\n    {\"id\": \"opening\", \"concept\": \"Opening\"},\n    {\"id\": \"interior\", \"concept\": \"Interior space\"},\n    {\"id\": \"threading\", \"concept\": \"Threading cables\"},\n    {\"id\": \"tying\", \"concept\": \"Tying cables together\"},\n    {\"id\": \"cables_contained\", \"concept\": \"Cables contained\"},\n    {\"id\": \"cables_untangled\", \"concept\": \"Cables untangled\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"opening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"interior\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"opening\", \"target\": \"threading\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"interior\", \"target\": \"threading\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"threading\", \"target\": \"tying\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tying\", \"target\": \"cables_contained\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cables_contained\", \"target\": \"cables_untangled\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cables_untangled\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

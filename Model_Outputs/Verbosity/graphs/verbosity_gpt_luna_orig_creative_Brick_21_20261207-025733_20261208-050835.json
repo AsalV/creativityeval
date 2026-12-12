@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Brick_21_20261207-025733.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Tablecloth Anchor",
+      "explanation": "Wrap a brick in cloth and place it on the corners of an outdoor tablecloth to prevent wind from lifting it.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"p1\",\"concept\":\"Mass\"},{\"id\":\"a1\",\"concept\":\"Wrap brick in cloth\"},{\"id\":\"s1\",\"concept\":\"Wrapped brick\"},{\"id\":\"a2\",\"concept\":\"Place wrapped brick on tablecloth corner\"},{\"id\":\"s2\",\"concept\":\"Downward load on tablecloth corner\"},{\"id\":\"use\",\"concept\":\"Prevent wind from lifting tablecloth\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

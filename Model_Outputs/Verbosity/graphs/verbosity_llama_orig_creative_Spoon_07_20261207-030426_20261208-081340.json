@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Spoon_07_20261207-030426.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Ice scraper for small surfaces",
+      "explanation": "Use the edge of a sturdy spoon to loosen frost from a small windshield section, freezer shelf, or outdoor lock.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"edge\", \"concept\": \"edge\"},\n    {\"id\": \"sturdiness\", \"concept\": \"sturdiness\"},\n    {\"id\": \"loosening\", \"concept\": \"loosening\"},\n    {\"id\": \"frost_removal\", \"concept\": \"frost removal\"},\n    {\"id\": \"use\", \"concept\": \"ice scraper for small surfaces\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"edge\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"sturdiness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"edge\", \"target\": \"loosening\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sturdiness\", \"target\": \"loosening\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"loosening\", \"target\": \"frost_removal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"frost_removal\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

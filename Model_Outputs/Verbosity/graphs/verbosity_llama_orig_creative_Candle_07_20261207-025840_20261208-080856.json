@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_07_20261207-025840.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden label preservative",
+      "explanation": "Dip paper or wooden plant labels in melted wax and let them cool. The coating helps protect the labels from rain and soil moisture.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Garden label preservative\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"wax_coating\", \"concept\": \"Wax coating\"},\n    {\"id\": \"protection_from_moisture\", \"concept\": \"Protection from moisture\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"wax_coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_coating\", \"target\": \"protection_from_moisture\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"protection_from_moisture\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

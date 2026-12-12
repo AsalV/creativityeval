@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_30_20261207-031058.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY Drum",
+      "explanation": "The humble shoe, a staple of our daily attire, can be repurposed to serve as a rudimentary yet effective percussive instrument, thereby assuming the role of a DIY drum. To achieve this metamorphosis, one need only fill the shoe's cavity with a selection of small, discrete objects such as beads, grains of rice, or minute pebbles, which will subsequently function as the drum's internal sound-producing agents. Upon being subjected to vigorous shaking or deliberate tapping, the shoe, now transformed into a makeshift drum, will emit a variety of sounds, the timbre and resonance of which will be influenced by the nature and quantity of the objects contained within it, as well as the manner in which it is manipulated. As the shoe is agitated, the internal objects will collide with each other and the shoe's internal surfaces, generating a range of percussive effects that can be tailored to suit a particular musical or rhythmic context.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"DIY Drum\"},{\"id\":\"cavity\",\"concept\":\"internal cavity\"},{\"id\":\"fill\",\"concept\":\"filling\"},{\"id\":\"contents\",\"concept\":\"small discrete objects\"},{\"id\":\"contained\",\"concept\":\"objects inside the shoe\"},{\"id\":\"shake\",\"concept\":\"shaking\"},{\"id\":\"tap\",\"concept\":\"tapping\"},{\"id\":\"collide\",\"concept\":\"collisions\"},{\"id\":\"surfaces\",\"concept\":\"internal surfaces\"},{\"id\":\"sound\",\"concept\":\"percussive sounds\"},{\"id\":\"quantity\",\"concept\":\"quantity of contained objects\"},{\"id\":\"nature\",\"concept\":\"nature of contained objects\"},{\"id\":\"manner\",\"concept\":\"manner of manipulation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"cavity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"cavity\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"contents\",\"target\":\"fill\",\"relation\":\"MODIFIES\"},{\"source\":\"fill\",\"target\":\"contained\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"surfaces\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"contained\",\"target\":\"shake\",\"relation\":\"AFFORDS\"},{\"source\":\"contained\",\"target\":\"tap\",\"relation\":\"AFFORDS\"},{\"source\":\"shake\",\"target\":\"collide\",\"relation\":\"RESULTS_IN\"},{\"source\":\"tap\",\"target\":\"collide\",\"relation\":\"RESULTS_IN\"},{\"source\":\"collide\",\"target\":\"sound\",\"relation\":\"RESULTS_IN\"},{\"source\":\"nature\",\"target\":\"sound\",\"relation\":\"MODIFIES\"},{\"source\":\"quantity\",\"target\":\"sound\",\"relation\":\"MODIFIES\"},{\"source\":\"manner\",\"target\":\"sound\",\"relation\":\"MODIFIES\"},{\"source\":\"sound\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

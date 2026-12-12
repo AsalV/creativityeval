@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_31_20261207-031100.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Key Holder",
+      "explanation": "The humble shoe, once relegated to the confines of the foot, can be ingeniously repurposed to serve a novel function as a holder of keys, thereby liberating the erstwhile key holder from the drudgery of its mundane task. By affixing the shoe to a sturdy wall or a conveniently situated hook, an enterprising individual can create a unique and functional repository for not only keys, but also other sundry items such as bags, pouches, or various other accessories that might otherwise clutter the surrounding environs. As the shoe, now transformed into a makeshift container, assumes its new role, it provides a clever and space-efficient solution for organizing one's personal effects, thereby imbuing the surrounding space with a sense of tidiness and order.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Key Holder\"},\n    {\"id\": \"affixed_to_wall\", \"concept\": \"Affixed to wall\"},\n    {\"id\": \"affixed_to_hook\", \"concept\": \"Affixed to hook\"},\n    {\"id\": \"container\", \"concept\": \"Container\"},\n    {\"id\": \"space_efficiency\", \"concept\": \"Space efficiency\"},\n    {\"id\": \"organization\", \"concept\": \"Organization\"},\n    {\"id\": \"tidiness\", \"concept\": \"Tidiness\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"affixed_to_wall\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"affixed_to_hook\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"affixed_to_wall\", \"target\": \"container\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"affixed_to_hook\", \"target\": \"container\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"container\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"container\", \"target\": \"space_efficiency\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"space_efficiency\", \"target\": \"organization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"organization\", \"target\": \"tidiness\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

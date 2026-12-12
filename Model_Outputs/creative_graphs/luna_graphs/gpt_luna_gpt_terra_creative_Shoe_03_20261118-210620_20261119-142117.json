@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_terra_creative_Shoe_03_20261118-210620.json",
+  "object": "Shoe",
+  "generator_model": "gpt_terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "Place the shoe snugly beneath the bottom edge of a door to keep it from swinging shut.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"p1\",\"concept\":\"Positioned snugly beneath the bottom edge of a door\"},{\"id\":\"a1\",\"concept\":\"Blocks the door's swinging motion\"},{\"id\":\"use\",\"concept\":\"Keep the door from swinging shut\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency Plant Pot",
+      "explanation": "Fill the shoe with soil, poke small drainage holes in the sole if possible, and use it as a quirky container for a small plant.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"n1\",\"concept\":\"Hollow interior\"},{\"id\":\"n2\",\"concept\":\"Fill shoe with soil\"},{\"id\":\"n3\",\"concept\":\"Soil contained in shoe\"},{\"id\":\"n4\",\"concept\":\"Poke holes in sole\"},{\"id\":\"n5\",\"concept\":\"Drainage holes in sole\"},{\"id\":\"n6\",\"concept\":\"Place small plant in soil\"},{\"id\":\"use\",\"concept\":\"Contain a small plant as an emergency plant pot\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "Set a heavy shoe at the end of a row of books to help keep them upright on a shelf.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"heavy\",\"concept\":\"heavy mass\"},{\"id\":\"positioned\",\"concept\":\"positioned at the end of a row of books\"},{\"id\":\"support\",\"concept\":\"keeps books upright\"},{\"id\":\"use\",\"concept\":\"Bookend\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heavy\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heavy\",\"target\":\"positioned\",\"relation\":\"AFFORDS\"},{\"source\":\"positioned\",\"target\":\"support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Hidden Storage Container",
+      "explanation": "Store small items such as spare keys, notes, or coins inside an old shoe and place it somewhere inconspicuous.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"p1\",\"concept\":\"Interior cavity\"},{\"id\":\"a1\",\"concept\":\"Store small items\"},{\"id\":\"s1\",\"concept\":\"Small items inside shoe\"},{\"id\":\"a2\",\"concept\":\"Place shoe\"},{\"id\":\"p2\",\"concept\":\"Low-visibility location\"},{\"id\":\"use\",\"concept\":\"Hidden Storage Container\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"p2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Improvised Scoop",
+      "explanation": "A clean shoe can be used to scoop loose materials like sand, pet food, birdseed, or dry leaves.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"clean\",\"concept\":\"clean\"},{\"id\":\"scoop_action\",\"concept\":\"scooping loose materials\"},{\"id\":\"use\",\"concept\":\"Improvised Scoop\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"scoop_action\",\"relation\":\"AFFORDS\"},{\"source\":\"scoop_action\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sound Amplifier for a Phone",
+      "explanation": "Place a phone with its speaker facing into the opening of a shoe; the hollow interior can direct and slightly amplify the sound.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Amplify phone sound\"},{\"id\":\"n1\",\"concept\":\"Opening\"},{\"id\":\"n2\",\"concept\":\"Phone speaker facing into opening\"},{\"id\":\"n3\",\"concept\":\"Hollow interior\"},{\"id\":\"n4\",\"concept\":\"Sound entering hollow interior\"},{\"id\":\"n5\",\"concept\":\"Sound direction\"},{\"id\":\"n6\",\"concept\":\"Sound amplification\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"MODIFIES\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Draft Blocker",
+      "explanation": "Lay one or more shoes along the gap beneath a door to reduce cold air, dust, or light entering a room.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Draft Blocker\"},{\"id\":\"n1\",\"concept\":\"Door gap\"},{\"id\":\"n2\",\"concept\":\"Laying shoe along door gap\"},{\"id\":\"n3\",\"concept\":\"Reduced entry of cold air, dust, and light\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n1\",\"relation\":\"MODIFIES\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pet Toy Holder",
+      "explanation": "Put a durable chew toy or treats inside an old shoe to create a simple enrichment object for a dog, if the pet is supervised.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"n1\",\"concept\":\"Interior cavity\"},{\"id\":\"n2\",\"concept\":\"Placing a chew toy or treats inside the shoe\"},{\"id\":\"n3\",\"concept\":\"Enrichment object\"},{\"id\":\"use\",\"concept\":\"Pet Toy Holder\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary Hammer Substitute",
+      "explanation": "Use the heel or sole of a sturdy shoe to gently tap lightweight objects into place when a real hammer is unavailable.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"p1\",\"concept\":\"Sturdy construction\"},{\"id\":\"p2\",\"concept\":\"Heel\"},{\"id\":\"p3\",\"concept\":\"Sole\"},{\"id\":\"a1\",\"concept\":\"Gently tap lightweight objects\"},{\"id\":\"s1\",\"concept\":\"Objects in place\"},{\"id\":\"use\",\"concept\":\"Tap lightweight objects into place\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p3\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bird Feeder",
+      "explanation": "Secure an old shoe outdoors, fill it with birdseed, and position it so birds can perch on the edges while feeding.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Bird Feeder\"},{\"id\":\"secure\",\"concept\":\"Securing outdoors\"},{\"id\":\"secured\",\"concept\":\"Outdoor secured position\"},{\"id\":\"fill\",\"concept\":\"Filling with birdseed\"},{\"id\":\"contains\",\"concept\":\"Birdseed containment\"},{\"id\":\"edges\",\"concept\":\"Edge surfaces\"},{\"id\":\"perch\",\"concept\":\"Bird perching\"},{\"id\":\"feed\",\"concept\":\"Bird feeding\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"secure\",\"relation\":\"AFFORDS\"},{\"source\":\"secure\",\"target\":\"secured\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"contains\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"edges\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"edges\",\"target\":\"perch\",\"relation\":\"AFFORDS\"},{\"source\":\"perch\",\"target\":\"feed\",\"relation\":\"RESULTS_IN\"},{\"source\":\"feed\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

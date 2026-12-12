@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_18_20261207-030325.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Improvised dustpan",
+      "explanation": "Turn the shoe into an improvised dustpan by using its flexible sole or its broader toe section as a small scooping and guiding surface. Press the edge of the sole or toe gently against the floor, then push small piles of dirt, sand, or other loose debris along the surface and toward a container. The shoe can help gather the scattered material and direct it into the container, much as a dustpan would, although its usefulness is best suited to relatively small amounts of debris.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Improvised dustpan\"},{\"id\":\"flexible_sole\",\"concept\":\"flexible sole\"},{\"id\":\"broad_toe\",\"concept\":\"broader toe section\"},{\"id\":\"sole_edge\",\"concept\":\"sole edge\"},{\"id\":\"toe_edge\",\"concept\":\"toe edge\"},{\"id\":\"scooping_surface\",\"concept\":\"scooping surface\"},{\"id\":\"guiding_surface\",\"concept\":\"guiding surface\"},{\"id\":\"press_edge\",\"concept\":\"pressing an edge against the floor\"},{\"id\":\"push_debris\",\"concept\":\"pushing loose debris along the surface\"},{\"id\":\"gather_debris\",\"concept\":\"gathering scattered debris\"},{\"id\":\"direct_to_container\",\"concept\":\"directing debris into a container\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flexible_sole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"broad_toe\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"sole_edge\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"toe_edge\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flexible_sole\",\"target\":\"scooping_surface\",\"relation\":\"AFFORDS\"},{\"source\":\"broad_toe\",\"target\":\"guiding_surface\",\"relation\":\"AFFORDS\"},{\"source\":\"sole_edge\",\"target\":\"press_edge\",\"relation\":\"AFFORDS\"},{\"source\":\"toe_edge\",\"target\":\"press_edge\",\"relation\":\"AFFORDS\"},{\"source\":\"press_edge\",\"target\":\"push_debris\",\"relation\":\"AFFORDS\"},{\"source\":\"scooping_surface\",\"target\":\"push_debris\",\"relation\":\"AFFORDS\"},{\"source\":\"guiding_surface\",\"target\":\"push_debris\",\"relation\":\"AFFORDS\"},{\"source\":\"push_debris\",\"target\":\"gather_debris\",\"relation\":\"RESULTS_IN\"},{\"source\":\"gather_debris\",\"target\":\"direct_to_container\",\"relation\":\"RESULTS_IN\"},{\"source\":\"direct_to_container\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_39_20261207-025820.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Ground stabilizer",
+      "explanation": "Bricks can be used as ground stabilizers in areas where erosion or shifting soil has made the surface less secure. Their weight provides a steady downward force that helps hold the ground in place and weighs down loose or vulnerable sections of soil. By placing bricks on the affected surface, they can provide a heavy, stable presence that contributes to keeping the ground from moving as easily.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Ground stabilizer\"},{\"id\":\"weight\",\"concept\":\"Weight\"},{\"id\":\"placement\",\"concept\":\"Placement on affected surface\"},{\"id\":\"contact\",\"concept\":\"Brick-ground contact\"},{\"id\":\"downward_force\",\"concept\":\"Downward force\"},{\"id\":\"holding_ground\",\"concept\":\"Holding ground in place\"},{\"id\":\"reduced_movement\",\"concept\":\"Reduced ground movement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"contact\",\"relation\":\"RESULTS_IN\"},{\"source\":\"weight\",\"target\":\"downward_force\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contact\",\"target\":\"downward_force\",\"relation\":\"MODIFIES\"},{\"source\":\"downward_force\",\"target\":\"holding_ground\",\"relation\":\"AFFORDS\"},{\"source\":\"holding_ground\",\"target\":\"reduced_movement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_movement\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

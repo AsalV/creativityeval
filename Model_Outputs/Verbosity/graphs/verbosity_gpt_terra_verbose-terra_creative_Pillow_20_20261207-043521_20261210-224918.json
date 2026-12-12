@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_20_20261207-043521.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Indoor fort building block",
+      "explanation": "Pillows can be used as flexible, soft building materials when creating an indoor blanket fort or a comfortable play space. Arrange them around the edges of the area to form cushioned walls, stack or position them to help support a roof made from blankets, and place them on the floor to create a softer surface for sitting, playing, or relaxing inside the fort.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Indoor fort building block\"},{\"id\":\"flexible\",\"concept\":\"flexibility\"},{\"id\":\"soft\",\"concept\":\"softness\"},{\"id\":\"arrange_edges\",\"concept\":\"arranging pillows around area edges\"},{\"id\":\"cushioned_walls\",\"concept\":\"cushioned walls\"},{\"id\":\"stack_position\",\"concept\":\"stacking or positioning pillows\"},{\"id\":\"roof_support\",\"concept\":\"support for a blanket roof\"},{\"id\":\"place_floor\",\"concept\":\"placing pillows on the floor\"},{\"id\":\"soft_floor\",\"concept\":\"softer floor surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flexible\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"soft\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flexible\",\"target\":\"arrange_edges\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange_edges\",\"target\":\"cushioned_walls\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flexible\",\"target\":\"stack_position\",\"relation\":\"AFFORDS\"},{\"source\":\"stack_position\",\"target\":\"roof_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soft\",\"target\":\"place_floor\",\"relation\":\"AFFORDS\"},{\"source\":\"place_floor\",\"target\":\"soft_floor\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cushioned_walls\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"roof_support\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soft_floor\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

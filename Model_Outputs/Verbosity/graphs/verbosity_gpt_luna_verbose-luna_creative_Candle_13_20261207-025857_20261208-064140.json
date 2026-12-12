@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_13_20261207-025857.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bottle or jar stopper",
+      "explanation": "For short-term storage, melted candle wax can be used to help seal a bottle or jar. First, place a cork or cap securely over the opening. Then drip the melted wax around the outside edge where the cork or cap meets the container, allowing the wax to build up into a continuous coating. Once it cools and hardens, this layer forms a simple moisture-resistant seal around the closure, helping protect the contents during temporary storage.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Sealing a bottle or jar for temporary storage\"},{\"id\":\"wax\",\"concept\":\"Melted candle wax\"},{\"id\":\"closure\",\"concept\":\"Cork or cap securely covering the opening\"},{\"id\":\"dripping\",\"concept\":\"Dripping wax around the closure-container edge\"},{\"id\":\"coating\",\"concept\":\"Continuous wax coating around the closure\"},{\"id\":\"hardening\",\"concept\":\"Cooling and hardening of the wax\"},{\"id\":\"layer\",\"concept\":\"Hardened wax layer around the closure\"},{\"id\":\"moisture_resistance\",\"concept\":\"Moisture resistance\"},{\"id\":\"protection\",\"concept\":\"Protecting contents during temporary storage\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"dripping\",\"relation\":\"AFFORDS\"},{\"source\":\"closure\",\"target\":\"dripping\",\"relation\":\"AFFORDS\"},{\"source\":\"dripping\",\"target\":\"coating\",\"relation\":\"RESULTS_IN\"},{\"source\":\"coating\",\"target\":\"hardening\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hardening\",\"target\":\"layer\",\"relation\":\"RESULTS_IN\"},{\"source\":\"layer\",\"target\":\"moisture_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"moisture_resistance\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"use\",\"target\":\"protection\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

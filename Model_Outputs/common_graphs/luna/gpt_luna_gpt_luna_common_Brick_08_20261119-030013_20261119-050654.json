@@ -1,0 +1,57 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Brick_08_20261119-030013.json",
+  "object": "Brick",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building walls",
+      "explanation": "Bricks are stacked in overlapping courses and joined with mortar to form strong, durable walls for houses, buildings, and other structures.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Building walls\"},{\"id\":\"n1\",\"concept\":\"stacking in overlapping courses\"},{\"id\":\"n2\",\"concept\":\"joining with mortar\"},{\"id\":\"n3\",\"concept\":\"wall formation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Constructing foundations",
+      "explanation": "Bricks can be laid below or near ground level to create supporting foundation walls that distribute the weight of a structure into the soil.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"n1\",\"concept\":\"Placement below or near ground level\"},{\"id\":\"n2\",\"concept\":\"Foundation wall\"},{\"id\":\"n3\",\"concept\":\"Distribution of structure weight into soil\"},{\"id\":\"use\",\"concept\":\"Constructing foundations\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Making chimneys and fireplaces",
+      "explanation": "Heat-resistant bricks are arranged to contain fire and direct smoke and hot gases safely away from an interior space.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"p1\",\"concept\":\"heat resistance\"},{\"id\":\"a1\",\"concept\":\"arrangement of bricks\"},{\"id\":\"s1\",\"concept\":\"fire containment\"},{\"id\":\"a2\",\"concept\":\"direction of smoke and hot gases\"},{\"id\":\"s2\",\"concept\":\"smoke and hot gases away from interior space\"},{\"id\":\"use\",\"concept\":\"making chimneys and fireplaces\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"s2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Building pavements and walkways",
+      "explanation": "Bricks are placed closely together on a prepared base to create durable walking surfaces, driveways, patios, and roads.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"n1\",\"concept\":\"placement on a prepared base\"},{\"id\":\"n2\",\"concept\":\"close spacing\"},{\"id\":\"n3\",\"concept\":\"durable walking surface\"},{\"id\":\"use\",\"concept\":\"Building pavements and walkways\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Constructing garden walls and landscaping features",
+      "explanation": "Bricks are stacked or arranged to create retaining walls, raised garden beds, borders, steps, and decorative outdoor structures.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Constructing garden walls and landscaping features\"},{\"id\":\"stack_arrange\",\"concept\":\"Stacking or arranging bricks\"},{\"id\":\"retaining_walls\",\"concept\":\"Retaining walls\"},{\"id\":\"raised_garden_beds\",\"concept\":\"Raised garden beds\"},{\"id\":\"borders\",\"concept\":\"Borders\"},{\"id\":\"steps\",\"concept\":\"Steps\"},{\"id\":\"decorative_outdoor_structures\",\"concept\":\"Decorative outdoor structures\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"stack_arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"stack_arrange\",\"target\":\"retaining_walls\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stack_arrange\",\"target\":\"raised_garden_beds\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stack_arrange\",\"target\":\"borders\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stack_arrange\",\"target\":\"steps\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stack_arrange\",\"target\":\"decorative_outdoor_structures\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stack_arrange\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Providing thermal mass",
+      "explanation": "Brick absorbs heat slowly and releases it gradually, helping moderate temperature changes in buildings, fireplaces, and masonry heaters.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Providing thermal mass\"},{\"id\":\"p1\",\"concept\":\"Slow heat absorption\"},{\"id\":\"p2\",\"concept\":\"Gradual heat release\"},{\"id\":\"o1\",\"concept\":\"Moderated temperature changes\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p2\",\"target\":\"o1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"o1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Serving as a doorstop or paperweight",
+      "explanation": "The brick's weight keeps a door from closing or holds papers and other lightweight objects in place.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"use\",\"concept\":\"serving as a doorstop or paperweight\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"weight\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Supporting or leveling objects",
+      "explanation": "Bricks can be placed beneath equipment, furniture, or materials to raise them, stabilize them, or create a temporary level surface.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Supporting or leveling objects\"},{\"id\":\"p1\",\"concept\":\"solid structure\"},{\"id\":\"a1\",\"concept\":\"placement beneath objects\"},{\"id\":\"a2\",\"concept\":\"raising objects\"},{\"id\":\"a3\",\"concept\":\"stabilizing objects\"},{\"id\":\"a4\",\"concept\":\"creating a temporary level surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a1\",\"target\":\"a3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a1\",\"target\":\"a4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

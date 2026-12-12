@@ -1,0 +1,45 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Shoe_17_20261118-210117.json",
+  "object": "Shoe",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Protection",
+      "explanation": "A shoe protects the foot from rough or sharp objects on the ground by providing a barrier between the foot and the ground, thus preventing injuries.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Protection\"},\n    {\"id\": \"barrier\", \"concept\": \"Barrier\"},\n    {\"id\": \"separation\", \"concept\": \"Separation between foot and ground\"},\n    {\"id\": \"prevention\", \"concept\": \"Prevention of injuries\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"barrier\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"barrier\", \"target\": \"separation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"separation\", \"target\": \"prevention\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevention\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Comfort",
+      "explanation": "A shoe provides comfort to the foot by cushioning the impact of each step, providing arch support, and fitting snugly around the foot to prevent blisters and discomfort.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"impact_reduction\", \"concept\": \"Impact Reduction\"},\n    {\"id\": \"arch_support\", \"concept\": \"Arch Support\"},\n    {\"id\": \"snug_fit\", \"concept\": \"Snug Fit\"},\n    {\"id\": \"blister_prevention\", \"concept\": \"Blister Prevention\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"use\", \"concept\": \"Comfort\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"impact_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"arch_support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"snug_fit\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"snug_fit\", \"target\": \"blister_prevention\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"impact_reduction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"arch_support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"blister_prevention\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Traction",
+      "explanation": "A shoe provides traction by having a sole with a texture or pattern that grips the ground, preventing slipping and falling on various surfaces.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Traction\"},\n    {\"id\": \"sole\", \"concept\": \"Sole\"},\n    {\"id\": \"texture_or_pattern\", \"concept\": \"Texture or Pattern\"},\n    {\"id\": \"gripping_ground\", \"concept\": \"Gripping Ground\"},\n    {\"id\": \"preventing_slipping\", \"concept\": \"Preventing Slipping\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sole\", \"target\": \"texture_or_pattern\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"texture_or_pattern\", \"target\": \"gripping_ground\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"gripping_ground\", \"target\": \"preventing_slipping\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"preventing_slipping\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Style or Fashion",
+      "explanation": "A shoe is used as a fashion accessory to enhance the appearance of an outfit, with various designs, colors, and styles available to suit different tastes and occasions.",
+      "reply": "{\"nodes\": [{\"id\": \"obj\", \"concept\": \"Shoe\"}, {\"id\": \"use\", \"concept\": \"Style or Fashion\"}, {\"id\": \"design\", \"concept\": \"designs\"}, {\"id\": \"color\", \"concept\": \"colors\"}, {\"id\": \"style\", \"concept\": \"styles\"}, {\"id\": \"appearance\", \"concept\": \"appearance\"}], \"edges\": [{\"source\": \"obj\", \"target\": \"design\", \"relation\": \"HAS_PROPERTY\"}, {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"}, {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"}, {\"source\": \"design\", \"target\": \"appearance\", \"relation\": \"MODIFIES\"}, {\"source\": \"color\", \"target\": \"appearance\", \"relation\": \"MODIFIES\"}, {\"source\": \"style\", \"target\": \"appearance\", \"relation\": \"MODIFIES\"}, {\"source\": \"appearance\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Support for Activities",
+      "explanation": "Specialized shoes are designed to support specific activities, such as running, hiking, or dancing, by providing features like stability, cushioning, or ankle support that are tailored to the demands of the activity.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"cushioning\", \"concept\": \"cushioning\"},\n    {\"id\": \"ankle_support\", \"concept\": \"ankle support\"},\n    {\"id\": \"activity_demands\", \"concept\": \"activity demands\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"use\", \"concept\": \"Support for Activities\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"ankle_support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"activity_demands\", \"target\": \"support\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"stability\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cushioning\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"ankle_support\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Orthotics or Corrective Support",
+      "explanation": "Some shoes are designed to provide corrective support or accommodate orthotics, helping to alleviate issues like flat feet, high arches, or other foot problems by providing additional support or correction.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Orthotics or Corrective Support\"},\n    {\"id\": \"support\", \"concept\": \"additional support\"},\n    {\"id\": \"correction\", \"concept\": \"correction\"},\n    {\"id\": \"design\", \"concept\": \"design for orthotics or corrective support\"},\n    {\"id\": \"accommodation\", \"concept\": \"accommodation for orthotics\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"design\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"design\", \"target\": \"accommodation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"accommodation\", \"target\": \"support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"accommodation\", \"target\": \"correction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"correction\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

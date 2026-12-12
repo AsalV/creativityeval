@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_creative_Magnet_03_20261118-210754.json",
+  "object": "Magnet",
+  "generator_model": "gpt_terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Hidden key holder",
+      "explanation": "Attach a strong magnet to a spare key and place it beneath a metal surface such as a steel railing or vehicle frame, where it stays concealed but accessible.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Hidden key holder\"},{\"id\":\"magnetic_force\",\"concept\":\"magnetic attraction\"},{\"id\":\"key_attachment\",\"concept\":\"attachment to a spare key\"},{\"id\":\"metal_attachment\",\"concept\":\"magnetic attachment to a metal surface\"},{\"id\":\"beneath_position\",\"concept\":\"position beneath a metal surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_force\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_force\",\"target\":\"key_attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"key_attachment\",\"target\":\"metal_attachment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"metal_attachment\",\"target\":\"beneath_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"beneath_position\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paperclip pickup tool",
+      "explanation": "Move a magnet near scattered paperclips, pins, or staples to collect them quickly without picking up each item individually.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"paperclip pickup tool\"},{\"id\":\"magnetic_field\",\"concept\":\"magnetic field\"},{\"id\":\"move_near\",\"concept\":\"move near scattered paperclips, pins, or staples\"},{\"id\":\"attraction\",\"concept\":\"attraction of paperclips, pins, or staples\"},{\"id\":\"collection\",\"concept\":\"collection of paperclips, pins, or staples\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_field\",\"target\":\"move_near\",\"relation\":\"AFFORDS\"},{\"source\":\"move_near\",\"target\":\"attraction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"attraction\",\"target\":\"collection\",\"relation\":\"RESULTS_IN\"},{\"source\":\"collection\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic screw holder",
+      "explanation": "Keep a magnet on a workbench or wristband to hold screws, nuts, and drill bits so they do not roll away during repairs.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic screw holder\"},{\"id\":\"p1\",\"concept\":\"magnetic attraction\"},{\"id\":\"a1\",\"concept\":\"holding screws, nuts, and drill bits\"},{\"id\":\"s1\",\"concept\":\"screws, nuts, and drill bits remaining in place\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cable organizer",
+      "explanation": "Glue small magnets to charging cables and attach matching metal washers to a desk or wall, allowing cables to snap into neat storage positions.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Cable organizer\"},{\"id\":\"n1\",\"concept\":\"magnetic attraction\"},{\"id\":\"n2\",\"concept\":\"gluing magnets to charging cables\"},{\"id\":\"n3\",\"concept\":\"magnets fixed to charging cables\"},{\"id\":\"n4\",\"concept\":\"attaching metal washers to a desk or wall\"},{\"id\":\"n5\",\"concept\":\"metal washer surface\"},{\"id\":\"n6\",\"concept\":\"magnetic snapping to metal washers\"},{\"id\":\"n7\",\"concept\":\"charging cables held in storage positions\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"MODIFIES\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n7\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Refrigerator message display",
+      "explanation": "Use magnets to hold notes, recipes, artwork, shopping lists, or calendars on a metal refrigerator door.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Refrigerator message display\"},{\"id\":\"metal_door\",\"concept\":\"metal refrigerator door\"},{\"id\":\"magnetic_attraction\",\"concept\":\"magnetic attraction\"},{\"id\":\"holding\",\"concept\":\"holding notes, recipes, artwork, shopping lists, or calendars\"},{\"id\":\"displayed_items\",\"concept\":\"notes, recipes, artwork, shopping lists, or calendars\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_attraction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_attraction\",\"target\":\"metal_door\",\"relation\":\"AFFORDS\"},{\"source\":\"metal_door\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"holding\",\"target\":\"displayed_items\",\"relation\":\"RESULTS_IN\"},{\"source\":\"displayed_items\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY bottle opener mount",
+      "explanation": "Mount a bottle opener on a magnetic surface and place a strong magnet beneath it to catch metal bottle caps after they are removed.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"DIY bottle opener mount\"},{\"id\":\"n1\",\"concept\":\"magnetic surface\"},{\"id\":\"n2\",\"concept\":\"mounting a bottle opener\"},{\"id\":\"n3\",\"concept\":\"strong magnetic force\"},{\"id\":\"n4\",\"concept\":\"attracting metal bottle caps\"},{\"id\":\"n5\",\"concept\":\"catching removed bottle caps\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stud finder alternative",
+      "explanation": "Slide a small magnet slowly across a wall to locate the screws or nails fastening drywall to wooden studs, helping identify likely stud locations.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Stud finder alternative\"},{\"id\":\"n1\",\"concept\":\"magnetic attraction\"},{\"id\":\"n2\",\"concept\":\"sliding across a wall\"},{\"id\":\"n3\",\"concept\":\"locating screws or nails\"},{\"id\":\"n4\",\"concept\":\"identifying likely stud locations\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic bookmark",
+      "explanation": "Fold two small magnets into opposite sides of a paper or fabric strip so it clamps gently over a book page and stays in place.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"magnetic bookmark\"},{\"id\":\"n1\",\"concept\":\"magnetic attraction\"},{\"id\":\"n2\",\"concept\":\"magnets on opposite sides of a paper or fabric strip\"},{\"id\":\"n3\",\"concept\":\"clamping over a book page\"},{\"id\":\"n4\",\"concept\":\"remaining in place on the book page\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary tool retrieval",
+      "explanation": "Tie a magnet to a string or extend it on a rod to retrieve dropped metal objects from narrow gaps, drains, or behind furniture.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Temporary tool retrieval\"},{\"id\":\"magnetic_attraction\",\"concept\":\"magnetic attraction to metal objects\"},{\"id\":\"string_or_rod_attachment\",\"concept\":\"magnet tied to a string or extended on a rod\"},{\"id\":\"extended_reach\",\"concept\":\"reach into narrow gaps, drains, or behind furniture\"},{\"id\":\"metal_object_attachment\",\"concept\":\"metal object held by the magnet\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_attraction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"string_or_rod_attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"string_or_rod_attachment\",\"target\":\"extended_reach\",\"relation\":\"RESULTS_IN\"},{\"source\":\"extended_reach\",\"target\":\"metal_object_attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"magnetic_attraction\",\"target\":\"metal_object_attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"metal_object_attachment\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic plant label",
+      "explanation": "Attach a magnet to a waterproof plant label and place it on a metal shelf, planter stand, or refrigerator near seedlings for movable garden identification.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"movable garden identification\"},{\"id\":\"n1\",\"concept\":\"attachment to a waterproof plant label\"},{\"id\":\"n2\",\"concept\":\"placement on a metal shelf, planter stand, or refrigerator near seedlings\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

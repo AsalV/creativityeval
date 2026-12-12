@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_28_20261207-030117.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Stud finder alternative",
+      "explanation": "Move a small magnet slowly across the surface of the wall, paying attention to the spots where it is attracted to the metal screws or nails used to fasten the drywall to the wooden studs behind it. By locating these fasteners, you can identify their likely positions and use them as indicators of where the underlying studs are located.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Stud finder alternative\"},{\"id\":\"p1\",\"concept\":\"magnetic attraction to metal\"},{\"id\":\"a1\",\"concept\":\"slow movement across the wall surface\"},{\"id\":\"s1\",\"concept\":\"attraction at metal fastener positions\"},{\"id\":\"s2\",\"concept\":\"fastener locations\"},{\"id\":\"s3\",\"concept\":\"wooden stud positions\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s2\",\"target\":\"s3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

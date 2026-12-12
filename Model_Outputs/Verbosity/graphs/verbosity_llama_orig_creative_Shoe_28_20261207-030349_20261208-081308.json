@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_28_20261207-030349.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Water Scoop",
+      "explanation": "Use a waterproof shoe or boot to scoop and move water from a puddle, bucket, or small flooded area.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"water_containment\", \"concept\": \"Water Containment\"},\n    {\"id\": \"scooping_action\", \"concept\": \"Scooping Action\"},\n    {\"id\": \"water_movement\", \"concept\": \"Water Movement\"},\n    {\"id\": \"use\", \"concept\": \"Water Scoop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"water_containment\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"water_containment\", \"target\": \"scooping_action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping_action\", \"target\": \"water_movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"water_movement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

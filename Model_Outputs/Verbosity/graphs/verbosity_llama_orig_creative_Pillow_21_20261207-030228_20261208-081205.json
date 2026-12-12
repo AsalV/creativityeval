@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_21_20261207-030228.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Movie Night Backrest",
+      "explanation": "Prop several pillows against a wall to turn the floor into a comfortable temporary lounge area.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Movie Night Backrest\"},\n    {\"id\": \"prop\", \"concept\": \"Propping\"},\n    {\"id\": \"wall\", \"concept\": \"Wall\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"lounge_area\", \"concept\": \"Temporary Lounge Area\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"prop\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"prop\", \"target\": \"support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wall\", \"target\": \"support\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"support\", \"target\": \"lounge_area\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lounge_area\", \"target\": \"comfort\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_17_20261207-043624.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pet toy dispenser",
+      "explanation": "Use a clean, durable shoe as a simple treat-dispensing enrichment toy by placing a few pet treats inside it. Position the shoe so that the pet can investigate the opening and work at getting the treats back out. The process of sniffing, pawing, nudging, and reaching into the shoe can give the pet an engaging activity while it attempts to retrieve the treats. This should be done under supervision to help ensure the pet uses the shoe safely while enjoying the enrichment.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Pet toy dispenser\"},{\"id\":\"clean\",\"concept\":\"Clean\"},{\"id\":\"durable\",\"concept\":\"Durable\"},{\"id\":\"opening\",\"concept\":\"Opening\"},{\"id\":\"place_treats\",\"concept\":\"Placing pet treats inside the shoe\"},{\"id\":\"treats_inside\",\"concept\":\"Pet treats inside the shoe\"},{\"id\":\"position_shoe\",\"concept\":\"Positioning the shoe for pet access\"},{\"id\":\"investigate_opening\",\"concept\":\"Pet investigating the opening\"},{\"id\":\"sniff\",\"concept\":\"Pet sniffing the shoe\"},{\"id\":\"paw\",\"concept\":\"Pet pawing the shoe\"},{\"id\":\"nudge\",\"concept\":\"Pet nudging the shoe\"},{\"id\":\"reach\",\"concept\":\"Pet reaching into the shoe\"},{\"id\":\"retrieve\",\"concept\":\"Pet retrieving the treats\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"durable\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"opening\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"place_treats\",\"relation\":\"AFFORDS\"},{\"source\":\"place_treats\",\"target\":\"treats_inside\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"position_shoe\",\"relation\":\"MODIFIES\"},{\"source\":\"position_shoe\",\"target\":\"investigate_opening\",\"relation\":\"AFFORDS\"},{\"source\":\"opening\",\"target\":\"investigate_opening\",\"relation\":\"AFFORDS\"},{\"source\":\"treats_inside\",\"target\":\"sniff\",\"relation\":\"AFFORDS\"},{\"source\":\"treats_inside\",\"target\":\"paw\",\"relation\":\"AFFORDS\"},{\"source\":\"treats_inside\",\"target\":\"nudge\",\"relation\":\"AFFORDS\"},{\"source\":\"treats_inside\",\"target\":\"reach\",\"relation\":\"AFFORDS\"},{\"source\":\"sniff\",\"target\":\"retrieve\",\"relation\":\"RESULTS_IN\"},{\"source\":\"paw\",\"target\":\"retrieve\",\"relation\":\"RESULTS_IN\"},{\"source\":\"nudge\",\"target\":\"retrieve\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reach\",\"target\":\"retrieve\",\"relation\":\"RESULTS_IN\"},{\"source\":\"retrieve\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

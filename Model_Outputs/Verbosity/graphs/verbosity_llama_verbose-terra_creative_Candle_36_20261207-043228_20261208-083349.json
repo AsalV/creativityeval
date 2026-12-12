@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_36_20261207-043228.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Draft detector",
+      "explanation": "A lit candle can serve as a simple way to notice drafts or possible air leaks within a room. Because the flame is sensitive to moving air, even a small current can cause it to flicker, bend, sway, or dance rather than burn in a steady, upright manner. By observing how the flame behaves in different areas, it is possible to identify locations where air movement may be entering or passing through the room.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"sensitivity_to_air\", \"concept\": \"Sensitivity to moving air\"},\n    {\"id\": \"flicker\", \"concept\": \"Flicker\"},\n    {\"id\": \"air_movement\", \"concept\": \"Air movement\"},\n    {\"id\": \"use\", \"concept\": \"Draft detector\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flame\", \"target\": \"sensitivity_to_air\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sensitivity_to_air\", \"target\": \"flicker\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"flicker\", \"target\": \"air_movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"air_movement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

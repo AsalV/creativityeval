@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_16_20261207-031033.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Shoe-shaped door decoration",
+      "explanation": "To utilize a shoe as a novel door decoration, one may first embellish it with an array of creative and aesthetically pleasing materials, such as vibrant paints, an assortment of colorful fabrics, or an assortment of seasonal adornments, thereby transforming the shoe into a visually striking and unique piece. Subsequently, the shoe, now reimagined as a decorative entity, can be suspended from a door, where it serves as an unconventional and intriguing alternative to traditional wreaths or signs, adding a touch of whimsy and personality to the entrance.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Shoe-shaped door decoration\"},{\"id\":\"shape\",\"concept\":\"shoe-shaped form\"},{\"id\":\"paint_application\",\"concept\":\"paint application\"},{\"id\":\"surface_coloration\",\"concept\":\"surface coloration\"},{\"id\":\"fabric_attachment\",\"concept\":\"fabric attachment\"},{\"id\":\"adornment_attachment\",\"concept\":\"seasonal adornment attachment\"},{\"id\":\"door_suspension\",\"concept\":\"suspension from a door\"},{\"id\":\"door_position\",\"concept\":\"position on a door\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"shape\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"paint_application\",\"relation\":\"AFFORDS\"},{\"source\":\"paint_application\",\"target\":\"surface_coloration\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"fabric_attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"adornment_attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"door_suspension\",\"relation\":\"AFFORDS\"},{\"source\":\"door_suspension\",\"target\":\"door_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"shape\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"surface_coloration\",\"target\":\"use\",\"relation\":\"MODIFIES\"},{\"source\":\"fabric_attachment\",\"target\":\"use\",\"relation\":\"MODIFIES\"},{\"source\":\"adornment_attachment\",\"target\":\"use\",\"relation\":\"MODIFIES\"},{\"source\":\"door_position\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

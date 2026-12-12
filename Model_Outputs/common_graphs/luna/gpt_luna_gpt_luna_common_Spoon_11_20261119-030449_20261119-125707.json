@@ -1,0 +1,57 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Spoon_11_20261119-030449.json",
+  "object": "Spoon",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating food",
+      "explanation": "A spoon holds small portions of liquid, soft, or granular food so they can be lifted from a container and brought to the mouth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"p1\",\"concept\":\"Concave bowl\"},{\"id\":\"a1\",\"concept\":\"Holding small portions of liquid, soft, or granular food\"},{\"id\":\"a2\",\"concept\":\"Lifting food from a container\"},{\"id\":\"a3\",\"concept\":\"Bringing food to the mouth\"},{\"id\":\"use\",\"concept\":\"Eating food\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"a3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring beverages",
+      "explanation": "Moving a spoon through a drink creates motion that mixes ingredients such as sugar, milk, or flavoring evenly.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"n1\",\"concept\":\"Moving spoon through a drink\"},{\"id\":\"n2\",\"concept\":\"Motion in the drink\"},{\"id\":\"n3\",\"concept\":\"Evenly distributed ingredients\"},{\"id\":\"use\",\"concept\":\"Stirring beverages\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "Measuring spoons hold standardized amounts, allowing precise quantities of cooking, baking, or medicinal ingredients to be added.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"p1\",\"concept\":\"standardized capacity\"},{\"id\":\"a1\",\"concept\":\"holding ingredients\"},{\"id\":\"p2\",\"concept\":\"precise quantity\"},{\"id\":\"use\",\"concept\":\"Measuring ingredients\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"p2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Serving food",
+      "explanation": "A serving spoon transfers foods such as vegetables, rice, sauces, or desserts from a serving dish onto a plate.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Serving food\"},{\"id\":\"n1\",\"concept\":\"Transfers food\"},{\"id\":\"n2\",\"concept\":\"Food moves from a serving dish\"},{\"id\":\"n3\",\"concept\":\"Food moves onto a plate\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scooping ingredients",
+      "explanation": "The bowl-shaped end gathers small amounts of dry or wet ingredients and carries them to another container.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Scooping ingredients\"},{\"id\":\"n1\",\"concept\":\"Bowl-shaped end\"},{\"id\":\"n2\",\"concept\":\"Gathering ingredients\"},{\"id\":\"n3\",\"concept\":\"Carrying ingredients to another container\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tasting food while cooking",
+      "explanation": "A spoon takes a small sample from a pot or bowl so the cook can evaluate flavor, texture, and seasoning.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"take_sample\",\"concept\":\"Taking a small food sample\"},{\"id\":\"food_sample\",\"concept\":\"Small food sample\"},{\"id\":\"evaluate_flavor\",\"concept\":\"Evaluating flavor\"},{\"id\":\"evaluate_texture\",\"concept\":\"Evaluating texture\"},{\"id\":\"evaluate_seasoning\",\"concept\":\"Evaluating seasoning\"},{\"id\":\"use\",\"concept\":\"Tasting food while cooking\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"take_sample\",\"relation\":\"AFFORDS\"},{\"source\":\"take_sample\",\"target\":\"food_sample\",\"relation\":\"RESULTS_IN\"},{\"source\":\"food_sample\",\"target\":\"evaluate_flavor\",\"relation\":\"AFFORDS\"},{\"source\":\"food_sample\",\"target\":\"evaluate_texture\",\"relation\":\"AFFORDS\"},{\"source\":\"food_sample\",\"target\":\"evaluate_seasoning\",\"relation\":\"AFFORDS\"},{\"source\":\"evaluate_flavor\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"evaluate_texture\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"evaluate_seasoning\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Feeding infants or people who need assistance",
+      "explanation": "The shallow bowl delivers small, controlled portions of food while reducing spills and making it easier to control the amount offered.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Feeding infants or people who need assistance\"},{\"id\":\"n1\",\"concept\":\"Shallow bowl\"},{\"id\":\"n2\",\"concept\":\"Delivering small portions of food\"},{\"id\":\"n3\",\"concept\":\"Reducing food spills\"},{\"id\":\"n4\",\"concept\":\"Controlling the amount of food offered\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Eating soup or other liquids",
+      "explanation": "The curved bowl holds liquid securely while it is lifted and tilted toward the mouth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"bowl\",\"concept\":\"curved bowl\"},{\"id\":\"holds\",\"concept\":\"holds liquid securely\"},{\"id\":\"lifted\",\"concept\":\"lifted\"},{\"id\":\"tilted\",\"concept\":\"tilted toward the mouth\"},{\"id\":\"use\",\"concept\":\"Eating soup or other liquids\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"holds\",\"relation\":\"AFFORDS\"},{\"source\":\"holds\",\"target\":\"lifted\",\"relation\":\"AFFORDS\"},{\"source\":\"lifted\",\"target\":\"tilted\",\"relation\":\"AFFORDS\"},{\"source\":\"tilted\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

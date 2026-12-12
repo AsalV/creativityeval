@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Magnet_12_20261119-031117.json",
+  "object": "Magnet",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Compasses",
+      "explanation": "A magnetized needle aligns with Earth's magnetic field, causing one end to point approximately toward magnetic north and helping indicate direction.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"indicate direction\"},{\"id\":\"n1\",\"concept\":\"magnetization\"},{\"id\":\"n2\",\"concept\":\"alignment of a needle with Earth's magnetic field\"},{\"id\":\"n3\",\"concept\":\"one end pointing approximately toward magnetic north\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Refrigerator doors and cabinet latches",
+      "explanation": "A permanent magnet attracts a steel strip or plate in the door frame, holding the door closed while still allowing it to be pulled open.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"p1\",\"concept\":\"Permanent magnetism\"},{\"id\":\"a1\",\"concept\":\"Attracts steel strip or plate\"},{\"id\":\"s1\",\"concept\":\"Door held closed\"},{\"id\":\"a2\",\"concept\":\"Door pulled open\"},{\"id\":\"use\",\"concept\":\"Holding refrigerator doors and cabinet latches closed while allowing opening\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Speakers and headphones",
+      "explanation": "A magnet interacts with the changing magnetic field produced by an electric current in a coil, moving the attached diaphragm back and forth to create sound waves.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Create sound waves in speakers and headphones\"},{\"id\":\"n1\",\"concept\":\"Electric current in a coil\"},{\"id\":\"n2\",\"concept\":\"Changing magnetic field\"},{\"id\":\"n3\",\"concept\":\"Magnetic interaction\"},{\"id\":\"n4\",\"concept\":\"Back-and-forth diaphragm movement\"},{\"id\":\"n5\",\"concept\":\"Sound waves\"}],\"edges\":[{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Electric motors",
+      "explanation": "Magnetic forces between permanent magnets or electromagnets and current-carrying coils produce rotation, converting electrical energy into mechanical motion.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"magnetic_force\",\"concept\":\"magnetic force\"},{\"id\":\"current_carrying_coil\",\"concept\":\"current-carrying coil\"},{\"id\":\"rotation\",\"concept\":\"rotation\"},{\"id\":\"electrical_energy\",\"concept\":\"electrical energy\"},{\"id\":\"mechanical_motion\",\"concept\":\"mechanical motion\"},{\"id\":\"use\",\"concept\":\"Electric motors\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_force\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_force\",\"target\":\"current_carrying_coil\",\"relation\":\"MODIFIES\"},{\"source\":\"magnetic_force\",\"target\":\"rotation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"electrical_energy\",\"target\":\"rotation\",\"relation\":\"MODIFIES\"},{\"source\":\"rotation\",\"target\":\"mechanical_motion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mechanical_motion\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Electric generators",
+      "explanation": "Moving magnets near coils, or moving coils through a magnetic field, changes the magnetic flux and induces an electric current.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"magnetic_field\",\"concept\":\"magnetic field\"},{\"id\":\"moving_magnets\",\"concept\":\"moving magnets near coils\"},{\"id\":\"moving_coils\",\"concept\":\"moving coils through a magnetic field\"},{\"id\":\"changed_flux\",\"concept\":\"changed magnetic flux\"},{\"id\":\"use\",\"concept\":\"induce an electric current\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_field\",\"target\":\"moving_magnets\",\"relation\":\"AFFORDS\"},{\"source\":\"magnetic_field\",\"target\":\"moving_coils\",\"relation\":\"AFFORDS\"},{\"source\":\"moving_magnets\",\"target\":\"changed_flux\",\"relation\":\"RESULTS_IN\"},{\"source\":\"moving_coils\",\"target\":\"changed_flux\",\"relation\":\"RESULTS_IN\"},{\"source\":\"changed_flux\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic separation",
+      "explanation": "Magnets attract ferromagnetic materials such as iron and steel, allowing them to be separated from nonmagnetic materials in recycling, mining, and manufacturing.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"p1\",\"concept\":\"Attraction of ferromagnetic materials\"},{\"id\":\"a1\",\"concept\":\"Separation of ferromagnetic materials from nonmagnetic materials\"},{\"id\":\"use\",\"concept\":\"Magnetic separation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic lifting tools",
+      "explanation": "Strong permanent magnets or electromagnets attract and hold heavy ferrous objects such as steel sheets, pipes, and scrap metal for transport.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic lifting tools\"},{\"id\":\"p1\",\"concept\":\"strong magnetic field\"},{\"id\":\"p2\",\"concept\":\"permanent magnetism\"},{\"id\":\"p3\",\"concept\":\"electromagnetism\"},{\"id\":\"p4\",\"concept\":\"ferrous material\"},{\"id\":\"a1\",\"concept\":\"attracts ferrous objects\"},{\"id\":\"a2\",\"concept\":\"holds ferrous objects\"},{\"id\":\"o1\",\"concept\":\"heavy ferrous objects held for transport\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p3\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p4\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"o1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"o1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic storage devices",
+      "explanation": "Hard drives and magnetic tape store data by changing the orientation of tiny magnetic regions, with different orientations representing digital information.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"store data\"},{\"id\":\"n1\",\"concept\":\"magnetic force\"},{\"id\":\"n2\",\"concept\":\"changing the orientation of tiny magnetic regions\"},{\"id\":\"n3\",\"concept\":\"different orientations of tiny magnetic regions\"},{\"id\":\"n4\",\"concept\":\"representing digital information\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic resonance imaging",
+      "explanation": "MRI machines use a powerful magnetic field to align hydrogen nuclei in the body, then detect radio signals released as the nuclei return toward their original state.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"magnetic resonance imaging\"},{\"id\":\"n1\",\"concept\":\"powerful magnetic field\"},{\"id\":\"n2\",\"concept\":\"alignment of hydrogen nuclei in the body\"},{\"id\":\"n3\",\"concept\":\"return of hydrogen nuclei toward their original state\"},{\"id\":\"n4\",\"concept\":\"radio signal release\"},{\"id\":\"n5\",\"concept\":\"radio signal detection\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Electromagnetic relays and switches",
+      "explanation": "An electric current creates a magnetic field in a coil, which attracts an armature and opens or closes electrical contacts to control another circuit.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"current\",\"concept\":\"electric current\"},{\"id\":\"field\",\"concept\":\"magnetic field in a coil\"},{\"id\":\"attraction\",\"concept\":\"armature attraction\"},{\"id\":\"movement\",\"concept\":\"armature movement\"},{\"id\":\"contacts\",\"concept\":\"electrical contacts opening or closing\"},{\"id\":\"use\",\"concept\":\"control another circuit\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"current\",\"target\":\"field\",\"relation\":\"MODIFIES\"},{\"source\":\"field\",\"target\":\"attraction\",\"relation\":\"AFFORDS\"},{\"source\":\"attraction\",\"target\":\"movement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"movement\",\"target\":\"contacts\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contacts\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

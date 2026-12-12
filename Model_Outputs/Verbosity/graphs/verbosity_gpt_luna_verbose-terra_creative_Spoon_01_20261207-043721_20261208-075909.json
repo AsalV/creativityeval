@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_01_20261207-043721.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant label",
+      "explanation": "Write the name of the plant clearly along the handle of the spoon, using the handle as the visible label portion. Then press the rounded bowl end of the spoon down into the soil beside the plant. With the bowl anchored in the ground and the handle remaining above the surface, the spoon serves as a sturdy, durable marker that identifies the plant in the garden.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Plant label\"},{\"id\":\"n1\",\"concept\":\"Handle\"},{\"id\":\"n2\",\"concept\":\"Writing plant name\"},{\"id\":\"n3\",\"concept\":\"Plant name on handle\"},{\"id\":\"n4\",\"concept\":\"Rounded bowl\"},{\"id\":\"n5\",\"concept\":\"Pressing bowl into soil\"},{\"id\":\"n6\",\"concept\":\"Bowl anchored in ground\"},{\"id\":\"n7\",\"concept\":\"Handle above soil\"},{\"id\":\"n8\",\"concept\":\"Visible handle\"},{\"id\":\"n9\",\"concept\":\"Plant-identifying marker\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n7\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n7\",\"target\":\"n8\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n9\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"n9\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n8\",\"target\":\"n9\",\"relation\":\"AFFORDS\"},{\"source\":\"n9\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Magnet_10_20261207-030833.json",
+  "object": "Magnet",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic bookmark",
+      "explanation": "To create a most ingenious and effective magnetic bookmark, one need only fold a slender strip of either paper or fabric around two diminutive magnets, carefully positioning them such that they are drawn to one another through the intervening pages of the book, thereby securing the bookmark firmly in place and preventing it from slipping out or becoming dislodged, thus allowing the reader to mark their place with utmost precision and reliability.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"marking a place in a book\"},{\"id\":\"magnetic_force\",\"concept\":\"magnetic attraction\"},{\"id\":\"strip_folding\",\"concept\":\"folding a slender strip around two magnets\"},{\"id\":\"page_interposition\",\"concept\":\"book pages between magnets\"},{\"id\":\"magnet_positioning\",\"concept\":\"positioning magnets on opposite sides of pages\"},{\"id\":\"page_clamping\",\"concept\":\"clamping pages between magnets\"},{\"id\":\"bookmark_securing\",\"concept\":\"securing the bookmark in place\"},{\"id\":\"slip_prevention\",\"concept\":\"preventing bookmark displacement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_force\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"strip_folding\",\"target\":\"magnet_positioning\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnet_positioning\",\"target\":\"page_interposition\",\"relation\":\"MODIFIES\"},{\"source\":\"magnetic_force\",\"target\":\"page_clamping\",\"relation\":\"RESULTS_IN\"},{\"source\":\"page_interposition\",\"target\":\"page_clamping\",\"relation\":\"MODIFIES\"},{\"source\":\"page_clamping\",\"target\":\"bookmark_securing\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bookmark_securing\",\"target\":\"slip_prevention\",\"relation\":\"RESULTS_IN\"},{\"source\":\"slip_prevention\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

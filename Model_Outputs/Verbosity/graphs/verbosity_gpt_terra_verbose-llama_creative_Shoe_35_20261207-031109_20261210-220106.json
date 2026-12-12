@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_35_20261207-031109.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Photo Display",
+      "explanation": "A shoe, typically relegated to the confines of a pedestrian's foot, can be ingeniously reimagined as a captivating display for cherished photographs, thereby imbuing a mundane, everyday object with an unexpected aesthetic function. By affixing a selection of treasured images to either the interior or exterior surface of the shoe, utilizing a suitable adhesive to ensure a durable and lasting bond, the erstwhile footwear is transformed into a visually striking entity. Subsequently, the shoe, now a veritable cornucopia of memories, can be suspended from a wall, whereupon it assumes the role of a singular decorative piece, injecting a note of whimsy and personality into the surrounding environment, as the juxtaposition of the shoe's utilitarian origins and its novel function as a photo display serves to create a fascinating visual tension.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Photo Display\"},{\"id\":\"surface\",\"concept\":\"interior or exterior surface\"},{\"id\":\"affixing\",\"concept\":\"affixing photographs\"},{\"id\":\"adhesive_bonding\",\"concept\":\"adhesive bonding\"},{\"id\":\"attached_photographs\",\"concept\":\"photographs attached to shoe\"},{\"id\":\"durable_bond\",\"concept\":\"durable bond\"},{\"id\":\"suspending\",\"concept\":\"suspending from wall\"},{\"id\":\"wall_suspended_shoe\",\"concept\":\"shoe suspended from wall\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"surface\",\"target\":\"affixing\",\"relation\":\"AFFORDS\"},{\"source\":\"affixing\",\"target\":\"attached_photographs\",\"relation\":\"RESULTS_IN\"},{\"source\":\"adhesive_bonding\",\"target\":\"durable_bond\",\"relation\":\"RESULTS_IN\"},{\"source\":\"durable_bond\",\"target\":\"attached_photographs\",\"relation\":\"MODIFIES\"},{\"source\":\"attached_photographs\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"suspending\",\"relation\":\"AFFORDS\"},{\"source\":\"suspending\",\"target\":\"wall_suspended_shoe\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wall_suspended_shoe\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

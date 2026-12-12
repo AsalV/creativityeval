@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_12_20261207-025713.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Picnic-table paperweight",
+      "explanation": "Place the brick on top of napkins, the corners of a tablecloth, menus, or other lightweight outdoor decorations at a picnic table. Its weight helps hold these items in place and keeps them from being blown away by the wind.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Keep lightweight outdoor items from being blown away\"},{\"id\":\"n1\",\"concept\":\"Weight\"},{\"id\":\"n2\",\"concept\":\"Placing brick on lightweight outdoor items\"},{\"id\":\"n3\",\"concept\":\"Downward pressure on lightweight outdoor items\"},{\"id\":\"n4\",\"concept\":\"Holding lightweight outdoor items in place\"},{\"id\":\"n5\",\"concept\":\"Wind displacement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"MODIFIES\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

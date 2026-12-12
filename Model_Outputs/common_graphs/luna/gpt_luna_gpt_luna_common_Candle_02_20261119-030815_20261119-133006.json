@@ -1,0 +1,57 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Candle_02_20261119-030815.json",
+  "object": "Candle",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Providing light",
+      "explanation": "A wick draws liquid wax upward, where the heat of the flame vaporizes it. The wax vapor burns and produces visible light.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"wick\",\"concept\":\"Wick\"},{\"id\":\"draw\",\"concept\":\"Upward drawing of liquid wax\"},{\"id\":\"wax_at_flame\",\"concept\":\"Liquid wax at the flame\"},{\"id\":\"heat\",\"concept\":\"Heat of the flame\"},{\"id\":\"vaporize\",\"concept\":\"Wax vaporization\"},{\"id\":\"vapor\",\"concept\":\"Wax vapor\"},{\"id\":\"burn\",\"concept\":\"Wax vapor burning\"},{\"id\":\"light\",\"concept\":\"Visible light\"},{\"id\":\"use\",\"concept\":\"Providing light\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wick\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wick\",\"target\":\"draw\",\"relation\":\"AFFORDS\"},{\"source\":\"draw\",\"target\":\"wax_at_flame\",\"relation\":\"RESULTS_IN\"},{\"source\":\"heat\",\"target\":\"vaporize\",\"relation\":\"AFFORDS\"},{\"source\":\"wax_at_flame\",\"target\":\"vaporize\",\"relation\":\"AFFORDS\"},{\"source\":\"vaporize\",\"target\":\"vapor\",\"relation\":\"RESULTS_IN\"},{\"source\":\"vapor\",\"target\":\"burn\",\"relation\":\"AFFORDS\"},{\"source\":\"burn\",\"target\":\"light\",\"relation\":\"RESULTS_IN\"},{\"source\":\"light\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Creating ambiance",
+      "explanation": "The warm, flickering flame produces a soft glow that can make a room feel more relaxing, intimate, or decorative.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"warm_flame\",\"concept\":\"warm flame\"},{\"id\":\"flickering_flame\",\"concept\":\"flickering flame\"},{\"id\":\"soft_glow\",\"concept\":\"soft glow\"},{\"id\":\"use\",\"concept\":\"Creating ambiance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"warm_flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"flickering_flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"warm_flame\",\"target\":\"soft_glow\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flickering_flame\",\"target\":\"soft_glow\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soft_glow\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Adding fragrance",
+      "explanation": "Scented candles contain fragrance oils mixed into the wax. When the wax melts and evaporates near the flame, the oils release their aroma.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"p1\",\"concept\":\"Fragrance oils mixed into wax\"},{\"id\":\"a1\",\"concept\":\"Wax melts\"},{\"id\":\"a2\",\"concept\":\"Wax evaporates near the flame\"},{\"id\":\"a3\",\"concept\":\"Oils release aroma\"},{\"id\":\"use\",\"concept\":\"Adding fragrance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"a3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Marking celebrations",
+      "explanation": "Candles are placed on birthday cakes, ceremonial displays, or holiday arrangements and lit to symbolize celebration, remembrance, or tradition.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"place_birthday_cake\",\"concept\":\"placed on birthday cakes\"},{\"id\":\"place_ceremonial_display\",\"concept\":\"placed on ceremonial displays\"},{\"id\":\"place_holiday_arrangement\",\"concept\":\"placed on holiday arrangements\"},{\"id\":\"lit\",\"concept\":\"lit\"},{\"id\":\"visible_flame\",\"concept\":\"visible flame\"},{\"id\":\"use\",\"concept\":\"Marking celebrations\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place_birthday_cake\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"place_ceremonial_display\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"place_holiday_arrangement\",\"relation\":\"AFFORDS\"},{\"source\":\"place_birthday_cake\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"place_ceremonial_display\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"place_holiday_arrangement\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"lit\",\"relation\":\"AFFORDS\"},{\"source\":\"lit\",\"target\":\"visible_flame\",\"relation\":\"RESULTS_IN\"},{\"source\":\"visible_flame\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Providing emergency lighting",
+      "explanation": "During a power outage, a candle can supply a small, portable source of light without relying on electricity.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Providing emergency lighting\"},{\"id\":\"n1\",\"concept\":\"Combustible wax\"},{\"id\":\"n2\",\"concept\":\"Wax combustion\"},{\"id\":\"n3\",\"concept\":\"Visible-light emission\"},{\"id\":\"n4\",\"concept\":\"Portable form\"},{\"id\":\"n5\",\"concept\":\"Small size\"},{\"id\":\"n6\",\"concept\":\"No electrical input required\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n5\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n6\",\"relation\":\"HAS_PROPERTY\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Signaling",
+      "explanation": "A visible candle flame can act as a simple signal or marker, such as indicating a location or representing a vigil.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"visibility\",\"concept\":\"visibility\"},{\"id\":\"use\",\"concept\":\"Signaling\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"visibility\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"visibility\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Religious or spiritual practices",
+      "explanation": "Candles are often lit during prayer, meditation, worship, or remembrance, where the flame may symbolize devotion, hope, or the presence of light.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"n1\",\"concept\":\"lighting the candle\"},{\"id\":\"n2\",\"concept\":\"lit flame\"},{\"id\":\"use\",\"concept\":\"Religious or spiritual practices\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorating spaces",
+      "explanation": "Candles come in various colors, shapes, and holders, allowing them to serve as decorative objects in homes, events, and table settings.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"color_variation\",\"concept\":\"varied colors\"},{\"id\":\"shape_variation\",\"concept\":\"varied shapes\"},{\"id\":\"holders\",\"concept\":\"holders\"},{\"id\":\"use\",\"concept\":\"Decorating spaces\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"color_variation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"shape_variation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"holders\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"color_variation\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"shape_variation\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"holders\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

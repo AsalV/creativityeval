@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_26_20261207-031528.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Camping light reflector",
+      "explanation": "To make a candle’s small flame more effective as a source of campsite illumination, place the candle in front of a curved sheet of aluminum foil or another smooth, shiny metal surface. Position the reflective surface behind the candle so that it catches some of the light that would otherwise spread behind or to the sides of the flame. The curved reflector can then direct that light forward into the area in front of the candle. By concentrating more of the available candlelight in a useful direction, this simple arrangement can make the flame provide more noticeable illumination than the candle would on its own.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"light_emission\", \"concept\": \"Light emission\"},\n    {\"id\": \"curved_reflector\", \"concept\": \"Curved reflector\"},\n    {\"id\": \"reflective_surface\", \"concept\": \"Reflective surface\"},\n    {\"id\": \"light_reflection\", \"concept\": \"Light reflection\"},\n    {\"id\": \"directed_light\", \"concept\": \"Directed light\"},\n    {\"id\": \"increased_illumination\", \"concept\": \"Increased illumination\"},\n    {\"id\": \"use\", \"concept\": \"Camping light reflector\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flame\", \"target\": \"light_emission\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"light_emission\", \"target\": \"curved_reflector\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"curved_reflector\", \"target\": \"reflective_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"reflective_surface\", \"target\": \"light_reflection\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"light_reflection\", \"target\": \"directed_light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"directed_light\", \"target\": \"increased_illumination\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"increased_illumination\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

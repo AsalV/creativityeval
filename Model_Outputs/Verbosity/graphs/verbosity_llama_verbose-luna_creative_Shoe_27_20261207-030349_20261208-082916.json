@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_27_20261207-030349.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pet Toy",
+      "explanation": "A clean, old shoe can serve as a supervised chew toy or scent-based toy for certain pets. Its use should be monitored, and it may be made more engaging by placing a pet-safe treat or a piece of cloth inside it.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Pet Toy\"},\n    {\"id\": \"old\", \"concept\": \"Age\"},\n    {\"id\": \"clean\", \"concept\": \"Cleanliness\"},\n    {\"id\": \"supervised\", \"concept\": \"Supervision\"},\n    {\"id\": \"chewable\", \"concept\": \"Chewability\"},\n    {\"id\": \"scent_holder\", \"concept\": \"Scent Retention\"},\n    {\"id\": \"treat_inside\", \"concept\": \"Treat Inside\"},\n    {\"id\": \"cloth_inside\", \"concept\": \"Cloth Inside\"},\n    {\"id\": \"enclosure\", \"concept\": \"Enclosure\"},\n    {\"id\": \"engaging\", \"concept\": \"Engagement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"old\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"clean\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"old\", \"target\": \"supervised\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"supervised\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"chewable\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"scent_holder\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"chewable\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"scent_holder\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"enclosure\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"enclosure\", \"target\": \"treat_inside\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"enclosure\", \"target\": \"cloth_inside\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"treat_inside\", \"target\": \"engaging\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cloth_inside\", \"target\": \"engaging\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"engaging\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

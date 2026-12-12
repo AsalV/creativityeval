@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_07_20261207-030021.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant-support attachment",
+      "explanation": "Pair a magnet with a small metal clip to attach a plant stem gently to a metal shelf or support while allowing the clip to be repositioned.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Plant-support attachment\"},\n    {\"id\": \"magnetic_force\", \"concept\": \"Magnetic force\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"metal_clip\", \"concept\": \"Metal clip\"},\n    {\"id\": \"attachment_to_metal\", \"concept\": \"Attachment to metal\"},\n    {\"id\": \"repositioning\", \"concept\": \"Repositioning\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_force\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_force\", \"target\": \"attracts_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attracts_metal\", \"target\": \"attachment_to_metal\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attachment_to_metal\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_clip\", \"target\": \"attachment_to_metal\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"attachment_to_metal\", \"target\": \"repositioning\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

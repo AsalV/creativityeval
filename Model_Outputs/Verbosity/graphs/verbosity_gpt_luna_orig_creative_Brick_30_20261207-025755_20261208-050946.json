@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Brick_30_20261207-025755.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Painted Garden Marker",
+      "explanation": "Paint the names of herbs, flowers, or vegetables onto bricks and place them near the corresponding plants.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"surface\",\"concept\":\"paint-receiving surface\"},{\"id\":\"paint\",\"concept\":\"painting names onto the surface\"},{\"id\":\"named_brick\",\"concept\":\"brick with painted plant names\"},{\"id\":\"place\",\"concept\":\"placing the brick near corresponding plants\"},{\"id\":\"marker\",\"concept\":\"brick positioned near corresponding plants\"},{\"id\":\"use\",\"concept\":\"identifying corresponding garden plants\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"surface\",\"target\":\"paint\",\"relation\":\"AFFORDS\"},{\"source\":\"paint\",\"target\":\"named_brick\",\"relation\":\"RESULTS_IN\"},{\"source\":\"named_brick\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"place\",\"target\":\"marker\",\"relation\":\"RESULTS_IN\"},{\"source\":\"marker\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_20_20261207-025916.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Making decorative wax ornaments",
+      "explanation": "Leftover candle wax can be repurposed into decorative ornaments by first melting it and then carefully pouring the liquid wax into heat-resistant molds. A loop of string should be placed in the mold so that it becomes part of the ornament as the wax sets. Once the wax has cooled and hardened, the finished pieces can be removed from the molds and used as seasonal decorations.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Making decorative wax ornaments\"},{\"id\":\"wax\",\"concept\":\"leftover wax\"},{\"id\":\"melting\",\"concept\":\"melting wax\"},{\"id\":\"liquid_wax\",\"concept\":\"liquid wax\"},{\"id\":\"pouring\",\"concept\":\"pouring liquid wax into molds\"},{\"id\":\"molds\",\"concept\":\"heat-resistant molds\"},{\"id\":\"string_placement\",\"concept\":\"placing a loop of string in a mold\"},{\"id\":\"wax_setting\",\"concept\":\"wax setting around string\"},{\"id\":\"cooling\",\"concept\":\"cooling wax\"},{\"id\":\"hardened_wax\",\"concept\":\"hardened wax\"},{\"id\":\"removal\",\"concept\":\"removing hardened pieces from molds\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"melting\",\"relation\":\"AFFORDS\"},{\"source\":\"melting\",\"target\":\"liquid_wax\",\"relation\":\"RESULTS_IN\"},{\"source\":\"liquid_wax\",\"target\":\"pouring\",\"relation\":\"AFFORDS\"},{\"source\":\"molds\",\"target\":\"pouring\",\"relation\":\"AFFORDS\"},{\"source\":\"pouring\",\"target\":\"string_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"string_placement\",\"target\":\"wax_setting\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_setting\",\"target\":\"cooling\",\"relation\":\"AFFORDS\"},{\"source\":\"cooling\",\"target\":\"hardened_wax\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hardened_wax\",\"target\":\"removal\",\"relation\":\"AFFORDS\"},{\"source\":\"removal\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_20_20261207-031314.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstep shoe scraper",
+      "explanation": "Place the brick on the ground near an entrance, where it can be easily reached before stepping inside. Its naturally rough, textured surface can then be used as a simple shoe scraper: rub the bottoms of muddy shoes back and forth across the brick to help dislodge mud and other debris from the soles before going indoors.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Doorstep shoe scraper\"},{\"id\":\"n1\",\"concept\":\"ground position near an entrance\"},{\"id\":\"n2\",\"concept\":\"rough textured surface\"},{\"id\":\"n3\",\"concept\":\"easy reach before entering\"},{\"id\":\"n4\",\"concept\":\"rubbing shoe bottoms across the brick\"},{\"id\":\"n5\",\"concept\":\"mud and debris dislodgement from shoe soles\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

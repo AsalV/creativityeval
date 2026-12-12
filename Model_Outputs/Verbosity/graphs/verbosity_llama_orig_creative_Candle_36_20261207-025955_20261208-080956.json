@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_36_20261207-025955.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Draft detector",
+      "explanation": "The flame of a candle can be used to detect drafts or air leaks in a room, as the flame will flicker or dance in response to air movement.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"air_movement\", \"concept\": \"Air movement\"},\n    {\"id\": \"flicker\", \"concept\": \"Flicker\"},\n    {\"id\": \"use\", \"concept\": \"Draft detector\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flame\", \"target\": \"flicker\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"air_movement\", \"target\": \"flicker\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"flicker\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

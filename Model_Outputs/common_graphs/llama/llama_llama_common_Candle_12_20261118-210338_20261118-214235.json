@@ -1,0 +1,45 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Candle_12_20261118-210338.json",
+  "object": "Candle",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Ambiance",
+      "explanation": "A candle creates a warm and cozy atmosphere by producing a soft, flickering light that can be calming and relaxing.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"light\", \"concept\": \"soft, flickering light\"},\n    {\"id\": \"atmosphere\", \"concept\": \"warm and cozy atmosphere\"},\n    {\"id\": \"use\", \"concept\": \"Ambiance\"},\n    {\"id\": \"calming effect\", \"concept\": \"calming and relaxing effect\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"light\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"atmosphere\", \"target\": \"calming effect\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"calming effect\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lighting during power outages",
+      "explanation": "When the power is out, a candle can provide a reliable source of light, allowing individuals to navigate and perform tasks safely.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Lighting during power outages\"},\n    {\"id\": \"light_emission\", \"concept\": \"Emits Light\"},\n    {\"id\": \"reliable_light\", \"concept\": \"Reliable Source of Light\"},\n    {\"id\": \"safe_navigation\", \"concept\": \"Safe Navigation\"},\n    {\"id\": \"task_performance\", \"concept\": \"Performing Tasks Safely\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"light_emission\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"light_emission\", \"target\": \"reliable_light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reliable_light\", \"target\": \"safe_navigation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"reliable_light\", \"target\": \"task_performance\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"safe_navigation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"task_performance\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Aromatherapy",
+      "explanation": "Scented candles release fragrances into the air as they burn, which can be used to promote relaxation, improve mood, or reduce stress.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"burning\", \"concept\": \"Burning\"},\n    {\"id\": \"fragrance_release\", \"concept\": \"Fragrance Release\"},\n    {\"id\": \"fragrance_in_air\", \"concept\": \"Fragrance in Air\"},\n    {\"id\": \"aromatherapy_effects\", \"concept\": \"Aromatherapy Effects\"},\n    {\"id\": \"use\", \"concept\": \"Aromatherapy\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"burning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"burning\", \"target\": \"fragrance_release\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fragrance_release\", \"target\": \"fragrance_in_air\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fragrance_in_air\", \"target\": \"aromatherapy_effects\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"aromatherapy_effects\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Meditation and relaxation",
+      "explanation": "The soft, gentle flame of a candle can be used as a focal point for meditation, helping to calm the mind and promote a sense of inner peace.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"softness\", \"concept\": \"Softness\"},\n    {\"id\": \"gentleness\", \"concept\": \"Gentleness\"},\n    {\"id\": \"focal_point\", \"concept\": \"Focal point\"},\n    {\"id\": \"calm_mind\", \"concept\": \"Calm mind\"},\n    {\"id\": \"inner_peace\", \"concept\": \"Inner peace\"},\n    {\"id\": \"use\", \"concept\": \"Meditation and relaxation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flame\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flame\", \"target\": \"gentleness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"focal_point\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"gentleness\", \"target\": \"focal_point\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"focal_point\", \"target\": \"calm_mind\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"calm_mind\", \"target\": \"inner_peace\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"inner_peace\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decoration",
+      "explanation": "Candles come in a variety of colors, shapes, and sizes, making them a versatile decorative element that can be used to enhance the aesthetic of a room or special occasion.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"var_color\", \"concept\": \"variety of colors\"},\n    {\"id\": \"var_shape\", \"concept\": \"variety of shapes\"},\n    {\"id\": \"var_size\", \"concept\": \"variety of sizes\"},\n    {\"id\": \"versatility\", \"concept\": \"versatility\"},\n    {\"id\": \"use\", \"concept\": \"Decoration\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"var_color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"var_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"var_size\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"var_color\", \"target\": \"versatility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"var_shape\", \"target\": \"versatility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"var_size\", \"target\": \"versatility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"versatility\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Romantic setting",
+      "explanation": "The soft, warm light of a candle can create a romantic ambiance, making it a popular choice for dinners, dates, or other intimate gatherings.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"light\", \"concept\": \"soft, warm light\"},\n    {\"id\": \"ambiance\", \"concept\": \"romantic ambiance\"},\n    {\"id\": \"use\", \"concept\": \"romantic setting\"},\n    {\"id\": \"gatherings\", \"concept\": \"intimate gatherings\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"light\", \"target\": \"ambiance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"ambiance\", \"target\": \"gatherings\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"gatherings\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

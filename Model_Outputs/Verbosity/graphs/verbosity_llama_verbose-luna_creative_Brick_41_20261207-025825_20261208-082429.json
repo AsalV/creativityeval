@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_41_20261207-025825.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Erosion control",
+      "explanation": "Bricks can be used as a means of helping to control erosion on slopes or embankments. When arranged to form a barrier along or across the area at risk, they help prevent soil from being washed away, thereby reducing the loss of soil caused by erosion.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Erosion control\"},\n    {\"id\": \"barrier\", \"concept\": \"Barrier\"},\n    {\"id\": \"arrangement\", \"concept\": \"Arrangement\"},\n    {\"id\": \"soil_stability\", \"concept\": \"Soil stability\"},\n    {\"id\": \"erosion_reduction\", \"concept\": \"Erosion reduction\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arrangement\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"arrangement\", \"target\": \"barrier\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"barrier\", \"target\": \"soil_stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soil_stability\", \"target\": \"erosion_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"erosion_reduction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_25_20261207-030344.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Draft Blocker",
+      "explanation": "Place one or more shoes lengthwise along the bottom edge of a drafty door or window, positioning them over the gaps where outside air is entering. Their presence can help obstruct those openings and reduce the amount of cold air flowing through, thereby limiting the draft coming into the room.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Draft Blocker\"},{\"id\":\"n1\",\"concept\":\"placing shoes lengthwise along the bottom edge\"},{\"id\":\"n2\",\"concept\":\"positioning shoes over gaps\"},{\"id\":\"n3\",\"concept\":\"obstructed openings\"},{\"id\":\"n4\",\"concept\":\"reduced cold air flow through openings\"},{\"id\":\"n5\",\"concept\":\"reduced draft entering the room\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

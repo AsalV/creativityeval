@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_27_20261207-025932.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Waterproofing for matches",
+      "explanation": "Dip the heads of wooden matches briefly in melted wax to create a moisture barrier, leaving enough of the striking surface exposed for later use.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Waterproofing for matches\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"moisture_barrier\", \"concept\": \"Moisture barrier\"},\n    {\"id\": \"dipping\", \"concept\": \"Dipping match heads in wax\"},\n    {\"id\": \"wax_coating\", \"concept\": \"Wax coating on match heads\"},\n    {\"id\": \"exposed_striking_surface\", \"concept\": \"Exposed striking surface\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"dipping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"dipping\", \"target\": \"wax_coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_coating\", \"target\": \"moisture_barrier\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"moisture_barrier\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"dipping\", \"target\": \"exposed_striking_surface\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

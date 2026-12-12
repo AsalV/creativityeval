@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_05_20261207-030253.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Cable organizer",
+      "explanation": "Use the shoe as a simple cable organizer by threading chargers, extension cords, or other cables through the opening and interior of the shoe. Once the cables have been passed through, gather them together and tie them as a group so they remain contained in one place rather than being left loose and scattered. This helps keep the cables together and reduces the likelihood of their becoming tangled.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"cable organizer\"},{\"id\":\"opening\",\"concept\":\"opening\"},{\"id\":\"interior\",\"concept\":\"interior\"},{\"id\":\"threading\",\"concept\":\"threading cables through the shoe\"},{\"id\":\"cables_through_shoe\",\"concept\":\"cables passed through the shoe\"},{\"id\":\"gathering\",\"concept\":\"gathering cables together\"},{\"id\":\"tying\",\"concept\":\"tying cables as a group\"},{\"id\":\"contained\",\"concept\":\"cables contained in one place\"},{\"id\":\"together\",\"concept\":\"cables together\"},{\"id\":\"reduced_tangling\",\"concept\":\"reduced cable tangling\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"opening\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"interior\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"opening\",\"target\":\"threading\",\"relation\":\"AFFORDS\"},{\"source\":\"interior\",\"target\":\"threading\",\"relation\":\"AFFORDS\"},{\"source\":\"threading\",\"target\":\"cables_through_shoe\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cables_through_shoe\",\"target\":\"gathering\",\"relation\":\"AFFORDS\"},{\"source\":\"gathering\",\"target\":\"tying\",\"relation\":\"AFFORDS\"},{\"source\":\"tying\",\"target\":\"contained\",\"relation\":\"RESULTS_IN\"},{\"source\":\"tying\",\"target\":\"together\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contained\",\"target\":\"reduced_tangling\",\"relation\":\"RESULTS_IN\"},{\"source\":\"together\",\"target\":\"reduced_tangling\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_tangling\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

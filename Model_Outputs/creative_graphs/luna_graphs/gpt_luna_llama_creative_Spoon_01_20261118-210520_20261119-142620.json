@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "llama_creative_Spoon_01_20261118-210520.json",
+  "object": "Spoon",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant Label",
+      "explanation": "Write the name of the plant on a spoon and stick it into the soil next to the corresponding plant to keep track of the different species in your garden.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Plant Label\"},{\"id\":\"n1\",\"concept\":\"Writable surface\"},{\"id\":\"n2\",\"concept\":\"Writing the plant name on the spoon\"},{\"id\":\"n3\",\"concept\":\"Sticking the spoon into the soil\"},{\"id\":\"n4\",\"concept\":\"Positioning the spoon next to the corresponding plant\"},{\"id\":\"n5\",\"concept\":\"Keeping track of different plant species\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY Wind Chime",
+      "explanation": "Drill a hole in the spoon and hang it from a metal ring or a tree branch along with other noise-making objects to create a unique wind chime.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"drill_hole\",\"concept\":\"Drilling a hole in the spoon\"},{\"id\":\"hole\",\"concept\":\"Hole in the spoon\"},{\"id\":\"hang\",\"concept\":\"Suspending the spoon from a support\"},{\"id\":\"combine_objects\",\"concept\":\"Combining the suspended spoon with other noise-making objects\"},{\"id\":\"use\",\"concept\":\"DIY Wind Chime\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"drill_hole\",\"relation\":\"AFFORDS\"},{\"source\":\"drill_hole\",\"target\":\"hole\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hole\",\"target\":\"hang\",\"relation\":\"AFFORDS\"},{\"source\":\"hang\",\"target\":\"combine_objects\",\"relation\":\"RESULTS_IN\"},{\"source\":\"combine_objects\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cable Organizer",
+      "explanation": "Use a spoon to manage cables by bending it into a shape that can hold the cables in place, keeping your workspace tidy.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Cable Organizer\"},{\"id\":\"bend\",\"concept\":\"Bending\"},{\"id\":\"shape\",\"concept\":\"Cable-holding shape\"},{\"id\":\"hold\",\"concept\":\"Holding cables in place\"},{\"id\":\"placement\",\"concept\":\"Organized cable placement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bend\",\"relation\":\"AFFORDS\"},{\"source\":\"bend\",\"target\":\"shape\",\"relation\":\"RESULTS_IN\"},{\"source\":\"shape\",\"target\":\"hold\",\"relation\":\"AFFORDS\"},{\"source\":\"hold\",\"target\":\"placement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"placement\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pencil Holder",
+      "explanation": "Glue or tape a spoon to a flat surface with the bowl of the spoon facing upwards to create a quirky pencil holder.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"bowl\",\"concept\":\"concave bowl\"},{\"id\":\"attachment\",\"concept\":\"adhesive attachment to a flat surface\"},{\"id\":\"orientation\",\"concept\":\"upward-facing bowl\"},{\"id\":\"containment\",\"concept\":\"pencil containment\"},{\"id\":\"use\",\"concept\":\"Pencil Holder\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"attachment\",\"target\":\"orientation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"orientation\",\"target\":\"containment\",\"relation\":\"AFFORDS\"},{\"source\":\"containment\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bird Feeder",
+      "explanation": "Fill a spoon with birdseed, attach it to a tree using a string or twine, and watch the birds visit their new feeding spot.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"fill\",\"concept\":\"fill spoon with birdseed\"},{\"id\":\"seeded\",\"concept\":\"contains birdseed\"},{\"id\":\"tension\",\"concept\":\"string or twine tension\"},{\"id\":\"attachment_point\",\"concept\":\"tree attachment point\"},{\"id\":\"attach\",\"concept\":\"attach spoon to tree using string or twine\"},{\"id\":\"suspended\",\"concept\":\"suspended spoon\"},{\"id\":\"use\",\"concept\":\"provide a bird feeding spot\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"seeded\",\"relation\":\"RESULTS_IN\"},{\"source\":\"seeded\",\"target\":\"attach\",\"relation\":\"AFFORDS\"},{\"source\":\"tension\",\"target\":\"attach\",\"relation\":\"AFFORDS\"},{\"source\":\"attachment_point\",\"target\":\"attach\",\"relation\":\"AFFORDS\"},{\"source\":\"attach\",\"target\":\"suspended\",\"relation\":\"RESULTS_IN\"},{\"source\":\"suspended\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"seeded\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Marble Run Component",
+      "explanation": "Use a spoon as a ramp or a curve in a marble run by taping or gluing it to a larger structure, guiding marbles through a fun and complex course.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"n1\",\"concept\":\"Curved channel\"},{\"id\":\"n2\",\"concept\":\"Taping or gluing\"},{\"id\":\"n3\",\"concept\":\"Attachment to a larger structure\"},{\"id\":\"n4\",\"concept\":\"Ramp or curve\"},{\"id\":\"n5\",\"concept\":\"Guiding marbles through a course\"},{\"id\":\"use\",\"concept\":\"Marble run component\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Soap or Lotions Scoop",
+      "explanation": "Utilize a spoon as a scoop for soap or lotion by attaching it to the wall of the container or using it as a separate utensil to dispense the right amount.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"p1\",\"concept\":\"Concave bowl\"},{\"id\":\"a1\",\"concept\":\"Holding soap or lotion\"},{\"id\":\"a2\",\"concept\":\"Attaching spoon to container wall\"},{\"id\":\"s1\",\"concept\":\"Spoon attached to container wall\"},{\"id\":\"a3\",\"concept\":\"Using spoon as a separate utensil\"},{\"id\":\"a4\",\"concept\":\"Dispensing soap or lotion\"},{\"id\":\"use\",\"concept\":\"Scoop soap or lotion\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"a4\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"a3\",\"relation\":\"AFFORDS\"},{\"source\":\"a3\",\"target\":\"a4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a1\",\"target\":\"a4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden Marker for Seeds",
+      "explanation": "Write the name of the seeds on a spoon before planting them, and then bury the spoon next to the seeds to keep track of what you've planted.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"surface\",\"concept\":\"Writable spoon surface\"},{\"id\":\"write\",\"concept\":\"Write seed name on spoon\"},{\"id\":\"inscription\",\"concept\":\"Inscribed seed name\"},{\"id\":\"bury\",\"concept\":\"Bury spoon next to seeds\"},{\"id\":\"adjacency\",\"concept\":\"Spoon next to seeds\"},{\"id\":\"use\",\"concept\":\"Keep track of planted seeds\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"surface\",\"target\":\"write\",\"relation\":\"AFFORDS\"},{\"source\":\"write\",\"target\":\"inscription\",\"relation\":\"RESULTS_IN\"},{\"source\":\"inscription\",\"target\":\"bury\",\"relation\":\"AFFORDS\"},{\"source\":\"bury\",\"target\":\"adjacency\",\"relation\":\"RESULTS_IN\"},{\"source\":\"adjacency\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "Glue multiple spoons together or to a heavy base to create a unique bookend that can hold books in place on a shelf.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"hold books in place on a shelf\"},{\"id\":\"glue_together\",\"concept\":\"gluing multiple spoons together\"},{\"id\":\"joined_spoons\",\"concept\":\"spoons joined together\"},{\"id\":\"heavy_base\",\"concept\":\"heavy base\"},{\"id\":\"glue_to_base\",\"concept\":\"gluing spoons to a heavy base\"},{\"id\":\"base_attached_spoons\",\"concept\":\"spoons attached to a heavy base\"},{\"id\":\"bookend\",\"concept\":\"bookend\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"glue_together\",\"relation\":\"AFFORDS\"},{\"source\":\"glue_together\",\"target\":\"joined_spoons\",\"relation\":\"RESULTS_IN\"},{\"source\":\"joined_spoons\",\"target\":\"bookend\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"glue_to_base\",\"relation\":\"AFFORDS\"},{\"source\":\"heavy_base\",\"target\":\"glue_to_base\",\"relation\":\"AFFORDS\"},{\"source\":\"glue_to_base\",\"target\":\"base_attached_spoons\",\"relation\":\"RESULTS_IN\"},{\"source\":\"base_attached_spoons\",\"target\":\"bookend\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bookend\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Jewelry Organizer",
+      "explanation": "Hang spoons from a wooden dowel or a hook, and use the bowls of the spoons as small compartments to store earrings, rings, or other small jewelry items.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Jewelry Organizer\"},{\"id\":\"n1\",\"concept\":\"Bowl-shaped recess\"},{\"id\":\"n2\",\"concept\":\"Hanging spoon from a wooden dowel or hook\"},{\"id\":\"n3\",\"concept\":\"Spoon suspended from a wooden dowel or hook\"},{\"id\":\"n4\",\"concept\":\"Placing earrings, rings, or other small jewelry items in spoon bowls\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

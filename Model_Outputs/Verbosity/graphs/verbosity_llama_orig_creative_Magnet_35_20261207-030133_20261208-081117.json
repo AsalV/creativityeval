@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_35_20261207-030133.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary Fix for a Loose Screw",
+      "explanation": "A magnet can be used to temporarily hold a loose screw in place by attracting the screw, allowing for easier handling or providing a makeshift fix until a proper repair can be made.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Temporary Fix for a Loose Screw\"},\n    {\"id\": \"attracts\", \"concept\": \"Attracts Metal Objects\"},\n    {\"id\": \"screw\", \"concept\": \"Screw\"},\n    {\"id\": \"held_in_place\", \"concept\": \"Held in Place\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts\", \"target\": \"held_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"screw\", \"target\": \"held_in_place\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"held_in_place\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"screw\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

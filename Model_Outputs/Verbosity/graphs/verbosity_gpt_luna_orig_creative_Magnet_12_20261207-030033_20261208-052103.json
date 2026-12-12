@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Magnet_12_20261207-030033.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Lost-item finder",
+      "explanation": "Tie a strong magnet to a string or attach it to a telescoping handle, then sweep it across areas where small steel objects such as screws, needles, or keys may have fallen.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Lost-item finder\"},{\"id\":\"p1\",\"concept\":\"Strong magnetic attraction\"},{\"id\":\"a1\",\"concept\":\"Tie magnet to string\"},{\"id\":\"s1\",\"concept\":\"Magnet attached to string\"},{\"id\":\"a2\",\"concept\":\"Attach magnet to telescoping handle\"},{\"id\":\"s2\",\"concept\":\"Magnet attached to telescoping handle\"},{\"id\":\"a3\",\"concept\":\"Sweep magnet across search areas\"},{\"id\":\"a4\",\"concept\":\"Attract small steel objects\"},{\"id\":\"s3\",\"concept\":\"Small steel objects held by magnet\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"a3\",\"relation\":\"AFFORDS\"},{\"source\":\"s2\",\"target\":\"a3\",\"relation\":\"AFFORDS\"},{\"source\":\"a3\",\"target\":\"a4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p1\",\"target\":\"a4\",\"relation\":\"AFFORDS\"},{\"source\":\"a4\",\"target\":\"s3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

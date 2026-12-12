@@ -1,0 +1,45 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Shoe_19_20261118-210122.json",
+  "object": "Shoe",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Protection",
+      "explanation": "A shoe protects the foot from rough or sharp objects on the ground by providing a barrier between the foot and the ground, thus preventing injuries.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Protection\"},\n    {\"id\": \"barrier\", \"concept\": \"Barrier\"},\n    {\"id\": \"prevents_injuries\", \"concept\": \"Prevents Injuries\"},\n    {\"id\": \"rough_objects\", \"concept\": \"Rough or Sharp Objects\"},\n    {\"id\": \"ground\", \"concept\": \"Ground\"},\n    {\"id\": \"foot\", \"concept\": \"Foot\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"barrier\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"barrier\", \"target\": \"prevents_injuries\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevents_injuries\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rough_objects\", \"target\": \"prevents_injuries\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"ground\", \"target\": \"rough_objects\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"foot\", \"target\": \"prevents_injuries\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"barrier\", \"target\": \"foot\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"ground\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Comfort",
+      "explanation": "A shoe provides comfort by cushioning the foot and providing support, thereby reducing pressure and discomfort caused by walking or standing on hard surfaces.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"reduce_pressure\", \"concept\": \"Reducing Pressure\"},\n    {\"id\": \"reduce_discomfort\", \"concept\": \"Reducing Discomfort\"},\n    {\"id\": \"use\", \"concept\": \"Comfort\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"reduce_pressure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"reduce_discomfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduce_pressure\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduce_discomfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Traction",
+      "explanation": "A shoe provides traction by having a sole with a texture or pattern that grips the ground, thus preventing slipping and falling.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Traction\"},\n    {\"id\": \"sole\", \"concept\": \"Sole\"},\n    {\"id\": \"texture_or_pattern\", \"concept\": \"Texture or Pattern\"},\n    {\"id\": \"gripping_ground\", \"concept\": \"Gripping Ground\"},\n    {\"id\": \"preventing_slipping\", \"concept\": \"Preventing Slipping\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sole\", \"target\": \"texture_or_pattern\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"texture_or_pattern\", \"target\": \"gripping_ground\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"gripping_ground\", \"target\": \"preventing_slipping\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"preventing_slipping\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fashion",
+      "explanation": "A shoe is used as a fashion statement by being designed in various styles, colors, and materials, thus allowing the wearer to express their personal style or complement their outfit.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"style\", \"concept\": \"various styles\"},\n    {\"id\": \"color\", \"concept\": \"various colors\"},\n    {\"id\": \"material\", \"concept\": \"various materials\"},\n    {\"id\": \"expression\", \"concept\": \"express personal style\"},\n    {\"id\": \"complement\", \"concept\": \"complement outfit\"},\n    {\"id\": \"use\", \"concept\": \"Fashion\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"material\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"style\", \"target\": \"expression\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"color\", \"target\": \"expression\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"material\", \"target\": \"expression\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"style\", \"target\": \"complement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"color\", \"target\": \"complement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"material\", \"target\": \"complement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"expression\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"complement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Support",
+      "explanation": "A shoe provides support by having features such as arch support or ankle stability, thus helping to maintain the foot's natural position and prevent strain or injury.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Support\"},\n    {\"id\": \"arch_support\", \"concept\": \"arch support\"},\n    {\"id\": \"ankle_stability\", \"concept\": \"ankle stability\"},\n    {\"id\": \"natural_position\", \"concept\": \"natural position\"},\n    {\"id\": \"prevent_strain\", \"concept\": \"prevent strain\"},\n    {\"id\": \"prevent_injury\", \"concept\": \"prevent injury\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arch_support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"ankle_stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"arch_support\", \"target\": \"natural_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"ankle_stability\", \"target\": \"natural_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"natural_position\", \"target\": \"prevent_strain\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"natural_position\", \"target\": \"prevent_injury\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevent_strain\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevent_injury\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Performance Enhancement",
+      "explanation": "A shoe is designed to enhance performance in specific activities, such as running or sports, by providing features such as lightweight materials, cushioning, or specialized traction, thus improving the wearer's ability to perform the activity.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"lightweight_materials\", \"concept\": \"Lightweight Materials\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"specialized_traction\", \"concept\": \"Specialized Traction\"},\n    {\"id\": \"improved_ability\", \"concept\": \"Improved Ability\"},\n    {\"id\": \"use\", \"concept\": \"Performance Enhancement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"lightweight_materials\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"specialized_traction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"lightweight_materials\", \"target\": \"improved_ability\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cushioning\", \"target\": \"improved_ability\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"specialized_traction\", \"target\": \"improved_ability\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"improved_ability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

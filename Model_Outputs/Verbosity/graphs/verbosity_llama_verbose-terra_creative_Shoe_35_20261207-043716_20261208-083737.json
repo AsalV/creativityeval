@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_35_20261207-043716.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Photo Display",
+      "explanation": "A shoe can be creatively repurposed into an unusual photo display by attaching photographs to either the inside or outside surfaces of the shoe with glue. The photos can be arranged across the shoe’s exterior or placed within its interior, turning the shoe itself into a distinctive frame-like decorative object. Once the photographs have been securely attached, the shoe can be hung on a wall, where it serves as an eye-catching and unconventional piece of wall décor that displays personal images in a unique way.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"surface\", \"concept\": \"Surface\"},\n    {\"id\": \"adhesive\", \"concept\": \"Glue\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment\"},\n    {\"id\": \"arrangement\", \"concept\": \"Arrangement\"},\n    {\"id\": \"suspension\", \"concept\": \"Hanging\"},\n    {\"id\": \"display\", \"concept\": \"Display\"},\n    {\"id\": \"use\", \"concept\": \"Photo Display\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"adhesive\", \"target\": \"attachment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"surface\", \"target\": \"arrangement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attachment\", \"target\": \"arrangement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"arrangement\", \"target\": \"display\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"suspension\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"suspension\", \"target\": \"display\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"display\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

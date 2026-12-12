@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_05_20261207-030152.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Photography prop",
+      "explanation": "Use the pillow as a photography prop by incorporating it into the scene as a background element, a posing aid, or a source of soft support. It can help form part of the backdrop, assist with positioning a subject during the shoot, or provide a cushioned surface for products, pets, or portrait subjects.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Photography prop\"},{\"id\":\"scene_placement\",\"concept\":\"placement in photographic scene\"},{\"id\":\"background_element\",\"concept\":\"background element\"},{\"id\":\"cushioned_surface\",\"concept\":\"cushioned surface\"},{\"id\":\"subject_positioning\",\"concept\":\"subject positioning\"},{\"id\":\"subject_support\",\"concept\":\"soft support for products, pets, or portrait subjects\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"scene_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"scene_placement\",\"target\":\"background_element\",\"relation\":\"RESULTS_IN\"},{\"source\":\"background_element\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"cushioned_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"cushioned_surface\",\"target\":\"subject_positioning\",\"relation\":\"AFFORDS\"},{\"source\":\"subject_positioning\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"cushioned_surface\",\"target\":\"subject_support\",\"relation\":\"AFFORDS\"},{\"source\":\"subject_support\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

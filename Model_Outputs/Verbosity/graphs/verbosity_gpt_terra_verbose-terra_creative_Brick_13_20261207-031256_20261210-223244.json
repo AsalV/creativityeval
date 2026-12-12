@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_13_20261207-031256.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden tool holder",
+      "explanation": "A brick can be repurposed as a simple, sturdy holder for small garden tools by using its existing holes, if it has them, or by carefully drilling suitable openings into it. The holes can be used to support the handles of tools in an upright position, helping prevent them from being left scattered around the garden or work area. Placing the brick near where gardening tasks are usually performed creates a convenient storage point, keeping frequently used small tools organized, easy to reach, and standing neatly in one place.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Garden tool holder\"},{\"id\":\"holes\",\"concept\":\"Holes\"},{\"id\":\"drilling\",\"concept\":\"Drilling openings\"},{\"id\":\"handle_support\",\"concept\":\"Supporting tool handles\"},{\"id\":\"upright_position\",\"concept\":\"Upright tool position\"},{\"id\":\"placement\",\"concept\":\"Placing the brick near gardening tasks\"},{\"id\":\"storage_point\",\"concept\":\"Tool storage point\"},{\"id\":\"tools_one_place\",\"concept\":\"Tools located in one place\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"holes\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"drilling\",\"relation\":\"AFFORDS\"},{\"source\":\"drilling\",\"target\":\"holes\",\"relation\":\"RESULTS_IN\"},{\"source\":\"holes\",\"target\":\"handle_support\",\"relation\":\"AFFORDS\"},{\"source\":\"handle_support\",\"target\":\"upright_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"upright_position\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"storage_point\",\"relation\":\"RESULTS_IN\"},{\"source\":\"storage_point\",\"target\":\"tools_one_place\",\"relation\":\"RESULTS_IN\"},{\"source\":\"tools_one_place\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

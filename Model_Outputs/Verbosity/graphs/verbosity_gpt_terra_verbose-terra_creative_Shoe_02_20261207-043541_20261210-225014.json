@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_02_20261207-043541.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "A sturdy shoe can be used as a simple doorstop by placing it firmly on the floor behind an open door. Position the shoe so that the door rests against it, which helps keep the door from moving backward and swinging shut. The shoe acts as a physical barrier, holding the door in its open position and preventing it from closing on its own.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"doorstop\"},{\"id\":\"n1\",\"concept\":\"sturdiness\"},{\"id\":\"n2\",\"concept\":\"placement on floor behind open door\"},{\"id\":\"n3\",\"concept\":\"door contact with shoe\"},{\"id\":\"n4\",\"concept\":\"physical barrier\"},{\"id\":\"n5\",\"concept\":\"prevention of backward door movement\"},{\"id\":\"n6\",\"concept\":\"open door position\"},{\"id\":\"n7\",\"concept\":\"prevention of door closing\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"MODIFIES\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n7\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

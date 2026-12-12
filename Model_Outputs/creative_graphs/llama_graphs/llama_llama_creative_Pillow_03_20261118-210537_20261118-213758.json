@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_creative_Pillow_03_20261118-210537.json",
+  "object": "Pillow",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Fort Building Material",
+      "explanation": "Pillows can be used as a soft and cushy material to build forts or barriers, providing a cozy and comfortable enclosure.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"soft\", \"concept\": \"softness\"},\n    {\"id\": \"cushy\", \"concept\": \"cushiness\"},\n    {\"id\": \"fort\", \"concept\": \"fort building\"},\n    {\"id\": \"cozy_enclosure\", \"concept\": \"cozy enclosure\"},\n    {\"id\": \"comfortable_enclosure\", \"concept\": \"comfortable enclosure\"},\n    {\"id\": \"use\", \"concept\": \"Fort Building Material\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"soft\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"cushy\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"soft\", \"target\": \"fort\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cushy\", \"target\": \"fort\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"fort\", \"target\": \"cozy_enclosure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fort\", \"target\": \"comfortable_enclosure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cozy_enclosure\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"comfortable_enclosure\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Photography Prop",
+      "explanation": "Pillows can be used as a prop in photography to add texture, comfort, and context to a scene, or to support subjects in a pose.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"texture\", \"concept\": \"Texture\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"context\", \"concept\": \"Context\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"pose\", \"concept\": \"Pose\"},\n    {\"id\": \"use\", \"concept\": \"Photography Prop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"comfort\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"context\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"pose\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"texture\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"context\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"pose\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Soundproofing Material",
+      "explanation": "Pillows can be used to absorb sound and reduce echo in a room by placing them against walls or using them to cover noisy objects.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Soundproofing Material\"},\n    {\"id\": \"sound_absorption\", \"concept\": \"Sound Absorption\"},\n    {\"id\": \"placement_against_walls\", \"concept\": \"Placement Against Walls\"},\n    {\"id\": \"covering_noisy_objects\", \"concept\": \"Covering Noisy Objects\"},\n    {\"id\": \"echo_reduction\", \"concept\": \"Echo Reduction\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sound_absorption\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sound_absorption\", \"target\": \"echo_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"placement_against_walls\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"covering_noisy_objects\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement_against_walls\", \"target\": \"echo_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"covering_noisy_objects\", \"target\": \"echo_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"echo_reduction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Dog Training Aid",
+      "explanation": "Pillows can be used as a training aid for dogs by using them as a comfortable and familiar object to help with tasks such as 'stay' or 'fetch' commands.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Dog Training Aid\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"familiarity\", \"concept\": \"Familiarity\"},\n    {\"id\": \"stay_command\", \"concept\": \"'stay' command\"},\n    {\"id\": \"fetch_command\", \"concept\": \"'fetch' command\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"comfort\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"familiarity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"comfort\", \"target\": \"stay_command\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"familiarity\", \"target\": \"stay_command\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"comfort\", \"target\": \"fetch_command\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"familiarity\", \"target\": \"fetch_command\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stay_command\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fetch_command\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Exercise Support",
+      "explanation": "Pillows can be used as a support or cushion during exercise, such as during yoga or stretching, to provide comfort and help maintain proper form.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Exercise Support\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning Ability\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"proper_form\", \"concept\": \"Proper Form\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"proper_form\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"proper_form\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Packing Material",
+      "explanation": "Pillows can be used to protect fragile items during shipping or storage by wrapping them around the items to cushion and absorb shocks.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Packing Material\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"shock_absorption\", \"concept\": \"Shock Absorption\"},\n    {\"id\": \"wrapping\", \"concept\": \"Wrapping\"},\n    {\"id\": \"protection\", \"concept\": \"Protection\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wrapping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wrapping\", \"target\": \"cushioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wrapping\", \"target\": \"shock_absorption\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cushioning\", \"target\": \"protection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"shock_absorption\", \"target\": \"protection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"protection\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary Seat Cushion",
+      "explanation": "Pillows can be used as a temporary seat cushion to provide extra comfort and support when sitting on a hard surface.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"sitting\", \"concept\": \"Sitting\"},\n    {\"id\": \"hard surface\", \"concept\": \"Hard Surface\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"use\", \"concept\": \"Temporary Seat Cushion\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cushioning\", \"target\": \"support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"support\", \"target\": \"sitting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sitting\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"hard surface\", \"target\": \"sitting\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Theater or Costume Prop",
+      "explanation": "Pillows can be used as a prop in theater or costume performances to add realism or context to a scene or character.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Theater or Costume Prop\"},\n    {\"id\": \"realism\", \"concept\": \"Realism\"},\n    {\"id\": \"context\", \"concept\": \"Context\"},\n    {\"id\": \"scene\", \"concept\": \"Scene\"},\n    {\"id\": \"character\", \"concept\": \"Character\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"realism\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"context\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"realism\", \"target\": \"scene\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"context\", \"target\": \"character\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"scene\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"character\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pest Control Barrier",
+      "explanation": "Pillows can be used to block or deter pests, such as drafts or small animals, by placing them in gaps or holes.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Pest Control Barrier\"},\n    {\"id\": \"size\", \"concept\": \"Size\"},\n    {\"id\": \"placement\", \"concept\": \"Placement in gaps\"},\n    {\"id\": \"blocking\", \"concept\": \"Blocking gaps or holes\"},\n    {\"id\": \"deterrence\", \"concept\": \"Deterrence of pests\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"size\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"size\", \"target\": \"placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement\", \"target\": \"blocking\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"blocking\", \"target\": \"deterrence\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"deterrence\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sensory Toy",
+      "explanation": "Pillows can be used as a sensory toy for children or individuals with sensory processing issues, providing a tactile and comforting experience.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Sensory Toy\"},\n    {\"id\": \"tactile_experience\", \"concept\": \"Tactile Experience\"},\n    {\"id\": \"comforting_experience\", \"concept\": \"Comforting Experience\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"tactile_experience\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"comforting_experience\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"tactile_experience\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comforting_experience\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Shoe_14_20261118-210109.json",
+  "object": "Shoe",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Protection",
+      "explanation": "A shoe protects the foot from rough or sharp surfaces, providing a barrier between the foot and the ground to prevent injuries.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Protection\"},\n    {\"id\": \"barrier\", \"concept\": \"Barrier\"},\n    {\"id\": \"rough_surface\", \"concept\": \"Rough Surface\"},\n    {\"id\": \"sharp_surface\", \"concept\": \"Sharp Surface\"},\n    {\"id\": \"prevents_injuries\", \"concept\": \"Prevents Injuries\"},\n    {\"id\": \"between_foot_ground\", \"concept\": \"Between Foot and Ground\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"barrier\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"barrier\", \"target\": \"between_foot_ground\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"between_foot_ground\", \"target\": \"prevents_injuries\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rough_surface\", \"target\": \"prevents_injuries\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"sharp_surface\", \"target\": \"prevents_injuries\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"prevents_injuries\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Comfort",
+      "explanation": "Shoes can be designed to provide comfort by cushioning the foot, supporting the arch, and reducing friction to prevent blisters.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"support\", \"concept\": \"Arch Support\"},\n    {\"id\": \"friction_reduction\", \"concept\": \"Friction Reduction\"},\n    {\"id\": \"blister_prevention\", \"concept\": \"Blister Prevention\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"use\", \"concept\": \"Comfort\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"friction_reduction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"friction_reduction\", \"target\": \"blister_prevention\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cushioning\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"blister_prevention\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Traction",
+      "explanation": "The soles of shoes are designed to provide traction, with patterns and materials that grip different surfaces, reducing the risk of slipping or falling.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Traction\"},\n    {\"id\": \"sole\", \"concept\": \"Sole\"},\n    {\"id\": \"pattern\", \"concept\": \"Pattern\"},\n    {\"id\": \"material\", \"concept\": \"Material\"},\n    {\"id\": \"grip\", \"concept\": \"Grip\"},\n    {\"id\": \"reduced_slipping\", \"concept\": \"Reduced Slipping\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sole\", \"target\": \"pattern\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sole\", \"target\": \"material\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"pattern\", \"target\": \"grip\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"material\", \"target\": \"grip\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"grip\", \"target\": \"reduced_slipping\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_slipping\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fashion",
+      "explanation": "Shoes can be worn as a fashion statement, with various styles, colors, and designs available to match or complement an outfit.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"style\", \"concept\": \"style\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"design\", \"concept\": \"design\"},\n    {\"id\": \"wearing\", \"concept\": \"wearing\"},\n    {\"id\": \"outfit\", \"concept\": \"outfit\"},\n    {\"id\": \"complementing\", \"concept\": \"complementing\"},\n    {\"id\": \"use\", \"concept\": \"Fashion\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"design\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"style\", \"target\": \"wearing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"color\", \"target\": \"wearing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"design\", \"target\": \"wearing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wearing\", \"target\": \"complementing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"complementing\", \"target\": \"outfit\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"outfit\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Performance Enhancement",
+      "explanation": "Specialized shoes, such as running or sports shoes, are designed to enhance performance by providing support, stability, and cushioning tailored to specific activities.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Performance Enhancement\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cushioning\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Safety",
+      "explanation": "Certain shoes, such as steel-toed boots or hiking boots, are designed to provide safety features like protection from heavy objects or hazardous terrain.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Safety\"},\n    {\"id\": \"steel-toed\", \"concept\": \"Steel toe\"},\n    {\"id\": \"hiking boots\", \"concept\": \"Hiking boot design\"},\n    {\"id\": \"protection\", \"concept\": \"Protection from heavy objects\"},\n    {\"id\": \"terrain protection\", \"concept\": \"Protection from hazardous terrain\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"steel-toed\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"hiking boots\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"steel-toed\", \"target\": \"protection\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hiking boots\", \"target\": \"terrain protection\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"protection\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"terrain protection\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

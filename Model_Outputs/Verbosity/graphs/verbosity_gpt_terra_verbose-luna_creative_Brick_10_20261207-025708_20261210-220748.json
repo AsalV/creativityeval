@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_10_20261207-025708.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Candle or lantern base",
+      "explanation": "A brick can be used as a simple, sturdy base for a candle or lantern. Place the candle securely in an appropriate holder, or set the lantern directly on top of the brick, so that the light source is raised above the ground. The brick provides a stable, heat-resistant platform that helps keep the candle or lantern upright while elevating it from the surrounding surface.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Candle or lantern base\"},{\"id\":\"stable_surface\",\"concept\":\"stable platform\"},{\"id\":\"heat_resistance\",\"concept\":\"heat-resistant platform\"},{\"id\":\"place_candle_holder\",\"concept\":\"placing a candle in a holder on the brick\"},{\"id\":\"set_lantern\",\"concept\":\"setting a lantern on top of the brick\"},{\"id\":\"upright\",\"concept\":\"candle or lantern upright\"},{\"id\":\"raised_light\",\"concept\":\"light source raised above the ground\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"stable_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"heat_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"stable_surface\",\"target\":\"place_candle_holder\",\"relation\":\"AFFORDS\"},{\"source\":\"stable_surface\",\"target\":\"set_lantern\",\"relation\":\"AFFORDS\"},{\"source\":\"place_candle_holder\",\"target\":\"upright\",\"relation\":\"RESULTS_IN\"},{\"source\":\"set_lantern\",\"target\":\"upright\",\"relation\":\"RESULTS_IN\"},{\"source\":\"place_candle_holder\",\"target\":\"raised_light\",\"relation\":\"RESULTS_IN\"},{\"source\":\"set_lantern\",\"target\":\"raised_light\",\"relation\":\"RESULTS_IN\"},{\"source\":\"upright\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised_light\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_creative_Candle_03_20261118-210729.json",
+  "object": "Candle",
+  "generator_model": "gpt_terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency light source",
+      "explanation": "Light the candle during a power outage to provide portable illumination for a room, hallway, or campsite.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Emergency light source\"},{\"id\":\"light\",\"concept\":\"Lighting the candle\"},{\"id\":\"illumination\",\"concept\":\"Portable illumination\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"light\",\"relation\":\"AFFORDS\"},{\"source\":\"light\",\"target\":\"illumination\",\"relation\":\"RESULTS_IN\"},{\"source\":\"illumination\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wax seal maker",
+      "explanation": "Melt a small amount of candle wax onto an envelope or document, then press it with a seal, coin, or textured object to create a decorative closure.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"candle\"},{\"id\":\"use\",\"concept\":\"wax seal maker\"},{\"id\":\"n1\",\"concept\":\"wax\"},{\"id\":\"n2\",\"concept\":\"melting\"},{\"id\":\"n3\",\"concept\":\"melted wax on an envelope or document\"},{\"id\":\"n4\",\"concept\":\"pressing with a seal, coin, or textured object\"},{\"id\":\"n5\",\"concept\":\"decorative closure\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Drawer lubricant",
+      "explanation": "Rub unlit candle wax along wooden drawer runners or sticking cabinet edges to reduce friction and help them slide more smoothly.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Drawer lubricant\"},{\"id\":\"wax\",\"concept\":\"Wax\"},{\"id\":\"rubbing\",\"concept\":\"Rubbing wax along wooden drawer runners or cabinet edges\"},{\"id\":\"wax_coating\",\"concept\":\"Wax coating on wooden drawer runners or cabinet edges\"},{\"id\":\"reduced_friction\",\"concept\":\"Reduced friction\"},{\"id\":\"sliding\",\"concept\":\"Drawer or cabinet edge sliding\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"rubbing\",\"relation\":\"AFFORDS\"},{\"source\":\"rubbing\",\"target\":\"wax_coating\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_coating\",\"target\":\"reduced_friction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_friction\",\"target\":\"sliding\",\"relation\":\"AFFORDS\"},{\"source\":\"sliding\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Thread conditioner",
+      "explanation": "Pull sewing thread through the side of an unlit candle before stitching. The thin wax coating helps prevent tangles and fraying.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"candle\"},{\"id\":\"use\",\"concept\":\"thread conditioner\"},{\"id\":\"p1\",\"concept\":\"side surface\"},{\"id\":\"a1\",\"concept\":\"pulling sewing thread through candle side\"},{\"id\":\"s1\",\"concept\":\"thin wax coating on sewing thread\"},{\"id\":\"o1\",\"concept\":\"reduced thread tangling\"},{\"id\":\"o2\",\"concept\":\"reduced thread fraying\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"o1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"o2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"o1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"o2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Zipper fixer",
+      "explanation": "Rub a little candle wax onto a stubborn zipper’s teeth, then move the zipper pull back and forth to help it glide more easily.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"candle\"},{\"id\":\"use\",\"concept\":\"zipper fixing\"},{\"id\":\"wax\",\"concept\":\"wax\"},{\"id\":\"wax_application\",\"concept\":\"wax applied to zipper teeth\"},{\"id\":\"zipper_teeth\",\"concept\":\"zipper teeth\"},{\"id\":\"pull_movement\",\"concept\":\"zipper pull moved back and forth\"},{\"id\":\"pull_gliding\",\"concept\":\"zipper pull gliding along zipper teeth\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"wax_application\",\"relation\":\"MODIFIES\"},{\"source\":\"wax_application\",\"target\":\"zipper_teeth\",\"relation\":\"MODIFIES\"},{\"source\":\"zipper_teeth\",\"target\":\"pull_movement\",\"relation\":\"AFFORDS\"},{\"source\":\"pull_movement\",\"target\":\"pull_gliding\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pull_gliding\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Waterproofing for matches",
+      "explanation": "Dip the heads of wooden matches briefly in melted wax to create a moisture barrier, leaving enough of the striking surface exposed for later use.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"candle\"},{\"id\":\"use\",\"concept\":\"waterproofing for matches\"},{\"id\":\"p1\",\"concept\":\"melted wax\"},{\"id\":\"a1\",\"concept\":\"dipping match heads\"},{\"id\":\"s1\",\"concept\":\"wax coating on match heads\"},{\"id\":\"p2\",\"concept\":\"moisture barrier\"},{\"id\":\"a2\",\"concept\":\"leaving striking surface exposed\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p2\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"MODIFIES\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fire starter",
+      "explanation": "Drip melted wax onto cotton, paper, sawdust, or dryer lint to make a slow-burning fire starter that can help ignite kindling.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"candle\"},{\"id\":\"use\",\"concept\":\"igniting kindling\"},{\"id\":\"n1\",\"concept\":\"melted wax\"},{\"id\":\"n2\",\"concept\":\"dripping melted wax\"},{\"id\":\"n3\",\"concept\":\"wax on cotton, paper, sawdust, or dryer lint\"},{\"id\":\"n4\",\"concept\":\"slow burning\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Squeak reducer",
+      "explanation": "Rub unlit candle wax onto noisy hinges, sliding doors, or metal contact points to reduce rubbing and quiet minor squeaks.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"squeak reduction\"},{\"id\":\"wax\",\"concept\":\"wax\"},{\"id\":\"rub_wax\",\"concept\":\"rubbing wax onto contact points\"},{\"id\":\"wax_layer\",\"concept\":\"wax layer on contact points\"},{\"id\":\"reduced_rubbing\",\"concept\":\"reduced rubbing\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"rub_wax\",\"relation\":\"AFFORDS\"},{\"source\":\"rub_wax\",\"target\":\"wax_layer\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_layer\",\"target\":\"reduced_rubbing\",\"relation\":\"MODIFIES\"},{\"source\":\"reduced_rubbing\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary shoe waterproofing",
+      "explanation": "Rub wax over canvas or fabric shoes and gently warm it so it absorbs into the material, creating a temporary water-resistant coating.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Temporary shoe waterproofing\"},{\"id\":\"wax\",\"concept\":\"Wax\"},{\"id\":\"rub\",\"concept\":\"Rubbing wax over fabric shoes\"},{\"id\":\"wax_on_shoes\",\"concept\":\"Wax on fabric shoes\"},{\"id\":\"warm\",\"concept\":\"Warming wax\"},{\"id\":\"absorption\",\"concept\":\"Wax absorption into fabric\"},{\"id\":\"coating\",\"concept\":\"Wax coating on fabric shoes\"},{\"id\":\"water_resistance\",\"concept\":\"Water resistance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"rub\",\"relation\":\"AFFORDS\"},{\"source\":\"rub\",\"target\":\"wax_on_shoes\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_on_shoes\",\"target\":\"warm\",\"relation\":\"AFFORDS\"},{\"source\":\"warm\",\"target\":\"absorption\",\"relation\":\"RESULTS_IN\"},{\"source\":\"absorption\",\"target\":\"coating\",\"relation\":\"RESULTS_IN\"},{\"source\":\"coating\",\"target\":\"water_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"water_resistance\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative crayon substitute",
+      "explanation": "Use colored candle wax to rub textured surfaces such as leaves, coins, or embossed paper, producing raised-pattern rubbings similar to crayon art.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Decorative crayon substitute\"},{\"id\":\"colored_wax\",\"concept\":\"colored wax\"},{\"id\":\"rubbing\",\"concept\":\"rubbing wax on textured surfaces\"},{\"id\":\"raised_pattern_rubbings\",\"concept\":\"raised-pattern rubbings\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"colored_wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"colored_wax\",\"target\":\"rubbing\",\"relation\":\"AFFORDS\"},{\"source\":\"rubbing\",\"target\":\"raised_pattern_rubbings\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised_pattern_rubbings\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

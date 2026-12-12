@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Shoe_12_20261119-041046.json",
+  "object": "Shoe",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Foot protection",
+      "explanation": "A shoe covers the foot to protect skin and bones from rough surfaces, sharp objects, heat, cold, moisture, and minor impacts.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Foot protection\"},{\"id\":\"covering\",\"concept\":\"covers the foot\"},{\"id\":\"skin_bone_protection\",\"concept\":\"protects skin and bones\"},{\"id\":\"rough_surfaces\",\"concept\":\"rough surfaces\"},{\"id\":\"sharp_objects\",\"concept\":\"sharp objects\"},{\"id\":\"heat\",\"concept\":\"heat\"},{\"id\":\"cold\",\"concept\":\"cold\"},{\"id\":\"moisture\",\"concept\":\"moisture\"},{\"id\":\"minor_impacts\",\"concept\":\"minor impacts\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"covering\",\"relation\":\"AFFORDS\"},{\"source\":\"covering\",\"target\":\"skin_bone_protection\",\"relation\":\"RESULTS_IN\"},{\"source\":\"rough_surfaces\",\"target\":\"skin_bone_protection\",\"relation\":\"MODIFIES\"},{\"source\":\"sharp_objects\",\"target\":\"skin_bone_protection\",\"relation\":\"MODIFIES\"},{\"source\":\"heat\",\"target\":\"skin_bone_protection\",\"relation\":\"MODIFIES\"},{\"source\":\"cold\",\"target\":\"skin_bone_protection\",\"relation\":\"MODIFIES\"},{\"source\":\"moisture\",\"target\":\"skin_bone_protection\",\"relation\":\"MODIFIES\"},{\"source\":\"minor_impacts\",\"target\":\"skin_bone_protection\",\"relation\":\"MODIFIES\"},{\"source\":\"skin_bone_protection\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Comfort while walking or standing",
+      "explanation": "Cushioned soles and supportive uppers distribute pressure across the foot, reducing discomfort during long periods of walking or standing.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Comfort while walking or standing\"},{\"id\":\"n1\",\"concept\":\"cushioned soles\"},{\"id\":\"n2\",\"concept\":\"supportive uppers\"},{\"id\":\"n3\",\"concept\":\"pressure distribution across the foot\"},{\"id\":\"n4\",\"concept\":\"reduced discomfort during walking or standing\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Traction",
+      "explanation": "The outsole uses textured rubber or patterned tread to grip surfaces and help prevent slipping on wet, smooth, loose, or uneven ground.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Traction\"},{\"id\":\"outsole\",\"concept\":\"outsole\"},{\"id\":\"textured_rubber\",\"concept\":\"textured rubber\"},{\"id\":\"patterned_tread\",\"concept\":\"patterned tread\"},{\"id\":\"grip_surfaces\",\"concept\":\"grip surfaces\"},{\"id\":\"prevent_slipping\",\"concept\":\"prevent slipping\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"outsole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"outsole\",\"target\":\"textured_rubber\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"outsole\",\"target\":\"patterned_tread\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"textured_rubber\",\"target\":\"grip_surfaces\",\"relation\":\"AFFORDS\"},{\"source\":\"patterned_tread\",\"target\":\"grip_surfaces\",\"relation\":\"AFFORDS\"},{\"source\":\"grip_surfaces\",\"target\":\"prevent_slipping\",\"relation\":\"RESULTS_IN\"},{\"source\":\"prevent_slipping\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sports performance",
+      "explanation": "Sport-specific shoes are designed for movements such as running, jumping, cutting, or climbing, using features like lightweight materials, grip, stability, and shock absorption.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Sports performance\"},{\"id\":\"lightweight\",\"concept\":\"Lightweight materials\"},{\"id\":\"grip\",\"concept\":\"Grip\"},{\"id\":\"stability\",\"concept\":\"Stability\"},{\"id\":\"shock_absorption\",\"concept\":\"Shock absorption\"},{\"id\":\"running\",\"concept\":\"Running\"},{\"id\":\"jumping\",\"concept\":\"Jumping\"},{\"id\":\"cutting\",\"concept\":\"Cutting\"},{\"id\":\"climbing\",\"concept\":\"Climbing\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"lightweight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"grip\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"stability\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"shock_absorption\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"lightweight\",\"target\":\"running\",\"relation\":\"AFFORDS\"},{\"source\":\"grip\",\"target\":\"cutting\",\"relation\":\"AFFORDS\"},{\"source\":\"grip\",\"target\":\"climbing\",\"relation\":\"AFFORDS\"},{\"source\":\"stability\",\"target\":\"jumping\",\"relation\":\"AFFORDS\"},{\"source\":\"shock_absorption\",\"target\":\"jumping\",\"relation\":\"AFFORDS\"},{\"source\":\"running\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"jumping\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cutting\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"climbing\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Workplace safety",
+      "explanation": "Safety shoes may include steel or composite toe caps, puncture-resistant soles, electrical protection, and slip-resistant tread to reduce workplace injuries.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Workplace safety\"},{\"id\":\"toe_caps\",\"concept\":\"steel or composite toe caps\"},{\"id\":\"puncture_soles\",\"concept\":\"puncture-resistant soles\"},{\"id\":\"electrical_protection\",\"concept\":\"electrical protection\"},{\"id\":\"slip_tread\",\"concept\":\"slip-resistant tread\"},{\"id\":\"injury_reduction\",\"concept\":\"reduced workplace injuries\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"toe_caps\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"puncture_soles\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"electrical_protection\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"slip_tread\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"toe_caps\",\"target\":\"injury_reduction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"puncture_soles\",\"target\":\"injury_reduction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"electrical_protection\",\"target\":\"injury_reduction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"slip_tread\",\"target\":\"injury_reduction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"injury_reduction\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Foot and ankle support",
+      "explanation": "Structured heels, supportive midsoles, arch support, and high-top designs can help stabilize the foot and ankle during movement.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Foot and ankle support\"},{\"id\":\"n1\",\"concept\":\"structured heels\"},{\"id\":\"n2\",\"concept\":\"supportive midsoles\"},{\"id\":\"n3\",\"concept\":\"arch support\"},{\"id\":\"n4\",\"concept\":\"high-top designs\"},{\"id\":\"n5\",\"concept\":\"foot and ankle stabilization\"},{\"id\":\"n6\",\"concept\":\"movement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"n5\",\"relation\":\"MODIFIES\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Weather protection",
+      "explanation": "Boots and water-resistant shoes use insulated, waterproof, or breathable materials to keep feet warmer, drier, or cooler in different conditions.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Weather protection\"},{\"id\":\"materials\",\"concept\":\"insulated, waterproof, or breathable materials\"},{\"id\":\"foot_temperature\",\"concept\":\"feet warmer or cooler\"},{\"id\":\"foot_dryness\",\"concept\":\"feet drier\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"materials\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"materials\",\"target\":\"foot_temperature\",\"relation\":\"RESULTS_IN\"},{\"source\":\"materials\",\"target\":\"foot_dryness\",\"relation\":\"RESULTS_IN\"},{\"source\":\"foot_temperature\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"foot_dryness\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fashion and self-expression",
+      "explanation": "Shoes can complement an outfit or communicate personal style through their color, shape, material, brand, and level of formality.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Fashion and self-expression\"},{\"id\":\"color\",\"concept\":\"color\"},{\"id\":\"shape\",\"concept\":\"shape\"},{\"id\":\"material\",\"concept\":\"material\"},{\"id\":\"brand_marking\",\"concept\":\"brand marking\"},{\"id\":\"formality_features\",\"concept\":\"formality features\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"color\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"shape\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"material\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"brand_marking\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"formality_features\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"color\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"shape\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"material\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"brand_marking\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"formality_features\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Medical or orthopedic support",
+      "explanation": "Orthopedic shoes and inserts can accommodate foot conditions, improve alignment, reduce pressure on painful areas, and support recovery after injury.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Medical or orthopedic support\"},{\"id\":\"n1\",\"concept\":\"foot-condition accommodation\"},{\"id\":\"n2\",\"concept\":\"foot alignment adjustment\"},{\"id\":\"n3\",\"concept\":\"pressure reduction on painful areas\"},{\"id\":\"n4\",\"concept\":\"recovery support after injury\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cycling connection",
+      "explanation": "Some cycling shoes have stiff soles and cleats that lock into pedals, helping transfer leg power more efficiently while riding.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Cycling connection\"},{\"id\":\"p1\",\"concept\":\"stiff soles\"},{\"id\":\"p2\",\"concept\":\"cleats\"},{\"id\":\"a1\",\"concept\":\"locking into pedals\"},{\"id\":\"s1\",\"concept\":\"leg power transfer\"},{\"id\":\"s2\",\"concept\":\"riding\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p2\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"s2\",\"relation\":\"MODIFIES\"},{\"source\":\"s2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

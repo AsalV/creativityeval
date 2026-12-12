@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_05_20261207-025653.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Outdoor cooking weight",
+      "explanation": "Wrap a clean brick in foil or place it inside a heat-safe container and use it to press sandwiches, flatten food, or weigh down a grill cover.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Outdoor cooking weight\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"container\", \"concept\": \"Container\"},\n    {\"id\": \"foil_wrap\", \"concept\": \"Foil wrapping\"},\n    {\"id\": \"heat_safe\", \"concept\": \"Heat safety\"},\n    {\"id\": \"pressing\", \"concept\": \"Pressing\"},\n    {\"id\": \"flattening\", \"concept\": \"Flattening\"},\n    {\"id\": \"weighing_down\", \"concept\": \"Weighing down\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"foil_wrap\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"container\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"container\", \"target\": \"heat_safe\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"pressing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"weight\", \"target\": \"flattening\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"weight\", \"target\": \"weighing_down\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pressing\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flattening\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"weighing_down\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

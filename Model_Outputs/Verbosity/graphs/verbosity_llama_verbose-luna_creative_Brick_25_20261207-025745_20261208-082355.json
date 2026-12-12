@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_25_20261207-025745.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency wheel chock",
+      "explanation": "When a vehicle is parked on a slope and proper wheel chocks are not available, place a brick firmly and snugly against one of the tires. Positioned this way, the brick can serve as an emergency wheel chock and may help reduce the vehicle’s tendency to roll.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Emergency wheel chock\"},\n    {\"id\": \"n1\", \"concept\": \"Placed firmly and snugly against tire\"},\n    {\"id\": \"n2\", \"concept\": \"Positioned against tire\"},\n    {\"id\": \"n3\", \"concept\": \"Tendency to roll reduced\"},\n    {\"id\": \"n4\", \"concept\": \"Vehicle parked on slope\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"n2\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"n2\", \"target\": \"n1\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"n1\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"n4\", \"target\": \"n3\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"use\", \"target\": \"n3\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

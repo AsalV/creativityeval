@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_19_20261207-030051.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Homemade magnetic stirrer",
+      "explanation": "Place a small coated magnet inside a liquid-safe container and rotate another magnet beneath the container. The rotating magnetic field makes the internal magnet spin and stir the liquid.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Homemade magnetic stirrer\"},\n    {\"id\": \"coated_magnet\", \"concept\": \"Coated magnet\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"rotation\", \"concept\": \"Rotation\"},\n    {\"id\": \"internal_magnet_spin\", \"concept\": \"Internal magnet spin\"},\n    {\"id\": \"liquid_stirring\", \"concept\": \"Liquid stirring\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"rotation\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"rotation\", \"target\": \"internal_magnet_spin\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"coated_magnet\", \"target\": \"internal_magnet_spin\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"internal_magnet_spin\", \"target\": \"liquid_stirring\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"liquid_stirring\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

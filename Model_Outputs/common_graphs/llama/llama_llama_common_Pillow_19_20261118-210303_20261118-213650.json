@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Pillow_19_20261118-210303.json",
+  "object": "Pillow",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Sleeping Support",
+      "explanation": "A pillow provides comfort and support for the head and neck during sleep, helping to maintain proper spinal alignment and reduce strain on the body.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"head\", \"concept\": \"Head\"},\n    {\"id\": \"neck\", \"concept\": \"Neck\"},\n    {\"id\": \"spinal_alignment\", \"concept\": \"Spinal Alignment\"},\n    {\"id\": \"strain_reduction\", \"concept\": \"Strain Reduction\"},\n    {\"id\": \"use\", \"concept\": \"Sleeping Support\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"comfort\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"head\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"support\", \"target\": \"neck\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"head\", \"target\": \"spinal_alignment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"neck\", \"target\": \"spinal_alignment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"spinal_alignment\", \"target\": \"strain_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"strain_reduction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative Accent",
+      "explanation": "Pillows can be used as decorative accents on beds, couches, and chairs, adding color, texture, and style to a room's décor.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"texture\", \"concept\": \"texture\"},\n    {\"id\": \"style\", \"concept\": \"style\"},\n    {\"id\": \"decoration\", \"concept\": \"decoration\"},\n    {\"id\": \"use\", \"concept\": \"Decorative Accent\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"color\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"texture\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"style\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"decoration\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lumbar Support",
+      "explanation": "Some pillows are designed to provide support for the lower back, helping to alleviate strain and discomfort during sitting or reclining.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"support_shape\", \"concept\": \"Specific Shape\"},\n    {\"id\": \"firmness\", \"concept\": \"Firmness\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"alleviate_strain\", \"concept\": \"Alleviate Strain\"},\n    {\"id\": \"use\", \"concept\": \"Lumbar Support\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"firmness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support_shape\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"firmness\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"alleviate_strain\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"alleviate_strain\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Body Support during Sitting",
+      "explanation": "Pillows can be used to support the body while sitting, such as when reading or watching TV, helping to maintain a comfortable position and reduce fatigue.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfortable Position\"},\n    {\"id\": \"support\", \"concept\": \"Body Support\"},\n    {\"id\": \"reduce_fatigue\", \"concept\": \"Reduced Fatigue\"},\n    {\"id\": \"use\", \"concept\": \"Body Support during Sitting\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"reduce_fatigue\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduce_fatigue\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Throw or Cuddle Companion",
+      "explanation": "Pillows can be used as a comforting companion while relaxing or watching TV, providing a sense of security and comfort.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"softness\", \"concept\": \"softness\"},\n    {\"id\": \"cuddling\", \"concept\": \"cuddling\"},\n    {\"id\": \"comfort\", \"concept\": \"comfort\"},\n    {\"id\": \"security\", \"concept\": \"security\"},\n    {\"id\": \"use\", \"concept\": \"Throw or Cuddle Companion\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"cuddling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cuddling\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"security\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"security\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Brick_16_20261119-040831.json",
+  "object": "Brick",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building walls",
+      "explanation": "Bricks are stacked in bonded patterns and held together with mortar to create strong, durable walls for homes, buildings, and boundary structures.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Building walls\"},{\"id\":\"stacking\",\"concept\":\"stacking in bonded patterns\"},{\"id\":\"mortar_holding\",\"concept\":\"holding together with mortar\"},{\"id\":\"walls\",\"concept\":\"walls\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"stacking\",\"relation\":\"AFFORDS\"},{\"source\":\"stacking\",\"target\":\"mortar_holding\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mortar_holding\",\"target\":\"walls\",\"relation\":\"RESULTS_IN\"},{\"source\":\"walls\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Constructing foundations and supports",
+      "explanation": "Dense, durable bricks can be used in foundation walls, piers, and load-bearing supports to transfer the weight of a structure safely to the ground.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Constructing foundations and supports\"},{\"id\":\"dense\",\"concept\":\"high density\"},{\"id\":\"durable\",\"concept\":\"durability\"},{\"id\":\"foundation_walls\",\"concept\":\"foundation walls\"},{\"id\":\"piers\",\"concept\":\"piers\"},{\"id\":\"load_bearing_supports\",\"concept\":\"load-bearing supports\"},{\"id\":\"weight_transfer\",\"concept\":\"transferring structural weight to the ground\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"dense\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"durable\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"dense\",\"target\":\"foundation_walls\",\"relation\":\"AFFORDS\"},{\"source\":\"durable\",\"target\":\"foundation_walls\",\"relation\":\"AFFORDS\"},{\"source\":\"dense\",\"target\":\"piers\",\"relation\":\"AFFORDS\"},{\"source\":\"durable\",\"target\":\"piers\",\"relation\":\"AFFORDS\"},{\"source\":\"dense\",\"target\":\"load_bearing_supports\",\"relation\":\"AFFORDS\"},{\"source\":\"durable\",\"target\":\"load_bearing_supports\",\"relation\":\"AFFORDS\"},{\"source\":\"foundation_walls\",\"target\":\"weight_transfer\",\"relation\":\"RESULTS_IN\"},{\"source\":\"piers\",\"target\":\"weight_transfer\",\"relation\":\"RESULTS_IN\"},{\"source\":\"load_bearing_supports\",\"target\":\"weight_transfer\",\"relation\":\"RESULTS_IN\"},{\"source\":\"weight_transfer\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving paths and patios",
+      "explanation": "Paving bricks are laid over a compacted base of gravel and sand, creating hard-wearing walkways, driveways, patios, and garden paths.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Paving paths and patios\"},{\"id\":\"base\",\"concept\":\"compacted gravel and sand base\"},{\"id\":\"laying\",\"concept\":\"laying bricks over a base\"},{\"id\":\"surface\",\"concept\":\"paved surface\"},{\"id\":\"wear\",\"concept\":\"hard-wearing surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"laying\",\"relation\":\"AFFORDS\"},{\"source\":\"laying\",\"target\":\"base\",\"relation\":\"MODIFIES\"},{\"source\":\"laying\",\"target\":\"surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"surface\",\"target\":\"wear\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wear\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Building fireplaces and chimneys",
+      "explanation": "Fire-resistant bricks, especially firebricks, line fireplaces, ovens, and chimneys because they can tolerate high temperatures without cracking easily.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Building fireplaces and chimneys\"},{\"id\":\"p1\",\"concept\":\"fire resistance\"},{\"id\":\"p2\",\"concept\":\"tolerance of high temperatures\"},{\"id\":\"p3\",\"concept\":\"resistance to cracking\"},{\"id\":\"a1\",\"concept\":\"lining fireplaces, ovens, and chimneys\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"p2\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"p3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p3\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Making outdoor ovens and grills",
+      "explanation": "Bricks retain and radiate heat, making them useful for pizza ovens, barbecue pits, and fire pits. Firebricks are used where direct flame and extreme heat occur.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Making outdoor ovens and grills\"},{\"id\":\"heat_retention\",\"concept\":\"heat retention\"},{\"id\":\"heat_radiation\",\"concept\":\"heat radiation\"},{\"id\":\"direct_flame\",\"concept\":\"direct flame exposure\"},{\"id\":\"extreme_heat\",\"concept\":\"extreme heat exposure\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heat_retention\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"heat_radiation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heat_retention\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"heat_radiation\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Landscaping and garden edging",
+      "explanation": "Bricks can form borders around flower beds, lawns, trees, and paths, helping separate materials such as soil, mulch, grass, and gravel.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Landscaping and garden edging\"},{\"id\":\"border_forming\",\"concept\":\"forming borders\"},{\"id\":\"border_placement\",\"concept\":\"borders around flower beds, lawns, trees, and paths\"},{\"id\":\"material_separation\",\"concept\":\"separating soil, mulch, grass, and gravel\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"border_forming\",\"relation\":\"AFFORDS\"},{\"source\":\"border_forming\",\"target\":\"border_placement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"border_placement\",\"target\":\"material_separation\",\"relation\":\"AFFORDS\"},{\"source\":\"material_separation\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Creating retaining walls",
+      "explanation": "Bricks can be arranged into low retaining walls that hold back soil on slopes, define raised garden beds, or create terraced landscape areas.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Creating retaining walls\"},{\"id\":\"arrangement\",\"concept\":\"brick arrangement\"},{\"id\":\"soil_retention\",\"concept\":\"soil held back on slopes\"},{\"id\":\"raised_bed_boundary\",\"concept\":\"raised garden bed boundary\"},{\"id\":\"terraced_areas\",\"concept\":\"terraced landscape areas\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrangement\",\"relation\":\"AFFORDS\"},{\"source\":\"arrangement\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arrangement\",\"target\":\"soil_retention\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arrangement\",\"target\":\"raised_bed_boundary\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arrangement\",\"target\":\"terraced_areas\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Ballast or weighting",
+      "explanation": "A brick's weight makes it useful for holding down tarps, tent edges, signs, temporary covers, or other lightweight objects in windy conditions.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Ballast or weighting\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"holding_down\",\"concept\":\"holding down lightweight objects\"},{\"id\":\"windy_conditions\",\"concept\":\"windy conditions\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"weight\",\"target\":\"holding_down\",\"relation\":\"AFFORDS\"},{\"source\":\"windy_conditions\",\"target\":\"holding_down\",\"relation\":\"MODIFIES\"},{\"source\":\"holding_down\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstops and temporary supports",
+      "explanation": "A brick can keep a door open, stabilize an object, prop up a low item temporarily, or serve as a simple spacer during construction tasks.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Doorstops and temporary supports\"},{\"id\":\"keep_door_open\",\"concept\":\"keeping a door open\"},{\"id\":\"stabilize_object\",\"concept\":\"stabilizing an object\"},{\"id\":\"prop_low_item\",\"concept\":\"propping up a low item temporarily\"},{\"id\":\"serve_as_spacer\",\"concept\":\"serving as a spacer during construction tasks\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"keep_door_open\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"stabilize_object\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"prop_low_item\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"serve_as_spacer\",\"relation\":\"AFFORDS\"},{\"source\":\"keep_door_open\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stabilize_object\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"prop_low_item\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"serve_as_spacer\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Crafts and decoration",
+      "explanation": "Bricks can be painted, engraved, or repurposed into decorative planters, bookends, garden markers, sculptures, and rustic indoor or outdoor displays.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Crafts and decoration\"},{\"id\":\"paint\",\"concept\":\"painting\"},{\"id\":\"engrave\",\"concept\":\"engraving\"},{\"id\":\"repurpose_planter\",\"concept\":\"repurposing into a planter\"},{\"id\":\"repurpose_bookend\",\"concept\":\"repurposing into a bookend\"},{\"id\":\"repurpose_garden_marker\",\"concept\":\"repurposing into a garden marker\"},{\"id\":\"repurpose_sculpture\",\"concept\":\"repurposing into a sculpture\"},{\"id\":\"repurpose_display\",\"concept\":\"repurposing into an indoor or outdoor display\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"paint\",\"relation\":\"AFFORDS\"},{\"source\":\"paint\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"engrave\",\"relation\":\"AFFORDS\"},{\"source\":\"engrave\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"repurpose_planter\",\"relation\":\"AFFORDS\"},{\"source\":\"repurpose_planter\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"repurpose_bookend\",\"relation\":\"AFFORDS\"},{\"source\":\"repurpose_bookend\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"repurpose_garden_marker\",\"relation\":\"AFFORDS\"},{\"source\":\"repurpose_garden_marker\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"repurpose_sculpture\",\"relation\":\"AFFORDS\"},{\"source\":\"repurpose_sculpture\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"repurpose_display\",\"relation\":\"AFFORDS\"},{\"source\":\"repurpose_display\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

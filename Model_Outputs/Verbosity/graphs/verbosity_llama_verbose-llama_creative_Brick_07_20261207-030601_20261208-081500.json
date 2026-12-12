@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_07_20261207-030601.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY phone or tablet stand",
+      "explanation": "By positioning a device in such a manner that it is supported by and leaning against a brick, one can effectively establish a stable and desirable viewing angle, thereby facilitating an optimal visual experience. The incorporation of a folded cloth or the presence of a shallow groove within the brick can serve to further enhance the stability and overall efficacy of this improvised arrangement, allowing the device to rest securely and maintain its intended orientation with greater reliability and precision.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"stability_enhancement\", \"concept\": \"Folded cloth or shallow groove\"},\n    {\"id\": \"device_support\", \"concept\": \"Support\"},\n    {\"id\": \"leaning_against\", \"concept\": \"Leaning against\"},\n    {\"id\": \"stable_viewing_angle\", \"concept\": \"Stable viewing angle\"},\n    {\"id\": \"device_rest\", \"concept\": \"Device rest securely\"},\n    {\"id\": \"intended_orientation\", \"concept\": \"Maintaining intended orientation\"},\n    {\"id\": \"use\", \"concept\": \"DIY phone or tablet stand\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"device_support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"leaning_against\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"device_support\", \"target\": \"stable_viewing_angle\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"leaning_against\", \"target\": \"stable_viewing_angle\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stable_viewing_angle\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability_enhancement\", \"target\": \"device_rest\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability_enhancement\", \"target\": \"intended_orientation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"device_rest\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"intended_orientation\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

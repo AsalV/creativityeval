@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Spoon_17_20261118-210210.json",
+  "object": "Spoon",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating soups and liquids",
+      "explanation": "The spoon is used to scoop and lift liquids to the mouth, allowing for easy consumption.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"curvature\", \"concept\": \"Curvature\"},\n    {\"id\": \"scooping\", \"concept\": \"Scooping\"},\n    {\"id\": \"lifting\", \"concept\": \"Lifting\"},\n    {\"id\": \"liquid_in_spoon\", \"concept\": \"Liquid in spoon\"},\n    {\"id\": \"consumption\", \"concept\": \"Consumption\"},\n    {\"id\": \"use\", \"concept\": \"Eating soups and liquids\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"curvature\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curvature\", \"target\": \"scooping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping\", \"target\": \"liquid_in_spoon\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"lifting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"lifting\", \"target\": \"liquid_in_spoon\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"liquid_in_spoon\", \"target\": \"consumption\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"consumption\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "The spoon is used to measure the volume of ingredients, such as sugar or spices, by filling it to a certain level.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Measuring ingredients\"},\n    {\"id\": \"volume\", \"concept\": \"Volume\"},\n    {\"id\": \"filling\", \"concept\": \"Filling\"},\n    {\"id\": \"level\", \"concept\": \"Level\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"filling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filling\", \"target\": \"level\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"level\", \"target\": \"volume\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"volume\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring and mixing",
+      "explanation": "The spoon is inserted into a mixture and moved in a circular motion to combine ingredients and achieve a uniform consistency.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Stirring and mixing\"},\n    {\"id\": \"shape\", \"concept\": \"Curved shape\"},\n    {\"id\": \"insertion\", \"concept\": \"Insertion into mixture\"},\n    {\"id\": \"circular motion\", \"concept\": \"Circular motion\"},\n    {\"id\": \"combining ingredients\", \"concept\": \"Combining ingredients\"},\n    {\"id\": \"uniform consistency\", \"concept\": \"Uniform consistency\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"shape\", \"target\": \"insertion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"insertion\", \"target\": \"circular motion\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"circular motion\", \"target\": \"combining ingredients\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"combining ingredients\", \"target\": \"uniform consistency\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"uniform consistency\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Feeding infants or toddlers",
+      "explanation": "The spoon is used to portion out small amounts of food, making it easier to feed young children who are learning to eat solid foods.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"portioning\", \"concept\": \"portioning out small amounts\"},\n    {\"id\": \"ease_feeding\", \"concept\": \"ease of feeding\"},\n    {\"id\": \"use\", \"concept\": \"Feeding infants or toddlers\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"portioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"portioning\", \"target\": \"ease_feeding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"ease_feeding\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Serving desserts",
+      "explanation": "The spoon is used to portion out and serve desserts, such as ice cream or yogurt, by scooping it into individual servings.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Serving desserts\"},\n    {\"id\": \"curvature\", \"concept\": \"Curvature\"},\n    {\"id\": \"scooping\", \"concept\": \"Scooping\"},\n    {\"id\": \"portioning\", \"concept\": \"Portioning\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"curvature\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curvature\", \"target\": \"scooping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping\", \"target\": \"portioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"portioning\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

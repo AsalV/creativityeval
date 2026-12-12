@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Shoe_09_20261207-030300.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted storage pocket",
+      "explanation": "Hang a shoe by its heel or laces on a wall or pegboard and use its interior to store small tools, gloves, or accessories.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"wall-mounted storage pocket\"},{\"id\":\"heel\",\"concept\":\"heel\"},{\"id\":\"laces\",\"concept\":\"laces\"},{\"id\":\"interior\",\"concept\":\"interior\"},{\"id\":\"hang_by_heel\",\"concept\":\"hang shoe by heel\"},{\"id\":\"hang_by_laces\",\"concept\":\"hang shoe by laces\"},{\"id\":\"mounted_shoe\",\"concept\":\"wall-mounted shoe\"},{\"id\":\"store_items\",\"concept\":\"store small tools, gloves, or accessories\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"laces\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"interior\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heel\",\"target\":\"hang_by_heel\",\"relation\":\"AFFORDS\"},{\"source\":\"laces\",\"target\":\"hang_by_laces\",\"relation\":\"AFFORDS\"},{\"source\":\"hang_by_heel\",\"target\":\"mounted_shoe\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hang_by_laces\",\"target\":\"mounted_shoe\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mounted_shoe\",\"target\":\"store_items\",\"relation\":\"AFFORDS\"},{\"source\":\"interior\",\"target\":\"store_items\",\"relation\":\"AFFORDS\"},{\"source\":\"store_items\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

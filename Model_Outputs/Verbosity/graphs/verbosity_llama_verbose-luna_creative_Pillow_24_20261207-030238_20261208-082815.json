@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_24_20261207-030238.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Theater or Puppet Show Prop",
+      "explanation": "Pillows can serve as props in theatrical performances or puppet shows, helping to create a greater sense of realism within the scene while also suggesting comfort. Their presence can make the setting feel more familiar and believable, adding a simple visual detail that supports the atmosphere of the performance.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"presence\", \"concept\": \"presence in scene\"},\n    {\"id\": \"realism\", \"concept\": \"greater sense of realism\"},\n    {\"id\": \"familiarity\", \"concept\": \"familiar setting\"},\n    {\"id\": \"visual detail\", \"concept\": \"simple visual detail\"},\n    {\"id\": \"atmosphere\", \"concept\": \"atmosphere of performance\"},\n    {\"id\": \"use\", \"concept\": \"Theater or Puppet Show Prop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"presence\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"presence\", \"target\": \"realism\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"realism\", \"target\": \"familiarity\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"presence\", \"target\": \"visual detail\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"visual detail\", \"target\": \"atmosphere\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"atmosphere\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

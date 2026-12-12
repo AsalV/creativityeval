@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_36_20261207-030650.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary anchor",
+      "explanation": "The utilization of a brick as a provisional mooring or anchoring device is a pragmatic solution, wherein the brick serves as a substantial and inert entity to which ropes or lines can be securely fastened, thereby providing a stable and reliable point of fixation, owing to its considerable mass and resistance to displacement, thus effectively functioning as a makeshift anchor that can temporarily restrain or stabilize the attached cordage.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Temporary anchor\"},{\"id\":\"mass\",\"concept\":\"considerable mass\"},{\"id\":\"inertness\",\"concept\":\"inertness\"},{\"id\":\"displacement_resistance\",\"concept\":\"resistance to displacement\"},{\"id\":\"rope_fastening\",\"concept\":\"fastening ropes or lines\"},{\"id\":\"fixation_point\",\"concept\":\"point of fixation\"},{\"id\":\"cordage_restraint\",\"concept\":\"restraint of attached cordage\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"inertness\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"displacement_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"rope_fastening\",\"relation\":\"AFFORDS\"},{\"source\":\"rope_fastening\",\"target\":\"fixation_point\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mass\",\"target\":\"fixation_point\",\"relation\":\"AFFORDS\"},{\"source\":\"displacement_resistance\",\"target\":\"fixation_point\",\"relation\":\"AFFORDS\"},{\"source\":\"fixation_point\",\"target\":\"cordage_restraint\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cordage_restraint\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

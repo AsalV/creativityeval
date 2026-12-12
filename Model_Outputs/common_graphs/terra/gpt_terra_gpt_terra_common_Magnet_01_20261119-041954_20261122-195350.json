@@ -1,0 +1,81 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Magnet_01_20261119-041954.json",
+  "object": "Magnet",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Holding objects together",
+      "explanation": "Magnets attract ferromagnetic materials such as iron and steel, allowing them to hold doors, cabinet latches, tools, and removable signs in place.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Holding objects together\"},{\"id\":\"prop1\",\"concept\":\"magnetic attraction to ferromagnetic materials\"},{\"id\":\"action1\",\"concept\":\"attracting iron and steel objects\"},{\"id\":\"state1\",\"concept\":\"holding objects in place\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"prop1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"prop1\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"state1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Compass navigation",
+      "explanation": "A freely rotating magnetized needle aligns with Earth's magnetic field, pointing approximately toward magnetic north and helping users determine direction.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Compass navigation\"},{\"id\":\"n1\",\"concept\":\"magnetized needle\"},{\"id\":\"n2\",\"concept\":\"free rotation\"},{\"id\":\"n3\",\"concept\":\"alignment with Earth's magnetic field\"},{\"id\":\"n4\",\"concept\":\"pointing toward magnetic north\"},{\"id\":\"n5\",\"concept\":\"direction determination\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Electric motors",
+      "explanation": "Motors use magnetic fields from permanent magnets and electromagnets. The interaction between these fields creates a force that turns a shaft.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Electric motors\"},{\"id\":\"magnetic_field\",\"concept\":\"magnetic field\"},{\"id\":\"field_interaction\",\"concept\":\"interaction between magnetic fields\"},{\"id\":\"force\",\"concept\":\"force\"},{\"id\":\"shaft_rotation\",\"concept\":\"shaft rotation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_field\",\"target\":\"field_interaction\",\"relation\":\"AFFORDS\"},{\"source\":\"field_interaction\",\"target\":\"force\",\"relation\":\"RESULTS_IN\"},{\"source\":\"force\",\"target\":\"shaft_rotation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"shaft_rotation\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Electric generators",
+      "explanation": "When magnets move relative to coils of wire, the changing magnetic field induces an electric current, converting mechanical motion into electricity.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Electric generators\"},{\"id\":\"relative_motion\",\"concept\":\"motion relative to coils of wire\"},{\"id\":\"changing_field\",\"concept\":\"changing magnetic field\"},{\"id\":\"induced_current\",\"concept\":\"electric current\"},{\"id\":\"mechanical_motion\",\"concept\":\"mechanical motion\"},{\"id\":\"electricity\",\"concept\":\"electricity\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"relative_motion\",\"relation\":\"AFFORDS\"},{\"source\":\"relative_motion\",\"target\":\"changing_field\",\"relation\":\"RESULTS_IN\"},{\"source\":\"changing_field\",\"target\":\"induced_current\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mechanical_motion\",\"target\":\"electricity\",\"relation\":\"MODIFIES\"},{\"source\":\"induced_current\",\"target\":\"electricity\",\"relation\":\"RESULTS_IN\"},{\"source\":\"electricity\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Speakers and headphones",
+      "explanation": "An electrical audio signal flows through a voice coil near a magnet. The changing magnetic force moves the coil and attached diaphragm, producing sound waves.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Speakers and headphones\"},{\"id\":\"p1\",\"concept\":\"magnetic field\"},{\"id\":\"a1\",\"concept\":\"electrical audio signal flow through voice coil\"},{\"id\":\"s1\",\"concept\":\"changing magnetic force\"},{\"id\":\"a2\",\"concept\":\"voice coil movement\"},{\"id\":\"p2\",\"concept\":\"attached diaphragm\"},{\"id\":\"a3\",\"concept\":\"diaphragm movement\"},{\"id\":\"s2\",\"concept\":\"sound waves\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"s1\",\"relation\":\"MODIFIES\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"MODIFIES\"},{\"source\":\"s1\",\"target\":\"a2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"a3\",\"relation\":\"MODIFIES\"},{\"source\":\"p2\",\"target\":\"a3\",\"relation\":\"AFFORDS\"},{\"source\":\"a3\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic storage",
+      "explanation": "Devices such as hard drives and magnetic-stripe cards store information by magnetizing tiny regions of material in different directions to represent data.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic storage\"},{\"id\":\"n1\",\"concept\":\"magnetic field\"},{\"id\":\"n2\",\"concept\":\"magnetizing tiny material regions\"},{\"id\":\"n3\",\"concept\":\"different magnetization directions\"},{\"id\":\"n4\",\"concept\":\"data representation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scrap-metal lifting and separation",
+      "explanation": "Powerful magnets attract iron and steel from mixed materials, allowing cranes and recycling equipment to lift, sort, and separate ferrous metal.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Scrap-metal lifting and separation\"},{\"id\":\"prop1\",\"concept\":\"magnetic field\"},{\"id\":\"action1\",\"concept\":\"attraction of iron and steel\"},{\"id\":\"action2\",\"concept\":\"lifting ferrous metal\"},{\"id\":\"action3\",\"concept\":\"sorting ferrous metal\"},{\"id\":\"action4\",\"concept\":\"separation of ferrous metal from mixed materials\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"prop1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"prop1\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"action2\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"action3\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"action4\",\"relation\":\"AFFORDS\"},{\"source\":\"action2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"action3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"action4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "MRI medical imaging",
+      "explanation": "Magnetic resonance imaging uses a strong magnetic field to align hydrogen nuclei in the body. Radio waves disturb that alignment, and the emitted signals are used to create detailed images.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"MRI medical imaging\"},{\"id\":\"field\",\"concept\":\"strong magnetic field\"},{\"id\":\"alignment\",\"concept\":\"hydrogen nuclei alignment\"},{\"id\":\"disturbance\",\"concept\":\"radio-wave disturbance of alignment\"},{\"id\":\"signals\",\"concept\":\"emitted signals\"},{\"id\":\"images\",\"concept\":\"image creation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"field\",\"target\":\"alignment\",\"relation\":\"AFFORDS\"},{\"source\":\"alignment\",\"target\":\"disturbance\",\"relation\":\"MODIFIES\"},{\"source\":\"disturbance\",\"target\":\"signals\",\"relation\":\"RESULTS_IN\"},{\"source\":\"signals\",\"target\":\"images\",\"relation\":\"AFFORDS\"},{\"source\":\"images\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Refrigerator door seals",
+      "explanation": "Flexible magnetic strips in the gasket attract the metal refrigerator frame, keeping the door closed and reducing the escape of cold air.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Refrigerator door seals\"},{\"id\":\"n1\",\"concept\":\"flexible magnetic strips\"},{\"id\":\"n2\",\"concept\":\"attraction to metal refrigerator frame\"},{\"id\":\"n3\",\"concept\":\"door held closed\"},{\"id\":\"n4\",\"concept\":\"reduced escape of cold air\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic locks and relays",
+      "explanation": "Electromagnets can pull a metal armature when current flows. This action can lock doors, open or close electrical contacts, and control other circuits.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"magnetic locks and relays\"},{\"id\":\"current\",\"concept\":\"electric current flow\"},{\"id\":\"pull\",\"concept\":\"pulling a metal armature\"},{\"id\":\"lock\",\"concept\":\"locking a door\"},{\"id\":\"contacts\",\"concept\":\"opening or closing electrical contacts\"},{\"id\":\"circuits\",\"concept\":\"controlling other circuits\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"current\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"current\",\"target\":\"pull\",\"relation\":\"AFFORDS\"},{\"source\":\"pull\",\"target\":\"lock\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pull\",\"target\":\"contacts\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contacts\",\"target\":\"circuits\",\"relation\":\"RESULTS_IN\"},{\"source\":\"lock\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"circuits\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic sensors",
+      "explanation": "Sensors such as reed switches and Hall-effect sensors detect magnetic fields, allowing devices to sense position, movement, speed, or whether a door is open.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic sensors\"},{\"id\":\"magnetic_field\",\"concept\":\"magnetic field\"},{\"id\":\"field_detection\",\"concept\":\"magnetic field detection\"},{\"id\":\"position_sensing\",\"concept\":\"position sensing\"},{\"id\":\"movement_sensing\",\"concept\":\"movement sensing\"},{\"id\":\"speed_sensing\",\"concept\":\"speed sensing\"},{\"id\":\"door_state_sensing\",\"concept\":\"door open state sensing\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_field\",\"target\":\"field_detection\",\"relation\":\"AFFORDS\"},{\"source\":\"field_detection\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"field_detection\",\"target\":\"position_sensing\",\"relation\":\"RESULTS_IN\"},{\"source\":\"field_detection\",\"target\":\"movement_sensing\",\"relation\":\"RESULTS_IN\"},{\"source\":\"field_detection\",\"target\":\"speed_sensing\",\"relation\":\"RESULTS_IN\"},{\"source\":\"field_detection\",\"target\":\"door_state_sensing\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Induction cooktops",
+      "explanation": "A changing magnetic field from a coil induces electric currents in compatible metal cookware. The electrical resistance of the cookware turns those currents into heat.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Induction cooktops\"},{\"id\":\"coil\",\"concept\":\"coil\"},{\"id\":\"field\",\"concept\":\"changing magnetic field\"},{\"id\":\"currents\",\"concept\":\"electric currents in metal cookware\"},{\"id\":\"resistance\",\"concept\":\"electrical resistance of cookware\"},{\"id\":\"heat\",\"concept\":\"heat\"}],\"edges\":[{\"source\":\"coil\",\"target\":\"field\",\"relation\":\"RESULTS_IN\"},{\"source\":\"field\",\"target\":\"currents\",\"relation\":\"RESULTS_IN\"},{\"source\":\"resistance\",\"target\":\"heat\",\"relation\":\"RESULTS_IN\"},{\"source\":\"currents\",\"target\":\"heat\",\"relation\":\"RESULTS_IN\"},{\"source\":\"heat\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

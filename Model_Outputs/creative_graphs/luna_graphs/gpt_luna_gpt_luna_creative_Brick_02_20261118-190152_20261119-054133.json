@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_creative_Brick_02_20261118-190152.json",
+  "object": "Brick",
+  "generator_model": "gpt_luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden edging",
+      "explanation": "Lay bricks end to end around a flower bed or path to create a sturdy border that keeps soil and mulch in place.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Garden edging\"},{\"id\":\"lay\",\"concept\":\"laying bricks end to end\"},{\"id\":\"border\",\"concept\":\"border around a flower bed or path\"},{\"id\":\"held\",\"concept\":\"soil and mulch kept in place\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"lay\",\"relation\":\"AFFORDS\"},{\"source\":\"lay\",\"target\":\"border\",\"relation\":\"RESULTS_IN\"},{\"source\":\"border\",\"target\":\"held\",\"relation\":\"RESULTS_IN\"},{\"source\":\"border\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "Place a brick upright or on its side at the end of a row of books to keep them from leaning or falling.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"orientation1\",\"concept\":\"Upright orientation\"},{\"id\":\"orientation2\",\"concept\":\"Side orientation\"},{\"id\":\"placement\",\"concept\":\"Placement at the end of a row of books\"},{\"id\":\"support\",\"concept\":\"Books kept from leaning or falling\"},{\"id\":\"use\",\"concept\":\"Keep books from leaning or falling\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"orientation1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"orientation2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"orientation1\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"orientation2\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop",
+      "explanation": "Position a brick behind a door to prevent it from closing, especially where a heavier, more durable stop is needed.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"p1\",\"concept\":\"heavier mass\"},{\"id\":\"p2\",\"concept\":\"durability\"},{\"id\":\"a1\",\"concept\":\"positioning behind a door\"},{\"id\":\"s1\",\"concept\":\"door prevented from closing\"},{\"id\":\"use\",\"concept\":\"Doorstop\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Outdoor cooking weight",
+      "explanation": "Use a clean brick wrapped in foil as a heat-resistant weight for pressing sandwiches, flattening grilled food, or holding down a grill cover.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"outdoor cooking weight\"},{\"id\":\"clean_surface\",\"concept\":\"clean surface\"},{\"id\":\"foil_covering\",\"concept\":\"foil covering\"},{\"id\":\"heat_resistance\",\"concept\":\"heat resistance\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"pressing_sandwiches\",\"concept\":\"pressing sandwiches\"},{\"id\":\"flattening_grilled_food\",\"concept\":\"flattening grilled food\"},{\"id\":\"holding_down_grill_cover\",\"concept\":\"holding down a grill cover\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"foil_covering\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"foil_covering\",\"target\":\"heat_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"weight\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"use\",\"target\":\"pressing_sandwiches\",\"relation\":\"AFFORDS\"},{\"source\":\"use\",\"target\":\"flattening_grilled_food\",\"relation\":\"AFFORDS\"},{\"source\":\"use\",\"target\":\"holding_down_grill_cover\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant stand riser",
+      "explanation": "Stack one or more bricks beneath a planter to elevate it, improve drainage, and make the plant easier to display or access.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Plant stand riser\"},{\"id\":\"n1\",\"concept\":\"Stackability\"},{\"id\":\"n2\",\"concept\":\"Stacking bricks beneath a planter\"},{\"id\":\"n3\",\"concept\":\"Planter elevation\"},{\"id\":\"n4\",\"concept\":\"Improved drainage\"},{\"id\":\"n5\",\"concept\":\"Increased plant display or access\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary workout weight",
+      "explanation": "Place a brick inside a sturdy bag or use it for controlled lifting exercises as a makeshift hand weight.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Temporary workout weight\"},{\"id\":\"n1\",\"concept\":\"Placing brick inside a bag\"},{\"id\":\"n2\",\"concept\":\"Brick contained in a bag\"},{\"id\":\"n3\",\"concept\":\"Controlled lifting exercises\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Picnic-table paperweight",
+      "explanation": "Set a brick on top of napkins, tablecloth corners, menus, or lightweight outdoor decorations to keep them from blowing away.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"p1\",\"concept\":\"weight\"},{\"id\":\"a1\",\"concept\":\"holding down lightweight items\"},{\"id\":\"s1\",\"concept\":\"lightweight items remain in place\"},{\"id\":\"use\",\"concept\":\"keep napkins, tablecloth corners, menus, or lightweight outdoor decorations from blowing away\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Rain barrel platform",
+      "explanation": "Arrange bricks into a stable raised base beneath a rain barrel so the spigot sits higher and water can flow more easily into a container.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Rain barrel platform\"},{\"id\":\"n1\",\"concept\":\"Arranging bricks\"},{\"id\":\"n2\",\"concept\":\"Stable raised base\"},{\"id\":\"n3\",\"concept\":\"Positioning a rain barrel on the base\"},{\"id\":\"n4\",\"concept\":\"Elevated spigot\"},{\"id\":\"n5\",\"concept\":\"Water flowing into a container\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden tool holder",
+      "explanation": "Drill or use existing holes in a brick to hold tool handles upright, keeping small garden tools organized near a work area.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"holes\",\"concept\":\"holes\"},{\"id\":\"handles\",\"concept\":\"tool handles\"},{\"id\":\"upright\",\"concept\":\"upright tool handles\"},{\"id\":\"organized\",\"concept\":\"organized small garden tools near a work area\"},{\"id\":\"use\",\"concept\":\"Garden tool holder\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"holes\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"holes\",\"target\":\"handles\",\"relation\":\"AFFORDS\"},{\"source\":\"handles\",\"target\":\"upright\",\"relation\":\"RESULTS_IN\"},{\"source\":\"upright\",\"target\":\"organized\",\"relation\":\"RESULTS_IN\"},{\"source\":\"organized\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY solar oven support",
+      "explanation": "Use bricks as heat-resistant supports to hold a dark cooking container or reflective panels at the desired height and angle in a simple solar oven.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"heat_resistance\",\"concept\":\"Heat resistance\"},{\"id\":\"supporting_surface\",\"concept\":\"Supporting surface\"},{\"id\":\"holding\",\"concept\":\"Holding a dark cooking container or reflective panels\"},{\"id\":\"positioning\",\"concept\":\"Positioning at the desired height and angle\"},{\"id\":\"use\",\"concept\":\"Supporting a dark cooking container or reflective panels at the desired height and angle in a simple solar oven\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heat_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"supporting_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"supporting_surface\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"holding\",\"target\":\"positioning\",\"relation\":\"RESULTS_IN\"},{\"source\":\"heat_resistance\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"positioning\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

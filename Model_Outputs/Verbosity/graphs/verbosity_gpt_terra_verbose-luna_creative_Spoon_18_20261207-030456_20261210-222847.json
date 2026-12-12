@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_18_20261207-030456.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Craft texture stamp",
+      "explanation": "Press the rounded bowl or the edge of a spoon into a soft, workable material such as clay, dough, or modeling compound. The curved surface of the spoon can form smooth, rounded dimples, while its edge can be used to make curved impressions and repeated patterns. By varying how the spoon is positioned and pressed into the material, you can create different arrangements of these smooth textures and decorative marks.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"craft texture stamp\"},{\"id\":\"rounded_bowl\",\"concept\":\"rounded bowl\"},{\"id\":\"curved_surface\",\"concept\":\"curved surface\"},{\"id\":\"edge\",\"concept\":\"edge\"},{\"id\":\"soft_workable_material\",\"concept\":\"soft workable material\"},{\"id\":\"press_bowl\",\"concept\":\"pressing the bowl into material\"},{\"id\":\"smooth_rounded_dimples\",\"concept\":\"smooth rounded dimples\"},{\"id\":\"press_edge\",\"concept\":\"pressing the edge into material\"},{\"id\":\"curved_impressions\",\"concept\":\"curved impressions\"},{\"id\":\"repeated_patterns\",\"concept\":\"repeated patterns\"},{\"id\":\"vary_position_and_pressure\",\"concept\":\"varying position and pressure\"},{\"id\":\"different_arrangements\",\"concept\":\"different arrangements of textures and marks\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"rounded_bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"rounded_bowl\",\"target\":\"curved_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"edge\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"curved_surface\",\"target\":\"press_bowl\",\"relation\":\"AFFORDS\"},{\"source\":\"soft_workable_material\",\"target\":\"press_bowl\",\"relation\":\"AFFORDS\"},{\"source\":\"press_bowl\",\"target\":\"smooth_rounded_dimples\",\"relation\":\"RESULTS_IN\"},{\"source\":\"edge\",\"target\":\"press_edge\",\"relation\":\"AFFORDS\"},{\"source\":\"soft_workable_material\",\"target\":\"press_edge\",\"relation\":\"AFFORDS\"},{\"source\":\"press_edge\",\"target\":\"curved_impressions\",\"relation\":\"RESULTS_IN\"},{\"source\":\"press_edge\",\"target\":\"repeated_patterns\",\"relation\":\"RESULTS_IN\"},{\"source\":\"vary_position_and_pressure\",\"target\":\"different_arrangements\",\"relation\":\"RESULTS_IN\"},{\"source\":\"smooth_rounded_dimples\",\"target\":\"different_arrangements\",\"relation\":\"MODIFIES\"},{\"source\":\"curved_impressions\",\"target\":\"different_arrangements\",\"relation\":\"MODIFIES\"},{\"source\":\"repeated_patterns\",\"target\":\"different_arrangements\",\"relation\":\"MODIFIES\"},{\"source\":\"different_arrangements\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

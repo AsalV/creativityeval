@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Magnet_03_20261119-042009.json",
+  "object": "Magnet",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Holding objects together",
+      "explanation": "Magnets attract ferromagnetic materials such as iron and steel, so they can hold notes on refrigerators, keep cabinet doors closed, or secure tools in place.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"holding objects together\"},{\"id\":\"p1\",\"concept\":\"magnetic attraction to ferromagnetic materials\"},{\"id\":\"p2\",\"concept\":\"iron and steel\"},{\"id\":\"a1\",\"concept\":\"holding notes on refrigerators\"},{\"id\":\"a2\",\"concept\":\"keeping cabinet doors closed\"},{\"id\":\"a3\",\"concept\":\"securing tools in place\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"p2\",\"relation\":\"AFFORDS\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"p1\",\"target\":\"a3\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Compasses",
+      "explanation": "A freely rotating magnet aligns with Earth's magnetic field, causing the needle to point approximately north and south for navigation.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Compasses\"},{\"id\":\"n1\",\"concept\":\"free rotation\"},{\"id\":\"n2\",\"concept\":\"alignment with Earth's magnetic field\"},{\"id\":\"n3\",\"concept\":\"needle pointing approximately north and south\"},{\"id\":\"n4\",\"concept\":\"navigation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Electric motors",
+      "explanation": "Motors use magnetic fields from permanent magnets and electric coils. The interaction between these fields creates a force that turns the motor.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"electric motors\"},{\"id\":\"magnetic_field\",\"concept\":\"magnetic field\"},{\"id\":\"coil_magnetic_field\",\"concept\":\"magnetic field from electric coils\"},{\"id\":\"field_interaction\",\"concept\":\"magnetic field interaction\"},{\"id\":\"force\",\"concept\":\"force\"},{\"id\":\"motor_rotation\",\"concept\":\"motor rotation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_field\",\"target\":\"field_interaction\",\"relation\":\"AFFORDS\"},{\"source\":\"coil_magnetic_field\",\"target\":\"field_interaction\",\"relation\":\"AFFORDS\"},{\"source\":\"field_interaction\",\"target\":\"force\",\"relation\":\"RESULTS_IN\"},{\"source\":\"force\",\"target\":\"motor_rotation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"motor_rotation\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Electric generators",
+      "explanation": "When a magnet moves near a wire coil, or a coil moves through a magnetic field, it induces an electric current. Generators use this effect to produce electricity.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"electric generators\"},{\"id\":\"n1\",\"concept\":\"magnetic field\"},{\"id\":\"n2\",\"concept\":\"magnet moving near a wire coil\"},{\"id\":\"n3\",\"concept\":\"induced electric current\"},{\"id\":\"n4\",\"concept\":\"electricity\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Speakers and headphones",
+      "explanation": "An electrical audio signal passes through a coil near a magnet. The changing magnetic force moves a diaphragm, which creates sound waves.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"sound wave creation\"},{\"id\":\"magnetic_force\",\"concept\":\"magnetic force\"},{\"id\":\"signal_coil\",\"concept\":\"electrical audio signal passing through a coil\"},{\"id\":\"changing_force\",\"concept\":\"changing magnetic force\"},{\"id\":\"diaphragm_motion\",\"concept\":\"diaphragm motion\"},{\"id\":\"sound_waves\",\"concept\":\"sound waves\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_force\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"signal_coil\",\"target\":\"changing_force\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnetic_force\",\"target\":\"changing_force\",\"relation\":\"MODIFIES\"},{\"source\":\"changing_force\",\"target\":\"diaphragm_motion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"diaphragm_motion\",\"target\":\"sound_waves\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sound_waves\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic door latches",
+      "explanation": "A magnet pulls against a metal plate or another magnet, keeping a door, case, or bag closed until enough force is applied to open it.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic door latches\"},{\"id\":\"n1\",\"concept\":\"magnetic attraction\"},{\"id\":\"n2\",\"concept\":\"metal plate or another magnet\"},{\"id\":\"n3\",\"concept\":\"closed door, case, or bag\"},{\"id\":\"n4\",\"concept\":\"applied opening force\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic storage and identification",
+      "explanation": "Credit cards, hotel key cards, and some older computer storage devices use magnetic patterns to store data. A reader detects the patterns and converts them into information.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic storage and identification\"},{\"id\":\"magnetic_patterns\",\"concept\":\"magnetic patterns\"},{\"id\":\"data_storage\",\"concept\":\"data storage in magnetic patterns\"},{\"id\":\"reader_detection\",\"concept\":\"reader detection of magnetic patterns\"},{\"id\":\"pattern_conversion\",\"concept\":\"reader conversion of patterns into information\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_patterns\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_patterns\",\"target\":\"data_storage\",\"relation\":\"AFFORDS\"},{\"source\":\"data_storage\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"magnetic_patterns\",\"target\":\"reader_detection\",\"relation\":\"AFFORDS\"},{\"source\":\"reader_detection\",\"target\":\"pattern_conversion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pattern_conversion\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lifting and sorting metal",
+      "explanation": "Powerful electromagnets can attract iron and steel scrap. They are used in scrapyards, recycling systems, and factories to lift or separate magnetic metals from other materials.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Lifting and sorting metal\"},{\"id\":\"p1\",\"concept\":\"powerful electromagnetism\"},{\"id\":\"a1\",\"concept\":\"attracting iron and steel scrap\"},{\"id\":\"a2\",\"concept\":\"lifting magnetic metals\"},{\"id\":\"a3\",\"concept\":\"separating magnetic metals from other materials\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a1\",\"target\":\"a3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "MRI medical imaging",
+      "explanation": "Magnetic resonance imaging uses a strong magnetic field and radio waves to align and detect hydrogen atoms in the body, producing detailed images of internal tissues.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"MRI medical imaging\"},{\"id\":\"field\",\"concept\":\"strong magnetic field\"},{\"id\":\"radio\",\"concept\":\"radio waves\"},{\"id\":\"alignment\",\"concept\":\"hydrogen atom alignment\"},{\"id\":\"detection\",\"concept\":\"hydrogen atom detection\"},{\"id\":\"images\",\"concept\":\"detailed images of internal tissues\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"field\",\"target\":\"alignment\",\"relation\":\"AFFORDS\"},{\"source\":\"radio\",\"target\":\"detection\",\"relation\":\"AFFORDS\"},{\"source\":\"alignment\",\"target\":\"images\",\"relation\":\"RESULTS_IN\"},{\"source\":\"detection\",\"target\":\"images\",\"relation\":\"RESULTS_IN\"},{\"source\":\"images\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic sensors",
+      "explanation": "Devices such as phone sensors, wheel-speed sensors, and door alarms detect changes in a magnetic field to measure position, movement, or whether something is open or closed.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic sensors\"},{\"id\":\"field\",\"concept\":\"magnetic field\"},{\"id\":\"field_change\",\"concept\":\"magnetic-field change\"},{\"id\":\"detection\",\"concept\":\"detecting magnetic-field changes\"},{\"id\":\"measurement\",\"concept\":\"measuring position, movement, or open-closed state\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"field\",\"target\":\"field_change\",\"relation\":\"MODIFIES\"},{\"source\":\"field_change\",\"target\":\"detection\",\"relation\":\"AFFORDS\"},{\"source\":\"detection\",\"target\":\"measurement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"measurement\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

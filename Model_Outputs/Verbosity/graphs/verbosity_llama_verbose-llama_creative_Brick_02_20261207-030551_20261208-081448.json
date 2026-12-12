@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_02_20261207-030551.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "To effectively utilize a brick as a stabilizing agent for a collection of tomes, one may simply position the brick in an upright stance or alternatively situate it on one of its lateral surfaces at the terminal end of the row of books, thereby creating a sturdy barrier that prevents the books from toppling or becoming disordered, and maintaining the overall organization and visual appeal of the literary assemblage.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"size\", \"concept\": \"Size\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"upright stance\", \"concept\": \"Upright stance\"},\n    {\"id\": \"lateral surface\", \"concept\": \"Lateral surface\"},\n    {\"id\": \"barrier\", \"concept\": \"Barrier\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"prevent toppling\", \"concept\": \"Prevent toppling\"},\n    {\"id\": \"use\", \"concept\": \"Bookend\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"size\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"upright stance\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"lateral surface\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"upright stance\", \"target\": \"barrier\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lateral surface\", \"target\": \"barrier\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"barrier\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"prevent toppling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevent toppling\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_11_20261207-031250.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary workout weight",
+      "explanation": "A brick can be used as a temporary makeshift workout weight by placing it securely inside a sturdy bag and lifting the bag during controlled strength exercises. Alternatively, the brick itself may be handled directly for carefully controlled lifting movements, allowing it to serve as a simple hand weight when conventional exercise equipment is not available.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Temporary workout weight\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"bag\", \"concept\": \"Sturdy bag\"},\n    {\"id\": \"lifting_bag\", \"concept\": \"Lifting the bag\"},\n    {\"id\": \"controlled_exercises\", \"concept\": \"Controlled strength exercises\"},\n    {\"id\": \"direct_handling\", \"concept\": \"Handling the brick directly\"},\n    {\"id\": \"lifting_brick\", \"concept\": \"Lifting movements\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"lifting_brick\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"lifting_brick\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"direct_handling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"direct_handling\", \"target\": \"lifting_brick\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"bag\", \"target\": \"lifting_bag\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"lifting_bag\", \"target\": \"controlled_exercises\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"controlled_exercises\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"bag\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

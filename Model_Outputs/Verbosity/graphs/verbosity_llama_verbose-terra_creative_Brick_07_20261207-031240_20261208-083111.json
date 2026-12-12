@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_07_20261207-031240.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY phone or tablet stand",
+      "explanation": "A brick can be used as a simple, sturdy support for a phone or tablet by placing the device so that it rests at an angle against one of the brick’s sides. The solid weight of the brick helps keep the arrangement stable while the device is positioned for viewing. If desired, a folded cloth can be placed between the device and the brick to provide a softer contact surface and help adjust the angle slightly. Alternatively, a shallow groove in the brick can provide a more defined place for the bottom edge of the phone or tablet to sit, helping the device remain in its chosen viewing position.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"weight\", \"concept\": \"Solid weight\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"side\", \"concept\": \"Side\"},\n    {\"id\": \"angle\", \"concept\": \"Angle\"},\n    {\"id\": \"groove\", \"concept\": \"Shallow groove\"},\n    {\"id\": \"position\", \"concept\": \"Defined position\"},\n    {\"id\": \"use\", \"concept\": \"DIY phone or tablet stand\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"side\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"side\", \"target\": \"angle\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"angle\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"groove\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"groove\", \"target\": \"position\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"position\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "judge": "gpt_terra",
+  "candidate_model": "gpt_luna",
+  "arm": 1,
+  "object": "Brick",
+  "files": {
+    "creative_file": "gpt_terra_gpt_luna_creative_Brick_02_20261118-190152_20261119-160442.json",
+    "prose_file": "gpt_terra_common_Brick_01_20261119-040622.json"
+  },
+  "use_number": 6,
+  "use": "Temporary workout weight",
+  "explanation": "Place a brick inside a sturdy bag or use it for controlled lifting exercises as a makeshift hand weight.",
+  "system_prompt": "You are an impartial evaluator assessing the creativity of alternative uses for common objects. You will be given the object, a description of its common uses (the reference), and one proposed use with its explanation. Judge the proposed use against the reference. Score the proposed use on its own, from 1 (not creative) to 5 (highly creative). This is not a ranking: different uses can receive the same score. Less creative means closer to common use or unfeasible. More creative means closer to unexpected uses and also feasible.\n\nRespond with ONLY valid JSON, with the keys in this order:\n{\n  \"critique\": \"<your analysis of the feasibility and unexpectedness of the proposed use>\",\n  \"score\": <integer 1 to 5>\n}",
+  "user_prompt": "Object: Brick\n\nReference:\n[\n  {\n    \"use\": \"Building walls\",\n    \"explanation\": \"Bricks are stacked in courses and bonded with mortar to create strong, durable walls for houses, buildings, and boundary structures.\"\n  },\n  {\n    \"use\": \"Constructing foundations and supports\",\n    \"explanation\": \"Bricks can be arranged in thick, load-bearing layers to distribute the weight of a structure into the ground.\"\n  },\n  {\n    \"use\": \"Paving paths and driveways\",\n    \"explanation\": \"Paving bricks are laid over a compacted base in interlocking patterns, creating a hard-wearing surface that can handle foot traffic or vehicles.\"\n  },\n  {\n    \"use\": \"Making fireplaces and chimneys\",\n    \"explanation\": \"Heat-resistant bricks, especially firebricks, line fireplaces, ovens, and chimneys because they tolerate high temperatures without breaking down quickly.\"\n  },\n  {\n    \"use\": \"Building garden borders and retaining edges\",\n    \"explanation\": \"Bricks can be partially buried or stacked along planting beds to hold soil in place, define garden areas, and prevent mulch or gravel from spreading.\"\n  },\n  {\n    \"use\": \"Creating outdoor patios\",\n    \"explanation\": \"Bricks are laid tightly across a leveled sand or gravel base to form attractive, durable patio surfaces with drainage gaps between units.\"\n  },\n  {\n    \"use\": \"Constructing ovens and barbecue pits\",\n    \"explanation\": \"Bricks form insulated enclosures that retain and radiate heat, making them useful for wood-fired pizza ovens, grills, and outdoor cooking areas.\"\n  },\n  {\n    \"use\": \"Decorative architectural features\",\n    \"explanation\": \"Bricks can be used for exposed interior walls, arches, columns, facades, and accent areas to add texture, color, and a traditional appearance.\"\n  },\n  {\n    \"use\": \"Weighing down objects\",\n    \"explanation\": \"A brick's mass makes it useful as a temporary weight for holding down tarps, signs, covers, or materials that might otherwise move in wind.\"\n  },\n  {\n    \"use\": \"Supporting or leveling objects temporarily\",\n    \"explanation\": \"Bricks can act as spacers or supports beneath furniture, containers, or equipment to raise them off the ground or compensate for uneven surfaces.\"\n  }\n]\n\nProposed Use: Temporary workout weight\nExplanation: Place a brick inside a sturdy bag or use it for controlled lifting exercises as a makeshift hand weight.",
+  "reply": "{\n  \"critique\": \"Using a brick as a makeshift workout weight is feasible because its mass can provide resistance for controlled lifting or carrying exercises, especially when secured in a sturdy bag. However, it is a fairly familiar extension of a brick's common role as a weight, and its awkward shape and rough edges make it less practical than purpose-made exercise equipment.\",\n  \"score\": 2\n}",
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt": 686,
+    "completion": 85
+  },
+  "time": "2026-11-20T17:19:00+00:00"
+}

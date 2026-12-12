@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_10_20261207-030030.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic bookmark",
+      "explanation": "Create a simple magnetic bookmark by folding a narrow strip of paper or fabric over the page you wish to mark, with two small magnets positioned inside the folded ends. The magnets should be arranged so that they attract one another through the page, holding the two sides of the bookmark together securely. In this way, the bookmark remains in place and marks the selected page without easily slipping out of the book.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic bookmark\"},{\"id\":\"magnetic_force\",\"concept\":\"magnetic attraction\"},{\"id\":\"magnet_placement\",\"concept\":\"positioning magnets inside folded ends\"},{\"id\":\"folding\",\"concept\":\"folding a narrow strip over a page\"},{\"id\":\"attraction_through_page\",\"concept\":\"attraction through the page\"},{\"id\":\"held_sides\",\"concept\":\"holding the two bookmark sides together\"},{\"id\":\"bookmark_position\",\"concept\":\"bookmark remaining in place\"},{\"id\":\"page_marking\",\"concept\":\"marking the selected page\"},{\"id\":\"slip_resistance\",\"concept\":\"resistance to slipping out of the book\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_force\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnet_placement\",\"target\":\"attraction_through_page\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnetic_force\",\"target\":\"attraction_through_page\",\"relation\":\"AFFORDS\"},{\"source\":\"folding\",\"target\":\"held_sides\",\"relation\":\"AFFORDS\"},{\"source\":\"attraction_through_page\",\"target\":\"held_sides\",\"relation\":\"RESULTS_IN\"},{\"source\":\"held_sides\",\"target\":\"bookmark_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bookmark_position\",\"target\":\"page_marking\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bookmark_position\",\"target\":\"slip_resistance\",\"relation\":\"RESULTS_IN\"},{\"source\":\"page_marking\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

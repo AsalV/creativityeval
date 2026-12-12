@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_12_20261207-140107.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency zipper pull",
+      "explanation": "If a zipper slider has lost its pull tab or is otherwise difficult to grasp, a spoon can be used as a temporary emergency replacement. Tie a short length of cord securely around the spoon’s handle, then attach the other end of the cord to the broken zipper slider. The spoon handle can then serve as a larger, easier-to-hold pull, allowing the zipper to be moved until a more permanent repair can be made.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"handle\", \"concept\": \"handle\"},\n    {\"id\": \"cord\", \"concept\": \"cord\"},\n    {\"id\": \"attachment\", \"concept\": \"attachment\"},\n    {\"id\": \"zipper_slider\", \"concept\": \"zipper slider\"},\n    {\"id\": \"larger_pull\", \"concept\": \"larger pull\"},\n    {\"id\": \"ease_of_grasp\", \"concept\": \"ease of grasp\"},\n    {\"id\": \"use\", \"concept\": \"emergency zipper pull\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"handle\", \"target\": \"attachment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cord\", \"target\": \"attachment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment\", \"target\": \"zipper_slider\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"handle\", \"target\": \"larger_pull\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"larger_pull\", \"target\": \"ease_of_grasp\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"ease_of_grasp\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

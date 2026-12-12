@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_19_20261207-140131.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Mini plant scoop",
+      "explanation": "A spoon can serve as a small, convenient scoop for handling gardening materials when working with small pots or containers. The rounded bowl of the spoon can be used to pick up a controlled amount of soil, seeds, or fertilizer and carry it directly into the pot. Because the spoon holds the material in a contained bowl, it can help make the transfer more precise and reduce the chance of spilling soil, scattering seeds, or dropping fertilizer around the work area.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Mini plant scoop\"},\n    {\"id\": \"rounded_bowl\", \"concept\": \"Rounded bowl\"},\n    {\"id\": \"contained_bowl\", \"concept\": \"Contained bowl\"},\n    {\"id\": \"pick_up_material\", \"concept\": \"Pick up material\"},\n    {\"id\": \"carry_material\", \"concept\": \"Carry material\"},\n    {\"id\": \"precise_transfer\", \"concept\": \"Precise transfer\"},\n    {\"id\": \"reduce_spilling\", \"concept\": \"Reduce spilling\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"rounded_bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"contained_bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"rounded_bowl\", \"target\": \"pick_up_material\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pick_up_material\", \"target\": \"carry_material\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"contained_bowl\", \"target\": \"precise_transfer\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"contained_bowl\", \"target\": \"reduce_spilling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"precise_transfer\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"reduce_spilling\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"carry_material\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Magnet_17_20261207-030046.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY compass",
+      "explanation": "Stroke a small magnet along a sewing needle in one direction several times, then float the needle on a bit of foam or cork in water. The magnetized needle aligns with Earth's magnetic field and points approximately north-south.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"magnetic_field\",\"concept\":\"magnetic field\"},{\"id\":\"stroke_action\",\"concept\":\"repeated one-directional stroking of a sewing needle\"},{\"id\":\"magnetized_needle\",\"concept\":\"magnetized sewing needle\"},{\"id\":\"buoyancy\",\"concept\":\"buoyancy of foam or cork\"},{\"id\":\"float_action\",\"concept\":\"floating the magnetized needle in water\"},{\"id\":\"floating_needle\",\"concept\":\"floating magnetized needle\"},{\"id\":\"earth_field\",\"concept\":\"Earth's magnetic field\"},{\"id\":\"alignment\",\"concept\":\"alignment with Earth's magnetic field\"},{\"id\":\"north_south_pointing\",\"concept\":\"approximately north-south pointing\"},{\"id\":\"use\",\"concept\":\"DIY compass\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_field\",\"target\":\"stroke_action\",\"relation\":\"AFFORDS\"},{\"source\":\"stroke_action\",\"target\":\"magnetized_needle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnetized_needle\",\"target\":\"float_action\",\"relation\":\"AFFORDS\"},{\"source\":\"buoyancy\",\"target\":\"float_action\",\"relation\":\"AFFORDS\"},{\"source\":\"float_action\",\"target\":\"floating_needle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"floating_needle\",\"target\":\"alignment\",\"relation\":\"AFFORDS\"},{\"source\":\"earth_field\",\"target\":\"alignment\",\"relation\":\"AFFORDS\"},{\"source\":\"alignment\",\"target\":\"north_south_pointing\",\"relation\":\"RESULTS_IN\"},{\"source\":\"north_south_pointing\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

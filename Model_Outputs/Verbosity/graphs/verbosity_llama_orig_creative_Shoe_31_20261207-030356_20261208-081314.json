@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_31_20261207-030356.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Key Holder",
+      "explanation": "A shoe can be repurposed as a key holder by attaching it to a wall or a hook and using it to store keys, bags, or other accessories.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Key Holder\"},\n    {\"id\": \"attached\", \"concept\": \"Attached to wall or hook\"},\n    {\"id\": \"storage\", \"concept\": \"Storage capacity\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to wall or hook\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attachment\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attachment\", \"target\": \"attached\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attached\", \"target\": \"storage\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"storage\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

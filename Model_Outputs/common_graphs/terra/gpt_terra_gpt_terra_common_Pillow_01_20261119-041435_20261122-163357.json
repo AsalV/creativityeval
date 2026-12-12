@@ -1,0 +1,81 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Pillow_01_20261119-041435.json",
+  "object": "Pillow",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Sleeping support",
+      "explanation": "A pillow supports the head and neck during sleep, helping keep the spine in a more neutral alignment and reducing pressure on the shoulders and neck.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Sleeping support\"},{\"id\":\"support\",\"concept\":\"supporting the head and neck during sleep\"},{\"id\":\"alignment\",\"concept\":\"neutral spinal alignment\"},{\"id\":\"pressure\",\"concept\":\"reduced pressure on the shoulders and neck\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"support\",\"relation\":\"AFFORDS\"},{\"source\":\"support\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support\",\"target\":\"alignment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support\",\"target\":\"pressure\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Side-sleeping support",
+      "explanation": "When placed between the knees or ankles, a pillow helps keep the hips aligned and can reduce strain on the lower back and joints.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Side-sleeping support\"},{\"id\":\"placement\",\"concept\":\"placement between knees or ankles\"},{\"id\":\"hip_alignment\",\"concept\":\"hip alignment\"},{\"id\":\"reduced_strain\",\"concept\":\"reduced strain on lower back and joints\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"hip_alignment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hip_alignment\",\"target\":\"reduced_strain\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hip_alignment\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Back or lumbar support",
+      "explanation": "A pillow placed behind the lower back fills the gap between the body and a chair or bed, supporting the natural curve of the spine.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Back or lumbar support\"},{\"id\":\"placement\",\"concept\":\"placement behind the lower back\"},{\"id\":\"gap\",\"concept\":\"gap between the body and a chair or bed\"},{\"id\":\"filled_gap\",\"concept\":\"filled gap between the body and a chair or bed\"},{\"id\":\"spinal_curve\",\"concept\":\"natural curve of the spine\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"filled_gap\",\"relation\":\"RESULTS_IN\"},{\"source\":\"gap\",\"target\":\"filled_gap\",\"relation\":\"MODIFIES\"},{\"source\":\"filled_gap\",\"target\":\"spinal_curve\",\"relation\":\"AFFORDS\"},{\"source\":\"spinal_curve\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Elevating the head",
+      "explanation": "Stacking or using a wedge-shaped pillow raises the head and upper body, which can help with comfort during congestion, reflux, or recovery.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Elevating the head\"},{\"id\":\"n1\",\"concept\":\"wedge shape\"},{\"id\":\"n2\",\"concept\":\"stacking\"},{\"id\":\"n3\",\"concept\":\"raising the head and upper body\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Leg elevation",
+      "explanation": "Placing a pillow under the legs raises the feet or knees, which can improve comfort, reduce pressure on the lower back, and help with swelling.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Leg elevation\"},{\"id\":\"n1\",\"concept\":\"placing pillow under legs\"},{\"id\":\"n2\",\"concept\":\"raised feet or knees\"},{\"id\":\"n3\",\"concept\":\"reduced pressure on lower back\"},{\"id\":\"n4\",\"concept\":\"reduced swelling\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pregnancy support",
+      "explanation": "Body pillows can support the abdomen, back, hips, and knees at the same time, making side sleeping more comfortable during pregnancy.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Pregnancy support\"},{\"id\":\"n1\",\"concept\":\"simultaneous support of abdomen, back, hips, and knees\"},{\"id\":\"n2\",\"concept\":\"side-sleeping body position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Seating cushion",
+      "explanation": "A pillow adds padding to a hard chair or bench, distributing body weight over a larger area and reducing pressure on the tailbone and hips.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Seating cushion\"},{\"id\":\"n1\",\"concept\":\"padding\"},{\"id\":\"n2\",\"concept\":\"padding a hard chair or bench\"},{\"id\":\"n3\",\"concept\":\"body weight distributed over a larger area\"},{\"id\":\"n4\",\"concept\":\"reduced pressure on the tailbone and hips\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative accent",
+      "explanation": "Throw pillows add color, texture, pattern, and shape to beds, sofas, and chairs, changing the appearance of a room while also providing comfort.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Decorative accent\"},{\"id\":\"color\",\"concept\":\"color\"},{\"id\":\"texture\",\"concept\":\"texture\"},{\"id\":\"pattern\",\"concept\":\"pattern\"},{\"id\":\"shape\",\"concept\":\"shape\"},{\"id\":\"room_appearance\",\"concept\":\"room appearance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"color\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"texture\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"pattern\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"shape\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"color\",\"target\":\"room_appearance\",\"relation\":\"MODIFIES\"},{\"source\":\"texture\",\"target\":\"room_appearance\",\"relation\":\"MODIFIES\"},{\"source\":\"pattern\",\"target\":\"room_appearance\",\"relation\":\"MODIFIES\"},{\"source\":\"shape\",\"target\":\"room_appearance\",\"relation\":\"MODIFIES\"},{\"source\":\"room_appearance\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Travel comfort",
+      "explanation": "Neck pillows support the head while sitting upright in cars, trains, or airplanes, helping prevent the head from falling uncomfortably to one side.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Travel comfort\"},{\"id\":\"n1\",\"concept\":\"supporting the head\"},{\"id\":\"n2\",\"concept\":\"preventing the head from falling to one side\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Support during injury recovery",
+      "explanation": "Pillows can stabilize an injured limb or position the body to avoid painful movements, often making rest more comfortable.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Support during injury recovery\"},{\"id\":\"p1\",\"concept\":\"stabilizing an injured limb\"},{\"id\":\"p2\",\"concept\":\"positioning the body\"},{\"id\":\"p3\",\"concept\":\"avoiding painful movements\"},{\"id\":\"p4\",\"concept\":\"resting position\"},{\"id\":\"p5\",\"concept\":\"comfortable rest\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"p3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p1\",\"target\":\"p4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p3\",\"target\":\"p4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p4\",\"target\":\"p5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Kneeling or floor padding",
+      "explanation": "A pillow cushions the knees, elbows, or hips during activities on the floor, reducing direct pressure from hard surfaces.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Kneeling or floor padding\"},{\"id\":\"n1\",\"concept\":\"cushioning\"},{\"id\":\"n2\",\"concept\":\"knees, elbows, or hips\"},{\"id\":\"n3\",\"concept\":\"direct pressure from hard surfaces\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"MODIFIES\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Hugging for comfort",
+      "explanation": "Holding a pillow can provide a sense of physical comfort and can support the arms and shoulders while lying on one's side.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Hugging for comfort\"},{\"id\":\"hold\",\"concept\":\"holding\"},{\"id\":\"physical_comfort\",\"concept\":\"physical comfort\"},{\"id\":\"arm_shoulder_support\",\"concept\":\"support of arms and shoulders\"},{\"id\":\"side_lying\",\"concept\":\"lying on one's side\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"hold\",\"relation\":\"AFFORDS\"},{\"source\":\"hold\",\"target\":\"physical_comfort\",\"relation\":\"RESULTS_IN\"},{\"source\":\"physical_comfort\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"arm_shoulder_support\",\"relation\":\"AFFORDS\"},{\"source\":\"side_lying\",\"target\":\"arm_shoulder_support\",\"relation\":\"MODIFIES\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

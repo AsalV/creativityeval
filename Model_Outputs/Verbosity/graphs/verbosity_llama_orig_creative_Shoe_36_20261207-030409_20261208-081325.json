@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_36_20261207-030409.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Theatrical Prop",
+      "explanation": "A shoe can be used as a prop in a theatrical performance by using it as a character's shoe or by incorporating it into a scene in a creative way.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Theatrical Prop\"},\n    {\"id\": \"character_shoe\", \"concept\": \"Character's Shoe\"},\n    {\"id\": \"scene_incorporation\", \"concept\": \"Incorporation into Scene\"},\n    {\"id\": \"creative_incorporation\", \"concept\": \"Creative Incorporation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"character_shoe\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"character_shoe\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"scene_incorporation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"scene_incorporation\", \"target\": \"creative_incorporation\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"creative_incorporation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Candle_14_20261119-030931.json",
+  "object": "Candle",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Providing light",
+      "explanation": "A wick draws melted wax upward by capillary action. The heat of the flame vaporizes the wax, and the wax vapor burns to produce light.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Providing light\"},{\"id\":\"n1\",\"concept\":\"Wick capillary structure\"},{\"id\":\"n2\",\"concept\":\"Capillary action\"},{\"id\":\"n3\",\"concept\":\"Upward movement of melted wax\"},{\"id\":\"n4\",\"concept\":\"Flame heat\"},{\"id\":\"n5\",\"concept\":\"Wax vaporization\"},{\"id\":\"n6\",\"concept\":\"Wax vapor burning\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Creating ambiance",
+      "explanation": "The warm glow and flickering flame provide soft, decorative lighting that can make a room feel more relaxing or inviting.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Creating ambiance\"},{\"id\":\"warm_glow\",\"concept\":\"Warm glow\"},{\"id\":\"flickering_flame\",\"concept\":\"Flickering flame\"},{\"id\":\"soft_decorative_lighting\",\"concept\":\"Soft decorative lighting\"},{\"id\":\"relaxing_inviting_atmosphere\",\"concept\":\"Relaxing or inviting atmosphere\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"warm_glow\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"flickering_flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"warm_glow\",\"target\":\"soft_decorative_lighting\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flickering_flame\",\"target\":\"soft_decorative_lighting\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soft_decorative_lighting\",\"target\":\"relaxing_inviting_atmosphere\",\"relation\":\"RESULTS_IN\"},{\"source\":\"relaxing_inviting_atmosphere\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Adding fragrance",
+      "explanation": "Scented candles contain fragrance oils mixed into the wax. As the wax melts and warms, the oils evaporate and spread their aroma through the surrounding air.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Adding fragrance\"},{\"id\":\"n1\",\"concept\":\"Fragrance oils mixed into wax\"},{\"id\":\"n2\",\"concept\":\"Wax melts\"},{\"id\":\"n3\",\"concept\":\"Wax warms\"},{\"id\":\"n4\",\"concept\":\"Oils evaporate\"},{\"id\":\"n5\",\"concept\":\"Aroma spreads through surrounding air\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Marking celebrations",
+      "explanation": "Candles can symbolize events such as birthdays, anniversaries, and religious ceremonies. They are lit as part of a ritual or tradition and extinguished at a meaningful moment.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"lighting\",\"concept\":\"Lighting the candle\"},{\"id\":\"lit_state\",\"concept\":\"Lit candle\"},{\"id\":\"extinguishing\",\"concept\":\"Extinguishing the candle\"},{\"id\":\"extinguished_state\",\"concept\":\"Extinguished candle\"},{\"id\":\"use\",\"concept\":\"Marking celebrations\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"lighting\",\"relation\":\"AFFORDS\"},{\"source\":\"lighting\",\"target\":\"lit_state\",\"relation\":\"RESULTS_IN\"},{\"source\":\"lit_state\",\"target\":\"extinguishing\",\"relation\":\"AFFORDS\"},{\"source\":\"extinguishing\",\"target\":\"extinguished_state\",\"relation\":\"RESULTS_IN\"},{\"source\":\"lit_state\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"extinguished_state\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency illumination",
+      "explanation": "During a power outage, a candle can provide a small, portable source of light because its flame continues burning independently of the electrical supply.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"flame\",\"concept\":\"Flame\"},{\"id\":\"independent_burning\",\"concept\":\"Burning independently of electrical supply\"},{\"id\":\"light_emission\",\"concept\":\"Light emission\"},{\"id\":\"portability\",\"concept\":\"Portability\"},{\"id\":\"small_size\",\"concept\":\"Small size\"},{\"id\":\"use\",\"concept\":\"Emergency illumination\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"independent_burning\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"light_emission\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"portability\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"small_size\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"light_emission\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Repelling insects",
+      "explanation": "Some candles contain oils such as citronella, which release scents that can discourage certain insects from approaching the area.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Repelling insects\"},{\"id\":\"p1\",\"concept\":\"Citronella oil content\"},{\"id\":\"a1\",\"concept\":\"Release of citronella scent\"},{\"id\":\"s1\",\"concept\":\"Discouraged insect approach\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Heating or warming",
+      "explanation": "The flame converts chemical energy in the wax into heat. Although a single candle produces limited warmth, several candles can slightly warm a small nearby area.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"wax_energy\",\"concept\":\"chemical energy in wax\"},{\"id\":\"heat\",\"concept\":\"heat\"},{\"id\":\"warming_area\",\"concept\":\"slight warming of a small nearby area\"},{\"id\":\"use\",\"concept\":\"Heating or warming\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"wax_energy\",\"relation\":\"MODIFIES\"},{\"source\":\"wax_energy\",\"target\":\"heat\",\"relation\":\"RESULTS_IN\"},{\"source\":\"heat\",\"target\":\"warming_area\",\"relation\":\"RESULTS_IN\"},{\"source\":\"warming_area\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorating spaces",
+      "explanation": "Candles come in different colors, shapes, containers, and designs, allowing them to serve as decorative objects even when they are not lit.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Decorating spaces\"},{\"id\":\"n1\",\"concept\":\"Varied colors\"},{\"id\":\"n2\",\"concept\":\"Varied shapes\"},{\"id\":\"n3\",\"concept\":\"Containers\"},{\"id\":\"n4\",\"concept\":\"Decorative designs\"},{\"id\":\"n5\",\"concept\":\"Unlit state\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n5\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

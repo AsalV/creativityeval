@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Brick_02_20261115-132408.json",
+  "object": "Brick",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building construction",
+      "explanation": "Bricks are used to build walls, foundations, and other structural elements due to their strength, durability, and resistance to weathering. They are typically laid in a pattern with mortar holding them together.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"strength\", \"concept\": \"strength\"},\n    {\"id\": \"durability\", \"concept\": \"durability\"},\n    {\"id\": \"weather_resistance\", \"concept\": \"resistance to weathering\"},\n    {\"id\": \"laying_in_pattern\", \"concept\": \"being laid in a pattern\"},\n    {\"id\": \"mortar_holding\", \"concept\": \"being held together by mortar\"},\n    {\"id\": \"structural_elements\", \"concept\": \"forming structural elements\"},\n    {\"id\": \"use\", \"concept\": \"Building construction\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"strength\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"durability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"weather_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"strength\", \"target\": \"structural_elements\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"durability\", \"target\": \"structural_elements\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"weather_resistance\", \"target\": \"structural_elements\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"laying_in_pattern\", \"target\": \"structural_elements\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"mortar_holding\", \"target\": \"structural_elements\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"structural_elements\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"laying_in_pattern\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"mortar_holding\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving",
+      "explanation": "Bricks can be used to create paved surfaces such as walkways, patios, and driveways. They are laid in a pattern and often secured with sand or mortar to prevent shifting.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"pattern\", \"concept\": \"pattern\"},\n    {\"id\": \"laying\", \"concept\": \"laying\"},\n    {\"id\": \"secured\", \"concept\": \"secured\"},\n    {\"id\": \"sand or mortar\", \"concept\": \"sand or mortar\"},\n    {\"id\": \"prevent shifting\", \"concept\": \"prevent shifting\"},\n    {\"id\": \"paved surface\", \"concept\": \"paved surface\"},\n    {\"id\": \"use\", \"concept\": \"Paving\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"laying\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"laying\", \"target\": \"pattern\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pattern\", \"target\": \"secured\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"secured\", \"target\": \"sand or mortar\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"sand or mortar\", \"target\": \"prevent shifting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevent shifting\", \"target\": \"paved surface\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"paved surface\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fireplaces and chimneys",
+      "explanation": "Bricks are often used to build fireplaces and chimneys due to their heat resistance and durability. They can withstand high temperatures and are often used to line the inside of chimneys.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Fireplaces and chimneys\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"heat resistance\"},\n    {\"id\": \"durability\", \"concept\": \"durability\"},\n    {\"id\": \"high_temperatures\", \"concept\": \"high temperatures\"},\n    {\"id\": \"lining_chimneys\", \"concept\": \"lining the inside of chimneys\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"durability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heat_resistance\", \"target\": \"high_temperatures\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"high_temperatures\", \"target\": \"lining_chimneys\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"lining_chimneys\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden edging",
+      "explanation": "Bricks can be used to create decorative edging for gardens and flower beds. They are often laid in a pattern and can be used to define different areas of a garden.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Garden edging\"},\n    {\"id\": \"pattern\", \"concept\": \"Pattern\"},\n    {\"id\": \"laid_in_pattern\", \"concept\": \"Laid in a pattern\"},\n    {\"id\": \"define_areas\", \"concept\": \"Define areas\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"laid_in_pattern\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"laid_in_pattern\", \"target\": \"pattern\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pattern\", \"target\": \"define_areas\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"define_areas\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Retaining walls",
+      "explanation": "Bricks can be used to build retaining walls to hold back soil and prevent erosion. They are often used in landscaping to create level areas or to prevent soil from washing away.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Retaining walls\"},\n    {\"id\": \"n1\", \"concept\": \"Structural integrity\"},\n    {\"id\": \"n2\", \"concept\": \"Holding back soil\"},\n    {\"id\": \"n3\", \"concept\": \"Preventing erosion\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"n1\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"n1\", \"target\": \"n2\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"n2\", \"target\": \"n3\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"n3\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

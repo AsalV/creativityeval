@@ -1,0 +1,45 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Shoe_03_20261118-210039.json",
+  "object": "Shoe",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Protection",
+      "explanation": "A shoe protects the foot from rough or sharp surfaces, providing a barrier between the foot and the ground to prevent injuries.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Protection\"},\n    {\"id\": \"barrier\", \"concept\": \"Barrier\"},\n    {\"id\": \"rough_surface\", \"concept\": \"Rough Surface\"},\n    {\"id\": \"sharp_surface\", \"concept\": \"Sharp Surface\"},\n    {\"id\": \"prevents_injuries\", \"concept\": \"Prevents Injuries\"},\n    {\"id\": \"between_foot_ground\", \"concept\": \"Between Foot and Ground\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"barrier\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"barrier\", \"target\": \"between_foot_ground\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"between_foot_ground\", \"target\": \"prevents_injuries\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rough_surface\", \"target\": \"prevents_injuries\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"sharp_surface\", \"target\": \"prevents_injuries\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"prevents_injuries\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Comfort",
+      "explanation": "Shoes can be designed to provide cushioning and support to the foot, making it more comfortable to walk or engage in physical activities for extended periods.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"cushioning\", \"concept\": \"cushioning\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"comfort\", \"concept\": \"comfort\"},\n    {\"id\": \"use\", \"concept\": \"Comfort\"},\n    {\"id\": \"walking\", \"concept\": \"walking\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"walking\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Traction",
+      "explanation": "The soles of shoes can be designed with various tread patterns and materials to provide traction on different surfaces, reducing the risk of slipping or falling.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Traction\"},\n    {\"id\": \"sole\", \"concept\": \"Sole\"},\n    {\"id\": \"tread_pattern\", \"concept\": \"Tread Pattern\"},\n    {\"id\": \"material\", \"concept\": \"Material\"},\n    {\"id\": \"traction_on_surface\", \"concept\": \"Traction on Surface\"},\n    {\"id\": \"reduced_slipping\", \"concept\": \"Reduced Slipping\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sole\", \"target\": \"tread_pattern\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sole\", \"target\": \"material\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"tread_pattern\", \"target\": \"traction_on_surface\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"material\", \"target\": \"traction_on_surface\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"traction_on_surface\", \"target\": \"reduced_slipping\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_slipping\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fashion",
+      "explanation": "Shoes can be worn as a fashion statement, with various styles, colors, and designs available to match or complement an outfit.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"style\", \"concept\": \"style\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"design\", \"concept\": \"design\"},\n    {\"id\": \"wearing\", \"concept\": \"wearing\"},\n    {\"id\": \"outfit\", \"concept\": \"outfit\"},\n    {\"id\": \"complementing\", \"concept\": \"complementing\"},\n    {\"id\": \"use\", \"concept\": \"Fashion\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"design\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"style\", \"target\": \"wearing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"color\", \"target\": \"wearing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"design\", \"target\": \"wearing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wearing\", \"target\": \"complementing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"complementing\", \"target\": \"outfit\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"outfit\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Support",
+      "explanation": "Some shoes, such as orthotics or athletic shoes, are designed to provide additional support to the foot or ankle, helping to alleviate pain or prevent injuries.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Support\"},\n    {\"id\": \"design\", \"concept\": \"Design\"},\n    {\"id\": \"additional_support\", \"concept\": \"Additional Support\"},\n    {\"id\": \"alleviate_pain\", \"concept\": \"Alleviate Pain\"},\n    {\"id\": \"prevent_injuries\", \"concept\": \"Prevent Injuries\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"design\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"design\", \"target\": \"additional_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"additional_support\", \"target\": \"alleviate_pain\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"additional_support\", \"target\": \"prevent_injuries\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Performance Enhancement",
+      "explanation": "Specialized shoes, such as running or basketball shoes, can be designed to enhance performance by providing features such as lightweight materials, responsive cushioning, or stability features.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Performance Enhancement\"},\n    {\"id\": \"lightweight\", \"concept\": \"Lightweight Materials\"},\n    {\"id\": \"cushioning\", \"concept\": \"Responsive Cushioning\"},\n    {\"id\": \"stability\", \"concept\": \"Stability Features\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"lightweight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"lightweight\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cushioning\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

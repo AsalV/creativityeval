@@ -1,0 +1,51 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Magnet_04_20261118-210410.json",
+  "object": "Magnet",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Holding and lifting objects",
+      "explanation": "Magnets can attract ferromagnetic materials, allowing them to hold or lift objects made of iron, nickel, or cobalt. The magnetic field created by the magnet induces magnetization in the object, causing it to be attracted to the magnet.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"attracts_ferromagnetic\", \"concept\": \"Attracts ferromagnetic materials\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"induces_magnetization\", \"concept\": \"Induces magnetization\"},\n    {\"id\": \"attraction\", \"concept\": \"Attraction to magnet\"},\n    {\"id\": \"use\", \"concept\": \"Holding and lifting objects\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"induces_magnetization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"induces_magnetization\", \"target\": \"attraction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attraction\", \"target\": \"attracts_ferromagnetic\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attracts_ferromagnetic\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic resonance imaging (MRI)",
+      "explanation": "In MRI machines, strong magnetic fields are used to align the spins of hydrogen nuclei in the body. Radio waves are then used to disturb these aligned spins, and the resulting signals are used to create detailed images of internal structures.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"strong_magnetic_field\", \"concept\": \"strong magnetic field\"},\n    {\"id\": \"aligned_spins\", \"concept\": \"aligned spins of hydrogen nuclei\"},\n    {\"id\": \"disturbed_spins\", \"concept\": \"disturbed spins\"},\n    {\"id\": \"signals\", \"concept\": \"signals emitted\"},\n    {\"id\": \"detailed_images\", \"concept\": \"detailed images of internal structures\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic resonance imaging\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"strong_magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"strong_magnetic_field\", \"target\": \"aligned_spins\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"aligned_spins\", \"target\": \"disturbed_spins\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"disturbed_spins\", \"target\": \"signals\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"signals\", \"target\": \"detailed_images\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"detailed_images\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Separation and recycling",
+      "explanation": "Magnets are used to separate ferromagnetic materials from non-ferromagnetic materials in recycling facilities. The magnet attracts the ferromagnetic materials, allowing them to be separated and processed for recycling.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Separation and recycling\"},\n    {\"id\": \"attracts_ferromagnetic\", \"concept\": \"Attracts ferromagnetic materials\"},\n    {\"id\": \"ferromagnetic_attraction\", \"concept\": \"Ferromagnetic attraction\"},\n    {\"id\": \"separation\", \"concept\": \"Separation of materials\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"ferromagnetic_attraction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"ferromagnetic_attraction\", \"target\": \"attracts_ferromagnetic\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attracts_ferromagnetic\", \"target\": \"separation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"separation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Motors and generators",
+      "explanation": "Magnets are used to convert electrical energy into mechanical energy in motors, and to convert mechanical energy into electrical energy in generators. The interaction between the magnetic field and electrical currents causes the motor or generator to operate.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Motors and generators\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"magnetic field\"},\n    {\"id\": \"electrical_currents\", \"concept\": \"electrical currents\"},\n    {\"id\": \"interaction\", \"concept\": \"interaction\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"interaction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"electrical_currents\", \"target\": \"interaction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"interaction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic storage",
+      "explanation": "Magnets are used to store data on magnetic storage devices such as hard drives. The magnetic field is used to magnetize tiny areas on the storage medium, representing binary data.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"magnetize\", \"concept\": \"Magnetize\"},\n    {\"id\": \"tiny_areas\", \"concept\": \"Tiny areas\"},\n    {\"id\": \"binary_data\", \"concept\": \"Binary data\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic storage\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"magnetize\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"magnetize\", \"target\": \"tiny_areas\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"tiny_areas\", \"target\": \"binary_data\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"binary_data\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic fasteners",
+      "explanation": "Magnets are used as fasteners in various applications, such as magnetic clasps and latches. The magnetic field holds the fastener in place, providing a secure and convenient closure.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic fasteners\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"holding_in_place\", \"concept\": \"Holding in place\"},\n    {\"id\": \"secure_closure\", \"concept\": \"Secure closure\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"holding_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_in_place\", \"target\": \"secure_closure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"secure_closure\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sensing and detection",
+      "explanation": "Magnets are used in sensors to detect changes in magnetic fields, which can be used to measure parameters such as position, speed, and direction. The sensor detects the changes in the magnetic field and converts them into an electrical signal.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Sensing and detection\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"changes_in_magnetic_field\", \"concept\": \"Changes in magnetic field\"},\n    {\"id\": \"detection_of_changes\", \"concept\": \"Detection of changes\"},\n    {\"id\": \"electrical_signal\", \"concept\": \"Electrical signal\"},\n    {\"id\": \"conversion_to_electrical_signal\", \"concept\": \"Conversion to electrical signal\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"changes_in_magnetic_field\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"changes_in_magnetic_field\", \"target\": \"detection_of_changes\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"detection_of_changes\", \"target\": \"conversion_to_electrical_signal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"conversion_to_electrical_signal\", \"target\": \"electrical_signal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"electrical_signal\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

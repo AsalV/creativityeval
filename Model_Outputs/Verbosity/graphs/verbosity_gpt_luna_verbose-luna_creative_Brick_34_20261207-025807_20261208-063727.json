@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_34_20261207-025807.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY drum",
+      "explanation": "A brick can be incorporated into a simple DIY drum or shaker instrument by using it to modify the sound produced by another container. The container is first filled with small objects such as beads or pebbles, which create sound when the container is moved or played. Placing the brick on top of the container then changes the way it sounds, allowing the brick to serve as a basic means of altering the instrument’s tone or overall acoustic effect.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"container\",\"concept\":\"Container\"},{\"id\":\"small_objects\",\"concept\":\"Small objects\"},{\"id\":\"filled_container\",\"concept\":\"Container filled with small objects\"},{\"id\":\"container_movement\",\"concept\":\"Container movement\"},{\"id\":\"sound\",\"concept\":\"Sound produced by container\"},{\"id\":\"brick_placement\",\"concept\":\"Brick placed on top of container\"},{\"id\":\"tone_change\",\"concept\":\"Changed instrument tone\"},{\"id\":\"use\",\"concept\":\"Alter instrument tone\"}],\"edges\":[{\"source\":\"container\",\"target\":\"filled_container\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"small_objects\",\"target\":\"filled_container\",\"relation\":\"MODIFIES\"},{\"source\":\"filled_container\",\"target\":\"container_movement\",\"relation\":\"AFFORDS\"},{\"source\":\"container_movement\",\"target\":\"sound\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"brick_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"brick_placement\",\"target\":\"sound\",\"relation\":\"MODIFIES\"},{\"source\":\"sound\",\"target\":\"tone_change\",\"relation\":\"MODIFIES\"},{\"source\":\"tone_change\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Pillow_17_20261119-041636.json",
+  "object": "Pillow",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Sleeping support",
+      "explanation": "A pillow supports the head and neck while sleeping, helping keep the spine in a more comfortable alignment and reducing pressure on muscles and joints.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Sleeping support\"},{\"id\":\"n1\",\"concept\":\"supporting the head and neck\"},{\"id\":\"n2\",\"concept\":\"spine alignment\"},{\"id\":\"n3\",\"concept\":\"reduced pressure on muscles and joints\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sitting support",
+      "explanation": "A pillow can be placed behind the back, under the hips, or beside the body while sitting to improve posture, fill gaps between the body and furniture, and provide cushioning.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Sitting support\"},{\"id\":\"cushioning\",\"concept\":\"Cushioning\"},{\"id\":\"behind_back\",\"concept\":\"Placement behind the back\"},{\"id\":\"under_hips\",\"concept\":\"Placement under the hips\"},{\"id\":\"beside_body\",\"concept\":\"Placement beside the body\"},{\"id\":\"body_alignment\",\"concept\":\"Body alignment\"},{\"id\":\"gap_filling\",\"concept\":\"Filling gaps between the body and furniture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"cushioning\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"cushioning\",\"target\":\"behind_back\",\"relation\":\"AFFORDS\"},{\"source\":\"cushioning\",\"target\":\"under_hips\",\"relation\":\"AFFORDS\"},{\"source\":\"cushioning\",\"target\":\"beside_body\",\"relation\":\"AFFORDS\"},{\"source\":\"behind_back\",\"target\":\"body_alignment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"under_hips\",\"target\":\"body_alignment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"beside_body\",\"target\":\"gap_filling\",\"relation\":\"RESULTS_IN\"},{\"source\":\"body_alignment\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"gap_filling\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"cushioning\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Knee or leg elevation",
+      "explanation": "Placing a pillow under the knees, calves, or feet raises the legs and redistributes pressure, which can improve comfort when resting or recovering from strain.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Knee or leg elevation\"},{\"id\":\"place_under_legs\",\"concept\":\"Placing under knees, calves, or feet\"},{\"id\":\"raised_legs\",\"concept\":\"Raised legs\"},{\"id\":\"redistributed_pressure\",\"concept\":\"Redistributed pressure\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place_under_legs\",\"relation\":\"AFFORDS\"},{\"source\":\"place_under_legs\",\"target\":\"raised_legs\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised_legs\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"place_under_legs\",\"target\":\"redistributed_pressure\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Body positioning during sleep",
+      "explanation": "A pillow placed between the knees, under the stomach, or hugged against the chest can help maintain a comfortable sleeping position and reduce twisting of the hips, shoulders, or lower back.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Body positioning during sleep\"},{\"id\":\"between_knees\",\"concept\":\"placement between the knees\"},{\"id\":\"under_stomach\",\"concept\":\"placement under the stomach\"},{\"id\":\"against_chest\",\"concept\":\"placement against the chest\"},{\"id\":\"sleeping_position\",\"concept\":\"maintained sleeping position\"},{\"id\":\"hip_twisting\",\"concept\":\"twisting of the hips\"},{\"id\":\"shoulder_twisting\",\"concept\":\"twisting of the shoulders\"},{\"id\":\"lower_back_twisting\",\"concept\":\"twisting of the lower back\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"between_knees\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"under_stomach\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"against_chest\",\"relation\":\"AFFORDS\"},{\"source\":\"between_knees\",\"target\":\"sleeping_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"under_stomach\",\"target\":\"sleeping_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"against_chest\",\"target\":\"sleeping_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sleeping_position\",\"target\":\"hip_twisting\",\"relation\":\"MODIFIES\"},{\"source\":\"sleeping_position\",\"target\":\"shoulder_twisting\",\"relation\":\"MODIFIES\"},{\"source\":\"sleeping_position\",\"target\":\"lower_back_twisting\",\"relation\":\"MODIFIES\"},{\"source\":\"sleeping_position\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative furnishing",
+      "explanation": "Throw pillows add color, texture, pattern, and visual contrast to beds, sofas, chairs, and other furniture.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Decorative furnishing\"},{\"id\":\"color\",\"concept\":\"color\"},{\"id\":\"texture\",\"concept\":\"texture\"},{\"id\":\"pattern\",\"concept\":\"pattern\"},{\"id\":\"visual_contrast\",\"concept\":\"visual contrast\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"color\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"texture\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"pattern\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"visual_contrast\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"color\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"texture\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"pattern\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"visual_contrast\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cushioning and protection",
+      "explanation": "Pillows absorb impact and create a soft barrier, making them useful for protecting delicate items during storage or transport and for softening hard surfaces.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Cushioning and protection\"},{\"id\":\"n1\",\"concept\":\"impact absorption\"},{\"id\":\"n2\",\"concept\":\"soft barrier\"},{\"id\":\"n3\",\"concept\":\"protection of delicate items\"},{\"id\":\"n4\",\"concept\":\"softening of hard surfaces\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Comfort during reading or watching media",
+      "explanation": "A pillow can support the back, neck, arms, or lap while reading, using a phone, or watching television, reducing strain from holding one position for a long time.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Comfort during reading or watching media\"},{\"id\":\"support\",\"concept\":\"supporting the back, neck, arms, or lap\"},{\"id\":\"strain\",\"concept\":\"reduced strain from holding one position for a long time\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"support\",\"relation\":\"AFFORDS\"},{\"source\":\"support\",\"target\":\"strain\",\"relation\":\"RESULTS_IN\"},{\"source\":\"strain\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pregnancy support",
+      "explanation": "Specialized body pillows support the abdomen, back, hips, and legs, helping distribute body weight and make side-sleeping more comfortable.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Pregnancy support\"},{\"id\":\"abdomen_support\",\"concept\":\"supporting the abdomen\"},{\"id\":\"back_support\",\"concept\":\"supporting the back\"},{\"id\":\"hip_support\",\"concept\":\"supporting the hips\"},{\"id\":\"leg_support\",\"concept\":\"supporting the legs\"},{\"id\":\"weight_distribution\",\"concept\":\"body-weight distribution\"},{\"id\":\"side_sleeping\",\"concept\":\"side-sleeping posture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"abdomen_support\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"back_support\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"hip_support\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"leg_support\",\"relation\":\"AFFORDS\"},{\"source\":\"abdomen_support\",\"target\":\"weight_distribution\",\"relation\":\"RESULTS_IN\"},{\"source\":\"back_support\",\"target\":\"weight_distribution\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hip_support\",\"target\":\"weight_distribution\",\"relation\":\"RESULTS_IN\"},{\"source\":\"leg_support\",\"target\":\"weight_distribution\",\"relation\":\"RESULTS_IN\"},{\"source\":\"weight_distribution\",\"target\":\"side_sleeping\",\"relation\":\"AFFORDS\"},{\"source\":\"abdomen_support\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"back_support\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hip_support\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"leg_support\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

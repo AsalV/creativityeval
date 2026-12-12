@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_creative_Brick_01_20261118-190112.json",
+  "object": "Brick",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "A brick can be used as a bookend by placing it on either side of a row of books to keep them organized and prevent them from falling over.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"size\", \"concept\": \"Size\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"organization\", \"concept\": \"Organization\"},\n    {\"id\": \"prevents_falling\", \"concept\": \"Prevents Falling\"},\n    {\"id\": \"use\", \"concept\": \"Bookend\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"size\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"size\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stability\", \"target\": \"prevents_falling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"organization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevents_falling\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"organization\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pest control weight",
+      "explanation": "A brick can be used to weigh down a trap or a deterrent for pests like rodents or snakes, ensuring it stays in place.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Pest control weight\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"trap\", \"concept\": \"Trap or deterrent\"},\n    {\"id\": \"stays_in_place\", \"concept\": \"Stays in place\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"stays_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"trap\", \"target\": \"stays_in_place\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"stays_in_place\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"trap\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Improvised dumbbell",
+      "explanation": "A brick can be used as a makeshift dumbbell for strength training exercises like bicep curls or shoulder presses.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"graspable\", \"concept\": \"Graspable shape\"},\n    {\"id\": \"lifting\", \"concept\": \"Lifting\"},\n    {\"id\": \"resistance\", \"concept\": \"Resistance to lifting\"},\n    {\"id\": \"use\", \"concept\": \"Improvised dumbbell\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"graspable\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"graspable\", \"target\": \"lifting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"weight\", \"target\": \"resistance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lifting\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"resistance\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden edging weight",
+      "explanation": "Bricks can be used to weigh down garden edging materials like plastic or metal, keeping them in place and maintaining a neat appearance.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"weight\", \"concept\": \"weight\"},\n    {\"id\": \"edging\", \"concept\": \"garden edging\"},\n    {\"id\": \"in_place\", \"concept\": \"being in place\"},\n    {\"id\": \"use\", \"concept\": \"Garden edging weight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"in_place\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"edging\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY drum",
+      "explanation": "A brick can be used to create a DIY drum or shaker instrument by filling a container with beads or pebbles and placing the brick on top to alter the sound.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"container\", \"concept\": \"container\"},\n    {\"id\": \"beads\", \"concept\": \"beads or pebbles\"},\n    {\"id\": \"filled_container\", \"concept\": \"container filled with beads\"},\n    {\"id\": \"sound\", \"concept\": \"sound\"},\n    {\"id\": \"altered_sound\", \"concept\": \"altered sound\"},\n    {\"id\": \"use\", \"concept\": \"DIY drum\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"container\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"container\", \"target\": \"filled_container\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"beads\", \"target\": \"filled_container\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"filled_container\", \"target\": \"sound\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"sound\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"sound\", \"target\": \"altered_sound\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"altered_sound\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pathway marker",
+      "explanation": "Bricks can be used to mark pathways or create visual guides in a garden or yard, providing a clear and durable indicator of the path.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Pathway marker\"},\n    {\"id\": \"durability\", \"concept\": \"Durability\"},\n    {\"id\": \"visibility\", \"concept\": \"Visibility\"},\n    {\"id\": \"indicator\", \"concept\": \"Clear indicator\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"durability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"visibility\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"durability\", \"target\": \"indicator\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"visibility\", \"target\": \"indicator\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"indicator\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary anchor",
+      "explanation": "A brick can be used as a temporary anchor for securing ropes or lines, providing a stable and heavy object to tie to.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Temporary anchor\"},\n    {\"id\": \"weight\", \"concept\": \"Heavy\"},\n    {\"id\": \"stability\", \"concept\": \"Stable\"},\n    {\"id\": \"tying\", \"concept\": \"Tying to object\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"tying\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stability\", \"target\": \"tying\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"tying\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Art project material",
+      "explanation": "Bricks can be used as a material for art projects, such as mosaics or sculptures, adding texture and structure to the piece.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"texture\", \"concept\": \"texture\"},\n    {\"id\": \"structure\", \"concept\": \"structure\"},\n    {\"id\": \"mosaics\", \"concept\": \"mosaics\"},\n    {\"id\": \"sculptures\", \"concept\": \"sculptures\"},\n    {\"id\": \"art project\", \"concept\": \"art project\"},\n    {\"id\": \"use\", \"concept\": \"art project material\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"structure\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"texture\", \"target\": \"art project\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"structure\", \"target\": \"art project\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"mosaics\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"sculptures\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"mosaics\", \"target\": \"art project\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sculptures\", \"target\": \"art project\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"art project\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fire pit base",
+      "explanation": "Bricks can be used to create a base for a fire pit, providing a stable and heat-resistant surface for containing the fire.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"stable_surface\", \"concept\": \"stable surface\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"heat resistance\"},\n    {\"id\": \"contain_fire\", \"concept\": \"contain fire\"},\n    {\"id\": \"use\", \"concept\": \"fire pit base\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"stable_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"stable_surface\", \"target\": \"contain_fire\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"heat_resistance\", \"target\": \"contain_fire\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"contain_fire\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Ground stabilizer",
+      "explanation": "Bricks can be used to stabilize the ground in areas with erosion or shifting soil, providing a heavy and stable object to weigh down the surface.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Ground stabilizer\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"surface_stabilization\", \"concept\": \"Surface stabilization\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"surface_stabilization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"stability\", \"target\": \"surface_stabilization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"surface_stabilization\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

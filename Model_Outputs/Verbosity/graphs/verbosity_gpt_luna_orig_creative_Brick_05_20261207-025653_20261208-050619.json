@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Brick_05_20261207-025653.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Outdoor cooking weight",
+      "explanation": "Wrap a clean brick in foil or place it inside a heat-safe container and use it to press sandwiches, flatten food, or weigh down a grill cover.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"outdoor cooking weight\"},{\"id\":\"mass\",\"concept\":\"mass\"},{\"id\":\"rigid_form\",\"concept\":\"rigid rectangular form\"},{\"id\":\"foil_wrapping\",\"concept\":\"wrapping in foil\"},{\"id\":\"heat_safe_containment\",\"concept\":\"placement in a heat-safe container\"},{\"id\":\"sandwich_pressing\",\"concept\":\"pressing sandwiches\"},{\"id\":\"food_flattening\",\"concept\":\"flattening food\"},{\"id\":\"grill_cover_weighting\",\"concept\":\"weighing down a grill cover\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"rigid_form\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"rigid_form\",\"target\":\"foil_wrapping\",\"relation\":\"AFFORDS\"},{\"source\":\"rigid_form\",\"target\":\"heat_safe_containment\",\"relation\":\"AFFORDS\"},{\"source\":\"mass\",\"target\":\"sandwich_pressing\",\"relation\":\"AFFORDS\"},{\"source\":\"mass\",\"target\":\"food_flattening\",\"relation\":\"AFFORDS\"},{\"source\":\"mass\",\"target\":\"grill_cover_weighting\",\"relation\":\"AFFORDS\"},{\"source\":\"sandwich_pressing\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"food_flattening\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"grill_cover_weighting\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

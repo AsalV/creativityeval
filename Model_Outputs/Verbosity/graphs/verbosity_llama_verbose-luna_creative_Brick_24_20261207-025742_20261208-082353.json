@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_24_20261207-025742.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden border",
+      "explanation": "Bricks can be partially buried in a continuous line along the edge of a flower bed or garden path to form a clear, durable boundary. Set into the ground with part of each brick remaining visible, they help separate the planted area from the surrounding space while assisting in containing soil and mulch within the bed. Their solid construction makes them suitable for creating a long-lasting garden edge.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Garden border\"},\n    {\"id\": \"buried_in_ground\", \"concept\": \"Partially buried in ground\"},\n    {\"id\": \"continuous_line\", \"concept\": \"Arranged in a continuous line\"},\n    {\"id\": \"visible_part\", \"concept\": \"Partly visible\"},\n    {\"id\": \"durable_boundary\", \"concept\": \"Durable boundary\"},\n    {\"id\": \"separation\", \"concept\": \"Separation of areas\"},\n    {\"id\": \"soil_containment\", \"concept\": \"Containment of soil and mulch\"},\n    {\"id\": \"solid_construction\", \"concept\": \"Solid construction\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"buried_in_ground\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"buried_in_ground\", \"target\": \"continuous_line\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"buried_in_ground\", \"target\": \"visible_part\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"continuous_line\", \"target\": \"durable_boundary\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"durable_boundary\", \"target\": \"separation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"separation\", \"target\": \"soil_containment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"solid_construction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"solid_construction\", \"target\": \"durable_boundary\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"durable_boundary\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

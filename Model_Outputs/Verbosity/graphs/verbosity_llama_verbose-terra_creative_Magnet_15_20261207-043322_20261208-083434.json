@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_15_20261207-043322.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Reusable refrigerator labels",
+      "explanation": "By attaching small magnets to the backs of labeled cards or reusable whiteboard pieces, you can create movable refrigerator labels that adhere securely to steel appliances. These magnetic labels can be used to display notes about groceries that need to be purchased, household chores that need to be completed, or reminders about upcoming tasks and events. Because the cards or whiteboard pieces can be lifted off, repositioned, written on again, and reused, they provide a flexible way to organize changing information directly on a refrigerator or other steel appliance.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Reusable refrigerator labels\"},\n    {\"id\": \"attaching\", \"concept\": \"Attaching to backs\"},\n    {\"id\": \"labeled_cards\", \"concept\": \"Labeled cards\"},\n    {\"id\": \"magnetic_force\", \"concept\": \"Magnetic force\"},\n    {\"id\": \"adhering\", \"concept\": \"Adhering to steel appliances\"},\n    {\"id\": \"steel_appliances\", \"concept\": \"Steel appliances\"},\n    {\"id\": \"movable_labels\", \"concept\": \"Movable labels\"},\n    {\"id\": \"repositioning\", \"concept\": \"Repositioning\"},\n    {\"id\": \"reusability\", \"concept\": \"Reusability\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_force\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_force\", \"target\": \"adhering\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"labeled_cards\", \"target\": \"attaching\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"attaching\", \"target\": \"movable_labels\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"steel_appliances\", \"target\": \"adhering\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"adhering\", \"target\": \"movable_labels\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"movable_labels\", \"target\": \"repositioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"repositioning\", \"target\": \"reusability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reusability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"movable_labels\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

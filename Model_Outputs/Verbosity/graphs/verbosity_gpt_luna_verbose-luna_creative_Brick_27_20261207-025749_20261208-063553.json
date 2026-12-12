@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_27_20261207-025749.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Natural pest barrier",
+      "explanation": "Arrange bricks around the perimeter of a garden bed to create a continuous, dry, rough-edged border. This type of boundary can make access more difficult for some pests that move by crawling, potentially discouraging them from reaching the plants within the bed.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Natural pest barrier\"},{\"id\":\"arrangement\",\"concept\":\"Arranging bricks around garden bed perimeter\"},{\"id\":\"continuous_border\",\"concept\":\"Continuous border\"},{\"id\":\"dry_border\",\"concept\":\"Dry border\"},{\"id\":\"rough_edge\",\"concept\":\"Rough-edged border\"},{\"id\":\"crawling_pest_access\",\"concept\":\"Crawling pest access to plants\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrangement\",\"relation\":\"AFFORDS\"},{\"source\":\"arrangement\",\"target\":\"continuous_border\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arrangement\",\"target\":\"dry_border\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arrangement\",\"target\":\"rough_edge\",\"relation\":\"RESULTS_IN\"},{\"source\":\"continuous_border\",\"target\":\"crawling_pest_access\",\"relation\":\"MODIFIES\"},{\"source\":\"dry_border\",\"target\":\"crawling_pest_access\",\"relation\":\"MODIFIES\"},{\"source\":\"rough_edge\",\"target\":\"crawling_pest_access\",\"relation\":\"MODIFIES\"},{\"source\":\"crawling_pest_access\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

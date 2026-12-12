@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Magnet_24_20261207-030104.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Secret latch for a box",
+      "explanation": "Install a magnet inside a small box lid and a metal washer inside the base. The magnetic attraction holds the box closed without a visible clasp.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Hold box closed without a visible clasp\"},{\"id\":\"n1\",\"concept\":\"Magnet installed inside box lid\"},{\"id\":\"n2\",\"concept\":\"Metal washer installed inside box base\"},{\"id\":\"n3\",\"concept\":\"Magnetic attraction between magnet and metal washer\"},{\"id\":\"n4\",\"concept\":\"Closed box state\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

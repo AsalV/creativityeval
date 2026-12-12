@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_25_20261207-043646.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Draft Blocker",
+      "explanation": "Place one or more shoes lengthwise along the bottom edge of a door or window where a noticeable draft is entering. By positioning the shoes directly over or against the gaps near the floor or sill, they can help obstruct some of the cold air that would otherwise flow through the opening. Using several shoes side by side may provide broader coverage along a wider gap and reduce the amount of cold air entering the room.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Draft Blocker\"},\n    {\"id\": \"positioned_at_gap\", \"concept\": \"Positioned at Gap\"},\n    {\"id\": \"obstructs_air\", \"concept\": \"Obstructs Air\"},\n    {\"id\": \"multiple_shoes\", \"concept\": \"Multiple Shoes\"},\n    {\"id\": \"broader_coverage\", \"concept\": \"Broader Coverage\"},\n    {\"id\": \"size\", \"concept\": \"Size\"},\n    {\"id\": \"arrangement\", \"concept\": \"Arrangement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"size\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"size\", \"target\": \"positioned_at_gap\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"arrangement\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"arrangement\", \"target\": \"multiple_shoes\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"positioned_at_gap\", \"target\": \"obstructs_air\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"multiple_shoes\", \"target\": \"broader_coverage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obstructs_air\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"broader_coverage\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

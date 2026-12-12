@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Spoon_09_20261207-030430.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Texture tool for crafts",
+      "explanation": "Press the bowl or handle into clay, modeling paste, or soft dough to create curved impressions and decorative patterns.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"bowl\",\"concept\":\"bowl\"},{\"id\":\"handle\",\"concept\":\"handle\"},{\"id\":\"soft_material\",\"concept\":\"soft material\"},{\"id\":\"press\",\"concept\":\"press bowl or handle into soft material\"},{\"id\":\"use\",\"concept\":\"create curved impressions and decorative patterns\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"press\",\"relation\":\"AFFORDS\"},{\"source\":\"handle\",\"target\":\"press\",\"relation\":\"AFFORDS\"},{\"source\":\"soft_material\",\"target\":\"press\",\"relation\":\"AFFORDS\"},{\"source\":\"press\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_31_20261207-043214.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Height Measurement",
+      "explanation": "A candle can be adapted for simple measurement purposes by placing marks along its length at known intervals. If it burns at a reasonably consistent rate, the gradual reduction in its height can be used to indicate the passage of time, with each marked section corresponding to a particular amount of burning. Alternatively, if the candle’s overall length or the spacing between its marks is known, it can be used as a basic makeshift ruler for comparing or estimating the height or length of another object.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"length\", \"concept\": \"Length\"},\n    {\"id\": \"marks\", \"concept\": \"Marks\"},\n    {\"id\": \"known intervals\", \"concept\": \"Known Intervals\"},\n    {\"id\": \"burning\", \"concept\": \"Burning\"},\n    {\"id\": \"reduction in height\", \"concept\": \"Reduction in Height\"},\n    {\"id\": \"time passage\", \"concept\": \"Time Passage\"},\n    {\"id\": \"comparison\", \"concept\": \"Comparison\"},\n    {\"id\": \"height estimation\", \"concept\": \"Height Estimation\"},\n    {\"id\": \"use\", \"concept\": \"Height Measurement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"length\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"marks\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"marks\", \"target\": \"known intervals\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"burning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"burning\", \"target\": \"reduction in height\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduction in height\", \"target\": \"time passage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"length\", \"target\": \"comparison\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"known intervals\", \"target\": \"comparison\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"comparison\", \"target\": \"height estimation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"height estimation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

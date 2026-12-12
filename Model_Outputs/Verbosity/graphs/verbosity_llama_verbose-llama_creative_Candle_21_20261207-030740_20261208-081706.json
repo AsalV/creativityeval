@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Candle_21_20261207-030740.json",
+  "object": "Candle",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Scented room freshener",
+      "explanation": "The utilization of a scented candle as a means of fragrancing a room is predicated upon the liberation of its aromatic properties, which is achieved through the application of heat, either by warming or igniting the candle, thereby releasing a pleasant scent into the surrounding environment. It is essential to adhere to the intended purpose and operational guidelines of the candle to ensure a safe and enjoyable experience, and it is particularly crucial to exercise vigilance when the candle is in a state of combustion, never abandoning it without supervision to preclude any potential hazards that may arise from unattended flames.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Scented room freshener\"},\n    {\"id\": \"aromatic_properties\", \"concept\": \"Aromatic properties\"},\n    {\"id\": \"heat_application\", \"concept\": \"Application of heat\"},\n    {\"id\": \"scent_release\", \"concept\": \"Release of scent\"},\n    {\"id\": \"combustion\", \"concept\": \"Combustion\"},\n    {\"id\": \"supervision\", \"concept\": \"Supervision\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"aromatic_properties\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"aromatic_properties\", \"target\": \"scent_release\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat_application\", \"target\": \"scent_release\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"heat_application\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"combustion\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"combustion\", \"target\": \"scent_release\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"supervision\", \"target\": \"combustion\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"scent_release\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_09_20261207-030201.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pet bed insert",
+      "explanation": "Place the pillow inside a washable cover or in a sturdy crate to create a soft, cushioned resting surface for a pet. The cover or crate helps hold the pillow in place while providing a suitable area where the pet can lie down and rest comfortably.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"softness\",\"concept\":\"softness\"},{\"id\":\"cushioning\",\"concept\":\"cushioning\"},{\"id\":\"enclosure\",\"concept\":\"enclosure around pillow\"},{\"id\":\"held\",\"concept\":\"pillow held in place\"},{\"id\":\"resting_surface\",\"concept\":\"soft cushioned resting surface\"},{\"id\":\"pet_lying\",\"concept\":\"pet lying down\"},{\"id\":\"use\",\"concept\":\"pet lies down and rests\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"softness\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"cushioning\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"softness\",\"target\":\"resting_surface\",\"relation\":\"AFFORDS\"},{\"source\":\"cushioning\",\"target\":\"resting_surface\",\"relation\":\"AFFORDS\"},{\"source\":\"enclosure\",\"target\":\"held\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"held\",\"relation\":\"MODIFIES\"},{\"source\":\"resting_surface\",\"target\":\"pet_lying\",\"relation\":\"AFFORDS\"},{\"source\":\"pet_lying\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

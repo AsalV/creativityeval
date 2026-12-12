@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_33_20261207-031350.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pest control weight",
+      "explanation": "A brick can serve as a simple, sturdy weight for pest-control equipment. By placing it on top of or alongside a trap, deterrent, or similar device intended for pests such as rodents or snakes, the brick helps keep that item firmly positioned. Its weight can prevent the equipment from shifting, tipping over, or being moved out of place, helping ensure that the trap or deterrent remains where it was set.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"being placed\", \"concept\": \"Being placed\"},\n    {\"id\": \"firm positioning\", \"concept\": \"Firm positioning\"},\n    {\"id\": \"prevents shifting\", \"concept\": \"Prevents shifting\"},\n    {\"id\": \"use\", \"concept\": \"Pest control weight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"being placed\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"being placed\", \"target\": \"firm positioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"firm positioning\", \"target\": \"prevents shifting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevents shifting\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

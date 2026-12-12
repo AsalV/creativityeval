@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_30_20261207-043211.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Mold Test",
+      "explanation": "A candle can be used as a simple way to observe how air moves within a room when investigating possible mold-related problem areas. By placing the candle in the space and then watching the soot patterns that develop on a nearby piece of aluminum foil or another white surface, it may be possible to get a rough indication of local air circulation. Areas where air currents carry soot in particular directions may reveal how air is moving around walls, corners, or other surfaces. Since mold growth can be associated with certain environmental conditions within a room, these observed airflow patterns could potentially help draw attention to locations where mold might be growing.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"soot\", \"concept\": \"Soot\"},\n    {\"id\": \"air_currents\", \"concept\": \"Air Currents\"},\n    {\"id\": \"soot_patterns\", \"concept\": \"Soot Patterns\"},\n    {\"id\": \"airflow_patterns\", \"concept\": \"Airflow Patterns\"},\n    {\"id\": \"use\", \"concept\": \"Mold Test\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"soot\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soot\", \"target\": \"soot_patterns\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"air_currents\", \"target\": \"soot_patterns\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"soot_patterns\", \"target\": \"airflow_patterns\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"airflow_patterns\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

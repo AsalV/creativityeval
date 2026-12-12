@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_20_20261207-043521.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Indoor fort building block",
+      "explanation": "Pillows can be used as flexible, soft building materials when creating an indoor blanket fort or a comfortable play space. Arrange them around the edges of the area to form cushioned walls, stack or position them to help support a roof made from blankets, and place them on the floor to create a softer surface for sitting, playing, or relaxing inside the fort.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Indoor fort building block\"},{\"id\":\"flexible\",\"concept\":\"Flexibility\"},{\"id\":\"soft\",\"concept\":\"Softness\"},{\"id\":\"arrange_edges\",\"concept\":\"Arranging pillows around area edges\"},{\"id\":\"cushioned_walls\",\"concept\":\"Cushioned walls\"},{\"id\":\"stack_position\",\"concept\":\"Stacking or positioning pillows beneath a blanket roof\"},{\"id\":\"roof_support\",\"concept\":\"Blanket roof support\"},{\"id\":\"place_floor\",\"concept\":\"Placing pillows on the floor\"},{\"id\":\"soft_surface\",\"concept\":\"Softened floor surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flexible\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"soft\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flexible\",\"target\":\"arrange_edges\",\"relation\":\"AFFORDS\"},{\"source\":\"soft\",\"target\":\"arrange_edges\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange_edges\",\"target\":\"cushioned_walls\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cushioned_walls\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"flexible\",\"target\":\"stack_position\",\"relation\":\"AFFORDS\"},{\"source\":\"stack_position\",\"target\":\"roof_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"roof_support\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"soft\",\"target\":\"place_floor\",\"relation\":\"AFFORDS\"},{\"source\":\"place_floor\",\"target\":\"soft_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soft_surface\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

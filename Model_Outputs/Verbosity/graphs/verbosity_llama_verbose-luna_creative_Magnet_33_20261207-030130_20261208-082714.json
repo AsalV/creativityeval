@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_33_20261207-030130.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency flashlight holder",
+      "explanation": "A magnet can be attached directly to a flashlight or to a holder designed to support the flashlight. Once attached, the magnet allows the flashlight to be secured to a metal surface, which can be useful during emergency situations when the light needs to remain in place.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Emergency flashlight holder\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"attached_to_metal\", \"concept\": \"Attached to metal surface\"},\n    {\"id\": \"flashlight_secured\", \"concept\": \"Flashlight secured\"},\n    {\"id\": \"attachment_to_flashlight\", \"concept\": \"Attachment to flashlight or holder\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"attached_to_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment_to_flashlight\", \"target\": \"flashlight_secured\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attached_to_metal\", \"target\": \"flashlight_secured\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"attachment_to_flashlight\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"flashlight_secured\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

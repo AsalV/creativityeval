@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_19_20261207-043519.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Photography reflector",
+      "explanation": "A white pillowcase, or a pillow in a similarly light color, can be used as a simple improvised reflector when taking photographs indoors. By positioning the pillow near the subject, it can bounce some of the available light back toward the subject’s face. This reflected light is generally soft rather than harsh, which can help add gentle illumination to facial features when the main indoor lighting is coming from one direction.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Photography reflector\"},\n    {\"id\": \"color\", \"concept\": \"Light color\"},\n    {\"id\": \"positioning\", \"concept\": \"Positioning near subject\"},\n    {\"id\": \"reflection\", \"concept\": \"Bouncing light\"},\n    {\"id\": \"soft_light\", \"concept\": \"Soft reflected light\"},\n    {\"id\": \"illumination\", \"concept\": \"Gentle illumination\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"color\", \"target\": \"reflection\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"positioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioning\", \"target\": \"reflection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reflection\", \"target\": \"soft_light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soft_light\", \"target\": \"illumination\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"illumination\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_05_20261207-030017.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic screwdriver tip holder",
+      "explanation": "A magnetized screwdriver tip attracts and temporarily holds small screws, helping position them in tight or awkward spaces.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic screwdriver tip holder\"},\n    {\"id\": \"magnetized_tip\", \"concept\": \"Magnetized screwdriver tip\"},\n    {\"id\": \"attracts_screws\", \"concept\": \"Attracts small screws\"},\n    {\"id\": \"holds_screws\", \"concept\": \"Temporarily holds small screws\"},\n    {\"id\": \"positions_screws\", \"concept\": \"Helps position screws in tight spaces\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetized_tip\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetized_tip\", \"target\": \"attracts_screws\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attracts_screws\", \"target\": \"holds_screws\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holds_screws\", \"target\": \"positions_screws\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positions_screws\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

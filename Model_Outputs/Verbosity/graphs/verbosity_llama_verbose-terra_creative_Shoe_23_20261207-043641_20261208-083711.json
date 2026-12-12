@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_23_20261207-043641.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Hidden Storage",
+      "explanation": "An old shoe can be used as an unobtrusive place to keep small objects by placing them inside the shoe and leaving it in a familiar storage area, such as a closet or beneath a bed. Because the shoe appears to be an ordinary piece of footwear, it can blend in naturally with other shoes or with the everyday items commonly kept in those locations.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Hidden Storage\"},\n    {\"id\": \"hollow_interior\", \"concept\": \"Hollow Interior\"},\n    {\"id\": \"capacity_to_hold_objects\", \"concept\": \"Capacity to Hold Objects\"},\n    {\"id\": \"placement_in_storage_area\", \"concept\": \"Placement in Storage Area\"},\n    {\"id\": \"ordinary_appearance\", \"concept\": \"Ordinary Appearance\"},\n    {\"id\": \"blending_with_surroundings\", \"concept\": \"Blending with Surroundings\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"hollow_interior\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"hollow_interior\", \"target\": \"capacity_to_hold_objects\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"capacity_to_hold_objects\", \"target\": \"placement_in_storage_area\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"ordinary_appearance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"ordinary_appearance\", \"target\": \"blending_with_surroundings\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"blending_with_surroundings\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement_in_storage_area\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

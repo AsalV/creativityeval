@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_23_20261207-025740.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Kitchen Fermentation Weight",
+      "explanation": "Place a clean, sealed brick carefully on top of the plate that covers the fermentation crock. The brick’s weight will press down on the plate, helping to keep the vegetables held beneath the surface of the brine throughout the fermentation process.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"weight\", \"concept\": \"weight\"},\n    {\"id\": \"plate\", \"concept\": \"plate\"},\n    {\"id\": \"pressing_down\", \"concept\": \"pressing down\"},\n    {\"id\": \"vegetables_submerged\", \"concept\": \"vegetables beneath the surface\"},\n    {\"id\": \"use\", \"concept\": \"Kitchen Fermentation Weight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"pressing_down\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pressing_down\", \"target\": \"vegetables_submerged\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"plate\", \"target\": \"pressing_down\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"vegetables_submerged\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

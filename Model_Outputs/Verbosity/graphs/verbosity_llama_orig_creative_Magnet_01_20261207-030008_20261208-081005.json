@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_01_20261207-030008.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic cable organizer",
+      "explanation": "Attach small magnets to cable clips or adhesive-backed metal tabs to keep charging cords neatly gathered and easy to detach.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic cable organizer\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"attached_to_cable_clips\", \"concept\": \"Attached to cable clips\"},\n    {\"id\": \"attached_to_metal_tabs\", \"concept\": \"Attached to metal tabs\"},\n    {\"id\": \"keeps_cords_gathered\", \"concept\": \"Keeps cords gathered\"},\n    {\"id\": \"easy_to_detach\", \"concept\": \"Easy to detach\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"attached_to_metal_tabs\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attached_to_metal_tabs\", \"target\": \"keeps_cords_gathered\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attached_to_cable_clips\", \"target\": \"keeps_cords_gathered\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"keeps_cords_gathered\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attracts_metal\", \"target\": \"attached_to_cable_clips\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"keeps_cords_gathered\", \"target\": \"easy_to_detach\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"easy_to_detach\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

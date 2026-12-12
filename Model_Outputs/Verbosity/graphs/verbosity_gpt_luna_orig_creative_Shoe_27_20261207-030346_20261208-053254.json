@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Shoe_27_20261207-030346.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pet Toy",
+      "explanation": "A clean old shoe can be used as a supervised chew or scent toy for some pets, especially when filled with a pet-safe treat or cloth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Pet Toy\"},{\"id\":\"clean\",\"concept\":\"Cleanliness\"},{\"id\":\"old\",\"concept\":\"Age\"},{\"id\":\"filled\",\"concept\":\"Filled with pet-safe treat or cloth\"},{\"id\":\"chewing\",\"concept\":\"Chewing\"},{\"id\":\"scenting\",\"concept\":\"Scenting\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"old\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"filled\",\"relation\":\"MODIFIES\"},{\"source\":\"clean\",\"target\":\"chewing\",\"relation\":\"AFFORDS\"},{\"source\":\"clean\",\"target\":\"scenting\",\"relation\":\"AFFORDS\"},{\"source\":\"filled\",\"target\":\"chewing\",\"relation\":\"AFFORDS\"},{\"source\":\"filled\",\"target\":\"scenting\",\"relation\":\"AFFORDS\"},{\"source\":\"chewing\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"scenting\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

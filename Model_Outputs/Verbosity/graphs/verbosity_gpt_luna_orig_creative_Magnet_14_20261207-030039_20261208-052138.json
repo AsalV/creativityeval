@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Magnet_14_20261207-030039.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary cabinet latch",
+      "explanation": "Mount one magnet inside a cabinet door and a metal plate on the cabinet frame so magnetic attraction keeps the door closed without a mechanical catch.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"p1\",\"concept\":\"magnetic attraction\"},{\"id\":\"g1\",\"concept\":\"magnet mounted inside cabinet door\"},{\"id\":\"g2\",\"concept\":\"metal plate mounted on cabinet frame\"},{\"id\":\"a1\",\"concept\":\"magnet-to-metal plate attraction\"},{\"id\":\"s1\",\"concept\":\"cabinet door held closed\"},{\"id\":\"use\",\"concept\":\"Temporary cabinet latch\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"g1\",\"target\":\"a1\",\"relation\":\"MODIFIES\"},{\"source\":\"g2\",\"target\":\"a1\",\"relation\":\"MODIFIES\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

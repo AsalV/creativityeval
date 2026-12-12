@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_33_20261207-025951.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant Care",
+      "explanation": "The heat produced by a candle can be used to provide warmth for plants when they are exposed to cold conditions. It may also help with seed germination by contributing to the maintenance of a warmer surrounding environment, thereby supporting the consistent warmth needed during that process.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"heat\",\"concept\":\"heat production\"},{\"id\":\"warmth\",\"concept\":\"provide warmth for plants\"},{\"id\":\"environment\",\"concept\":\"warmer surrounding environment\"},{\"id\":\"consistent_warmth\",\"concept\":\"consistent warmth during seed germination\"},{\"id\":\"germination\",\"concept\":\"seed germination\"},{\"id\":\"use\",\"concept\":\"Plant Care\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heat\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heat\",\"target\":\"warmth\",\"relation\":\"AFFORDS\"},{\"source\":\"warmth\",\"target\":\"environment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"environment\",\"target\":\"consistent_warmth\",\"relation\":\"RESULTS_IN\"},{\"source\":\"consistent_warmth\",\"target\":\"germination\",\"relation\":\"AFFORDS\"},{\"source\":\"warmth\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"germination\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

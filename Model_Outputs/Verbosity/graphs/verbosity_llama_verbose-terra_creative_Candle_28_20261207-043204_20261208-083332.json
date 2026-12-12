@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_28_20261207-043204.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pest Control",
+      "explanation": "A burning candle can help deter certain pests, particularly insects such as mosquitoes and moths, from remaining in or approaching a specific area. The heat produced by the flame, along with the smoke that may rise from the candle as it burns, can make the immediate surroundings less appealing to these insects. By placing and lighting a candle near an area where pests are unwanted, its smoke and warmth may help encourage them to stay away from that nearby space.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Pest Control\"},\n    {\"id\": \"burning\", \"concept\": \"Burning\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"smoke\", \"concept\": \"Smoke\"},\n    {\"id\": \"area\", \"concept\": \"Area\"},\n    {\"id\": \"pests\", \"concept\": \"Pests\"},\n    {\"id\": \"deterrence\", \"concept\": \"Deterrence\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"burning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"burning\", \"target\": \"flame\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flame\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flame\", \"target\": \"smoke\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"deterrence\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"smoke\", \"target\": \"deterrence\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"deterrence\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

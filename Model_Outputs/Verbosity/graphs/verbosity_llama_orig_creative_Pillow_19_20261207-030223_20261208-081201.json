@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_19_20261207-030223.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Photography reflector",
+      "explanation": "A white pillowcase or light-colored pillow can bounce soft light onto a subject's face when taking photos indoors.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Photography reflector\"},\n    {\"id\": \"color\", \"concept\": \"light color\"},\n    {\"id\": \"reflection\", \"concept\": \"light reflection\"},\n    {\"id\": \"soft_light\", \"concept\": \"soft light\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"color\", \"target\": \"reflection\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"reflection\", \"target\": \"soft_light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soft_light\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

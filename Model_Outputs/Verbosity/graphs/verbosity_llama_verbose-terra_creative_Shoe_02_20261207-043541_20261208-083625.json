@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_02_20261207-043541.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "A sturdy shoe can be used as a simple doorstop by placing it firmly on the floor behind an open door. Position the shoe so that the door rests against it, which helps keep the door from moving backward and swinging shut. The shoe acts as a physical barrier, holding the door in its open position and preventing it from closing on its own.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"sturdiness\", \"concept\": \"Sturdiness\"},\n    {\"id\": \"placement\", \"concept\": \"Placement on floor\"},\n    {\"id\": \"positioning\", \"concept\": \"Position behind door\"},\n    {\"id\": \"barrier\", \"concept\": \"Physical barrier\"},\n    {\"id\": \"door_stopped\", \"concept\": \"Door held open\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sturdiness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sturdiness\", \"target\": \"placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement\", \"target\": \"positioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioning\", \"target\": \"barrier\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"barrier\", \"target\": \"door_stopped\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"door_stopped\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

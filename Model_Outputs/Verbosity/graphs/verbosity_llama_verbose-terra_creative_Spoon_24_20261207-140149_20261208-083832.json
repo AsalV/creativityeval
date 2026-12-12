@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_24_20261207-140149.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Tight-space scraper",
+      "explanation": "A spoon can be used as a simple scraper for reaching residue in confined or awkward spaces. Its edge can be drawn along the inside of jars, around corners, or across the curved surfaces of mixing bowls to loosen and collect material that remains stuck to the sides. The spoon is also useful for narrow containers where a larger scraping tool may not fit easily, allowing residue to be gathered from areas that are otherwise difficult to reach.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"edge\", \"concept\": \"edge\"},\n    {\"id\": \"narrow\", \"concept\": \"narrow shape\"},\n    {\"id\": \"fit\", \"concept\": \"fit into narrow containers\"},\n    {\"id\": \"scrape\", \"concept\": \"scraping action\"},\n    {\"id\": \"loosen\", \"concept\": \"loosening residue\"},\n    {\"id\": \"collect\", \"concept\": \"collecting residue\"},\n    {\"id\": \"use\", \"concept\": \"Tight-space scraper\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"edge\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"narrow\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"narrow\", \"target\": \"fit\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"edge\", \"target\": \"scrape\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scrape\", \"target\": \"loosen\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"loosen\", \"target\": \"collect\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fit\", \"target\": \"collect\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"collect\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

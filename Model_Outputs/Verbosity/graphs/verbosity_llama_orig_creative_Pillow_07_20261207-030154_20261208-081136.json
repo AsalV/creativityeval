@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_07_20261207-030154.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Camping comfort pad",
+      "explanation": "Use the pillow under your head, lower back, or knees to add comfort inside a tent, provided it stays dry and clean.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Camping comfort pad\"},\n    {\"id\": \"placement\", \"concept\": \"Placement under head, lower back, or knees\"},\n    {\"id\": \"comfort\", \"concept\": \"Added comfort\"},\n    {\"id\": \"dryness\", \"concept\": \"Dryness\"},\n    {\"id\": \"cleanliness\", \"concept\": \"Cleanliness\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"dryness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"dryness\", \"target\": \"placement\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"cleanliness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cleanliness\", \"target\": \"placement\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

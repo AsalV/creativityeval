@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_09_20261207-031021.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted storage pocket",
+      "explanation": "By suspending a shoe from its heel counter or laces upon a wall or pegboard, an ingenious storage solution is thereby created, wherein the shoe's interior cavity serves as a repository for an assortment of diminutive implements, hand coverings, or ancillary items, thus providing a novel and space-efficient means of organizing and retrieving such objects as may be required for a particular task or activity.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Wall-mounted storage pocket\"},{\"id\":\"heel_laces\",\"concept\":\"heel counter or laces\"},{\"id\":\"interior_cavity\",\"concept\":\"interior cavity\"},{\"id\":\"suspending\",\"concept\":\"suspending the shoe from the heel counter or laces\"},{\"id\":\"wall_mounting\",\"concept\":\"shoe suspended on a wall or pegboard\"},{\"id\":\"holding_items\",\"concept\":\"holding diminutive implements, hand coverings, or ancillary items\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heel_laces\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"interior_cavity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heel_laces\",\"target\":\"suspending\",\"relation\":\"AFFORDS\"},{\"source\":\"suspending\",\"target\":\"wall_mounting\",\"relation\":\"RESULTS_IN\"},{\"source\":\"interior_cavity\",\"target\":\"holding_items\",\"relation\":\"AFFORDS\"},{\"source\":\"wall_mounting\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"holding_items\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

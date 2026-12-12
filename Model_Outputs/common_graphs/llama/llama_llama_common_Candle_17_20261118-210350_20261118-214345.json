@@ -1,0 +1,51 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Candle_17_20261118-210350.json",
+  "object": "Candle",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Ambiance",
+      "explanation": "A candle creates a warm and cozy atmosphere by producing a soft, gentle light that can be used to create a relaxing environment.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"soft_light\", \"concept\": \"Soft Light\"},\n    {\"id\": \"gentle_illumination\", \"concept\": \"Gentle Illumination\"},\n    {\"id\": \"relaxing_environment\", \"concept\": \"Relaxing Environment\"},\n    {\"id\": \"warm_atmosphere\", \"concept\": \"Warm Atmosphere\"},\n    {\"id\": \"cozy_atmosphere\", \"concept\": \"Cozy Atmosphere\"},\n    {\"id\": \"use\", \"concept\": \"Ambiance\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"soft_light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soft_light\", \"target\": \"gentle_illumination\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"gentle_illumination\", \"target\": \"relaxing_environment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"relaxing_environment\", \"target\": \"warm_atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"relaxing_environment\", \"target\": \"cozy_atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"warm_atmosphere\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"cozy_atmosphere\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lighting",
+      "explanation": "A candle provides light by burning wax, which is drawn up a wick and vaporized, producing a flame that emits light.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Lighting\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"wick\", \"concept\": \"Wick\"},\n    {\"id\": \"burning_wax\", \"concept\": \"Burning Wax\"},\n    {\"id\": \"vaporized_wax\", \"concept\": \"Vaporized Wax\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"emitted_light\", \"concept\": \"Emitted Light\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"wick\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wick\", \"target\": \"burning_wax\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wax\", \"target\": \"burning_wax\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"burning_wax\", \"target\": \"vaporized_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"vaporized_wax\", \"target\": \"flame\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flame\", \"target\": \"emitted_light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"emitted_light\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Aromatherapy",
+      "explanation": "A scented candle releases fragrance into the air as the wax is heated by the flame, allowing the user to inhale the scent and potentially experience therapeutic benefits.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Aromatherapy\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"scent\", \"concept\": \"Fragrance\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"release\", \"concept\": \"Release into air\"},\n    {\"id\": \"inhalation\", \"concept\": \"Inhalation of scent\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"scent\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flame\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"release\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax\", \"target\": \"release\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"scent\", \"target\": \"release\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"release\", \"target\": \"inhalation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"inhalation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Relaxation",
+      "explanation": "The soft light and gentle warmth of a candle can be calming and soothing, helping to reduce stress and promote relaxation.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"soft_light\", \"concept\": \"soft light\"},\n    {\"id\": \"gentle_warmth\", \"concept\": \"gentle warmth\"},\n    {\"id\": \"calming\", \"concept\": \"calming\"},\n    {\"id\": \"soothing\", \"concept\": \"soothing\"},\n    {\"id\": \"reduce_stress\", \"concept\": \"reduce stress\"},\n    {\"id\": \"use\", \"concept\": \"Relaxation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"soft_light\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"gentle_warmth\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"soft_light\", \"target\": \"calming\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"gentle_warmth\", \"target\": \"calming\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soft_light\", \"target\": \"soothing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"gentle_warmth\", \"target\": \"soothing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"calming\", \"target\": \"reduce_stress\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soothing\", \"target\": \"reduce_stress\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduce_stress\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative purposes",
+      "explanation": "A candle can be used as a decorative item, adding visual appeal to a room with its shape, color, and design, and can be used to enhance the aesthetic of a space.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Decorative purposes\"},\n    {\"id\": \"shape\", \"concept\": \"shape\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"design\", \"concept\": \"design\"},\n    {\"id\": \"visual appeal\", \"concept\": \"visual appeal\"},\n    {\"id\": \"aesthetic enhancement\", \"concept\": \"aesthetic enhancement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"design\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"shape\", \"target\": \"visual appeal\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"color\", \"target\": \"visual appeal\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"design\", \"target\": \"visual appeal\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"visual appeal\", \"target\": \"aesthetic enhancement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"aesthetic enhancement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Power outage lighting",
+      "explanation": "A candle can provide a reliable source of light during a power outage, allowing individuals to navigate and perform tasks in the absence of electricity.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"light\", \"concept\": \"Emits light\"},\n    {\"id\": \"reliable_light\", \"concept\": \"Reliable source of light\"},\n    {\"id\": \"navigation\", \"concept\": \"Navigation in dark\"},\n    {\"id\": \"task_performance\", \"concept\": \"Performing tasks\"},\n    {\"id\": \"use\", \"concept\": \"Power outage lighting\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"light\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"light\", \"target\": \"reliable_light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reliable_light\", \"target\": \"navigation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"reliable_light\", \"target\": \"task_performance\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"navigation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"task_performance\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Meditation or spiritual practices",
+      "explanation": "The flame of a candle can be used as a focal point for meditation or spiritual practices, helping to create a sense of calm and focus.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"focal_point\", \"concept\": \"Focal Point\"},\n    {\"id\": \"calm\", \"concept\": \"Calm\"},\n    {\"id\": \"focus\", \"concept\": \"Focus\"},\n    {\"id\": \"use\", \"concept\": \"Meditation or spiritual practices\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flame\", \"target\": \"focal_point\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"focal_point\", \"target\": \"focus\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"focus\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"flame\", \"target\": \"calm\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"calm\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

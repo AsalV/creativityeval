@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_22_20261207-030230.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Costume Prop",
+      "explanation": "Stuff a pillow under clothing to create a comedic body shape, fake belly, armor padding, or character silhouette for a costume.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Costume Prop\"},\n    {\"id\": \"stuffable\", \"concept\": \"Can be stuffed\"},\n    {\"id\": \"under clothing\", \"concept\": \"Under clothing placement\"},\n    {\"id\": \"comedic body shape\", \"concept\": \"Comedic body shape\"},\n    {\"id\": \"fake belly\", \"concept\": \"Fake belly\"},\n    {\"id\": \"armor padding\", \"concept\": \"Armor padding\"},\n    {\"id\": \"character silhouette\", \"concept\": \"Character silhouette\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"stuffable\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"stuffable\", \"target\": \"under clothing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"under clothing\", \"target\": \"comedic body shape\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"under clothing\", \"target\": \"fake belly\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"under clothing\", \"target\": \"armor padding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"under clothing\", \"target\": \"character silhouette\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comedic body shape\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"fake belly\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"armor padding\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"character silhouette\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

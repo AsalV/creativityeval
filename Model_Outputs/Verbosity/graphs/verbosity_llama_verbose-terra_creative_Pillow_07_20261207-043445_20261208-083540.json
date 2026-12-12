@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_07_20261207-043445.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Camping comfort pad",
+      "explanation": "When camping, the pillow can be used as a simple comfort pad inside the tent to provide additional cushioning and support while resting or sleeping. It may be placed beneath your head to make lying down more comfortable, positioned behind your lower back for extra support, or tucked under your knees to create a more comfortable resting position. For it to remain suitable for use in the tent, it should be kept dry and clean throughout the trip.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Camping comfort pad\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"positioning_under_head\", \"concept\": \"Positioning under head\"},\n    {\"id\": \"positioning_behind_lower_back\", \"concept\": \"Positioning behind lower back\"},\n    {\"id\": \"positioning_under_knees\", \"concept\": \"Positioning under knees\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"dryness\", \"concept\": \"Dryness\"},\n    {\"id\": \"cleanliness\", \"concept\": \"Cleanliness\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioning_under_head\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioning_behind_lower_back\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioning_under_knees\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"positioning_under_head\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"positioning_behind_lower_back\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"positioning_under_knees\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"dryness\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"cleanliness\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"dryness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"cleanliness\", \"relation\": \"HAS_PROPERTY\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

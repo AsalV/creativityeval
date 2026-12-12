@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_14_20261207-043319.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary cabinet latch",
+      "explanation": "A magnet can be used as a simple temporary latch for a cabinet door by attaching the magnet to the inside surface of the door and placing a metal plate in the corresponding position on the cabinet frame. When the door is closed, the magnet and metal plate come close together, and the magnetic attraction between them helps hold the door shut. This allows the cabinet door to remain closed without requiring a traditional mechanical catch or latch mechanism.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"temporary cabinet latch\"},{\"id\":\"attach\",\"concept\":\"attachment to the inside surface of the cabinet door\"},{\"id\":\"place\",\"concept\":\"placement of a metal plate on the cabinet frame\"},{\"id\":\"close\",\"concept\":\"door closing\"},{\"id\":\"proximity\",\"concept\":\"magnet and metal plate proximity\"},{\"id\":\"attraction\",\"concept\":\"magnetic attraction between the magnet and metal plate\"},{\"id\":\"hold\",\"concept\":\"holding the cabinet door shut\"},{\"id\":\"closed\",\"concept\":\"closed cabinet door state\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"attraction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"attach\",\"relation\":\"AFFORDS\"},{\"source\":\"attach\",\"target\":\"proximity\",\"relation\":\"RESULTS_IN\"},{\"source\":\"place\",\"target\":\"proximity\",\"relation\":\"RESULTS_IN\"},{\"source\":\"close\",\"target\":\"proximity\",\"relation\":\"RESULTS_IN\"},{\"source\":\"proximity\",\"target\":\"attraction\",\"relation\":\"AFFORDS\"},{\"source\":\"attraction\",\"target\":\"hold\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hold\",\"target\":\"closed\",\"relation\":\"RESULTS_IN\"},{\"source\":\"closed\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

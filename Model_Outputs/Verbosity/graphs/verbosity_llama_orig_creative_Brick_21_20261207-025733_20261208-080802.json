@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_21_20261207-025733.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Tablecloth Anchor",
+      "explanation": "Wrap a brick in cloth and place it on the corners of an outdoor tablecloth to prevent wind from lifting it.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Tablecloth Anchor\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"wrapped_in_cloth\", \"concept\": \"Wrapped in Cloth\"},\n    {\"id\": \"placement_on_corners\", \"concept\": \"Placement on Corners\"},\n    {\"id\": \"holding_down_tablecloth\", \"concept\": \"Holding Down Tablecloth\"},\n    {\"id\": \"preventing_lift\", \"concept\": \"Preventing Lift\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"wrapped_in_cloth\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"wrapped_in_cloth\", \"target\": \"placement_on_corners\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"weight\", \"target\": \"holding_down_tablecloth\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement_on_corners\", \"target\": \"holding_down_tablecloth\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_down_tablecloth\", \"target\": \"preventing_lift\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"preventing_lift\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

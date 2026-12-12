@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_20_20261207-030501.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop shim",
+      "explanation": "A spoon can be used as a simple doorstop shim by sliding either its handle or the edge of its bowl underneath a lightweight door. Once positioned beneath the lower edge, the spoon helps keep the door from closing by providing an object between the door and the floor.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"keeping a door from closing\"},{\"id\":\"handle\",\"concept\":\"handle\"},{\"id\":\"bowl_edge\",\"concept\":\"edge of the bowl\"},{\"id\":\"sliding\",\"concept\":\"sliding beneath the lower edge of a door\"},{\"id\":\"positioned\",\"concept\":\"position beneath the lower edge of a door\"},{\"id\":\"between\",\"concept\":\"object between the door and the floor\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"bowl_edge\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"sliding\",\"relation\":\"AFFORDS\"},{\"source\":\"bowl_edge\",\"target\":\"sliding\",\"relation\":\"AFFORDS\"},{\"source\":\"sliding\",\"target\":\"positioned\",\"relation\":\"RESULTS_IN\"},{\"source\":\"positioned\",\"target\":\"between\",\"relation\":\"RESULTS_IN\"},{\"source\":\"between\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

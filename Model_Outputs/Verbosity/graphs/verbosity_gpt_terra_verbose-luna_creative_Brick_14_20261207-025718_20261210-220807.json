@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_14_20261207-025718.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY solar oven support",
+      "explanation": "Bricks can serve as sturdy, heat-resistant supports in a simple DIY solar oven. Arrange them to hold a dark-colored cooking container securely above the base, or use them to support reflective panels at the desired height and angle. Their weight helps keep the setup stable while the container or panels are positioned to make effective use of the available sunlight.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"DIY solar oven support\"},{\"id\":\"load_strength\",\"concept\":\"load-bearing strength\"},{\"id\":\"heat_resistance\",\"concept\":\"heat resistance\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"arrangement\",\"concept\":\"brick arrangement\"},{\"id\":\"container_support\",\"concept\":\"cooking container support\"},{\"id\":\"container_position\",\"concept\":\"cooking container position above base\"},{\"id\":\"panel_support\",\"concept\":\"reflective panel support\"},{\"id\":\"panel_position\",\"concept\":\"reflective panel height and angle\"},{\"id\":\"setup_stability\",\"concept\":\"setup stability\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"load_strength\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"heat_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"load_strength\",\"target\":\"container_support\",\"relation\":\"AFFORDS\"},{\"source\":\"heat_resistance\",\"target\":\"container_support\",\"relation\":\"AFFORDS\"},{\"source\":\"arrangement\",\"target\":\"container_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"container_support\",\"target\":\"container_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"load_strength\",\"target\":\"panel_support\",\"relation\":\"AFFORDS\"},{\"source\":\"heat_resistance\",\"target\":\"panel_support\",\"relation\":\"AFFORDS\"},{\"source\":\"arrangement\",\"target\":\"panel_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"panel_support\",\"target\":\"panel_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"weight\",\"target\":\"setup_stability\",\"relation\":\"RESULTS_IN\"},{\"source\":\"container_position\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"panel_position\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"setup_stability\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

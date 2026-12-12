@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_10_20261207-030204.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Furniture corner protector",
+      "explanation": "A pillow can be used as a temporary protective cushion around a sharp furniture edge by positioning it over the edge and securing it in place with fabric ties or by enclosing it in a suitable cover. This creates a padded barrier around the otherwise sharp area, making it appropriate for use in spaces where children play.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"sharp_edge\", \"concept\": \"Sharp Edge\"},\n    {\"id\": \"positioned_over_edge\", \"concept\": \"Positioned Over Edge\"},\n    {\"id\": \"secured_in_place\", \"concept\": \"Secured In Place\"},\n    {\"id\": \"padded_barrier\", \"concept\": \"Padded Barrier\"},\n    {\"id\": \"use\", \"concept\": \"Furniture Corner Protector\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"positioned_over_edge\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"positioned_over_edge\", \"target\": \"secured_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"secured_in_place\", \"target\": \"padded_barrier\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sharp_edge\", \"target\": \"positioned_over_edge\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"padded_barrier\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"padded_barrier\", \"relation\": \"HAS_PROPERTY\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_29_20261207-043403.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic jewelry organizer",
+      "explanation": "A magnet can be securely attached to a wall, mounted on a board, or placed in another convenient vertical location to create a simple jewelry organizer. Small metal jewelry items, including earrings, necklaces with metal components, and loose clasps, can then be held against the magnet rather than being left scattered in a drawer or container. By using the magnet to keep these metal pieces in one visible place, it can help organize jewelry and make individual items easier to find.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic jewelry organizer\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"held_against_magnet\", \"concept\": \"Held against magnet\"},\n    {\"id\": \"organized_jewelry\", \"concept\": \"Organized jewelry\"},\n    {\"id\": \"visible\", \"concept\": \"Visible\"},\n    {\"id\": \"attached_to_vertical_surface\", \"concept\": \"Attached to vertical surface\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"held_against_magnet\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"attached_to_vertical_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attached_to_vertical_surface\", \"target\": \"visible\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"held_against_magnet\", \"target\": \"organized_jewelry\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visible\", \"target\": \"organized_jewelry\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"organized_jewelry\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Magnet_16_20261118-210452.json",
+  "object": "Magnet",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Holding and lifting objects",
+      "explanation": "Magnets work by generating a magnetic field that attracts ferromagnetic materials, such as iron and steel, allowing them to be held or lifted.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Holding and lifting objects\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"attracts_ferromagnetic_materials\", \"concept\": \"Attracts ferromagnetic materials\"},\n    {\"id\": \"held_or_lifted\", \"concept\": \"Held or lifted\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"attracts_ferromagnetic_materials\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attracts_ferromagnetic_materials\", \"target\": \"held_or_lifted\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"held_or_lifted\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic Resonance Imaging (MRI)",
+      "explanation": "In MRI machines, strong magnetic fields align hydrogen nuclei in the body, and radio waves are used to detect the signals emitted by these nuclei, creating detailed images of internal structures.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"strong_magnetic_field\", \"concept\": \"strong magnetic field\"},\n    {\"id\": \"align_hydrogen_nuclei\", \"concept\": \"align hydrogen nuclei\"},\n    {\"id\": \"detect_signals\", \"concept\": \"detect signals\"},\n    {\"id\": \"create_detailed_images\", \"concept\": \"create detailed images\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic Resonance Imaging (MRI)\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"strong_magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"strong_magnetic_field\", \"target\": \"align_hydrogen_nuclei\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"align_hydrogen_nuclei\", \"target\": \"detect_signals\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"detect_signals\", \"target\": \"create_detailed_images\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"create_detailed_images\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Separation and recycling",
+      "explanation": "Magnets are used to separate ferromagnetic materials from non-magnetic materials, allowing for efficient recycling of metals such as iron and steel.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Separation and recycling\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"attracts_ferromagnetic\", \"concept\": \"Attracts ferromagnetic materials\"},\n    {\"id\": \"separation\", \"concept\": \"Separation of materials\"},\n    {\"id\": \"recycling\", \"concept\": \"Recycling of metals\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"attracts_ferromagnetic\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attracts_ferromagnetic\", \"target\": \"separation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"separation\", \"target\": \"recycling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"recycling\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Motors and generators",
+      "explanation": "Magnets interact with electrical currents to produce torque in motors, or to generate electricity when rotated in generators, through the principles of electromagnetic induction.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Motors and generators\"},\n    {\"id\": \"electrical_current_interaction\", \"concept\": \"Interaction with electrical currents\"},\n    {\"id\": \"torque_production\", \"concept\": \"Torque production\"},\n    {\"id\": \"rotation\", \"concept\": \"Rotation\"},\n    {\"id\": \"electricity_generation\", \"concept\": \"Electricity generation\"},\n    {\"id\": \"electromagnetic_induction\", \"concept\": \"Electromagnetic induction\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"electrical_current_interaction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"electrical_current_interaction\", \"target\": \"torque_production\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"torque_production\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"electromagnetic_induction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"rotation\", \"target\": \"electricity_generation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"electromagnetic_induction\", \"target\": \"electricity_generation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"electricity_generation\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic storage",
+      "explanation": "Magnets are used to store data on magnetic media such as hard drives, where the magnetization of tiny areas on the disk represents binary data.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"magnetization\", \"concept\": \"Magnetization\"},\n    {\"id\": \"tiny_areas\", \"concept\": \"Tiny areas on disk\"},\n    {\"id\": \"binary_data\", \"concept\": \"Binary data representation\"},\n    {\"id\": \"magnetic_media\", \"concept\": \"Magnetic media\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic storage\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetization\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetization\", \"target\": \"binary_data\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"binary_data\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"magnetic_media\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"magnetic_media\", \"target\": \"tiny_areas\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"tiny_areas\", \"target\": \"binary_data\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sensing and detection",
+      "explanation": "Magnets are used in sensors to detect changes in magnetic fields, which can be used to measure position, speed, and other physical parameters.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"magnetic field\"},\n    {\"id\": \"change_in_magnetic_field\", \"concept\": \"change in magnetic field\"},\n    {\"id\": \"detection_of_change\", \"concept\": \"detection of change\"},\n    {\"id\": \"measurement_of_parameters\", \"concept\": \"measurement of physical parameters\"},\n    {\"id\": \"use\", \"concept\": \"Sensing and detection\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"change_in_magnetic_field\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"change_in_magnetic_field\", \"target\": \"detection_of_change\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"detection_of_change\", \"target\": \"measurement_of_parameters\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"measurement_of_parameters\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic therapy",
+      "explanation": "Some proponents claim that magnets can be used to relieve pain and improve health by interacting with the body's magnetic fields, although the scientific evidence is limited.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic therapy\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"body_magnetic_fields\", \"concept\": \"Body's magnetic fields\"},\n    {\"id\": \"interaction\", \"concept\": \"Interaction\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"interaction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"body_magnetic_fields\", \"target\": \"interaction\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"interaction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic hooks and fasteners",
+      "explanation": "Magnets are used to create hooks and fasteners that can be attached to metal surfaces, providing a convenient and easy-to-use fastening system.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"attracts metal\"},\n    {\"id\": \"attachment_to_metal\", \"concept\": \"attachment to metal surfaces\"},\n    {\"id\": \"fastening_system\", \"concept\": \"fastening system\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic hooks and fasteners\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"attachment_to_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment_to_metal\", \"target\": \"fastening_system\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fastening_system\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

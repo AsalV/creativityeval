@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_06_20261207-030021.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Reusable curtain tieback",
+      "explanation": "Place magnets inside holders made from or covered with fabric, and position the holders on opposite sides of the curtain. When brought together, the magnets will snap into alignment and attract one another through the curtain material, securing the curtain in an open position. This creates a reusable curtain tieback without requiring hooks.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"reusable curtain tieback\"},{\"id\":\"fabric_holders\",\"concept\":\"fabric-covered holders\"},{\"id\":\"holder_placement\",\"concept\":\"positioning holders on opposite sides of the curtain\"},{\"id\":\"magnetic_attraction\",\"concept\":\"magnetic attraction\"},{\"id\":\"through_curtain_attraction\",\"concept\":\"attraction through curtain material\"},{\"id\":\"snap_alignment\",\"concept\":\"snapping into alignment\"},{\"id\":\"curtain_securement\",\"concept\":\"securing the curtain in an open position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fabric_holders\",\"relation\":\"MODIFIES\"},{\"source\":\"fabric_holders\",\"target\":\"holder_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"magnetic_attraction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"holder_placement\",\"target\":\"through_curtain_attraction\",\"relation\":\"AFFORDS\"},{\"source\":\"magnetic_attraction\",\"target\":\"through_curtain_attraction\",\"relation\":\"AFFORDS\"},{\"source\":\"through_curtain_attraction\",\"target\":\"snap_alignment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"snap_alignment\",\"target\":\"curtain_securement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"curtain_securement\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

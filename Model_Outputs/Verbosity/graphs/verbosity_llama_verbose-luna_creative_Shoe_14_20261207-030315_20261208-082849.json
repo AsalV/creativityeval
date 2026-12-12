@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_14_20261207-030315.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted organizer",
+      "explanation": "Fasten the shoe securely to a wall or pegboard so that it remains in place, then use the shoe’s interior space as a convenient storage compartment. It can hold and organize a variety of small or lightweight items, including tools, scarves, mail, or craft supplies, helping keep these belongings together and readily accessible.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Wall-mounted organizer\"},\n    {\"id\": \"fastened\", \"concept\": \"Fastened to wall\"},\n    {\"id\": \"interior_space\", \"concept\": \"Interior space\"},\n    {\"id\": \"storage_compartment\", \"concept\": \"Storage compartment\"},\n    {\"id\": \"holds_items\", \"concept\": \"Holds small items\"},\n    {\"id\": \"organizes_items\", \"concept\": \"Organizes items\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"fastened\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fastened\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"interior_space\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"interior_space\", \"target\": \"storage_compartment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"storage_compartment\", \"target\": \"holds_items\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holds_items\", \"target\": \"organizes_items\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"organizes_items\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

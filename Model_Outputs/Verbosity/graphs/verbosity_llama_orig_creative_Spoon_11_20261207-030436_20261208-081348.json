@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Spoon_11_20261207-030436.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Candle snuffer",
+      "explanation": "Hold the bowl over a small candle flame to block oxygen and extinguish it safely without blowing hot wax.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Candle snuffer\"},\n    {\"id\": \"bowl\", \"concept\": \"Bowl shape\"},\n    {\"id\": \"oxygen_blockage\", \"concept\": \"Oxygen blockage\"},\n    {\"id\": \"flame_extinguishment\", \"concept\": \"Flame extinguishment\"},\n    {\"id\": \"holding\", \"concept\": \"Holding\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"bowl\", \"target\": \"oxygen_blockage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"oxygen_blockage\", \"target\": \"flame_extinguishment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding\", \"target\": \"oxygen_blockage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"holding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"flame_extinguishment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

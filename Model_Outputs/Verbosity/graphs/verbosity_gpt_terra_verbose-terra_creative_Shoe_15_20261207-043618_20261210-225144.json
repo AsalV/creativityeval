@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_15_20261207-043618.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "Place the shoe at one end of a row of books so that it acts as a support and helps prevent the books from leaning over or falling sideways. The shoe should be positioned firmly against the outermost book, with its weight and shape providing a barrier that keeps the rest of the row upright. A boot or a sturdy sneaker is especially useful for this purpose, since its more substantial construction can offer greater stability than a lighter or softer shoe.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"bookend\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"shape\",\"concept\":\"shape\"},{\"id\":\"substantial_construction\",\"concept\":\"substantial construction\"},{\"id\":\"stability\",\"concept\":\"stability\"},{\"id\":\"placement\",\"concept\":\"placement at one end of a row of books\"},{\"id\":\"contact\",\"concept\":\"firm contact with the outermost book\"},{\"id\":\"barrier\",\"concept\":\"barrier against sideways movement\"},{\"id\":\"upright_books\",\"concept\":\"upright books\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"shape\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"substantial_construction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"substantial_construction\",\"target\":\"stability\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"contact\",\"relation\":\"RESULTS_IN\"},{\"source\":\"weight\",\"target\":\"barrier\",\"relation\":\"AFFORDS\"},{\"source\":\"shape\",\"target\":\"barrier\",\"relation\":\"AFFORDS\"},{\"source\":\"stability\",\"target\":\"barrier\",\"relation\":\"AFFORDS\"},{\"source\":\"contact\",\"target\":\"barrier\",\"relation\":\"RESULTS_IN\"},{\"source\":\"barrier\",\"target\":\"upright_books\",\"relation\":\"RESULTS_IN\"},{\"source\":\"upright_books\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

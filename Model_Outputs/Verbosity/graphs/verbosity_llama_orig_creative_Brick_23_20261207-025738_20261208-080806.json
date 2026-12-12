@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_23_20261207-025738.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Kitchen Fermentation Weight",
+      "explanation": "Place a clean, sealed brick on top of a plate covering a fermentation crock to keep vegetables submerged under brine.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"sealed\", \"concept\": \"Sealed\"},\n    {\"id\": \"clean\", \"concept\": \"Clean\"},\n    {\"id\": \"pressure\", \"concept\": \"Pressure\"},\n    {\"id\": \"submerged\", \"concept\": \"Submerged\"},\n    {\"id\": \"use\", \"concept\": \"Kitchen Fermentation Weight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"sealed\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sealed\", \"target\": \"pressure\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"clean\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"pressure\", \"target\": \"submerged\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"submerged\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

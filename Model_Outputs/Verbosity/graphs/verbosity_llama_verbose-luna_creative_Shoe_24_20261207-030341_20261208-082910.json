@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_24_20261207-030341.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Phone Amplifier",
+      "explanation": "Place the phone inside a clean shoe with the speaker facing first into the shoe’s hollow interior. The open, hollow space within the shoe can help direct the sound outward and may provide a slight amplification effect, allowing the phone’s audio to sound somewhat more pronounced.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Phone Amplifier\"},\n    {\"id\": \"hollow_interior\", \"concept\": \"hollow interior\"},\n    {\"id\": \"open_space\", \"concept\": \"open space\"},\n    {\"id\": \"directed_sound\", \"concept\": \"directed sound\"},\n    {\"id\": \"amplification_effect\", \"concept\": \"amplification effect\"},\n    {\"id\": \"pronounced_audio\", \"concept\": \"pronounced audio\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"hollow_interior\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"hollow_interior\", \"target\": \"open_space\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"open_space\", \"target\": \"directed_sound\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"directed_sound\", \"target\": \"amplification_effect\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"amplification_effect\", \"target\": \"pronounced_audio\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pronounced_audio\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

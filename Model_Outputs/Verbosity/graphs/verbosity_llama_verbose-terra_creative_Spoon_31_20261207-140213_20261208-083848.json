@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_31_20261207-140213.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pencil Holder",
+      "explanation": "Attach the spoon securely to a flat surface using glue or tape, positioning it so that the bowl of the spoon faces upward rather than outward or downward. Once it is fixed in place, the curved bowl can serve as a small, unconventional holder for pencils, creating a quirky and decorative way to keep a pencil within easy reach.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Pencil Holder\"},\n    {\"id\": \"flat_surface\", \"concept\": \"Flat Surface\"},\n    {\"id\": \"adhesive\", \"concept\": \"Adhesive\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to Surface\"},\n    {\"id\": \"bowl_orientation\", \"concept\": \"Bowl Faces Upward\"},\n    {\"id\": \"curved_bowl\", \"concept\": \"Curved Bowl\"},\n    {\"id\": \"pencil_containment\", \"concept\": \"Pencil Containment\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"adhesive\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"adhesive\", \"target\": \"attachment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"attachment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"flat_surface\", \"target\": \"attachment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"attachment\", \"target\": \"bowl_orientation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"bowl_orientation\", \"target\": \"curved_bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"curved_bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curved_bowl\", \"target\": \"pencil_containment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pencil_containment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_03_20261207-030014.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Fridge-based recipe display",
+      "explanation": "Decorative magnets can be used to secure recipe cards, grocery lists, or cooking instructions in a clearly visible position at eye level. By placing these materials on the front of a refrigerator or on another magnetic board, the information can remain conveniently displayed while cooking, preparing ingredients, or organizing items needed for a recipe.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Fridge-based recipe display\"},\n    {\"id\": \"magnetism\", \"concept\": \"Magnetism\"},\n    {\"id\": \"attracts metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"refrigerator is metal\", \"concept\": \"Refrigerator is metal\"},\n    {\"id\": \"sticking to fridge\", \"concept\": \"Sticking to fridge\"},\n    {\"id\": \"holding recipe cards\", \"concept\": \"Holding recipe cards\"},\n    {\"id\": \"displaying recipe\", \"concept\": \"Displaying recipe\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetism\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetism\", \"target\": \"attracts metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attracts metal\", \"target\": \"sticking to fridge\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"refrigerator is metal\", \"target\": \"sticking to fridge\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sticking to fridge\", \"target\": \"holding recipe cards\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding recipe cards\", \"target\": \"displaying recipe\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"displaying recipe\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

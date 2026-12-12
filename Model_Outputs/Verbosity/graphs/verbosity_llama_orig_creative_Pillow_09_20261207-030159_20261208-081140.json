@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_09_20261207-030159.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pet bed insert",
+      "explanation": "Place the pillow inside a washable cover or sturdy crate to provide a soft resting surface for a pet.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"softness\", \"concept\": \"Softness\"},\n    {\"id\": \"washable_cover\", \"concept\": \"Washable cover\"},\n    {\"id\": \"crate\", \"concept\": \"Sturdy crate\"},\n    {\"id\": \"resting_surface\", \"concept\": \"Soft resting surface\"},\n    {\"id\": \"use\", \"concept\": \"Pet bed insert\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"resting_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"washable_cover\", \"target\": \"resting_surface\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"crate\", \"target\": \"resting_surface\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"resting_surface\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"washable_cover\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"crate\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

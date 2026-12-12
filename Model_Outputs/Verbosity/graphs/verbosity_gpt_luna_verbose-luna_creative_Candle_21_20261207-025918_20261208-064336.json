@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_21_20261207-025918.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Scented room freshener",
+      "explanation": "A scented candle may be used as a room freshener by warming it or lighting it so that it releases its fragrance into the surrounding room. When using the candle in this way, follow its intended use carefully, and for safety, never leave the candle unattended while it is burning.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Scented room freshener\"},{\"id\":\"p1\",\"concept\":\"Fragrance\"},{\"id\":\"a1\",\"concept\":\"Warming\"},{\"id\":\"a2\",\"concept\":\"Lighting\"},{\"id\":\"o1\",\"concept\":\"Fragrance release\"},{\"id\":\"o2\",\"concept\":\"Fragrance dispersal into surrounding room\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"o1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"o1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"o1\",\"target\":\"o2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"o2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

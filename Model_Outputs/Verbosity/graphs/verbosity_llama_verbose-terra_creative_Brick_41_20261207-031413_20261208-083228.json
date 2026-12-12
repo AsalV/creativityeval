@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_41_20261207-031413.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Erosion control",
+      "explanation": "Bricks can be used as a simple form of erosion control on slopes, embankments, and other areas where loose soil may be vulnerable to being carried away. By arranging the bricks to create a physical barrier along the surface or at the base of a slope, they can help slow the movement of water and reduce the force with which it flows across the soil. This barrier helps keep the soil in place, making it less likely that rainwater or runoff will wash it away over time.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Erosion control\"},\n    {\"id\": \"arrangement\", \"concept\": \"Physical barrier\"},\n    {\"id\": \"placement\", \"concept\": \"Arranged along surface or at base of slope\"},\n    {\"id\": \"water_movement\", \"concept\": \"Slowing water movement\"},\n    {\"id\": \"force_reduction\", \"concept\": \"Reducing force of water flow\"},\n    {\"id\": \"soil_stabilization\", \"concept\": \"Keeping soil in place\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arrangement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"arrangement\", \"target\": \"placement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement\", \"target\": \"water_movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"water_movement\", \"target\": \"force_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"force_reduction\", \"target\": \"soil_stabilization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soil_stabilization\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

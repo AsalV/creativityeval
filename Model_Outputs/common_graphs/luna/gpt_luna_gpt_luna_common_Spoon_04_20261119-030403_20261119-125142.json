@@ -1,0 +1,63 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Spoon_04_20261119-030403.json",
+  "object": "Spoon",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating food",
+      "explanation": "A spoon holds food in its bowl-shaped end so it can be lifted to the mouth, making it useful for foods such as soup, cereal, rice, and yogurt.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Eating food\"},{\"id\":\"n1\",\"concept\":\"Bowl-shaped end\"},{\"id\":\"n2\",\"concept\":\"Holding food\"},{\"id\":\"n3\",\"concept\":\"Lifting food to mouth\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring liquids",
+      "explanation": "Moving a spoon through a liquid creates circulation that mixes ingredients evenly, such as sugar in tea or cream in coffee.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Stirring liquids\"},{\"id\":\"n1\",\"concept\":\"Movement of spoon through liquid\"},{\"id\":\"n2\",\"concept\":\"Liquid circulation\"},{\"id\":\"n3\",\"concept\":\"Even mixing of ingredients\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "Measuring spoons have standardized sizes that allow small amounts of ingredients to be added accurately when cooking or baking.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"p1\",\"concept\":\"standardized sizes\"},{\"id\":\"a1\",\"concept\":\"adding small amounts of ingredients\"},{\"id\":\"s1\",\"concept\":\"measured ingredient quantities\"},{\"id\":\"use\",\"concept\":\"Measuring ingredients\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Serving food",
+      "explanation": "A serving spoon scoops and transfers food from a shared dish to an individual plate.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"n1\",\"concept\":\"Scoops food\"},{\"id\":\"n2\",\"concept\":\"Transfers food from a shared dish to an individual plate\"},{\"id\":\"use\",\"concept\":\"Serving food\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scooping ingredients",
+      "explanation": "The curved bowl can collect loose or semi-solid ingredients, such as flour, sugar, sauces, or mashed food.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"bowl\",\"concept\":\"curved bowl\"},{\"id\":\"ingredients\",\"concept\":\"loose or semi-solid ingredients\"},{\"id\":\"use\",\"concept\":\"Scooping ingredients\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"ingredients\",\"relation\":\"AFFORDS\"},{\"source\":\"ingredients\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tasting food while cooking",
+      "explanation": "A spoon provides a small portion that can be sampled to check flavor, seasoning, or texture.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"bowl\",\"concept\":\"Concave bowl\"},{\"id\":\"portion\",\"concept\":\"Small food portion\"},{\"id\":\"holding\",\"concept\":\"Holding a small food portion\"},{\"id\":\"sampling\",\"concept\":\"Sampling a small food portion\"},{\"id\":\"use\",\"concept\":\"Tasting food while cooking\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"holding\",\"target\":\"portion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"portion\",\"target\":\"sampling\",\"relation\":\"AFFORDS\"},{\"source\":\"sampling\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Eating soft foods by infants",
+      "explanation": "A small spoon delivers smooth foods in manageable portions and is easier for an infant to use than many other utensils.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Eating soft foods by infants\"},{\"id\":\"small_size\",\"concept\":\"Small size\"},{\"id\":\"deliver_smooth_foods\",\"concept\":\"Delivering smooth foods\"},{\"id\":\"manageable_portions\",\"concept\":\"Manageable portions\"},{\"id\":\"infant_handling\",\"concept\":\"Handling by an infant\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"small_size\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"small_size\",\"target\":\"deliver_smooth_foods\",\"relation\":\"AFFORDS\"},{\"source\":\"deliver_smooth_foods\",\"target\":\"manageable_portions\",\"relation\":\"RESULTS_IN\"},{\"source\":\"manageable_portions\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"small_size\",\"target\":\"infant_handling\",\"relation\":\"AFFORDS\"},{\"source\":\"infant_handling\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Mixing medicine",
+      "explanation": "A spoon can stir liquid medicine to distribute its ingredients evenly before it is taken, although a dosing spoon or syringe is more accurate for measuring.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Mixing medicine\"},{\"id\":\"n1\",\"concept\":\"Stirring liquid medicine\"},{\"id\":\"n2\",\"concept\":\"Ingredients distributed evenly\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Applying small amounts of substances",
+      "explanation": "The bowl of a spoon can hold and spread small quantities of substances such as glue, paint, or cosmetic products.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"bowl\",\"concept\":\"bowl-shaped cavity\"},{\"id\":\"holding\",\"concept\":\"holding small quantities of substances\"},{\"id\":\"spreading\",\"concept\":\"spreading small quantities of substances\"},{\"id\":\"use\",\"concept\":\"Applying small amounts of substances\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"holding\",\"target\":\"spreading\",\"relation\":\"AFFORDS\"},{\"source\":\"spreading\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

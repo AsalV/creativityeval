@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_32_20261207-025948.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency Signal",
+      "explanation": "A candle can serve as a simple emergency signal when someone needs to attract attention or indicate that help is needed. This use is particularly suitable during nighttime or in conditions of low visibility, when the surrounding environment is dark or difficult to see clearly. The candle’s flame provides a visible point of light that may be noticed from a distance, allowing it to function as a basic signal for assistance.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"visible_light\", \"concept\": \"Visible Light\"},\n    {\"id\": \"notice_from_distance\", \"concept\": \"Noticed from Distance\"},\n    {\"id\": \"signal_for_assistance\", \"concept\": \"Signal for Assistance\"},\n    {\"id\": \"use\", \"concept\": \"Emergency Signal\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flame\", \"target\": \"visible_light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visible_light\", \"target\": \"notice_from_distance\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"notice_from_distance\", \"target\": \"signal_for_assistance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"signal_for_assistance\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

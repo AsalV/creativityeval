@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_terra_creative_Spoon_03_20261118-210641.json",
+  "object": "Spoon",
+  "generator_model": "gpt_terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Mini garden trowel",
+      "explanation": "Use the bowl of the spoon to scoop soil, transplant small seedlings, or dig shallow holes for seeds in potted plants.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"bowl\",\"concept\":\"Concave bowl\"},{\"id\":\"scoop_soil\",\"concept\":\"Scoop soil\"},{\"id\":\"transplant_seedlings\",\"concept\":\"Transplant small seedlings\"},{\"id\":\"dig_holes\",\"concept\":\"Dig shallow holes for seeds\"},{\"id\":\"use\",\"concept\":\"Mini garden trowel\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"scoop_soil\",\"relation\":\"AFFORDS\"},{\"source\":\"bowl\",\"target\":\"transplant_seedlings\",\"relation\":\"AFFORDS\"},{\"source\":\"bowl\",\"target\":\"dig_holes\",\"relation\":\"AFFORDS\"},{\"source\":\"scoop_soil\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"transplant_seedlings\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"dig_holes\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop shim",
+      "explanation": "Slide the handle or bowl edge under a lightweight door to keep it slightly open when a proper doorstop is unavailable.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Keep a lightweight door slightly open\"},{\"id\":\"handle\",\"concept\":\"Handle\"},{\"id\":\"bowl_edge\",\"concept\":\"Bowl edge\"},{\"id\":\"low_mass\",\"concept\":\"Low door mass\"},{\"id\":\"sliding\",\"concept\":\"Sliding the handle or bowl edge under the door\"},{\"id\":\"door_open\",\"concept\":\"Door slightly open\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"bowl_edge\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"sliding\",\"relation\":\"AFFORDS\"},{\"source\":\"bowl_edge\",\"target\":\"sliding\",\"relation\":\"AFFORDS\"},{\"source\":\"low_mass\",\"target\":\"sliding\",\"relation\":\"AFFORDS\"},{\"source\":\"sliding\",\"target\":\"door_open\",\"relation\":\"RESULTS_IN\"},{\"source\":\"door_open\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Improvised shoehorn",
+      "explanation": "Place the curved back of the spoon against your heel and slide your foot into a shoe to reduce friction and avoid crushing the heel collar.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Improvised shoehorn\"},{\"id\":\"n1\",\"concept\":\"curved back\"},{\"id\":\"n2\",\"concept\":\"curved back placed against heel\"},{\"id\":\"n3\",\"concept\":\"foot sliding into shoe\"},{\"id\":\"n4\",\"concept\":\"reduced friction\"},{\"id\":\"n5\",\"concept\":\"heel collar remaining uncrushed\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant label",
+      "explanation": "Write a plant name on the handle with a permanent marker and place the spoon in the soil beside the plant.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Plant label\"},{\"id\":\"handle\",\"concept\":\"Handle\"},{\"id\":\"writing\",\"concept\":\"Writing a plant name on the handle\"},{\"id\":\"marked_handle\",\"concept\":\"Plant name written on handle\"},{\"id\":\"placement\",\"concept\":\"Placing the spoon in soil beside the plant\"},{\"id\":\"position\",\"concept\":\"Spoon in soil beside plant\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"writing\",\"relation\":\"AFFORDS\"},{\"source\":\"writing\",\"target\":\"marked_handle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"marked_handle\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"position\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Small mirror substitute",
+      "explanation": "A polished spoon can provide a distorted but usable reflection for checking makeup, a contact lens, or food stuck in your teeth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"polished_surface\",\"concept\":\"polished surface\"},{\"id\":\"distorted_reflection\",\"concept\":\"distorted reflection\"},{\"id\":\"use\",\"concept\":\"checking makeup, a contact lens, or food stuck in teeth\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"polished_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"polished_surface\",\"target\":\"distorted_reflection\",\"relation\":\"RESULTS_IN\"},{\"source\":\"distorted_reflection\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Craft stamp",
+      "explanation": "Press the spoon bowl into clay, dough, paint, or soft foam to create repeated oval impressions and textured patterns.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"bowl\",\"concept\":\"Oval bowl\"},{\"id\":\"softness\",\"concept\":\"Material softness\"},{\"id\":\"press\",\"concept\":\"Pressing the bowl into soft material\"},{\"id\":\"impressions\",\"concept\":\"Oval impressions\"},{\"id\":\"patterns\",\"concept\":\"Textured patterns\"},{\"id\":\"use\",\"concept\":\"Craft stamp\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"press\",\"relation\":\"AFFORDS\"},{\"source\":\"softness\",\"target\":\"press\",\"relation\":\"AFFORDS\"},{\"source\":\"press\",\"target\":\"impressions\",\"relation\":\"RESULTS_IN\"},{\"source\":\"impressions\",\"target\":\"patterns\",\"relation\":\"RESULTS_IN\"},{\"source\":\"patterns\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tea bag holder",
+      "explanation": "Rest a used tea bag on the spoon after steeping so it does not drip onto the table or countertop.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"n1\",\"concept\":\"surface for resting a used tea bag\"},{\"id\":\"n2\",\"concept\":\"resting a used tea bag on the spoon\"},{\"id\":\"n3\",\"concept\":\"preventing tea bag drips onto the table or countertop\"},{\"id\":\"use\",\"concept\":\"Tea bag holder\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paint palette and mixer",
+      "explanation": "Use the bowl to hold a small amount of paint, glue, or dye, then use the handle to stir or mix the material.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Paint palette and mixer\"},{\"id\":\"bowl\",\"concept\":\"Bowl-shaped cavity\"},{\"id\":\"holding\",\"concept\":\"Holding material\"},{\"id\":\"held\",\"concept\":\"Material held in cavity\"},{\"id\":\"handle\",\"concept\":\"Elongated handle\"},{\"id\":\"stirring\",\"concept\":\"Stirring material\"},{\"id\":\"mixed\",\"concept\":\"Mixed material\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"holding\",\"target\":\"held\",\"relation\":\"RESULTS_IN\"},{\"source\":\"held\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"stirring\",\"relation\":\"AFFORDS\"},{\"source\":\"stirring\",\"target\":\"mixed\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mixed\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sound effect instrument",
+      "explanation": "Tap two spoons together or strike one against your hand, knee, or another surface to create rhythmic percussion sounds.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Sound effect instrument\"},{\"id\":\"p1\",\"concept\":\"Rigid material\"},{\"id\":\"a1\",\"concept\":\"Tap two spoons together\"},{\"id\":\"s1\",\"concept\":\"Rhythmic percussion sounds\"},{\"id\":\"a2\",\"concept\":\"Strike one spoon against a hand\"},{\"id\":\"a3\",\"concept\":\"Strike one spoon against a knee\"},{\"id\":\"a4\",\"concept\":\"Strike one spoon against another surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"p1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p1\",\"target\":\"a3\",\"relation\":\"AFFORDS\"},{\"source\":\"a3\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p1\",\"target\":\"a4\",\"relation\":\"AFFORDS\"},{\"source\":\"a4\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Ice scraper for small surfaces",
+      "explanation": "Use the edge of a sturdy metal spoon to gently scrape frost from a freezer shelf, small container, or narrow glass surface.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"p1\",\"concept\":\"metal composition\"},{\"id\":\"p2\",\"concept\":\"structural sturdiness\"},{\"id\":\"p3\",\"concept\":\"scraping edge\"},{\"id\":\"a1\",\"concept\":\"scrape frost\"},{\"id\":\"s1\",\"concept\":\"frost removal\"},{\"id\":\"use\",\"concept\":\"Ice scraper for small surfaces\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p3\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

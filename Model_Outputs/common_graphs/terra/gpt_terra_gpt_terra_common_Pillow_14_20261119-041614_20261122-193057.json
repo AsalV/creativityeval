@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Pillow_14_20261119-041614.json",
+  "object": "Pillow",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Sleeping support",
+      "explanation": "A pillow supports the head and neck while lying down, helping keep the spine in a more comfortable alignment.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Sleeping support\"},{\"id\":\"head_neck_support\",\"concept\":\"supporting the head and neck\"},{\"id\":\"lying_down\",\"concept\":\"lying down\"},{\"id\":\"spine_alignment\",\"concept\":\"spine alignment\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"head_neck_support\",\"relation\":\"AFFORDS\"},{\"source\":\"lying_down\",\"target\":\"head_neck_support\",\"relation\":\"MODIFIES\"},{\"source\":\"head_neck_support\",\"target\":\"spine_alignment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"spine_alignment\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Back support",
+      "explanation": "Placed behind the lower back while sitting, a pillow fills the gap between the body and a chair to reduce slouching and improve comfort.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"pillow\"},{\"id\":\"use\",\"concept\":\"back support\"},{\"id\":\"n1\",\"concept\":\"placement behind the lower back while sitting\"},{\"id\":\"n2\",\"concept\":\"filling the gap between the body and chair\"},{\"id\":\"n3\",\"concept\":\"reduced slouching\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Leg or knee support",
+      "explanation": "A pillow between or beneath the legs can reduce pressure on the hips, knees, and lower back by changing body positioning.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"pillow\"},{\"id\":\"use\",\"concept\":\"leg or knee support\"},{\"id\":\"n1\",\"concept\":\"placement between or beneath the legs\"},{\"id\":\"n2\",\"concept\":\"body positioning\"},{\"id\":\"n3\",\"concept\":\"pressure on the hips, knees, and lower back\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"MODIFIES\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Elevation for injuries or swelling",
+      "explanation": "A pillow can raise an arm, leg, or foot above the level of the body, which may help reduce swelling and make resting more comfortable.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Elevation for injuries or swelling\"},{\"id\":\"n1\",\"concept\":\"raised support surface\"},{\"id\":\"n2\",\"concept\":\"raising an arm, leg, or foot above body level\"},{\"id\":\"n3\",\"concept\":\"reduced swelling\"},{\"id\":\"n4\",\"concept\":\"resting position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pregnancy support",
+      "explanation": "Body or wedge pillows support the abdomen, back, hips, or knees, helping a person maintain a more comfortable side-sleeping position.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Pregnancy support\"},{\"id\":\"n1\",\"concept\":\"supporting the abdomen\"},{\"id\":\"n2\",\"concept\":\"supporting the back\"},{\"id\":\"n3\",\"concept\":\"supporting the hips\"},{\"id\":\"n4\",\"concept\":\"supporting the knees\"},{\"id\":\"n5\",\"concept\":\"maintaining a side-sleeping position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative accent",
+      "explanation": "Throw pillows add color, texture, and pattern to beds, sofas, and chairs, changing the appearance of a room.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Decorative accent\"},{\"id\":\"p1\",\"concept\":\"color\"},{\"id\":\"p2\",\"concept\":\"texture\"},{\"id\":\"p3\",\"concept\":\"pattern\"},{\"id\":\"a1\",\"concept\":\"placement on beds, sofas, and chairs\"},{\"id\":\"o1\",\"concept\":\"room appearance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"o1\",\"relation\":\"MODIFIES\"},{\"source\":\"o1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Travel comfort",
+      "explanation": "Neck pillows support the head during seated travel, helping limit uncomfortable head movement when sleeping in a car, train, or airplane.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Travel comfort\"},{\"id\":\"n1\",\"concept\":\"neck pillow shape\"},{\"id\":\"n2\",\"concept\":\"head support\"},{\"id\":\"n3\",\"concept\":\"seated travel\"},{\"id\":\"n4\",\"concept\":\"head movement\"},{\"id\":\"n5\",\"concept\":\"sleeping in a car, train, or airplane\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n2\",\"relation\":\"MODIFIES\"},{\"source\":\"n5\",\"target\":\"n4\",\"relation\":\"MODIFIES\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cushioning while sitting on the floor",
+      "explanation": "A pillow provides a softer surface under the hips or knees, reducing pressure and making floor seating more comfortable.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Cushioning while sitting on the floor\"},{\"id\":\"n1\",\"concept\":\"soft surface\"},{\"id\":\"n2\",\"concept\":\"placement under hips or knees\"},{\"id\":\"n3\",\"concept\":\"reduced pressure\"},{\"id\":\"n4\",\"concept\":\"floor seating\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"MODIFIES\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Child comfort item",
+      "explanation": "A small pillow can provide familiarity and softness at bedtime or during travel, helping some children feel calmer.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Child comfort item\"},{\"id\":\"small_size\",\"concept\":\"small size\"},{\"id\":\"softness\",\"concept\":\"softness\"},{\"id\":\"familiarity\",\"concept\":\"familiarity\"},{\"id\":\"bedtime_or_travel\",\"concept\":\"bedtime or travel\"},{\"id\":\"child_holding\",\"concept\":\"child holding pillow\"},{\"id\":\"calmer_state\",\"concept\":\"child calmer state\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"small_size\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"softness\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"familiarity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"small_size\",\"target\":\"child_holding\",\"relation\":\"AFFORDS\"},{\"source\":\"softness\",\"target\":\"child_holding\",\"relation\":\"AFFORDS\"},{\"source\":\"bedtime_or_travel\",\"target\":\"child_holding\",\"relation\":\"MODIFIES\"},{\"source\":\"familiarity\",\"target\":\"calmer_state\",\"relation\":\"RESULTS_IN\"},{\"source\":\"softness\",\"target\":\"calmer_state\",\"relation\":\"RESULTS_IN\"},{\"source\":\"calmer_state\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Gentle barrier or padding",
+      "explanation": "Pillows can be placed around a person or object to create soft separation, such as preventing rolling or cushioning fragile items during storage.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Gentle barrier or padding\"},{\"id\":\"p1\",\"concept\":\"soft material\"},{\"id\":\"a1\",\"concept\":\"placing around a person or object\"},{\"id\":\"s1\",\"concept\":\"soft separation\"},{\"id\":\"a2\",\"concept\":\"preventing rolling\"},{\"id\":\"a3\",\"concept\":\"cushioning fragile items during storage\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"s1\",\"target\":\"a3\",\"relation\":\"AFFORDS\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

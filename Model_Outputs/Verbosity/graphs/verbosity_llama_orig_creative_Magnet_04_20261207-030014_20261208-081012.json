@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_04_20261207-030014.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Sewing needle collector",
+      "explanation": "Move a magnet over a sewing area to collect loose steel needles and pins, making cleanup faster and reducing the chance of stepping on them.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"attracts_steel\", \"concept\": \"attracts steel\"},\n    {\"id\": \"move_magnet\", \"concept\": \"move magnet\"},\n    {\"id\": \"collects_needles\", \"concept\": \"collects needles and pins\"},\n    {\"id\": \"cleanup_faster\", \"concept\": \"cleanup is faster\"},\n    {\"id\": \"reduce_injury\", \"concept\": \"reduces chance of stepping on needles\"},\n    {\"id\": \"use\", \"concept\": \"sewing needle collector\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_steel\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_steel\", \"target\": \"collects_needles\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"move_magnet\", \"target\": \"collects_needles\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"move_magnet\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"collects_needles\", \"target\": \"cleanup_faster\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"collects_needles\", \"target\": \"reduce_injury\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cleanup_faster\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"reduce_injury\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

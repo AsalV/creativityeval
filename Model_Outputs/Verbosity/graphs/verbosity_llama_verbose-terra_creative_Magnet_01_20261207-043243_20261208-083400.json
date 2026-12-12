@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_01_20261207-043243.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic cable organizer",
+      "explanation": "A magnet can be used to create a simple magnetic cable organizer by attaching small magnets to cable clips or to adhesive-backed metal tabs placed where charging cords are commonly stored. The cords can then be gathered neatly against these magnetic points instead of being left loose or tangled. Because the cables are held in place magnetically, they remain organized while still being easy to pull away and detach whenever they are needed.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic cable organizer\"},\n    {\"id\": \"magnetic_force\", \"concept\": \"Magnetic force\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"cables_held\", \"concept\": \"Cables held in place\"},\n    {\"id\": \"cable_clips_attached\", \"concept\": \"Cable clips attached to magnets\"},\n    {\"id\": \"metal_tabs_attached\", \"concept\": \"Adhesive-backed metal tabs attached to magnets\"},\n    {\"id\": \"cables_gathered\", \"concept\": \"Cables gathered neatly\"},\n    {\"id\": \"easy_detachment\", \"concept\": \"Easy detachment of cables\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_force\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_force\", \"target\": \"attracts_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attracts_metal\", \"target\": \"cable_clips_attached\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attracts_metal\", \"target\": \"metal_tabs_attached\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cable_clips_attached\", \"target\": \"cables_gathered\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_tabs_attached\", \"target\": \"cables_gathered\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cables_gathered\", \"target\": \"cables_held\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cables_held\", \"target\": \"easy_detachment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"easy_detachment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

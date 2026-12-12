@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_04_20261207-030420.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paint-mixing tool",
+      "explanation": "Use the spoon to stir small amounts of paint, using the rounded bowl of the spoon to combine and blend the colors together. The handle can then be used to scrape paint from the sides of the container, helping bring that paint back into the mixture.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Paint-mixing tool\"},\n    {\"id\": \"rounded_bowl\", \"concept\": \"Rounded bowl\"},\n    {\"id\": \"stirring\", \"concept\": \"Stirring\"},\n    {\"id\": \"combining\", \"concept\": \"Combining\"},\n    {\"id\": \"blending\", \"concept\": \"Blending\"},\n    {\"id\": \"handle\", \"concept\": \"Handle\"},\n    {\"id\": \"scraping\", \"concept\": \"Scraping\"},\n    {\"id\": \"paint_from_sides\", \"concept\": \"Paint from sides\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"rounded_bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"rounded_bowl\", \"target\": \"stirring\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stirring\", \"target\": \"combining\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stirring\", \"target\": \"blending\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"handle\", \"target\": \"scraping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scraping\", \"target\": \"paint_from_sides\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"combining\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"blending\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"paint_from_sides\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

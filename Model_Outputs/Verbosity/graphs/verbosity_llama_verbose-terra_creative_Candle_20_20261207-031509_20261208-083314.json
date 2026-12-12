@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_20_20261207-031509.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Making decorative wax ornaments",
+      "explanation": "Collect any leftover wax from used candles and melt it carefully until it becomes liquid. Once the wax has melted, pour it into heat-resistant molds in the desired ornament shapes. Before the wax begins to set, place a small loop of string into each mold so that the finished piece can later be hung. Allow the poured wax to cool completely and harden inside the molds. After it has solidified, the wax pieces can be removed and used as decorative ornaments for seasonal displays.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"liquid_wax\", \"concept\": \"Liquid Wax\"},\n    {\"id\": \"pouring\", \"concept\": \"Pouring\"},\n    {\"id\": \"mold_shape\", \"concept\": \"Mold Shape\"},\n    {\"id\": \"string_placement\", \"concept\": \"String Placement\"},\n    {\"id\": \"cooling\", \"concept\": \"Cooling\"},\n    {\"id\": \"solid_wax\", \"concept\": \"Solid Wax\"},\n    {\"id\": \"ornament\", \"concept\": \"Ornament\"},\n    {\"id\": \"use\", \"concept\": \"Making decorative wax ornaments\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"liquid_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"liquid_wax\", \"target\": \"pouring\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pouring\", \"target\": \"mold_shape\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"mold_shape\", \"target\": \"string_placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"string_placement\", \"target\": \"ornament\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"liquid_wax\", \"target\": \"cooling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cooling\", \"target\": \"solid_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"solid_wax\", \"target\": \"ornament\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"ornament\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

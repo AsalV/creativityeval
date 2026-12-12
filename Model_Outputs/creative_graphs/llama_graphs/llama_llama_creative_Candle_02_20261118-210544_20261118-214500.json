@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_creative_Candle_02_20261118-210544.json",
+  "object": "Candle",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pest control",
+      "explanation": "The smoke and heat from a candle can be used to repel insects and other pests, providing a non-toxic and chemical-free alternative to traditional pest control methods.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Pest control\"},\n    {\"id\": \"smoke\", \"concept\": \"Smoke\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"repel_insects\", \"concept\": \"Repel insects\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"smoke\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smoke\", \"target\": \"repel_insects\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"heat\", \"target\": \"repel_insects\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"repel_insects\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Air purifier",
+      "explanation": "Some candles, especially those made from soy wax or beeswax, can help purify the air by releasing negative ions that attract and trap pollutants.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"negative_ions\", \"concept\": \"Negative ions\"},\n    {\"id\": \"attracts_pollutants\", \"concept\": \"Attracts pollutants\"},\n    {\"id\": \"traps_pollutants\", \"concept\": \"Traps pollutants\"},\n    {\"id\": \"air_purification\", \"concept\": \"Air purification\"},\n    {\"id\": \"use\", \"concept\": \"Air purifier\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"negative_ions\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"negative_ions\", \"target\": \"attracts_pollutants\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attracts_pollutants\", \"target\": \"traps_pollutants\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"traps_pollutants\", \"target\": \"air_purification\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"air_purification\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Mold test",
+      "explanation": "By placing a candle in a suspected area of mold growth and observing the presence of soot or blackening on the candle or surrounding surfaces, one can infer the presence of mold.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Mold test\"},\n    {\"id\": \"soot\", \"concept\": \"Soot production\"},\n    {\"id\": \"placement\", \"concept\": \"Placement in mold area\"},\n    {\"id\": \"observation\", \"concept\": \"Observation of soot or blackening\"},\n    {\"id\": \"inference\", \"concept\": \"Inference of mold presence\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"placement\", \"target\": \"soot\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soot\", \"target\": \"observation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"observation\", \"target\": \"inference\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"inference\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Draft detector",
+      "explanation": "The flame of a candle can be used to detect drafts or air leaks in a room, as the flame will flicker or dance in response to air movement.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"flicker\", \"concept\": \"Flicker\"},\n    {\"id\": \"air_movement\", \"concept\": \"Air movement\"},\n    {\"id\": \"use\", \"concept\": \"Draft detector\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flame\", \"target\": \"flicker\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"air_movement\", \"target\": \"flicker\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"flicker\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Heat for craft projects",
+      "explanation": "The heat from a candle can be used to melt wax, glue, or other materials for craft projects, such as encaustic painting or wax sculpture.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"wax_or_glue\", \"concept\": \"Wax or Glue\"},\n    {\"id\": \"melted_wax_or_glue\", \"concept\": \"Melted Wax or Glue\"},\n    {\"id\": \"use\", \"concept\": \"Heat for craft projects\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"melting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_or_glue\", \"target\": \"melting\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"melting\", \"target\": \"melted_wax_or_glue\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax_or_glue\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency signal",
+      "explanation": "A candle can be used as a signal device in emergency situations, such as being stranded or lost, to alert others to one's presence.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Emergency signal\"},\n    {\"id\": \"visibility\", \"concept\": \"Visibility\"},\n    {\"id\": \"light\", \"concept\": \"Light emission\"},\n    {\"id\": \"alert_others\", \"concept\": \"Alerting others\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"light\", \"target\": \"visibility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visibility\", \"target\": \"alert_others\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"alert_others\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Mood lighting for photography",
+      "explanation": "The warm, soft light produced by a candle can be used to create a flattering and atmospheric lighting effect for photography, especially for portraits or still-life shots.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"light\", \"concept\": \"Soft light\"},\n    {\"id\": \"warmth\", \"concept\": \"Warmth\"},\n    {\"id\": \"atmosphere\", \"concept\": \"Atmospheric lighting effect\"},\n    {\"id\": \"use\", \"concept\": \"Mood lighting for photography\"},\n    {\"id\": \"production_of_light\", \"concept\": \"Production of light\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"production_of_light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"production_of_light\", \"target\": \"light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"light\", \"target\": \"warmth\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"warmth\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"atmosphere\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Melting wax for sealing letters",
+      "explanation": "The wax from a candle can be melted and used to seal envelopes or letters, creating a decorative and secure seal.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"sealing\", \"concept\": \"Sealing\"},\n    {\"id\": \"use\", \"concept\": \"Melting wax for sealing letters\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"sealing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sealing\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wax for lubricating squeaky doors",
+      "explanation": "The wax from a candle can be rubbed onto squeaky door hinges to provide a dry lubricant and reduce noise.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"rubbing\", \"concept\": \"Rubbing onto hinges\"},\n    {\"id\": \"lubrication\", \"concept\": \"Dry lubrication\"},\n    {\"id\": \"noise_reduction\", \"concept\": \"Noise reduction\"},\n    {\"id\": \"use\", \"concept\": \"Lubricating squeaky doors\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"rubbing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rubbing\", \"target\": \"lubrication\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lubrication\", \"target\": \"noise_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"noise_reduction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fire starter for camping",
+      "explanation": "A candle can be used as a fire starter for camping or other outdoor activities, providing a reliable and controlled source of flame to ignite larger fires.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Fire starter for camping\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"controlled_flame\", \"concept\": \"Controlled source of flame\"},\n    {\"id\": \"ignite_larger_fires\", \"concept\": \"Ignite larger fires\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flame\", \"target\": \"controlled_flame\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"controlled_flame\", \"target\": \"ignite_larger_fires\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"ignite_larger_fires\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_04_20261207-030147.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary window-seat cushion",
+      "explanation": "Place the pillow on a sturdy window ledge or bench to create a softer, more comfortable reading spot.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Temporary window-seat cushion\"},\n    {\"id\": \"placement\", \"concept\": \"Placement on a surface\"},\n    {\"id\": \"window ledge\", \"concept\": \"Sturdy window ledge\"},\n    {\"id\": \"softness\", \"concept\": \"Softer surface\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfortable reading spot\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement\", \"target\": \"softness\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"window ledge\", \"target\": \"placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"softness\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

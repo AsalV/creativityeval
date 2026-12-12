@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Candle_40_20261207-030816.json",
+  "object": "Candle",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Furniture polish",
+      "explanation": "The ingenious application of a candle as a furniture polish entails the deliberate melting of its constituent wax, thereby rendering it suitable for application to wooden furniture, whereupon it serves to not only enhance the aesthetic appeal of the surface but also provide a protective barrier against the vicissitudes of time and use, ultimately yielding a finish that is at once smooth to the touch and resplendent with a deep, lustrous glow.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"liquid_wax\", \"concept\": \"Liquid state\"},\n    {\"id\": \"application\", \"concept\": \"Application to surface\"},\n    {\"id\": \"protective_barrier\", \"concept\": \"Protective barrier\"},\n    {\"id\": \"smooth_finish\", \"concept\": \"Smooth surface\"},\n    {\"id\": \"lustrous_glow\", \"concept\": \"Lustrous appearance\"},\n    {\"id\": \"use\", \"concept\": \"Furniture polish\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"liquid_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"liquid_wax\", \"target\": \"application\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"application\", \"target\": \"protective_barrier\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"application\", \"target\": \"smooth_finish\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"application\", \"target\": \"lustrous_glow\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"protective_barrier\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"smooth_finish\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"lustrous_glow\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Magnet_04_20261207-030014.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Sewing needle collector",
+      "explanation": "Move a magnet over a sewing area to collect loose steel needles and pins, making cleanup faster and reducing the chance of stepping on them.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"prop1\",\"concept\":\"Magnetic attraction to steel\"},{\"id\":\"action1\",\"concept\":\"Movement over sewing area\"},{\"id\":\"state1\",\"concept\":\"Steel needles and pins gathered by magnet\"},{\"id\":\"use\",\"concept\":\"Collect loose steel needles and pins\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"prop1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"prop1\",\"target\":\"state1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"state1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

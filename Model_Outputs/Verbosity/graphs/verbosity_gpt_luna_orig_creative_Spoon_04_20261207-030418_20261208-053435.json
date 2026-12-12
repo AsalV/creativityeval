@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Spoon_04_20261207-030418.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paint-mixing tool",
+      "explanation": "Stir small amounts of paint with the spoon, using the bowl to blend colors and the handle to scrape the sides of a container.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Paint-mixing tool\"},{\"id\":\"bowl\",\"concept\":\"Bowl-shaped cavity\"},{\"id\":\"handle\",\"concept\":\"Elongated handle\"},{\"id\":\"stir\",\"concept\":\"Stir paint\"},{\"id\":\"blend\",\"concept\":\"Blend colors\"},{\"id\":\"scrape\",\"concept\":\"Scrape container sides\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"stir\",\"relation\":\"AFFORDS\"},{\"source\":\"stir\",\"target\":\"blend\",\"relation\":\"RESULTS_IN\"},{\"source\":\"blend\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"scrape\",\"relation\":\"AFFORDS\"},{\"source\":\"scrape\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

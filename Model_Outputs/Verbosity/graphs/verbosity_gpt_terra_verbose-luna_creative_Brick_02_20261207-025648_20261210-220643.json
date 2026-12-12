@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_02_20261207-025648.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "Position a brick at one end of a row of books, either standing upright or resting on its side, so that it forms a firm barrier beside the books. The brick helps hold the row in place and prevents the books from leaning or tipping over.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Bookend\"},{\"id\":\"position\",\"concept\":\"positioning at one end of a row of books\"},{\"id\":\"upright\",\"concept\":\"upright orientation\"},{\"id\":\"side\",\"concept\":\"side-resting orientation\"},{\"id\":\"barrier\",\"concept\":\"barrier beside the books\"},{\"id\":\"holding\",\"concept\":\"holding the row in place\"},{\"id\":\"preventing\",\"concept\":\"preventing leaning or tipping\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"position\",\"relation\":\"AFFORDS\"},{\"source\":\"position\",\"target\":\"upright\",\"relation\":\"RESULTS_IN\"},{\"source\":\"position\",\"target\":\"side\",\"relation\":\"RESULTS_IN\"},{\"source\":\"upright\",\"target\":\"barrier\",\"relation\":\"RESULTS_IN\"},{\"source\":\"side\",\"target\":\"barrier\",\"relation\":\"RESULTS_IN\"},{\"source\":\"barrier\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"holding\",\"target\":\"preventing\",\"relation\":\"RESULTS_IN\"},{\"source\":\"preventing\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

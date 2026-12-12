@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_08_20261207-043559.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency rain cover",
+      "explanation": "To turn a shoe into a temporary emergency rain cover, place a clean plastic bag over the outside of the shoe so that it covers the footwear completely. Pull the opening of the bag upward around the ankle area, then secure it in place around the ankle so it will stay on while walking. This creates a short-term waterproof outer layer over the shoe, helping protect the footwear from rain and wet conditions.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"plastic_bag\", \"concept\": \"Plastic Bag\"},\n    {\"id\": \"covering\", \"concept\": \"Covering\"},\n    {\"id\": \"ankle_area\", \"concept\": \"Ankle Area\"},\n    {\"id\": \"securing\", \"concept\": \"Securing\"},\n    {\"id\": \"waterproof_layer\", \"concept\": \"Waterproof Layer\"},\n    {\"id\": \"use\", \"concept\": \"Emergency Rain Cover\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"ankle_area\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"plastic_bag\", \"target\": \"covering\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"covering\", \"target\": \"waterproof_layer\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"securing\", \"target\": \"waterproof_layer\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"ankle_area\", \"target\": \"securing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"waterproof_layer\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

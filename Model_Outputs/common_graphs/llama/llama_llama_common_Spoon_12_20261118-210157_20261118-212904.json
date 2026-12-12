@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Spoon_12_20261118-210157.json",
+  "object": "Spoon",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating soups and cereals",
+      "explanation": "The spoon is used to scoop up liquids or semi-solids from a bowl and bring them to the mouth, allowing for easy consumption.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"curved_shape\", \"concept\": \"Curved Shape\"},\n    {\"id\": \"scooping_action\", \"concept\": \"Scooping Action\"},\n    {\"id\": \"liquid_or_semisolid_containment\", \"concept\": \"Liquid or Semisolid Containment\"},\n    {\"id\": \"bringing_to_mouth\", \"concept\": \"Bringing to Mouth\"},\n    {\"id\": \"easy_consumption\", \"concept\": \"Easy Consumption\"},\n    {\"id\": \"use\", \"concept\": \"Eating Soups and Cereals\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"curved_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curved_shape\", \"target\": \"scooping_action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping_action\", \"target\": \"liquid_or_semisolid_containment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"liquid_or_semisolid_containment\", \"target\": \"bringing_to_mouth\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"bringing_to_mouth\", \"target\": \"easy_consumption\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"easy_consumption\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Feeding infants or elderly",
+      "explanation": "The spoon is used to portion out food into manageable amounts, making it easier to feed those who may have difficulty feeding themselves.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"portioning\", \"concept\": \"portioning food\"},\n    {\"id\": \"manageable amounts\", \"concept\": \"manageable amounts of food\"},\n    {\"id\": \"ease of feeding\", \"concept\": \"ease of feeding\"},\n    {\"id\": \"use\", \"concept\": \"Feeding infants or elderly\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"portioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"portioning\", \"target\": \"manageable amounts\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"manageable amounts\", \"target\": \"ease of feeding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"ease of feeding\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "The spoon is used to scoop and measure dry or liquid ingredients for cooking or baking, often with marked measurements on the spoon itself.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"marked measurements\", \"concept\": \"marked measurements\"},\n    {\"id\": \"scooping\", \"concept\": \"scooping\"},\n    {\"id\": \"measuring\", \"concept\": \"measuring\"},\n    {\"id\": \"use\", \"concept\": \"Measuring ingredients\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"marked measurements\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"marked measurements\", \"target\": \"measuring\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"scooping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping\", \"target\": \"measuring\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"measuring\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Mixing and stirring",
+      "explanation": "The spoon is used to combine and blend ingredients together in a bowl or pot, often with a gentle or vigorous stirring motion.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"curved_shape\", \"concept\": \"curved shape\"},\n    {\"id\": \"stirring_motion\", \"concept\": \"stirring motion\"},\n    {\"id\": \"combining_ingredients\", \"concept\": \"combining ingredients\"},\n    {\"id\": \"blending_ingredients\", \"concept\": \"blending ingredients\"},\n    {\"id\": \"use\", \"concept\": \"Mixing and stirring\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"curved_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curved_shape\", \"target\": \"stirring_motion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stirring_motion\", \"target\": \"combining_ingredients\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stirring_motion\", \"target\": \"blending_ingredients\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"combining_ingredients\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"blending_ingredients\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Serving desserts",
+      "explanation": "The spoon is used to portion out desserts such as ice cream or yogurt, allowing for neat and controlled servings.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Serving desserts\"},\n    {\"id\": \"portioning\", \"concept\": \"Portioning out\"},\n    {\"id\": \"controlled servings\", \"concept\": \"Controlled servings\"},\n    {\"id\": \"neat servings\", \"concept\": \"Neat servings\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"portioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"portioning\", \"target\": \"controlled servings\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"portioning\", \"target\": \"neat servings\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"controlled servings\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"neat servings\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

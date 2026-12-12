@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_10_20261207-043453.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Furniture corner protector",
+      "explanation": "A pillow can be used as a temporary protective cushion for a sharp corner or edge of furniture, particularly in rooms or areas where children are playing. Position the pillow so that it covers the hard, pointed edge, creating a softer padded surface around the area that might otherwise pose a risk of bumps. Secure it in place with fabric ties or by using a cover that holds the pillow snugly against the furniture, helping prevent it from slipping out of position during normal activity.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Furniture corner protector\"},\n    {\"id\": \"softness\", \"concept\": \"Softness\"},\n    {\"id\": \"padded_surface\", \"concept\": \"Padded surface\"},\n    {\"id\": \"covering_edge\", \"concept\": \"Covering edge\"},\n    {\"id\": \"securing\", \"concept\": \"Securing\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"padded_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"covering_edge\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"covering_edge\", \"target\": \"padded_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"padded_surface\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"securing\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"securing\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

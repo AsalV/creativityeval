@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_15_20261207-030614.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden doorstop",
+      "explanation": "By positioning the brick in a strategic location adjacent to the gate or shed door, one can effectively utilize its substantial mass to maintain the door in a stationary position, thereby preventing it from swinging freely in the wind or, conversely, holding it in a fixed open position to facilitate unobstructed access to the garden or shed, as the case may be.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"mass\", \"concept\": \"substantial mass\"},\n    {\"id\": \"position\", \"concept\": \"strategic location\"},\n    {\"id\": \"stationary\", \"concept\": \"stationary position\"},\n    {\"id\": \"door_held\", \"concept\": \"door held\"},\n    {\"id\": \"use\", \"concept\": \"Garden doorstop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"mass\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"mass\", \"target\": \"door_held\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"position\", \"target\": \"door_held\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"door_held\", \"target\": \"stationary\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stationary\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"position\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

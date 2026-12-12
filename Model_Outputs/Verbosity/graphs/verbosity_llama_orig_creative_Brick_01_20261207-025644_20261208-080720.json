@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_01_20261207-025644.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden edging",
+      "explanation": "Lay bricks along the border of a flower bed or pathway to create a durable, defined edge that helps keep soil and mulch in place.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Garden edging\"},\n    {\"id\": \"laid_along_border\", \"concept\": \"Being laid along a border\"},\n    {\"id\": \"durable_edge\", \"concept\": \"Durable edge\"},\n    {\"id\": \"defined_edge\", \"concept\": \"Defined edge\"},\n    {\"id\": \"keeping_soil_in_place\", \"concept\": \"Keeping soil in place\"},\n    {\"id\": \"keeping_mulch_in_place\", \"concept\": \"Keeping mulch in place\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"laid_along_border\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"laid_along_border\", \"target\": \"durable_edge\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"laid_along_border\", \"target\": \"defined_edge\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"defined_edge\", \"target\": \"keeping_soil_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"defined_edge\", \"target\": \"keeping_mulch_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"durable_edge\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"keeping_soil_in_place\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"keeping_mulch_in_place\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Magnet_13_20261119-031123.json",
+  "object": "Magnet",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Compasses",
+      "explanation": "A magnetized needle aligns with Earth's magnetic field, causing one end to point approximately toward magnetic north and helping determine direction.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"n1\",\"concept\":\"Magnetization\"},{\"id\":\"n2\",\"concept\":\"Alignment with Earth's magnetic field\"},{\"id\":\"n3\",\"concept\":\"Needle end pointing approximately toward magnetic north\"},{\"id\":\"use\",\"concept\":\"Determine direction\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Electric motors",
+      "explanation": "Magnets create magnetic fields that interact with the magnetic fields produced by electric currents, generating rotational force that turns the motor.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"field1\",\"concept\":\"magnetic field\"},{\"id\":\"current\",\"concept\":\"electric current\"},{\"id\":\"field2\",\"concept\":\"magnetic field produced by electric current\"},{\"id\":\"interaction\",\"concept\":\"interaction between magnetic fields\"},{\"id\":\"force\",\"concept\":\"rotational force\"},{\"id\":\"turning\",\"concept\":\"motor turning\"},{\"id\":\"use\",\"concept\":\"Electric motors\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"field1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"current\",\"target\":\"field2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"field1\",\"target\":\"interaction\",\"relation\":\"AFFORDS\"},{\"source\":\"field2\",\"target\":\"interaction\",\"relation\":\"AFFORDS\"},{\"source\":\"interaction\",\"target\":\"force\",\"relation\":\"RESULTS_IN\"},{\"source\":\"force\",\"target\":\"turning\",\"relation\":\"RESULTS_IN\"},{\"source\":\"turning\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Generators",
+      "explanation": "Magnets moving relative to coils of wire induce an electric current, converting mechanical motion into electrical energy.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"p1\",\"concept\":\"Magnetic field\"},{\"id\":\"a1\",\"concept\":\"Relative motion between magnet and coils of wire\"},{\"id\":\"s1\",\"concept\":\"Electric current\"},{\"id\":\"s2\",\"concept\":\"Electrical energy\"},{\"id\":\"use\",\"concept\":\"Generate electrical energy\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Speakers and headphones",
+      "explanation": "An electromagnet and a permanent magnet interact as the audio signal changes, moving a diaphragm that produces sound waves.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Speakers and headphones\"},{\"id\":\"n1\",\"concept\":\"Permanent magnetic field\"},{\"id\":\"n2\",\"concept\":\"Audio signal variation\"},{\"id\":\"n3\",\"concept\":\"Interaction between electromagnet and permanent magnet\"},{\"id\":\"n4\",\"concept\":\"Diaphragm movement\"},{\"id\":\"n5\",\"concept\":\"Sound waves\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Refrigerator door seals",
+      "explanation": "A flexible magnetic strip in the seal attracts the metal frame of the refrigerator, helping keep the door closed and limiting air leakage.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Sealing a refrigerator door\"},{\"id\":\"n1\",\"concept\":\"Flexibility\"},{\"id\":\"n2\",\"concept\":\"Magnetic attraction\"},{\"id\":\"n3\",\"concept\":\"Attraction to a metal refrigerator frame\"},{\"id\":\"n4\",\"concept\":\"Door closure\"},{\"id\":\"n5\",\"concept\":\"Limited air leakage\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic storage devices",
+      "explanation": "Devices such as hard disk drives store data by arranging tiny magnetic regions in different orientations to represent digital information.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"magnetization\",\"concept\":\"Magnetization\"},{\"id\":\"arrange_regions\",\"concept\":\"Arranging tiny magnetic regions\"},{\"id\":\"orientations\",\"concept\":\"Different orientations\"},{\"id\":\"digital_information\",\"concept\":\"Digital information\"},{\"id\":\"use\",\"concept\":\"Store data\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetization\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetization\",\"target\":\"arrange_regions\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange_regions\",\"target\":\"orientations\",\"relation\":\"RESULTS_IN\"},{\"source\":\"orientations\",\"target\":\"digital_information\",\"relation\":\"RESULTS_IN\"},{\"source\":\"digital_information\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lifting and separating metal",
+      "explanation": "Magnets attract ferromagnetic materials such as iron and steel, allowing them to lift heavy objects or separate metal from other materials during recycling.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"p1\",\"concept\":\"Attraction of ferromagnetic materials\"},{\"id\":\"a1\",\"concept\":\"Lifting heavy objects\"},{\"id\":\"a2\",\"concept\":\"Separating metal from other materials\"},{\"id\":\"use\",\"concept\":\"Lifting and separating metal\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic locks and catches",
+      "explanation": "A magnet attracts a metal plate or another magnet, holding cabinet doors, bags, gates, or other objects closed until enough force is applied to separate them.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"holding objects closed\"},{\"id\":\"n1\",\"concept\":\"magnetic attraction\"},{\"id\":\"n2\",\"concept\":\"attracting a metal plate or another magnet\"},{\"id\":\"n3\",\"concept\":\"applied separating force\"},{\"id\":\"n4\",\"concept\":\"separating the magnet and metal plate or another magnet\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"use\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"MODIFIES\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "MRI scanners",
+      "explanation": "Very strong magnetic fields align hydrogen nuclei in the body, and radio signals are used to produce detailed images of internal tissues.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"field\",\"concept\":\"very strong magnetic fields\"},{\"id\":\"alignment\",\"concept\":\"alignment of hydrogen nuclei\"},{\"id\":\"radio\",\"concept\":\"radio signals\"},{\"id\":\"use\",\"concept\":\"produce detailed images of internal tissues\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"field\",\"target\":\"alignment\",\"relation\":\"AFFORDS\"},{\"source\":\"alignment\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"radio\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic levitation",
+      "explanation": "Magnetic forces can oppose gravity or reduce contact between objects, allowing applications such as maglev trains and friction-reduced bearings.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"magnetic_forces\",\"concept\":\"magnetic forces\"},{\"id\":\"opposition_to_gravity\",\"concept\":\"opposition to gravity\"},{\"id\":\"reduced_contact\",\"concept\":\"reduced contact between objects\"},{\"id\":\"use\",\"concept\":\"Magnetic levitation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_forces\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_forces\",\"target\":\"opposition_to_gravity\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnetic_forces\",\"target\":\"reduced_contact\",\"relation\":\"RESULTS_IN\"},{\"source\":\"opposition_to_gravity\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"reduced_contact\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

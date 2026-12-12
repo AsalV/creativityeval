@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_32_20261207-030532.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bird Feeder",
+      "explanation": "To use the spoon as a simple bird feeder, fill its bowl with birdseed and then secure the spoon to a tree with a piece of string or twine. Once it has been attached in place, the spoon will provide a small feeding spot for birds. You can then watch as birds visit their new source of food.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"bowl\", \"concept\": \"Bowl\"},\n    {\"id\": \"birdseed\", \"concept\": \"Birdseed\"},\n    {\"id\": \"string\", \"concept\": \"String\"},\n    {\"id\": \"tree\", \"concept\": \"Tree\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to Tree\"},\n    {\"id\": \"feeding spot\", \"concept\": \"Feeding Spot\"},\n    {\"id\": \"use\", \"concept\": \"Bird Feeder\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"bowl\", \"target\": \"birdseed\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"attachment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"string\", \"target\": \"attachment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tree\", \"target\": \"attachment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"attachment\", \"target\": \"feeding spot\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"feeding spot\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

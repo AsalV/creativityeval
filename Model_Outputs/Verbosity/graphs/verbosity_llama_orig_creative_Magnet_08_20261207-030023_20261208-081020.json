@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_08_20261207-030023.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic board-game token storage",
+      "explanation": "Add small magnets beneath game pieces and store them on a metal sheet or inside a magnetic container to prevent pieces from scattering.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic board-game token storage\"},\n    {\"id\": \"magnetic_force\", \"concept\": \"Magnetic force\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"metal_sheet\", \"concept\": \"Metal sheet\"},\n    {\"id\": \"magnetic_container\", \"concept\": \"Magnetic container\"},\n    {\"id\": \"storage\", \"concept\": \"Storage\"},\n    {\"id\": \"prevent_scattering\", \"concept\": \"Prevent scattering\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_force\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_force\", \"target\": \"attracts_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attracts_metal\", \"target\": \"storage\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"metal_sheet\", \"target\": \"storage\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"magnetic_container\", \"target\": \"storage\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"storage\", \"target\": \"prevent_scattering\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevent_scattering\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

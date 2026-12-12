@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_20_20261207-030622.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstep shoe scraper",
+      "explanation": "By situating a brick in close proximity to an entrance, one can effectively utilize its rugged, uneven surface to remove dirt and mud that has accumulated on the soles of one's shoes, thereby facilitating a cleaner transition into the indoor environment, as the brick's textured surface serves to scrape away unwanted debris, allowing individuals to enter their homes with a greater degree of cleanliness and reduced risk of tracking unwanted substances across the floor.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"surface\",\"concept\":\"rugged uneven surface\"},{\"id\":\"placement\",\"concept\":\"near-entrance placement\"},{\"id\":\"contact\",\"concept\":\"shoe sole contact\"},{\"id\":\"scraping\",\"concept\":\"scraping shoe sole\"},{\"id\":\"debris\",\"concept\":\"dirt and mud removal from shoe sole\"},{\"id\":\"use\",\"concept\":\"remove dirt and mud from shoe soles\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"surface\",\"target\":\"contact\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"contact\",\"relation\":\"AFFORDS\"},{\"source\":\"contact\",\"target\":\"scraping\",\"relation\":\"AFFORDS\"},{\"source\":\"scraping\",\"target\":\"debris\",\"relation\":\"RESULTS_IN\"},{\"source\":\"debris\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

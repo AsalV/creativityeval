@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_30_20261207-025942.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Mold Test",
+      "explanation": "By placing a lit candle in a room and positioning a piece of aluminum foil or another nearby white surface where it can be observed, one may examine the soot patterns that develop over time. These patterns can potentially provide an indication of how air is circulating through the space, including areas where air may be moving differently or collecting. In turn, observing such circulation patterns may help identify locations that could warrant further attention as possible areas where mold might be growing.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Mold Test\"},{\"id\":\"lit\",\"concept\":\"lit state\"},{\"id\":\"room_position\",\"concept\":\"placement in a room\"},{\"id\":\"surface_position\",\"concept\":\"positioning of aluminum foil or a nearby white surface\"},{\"id\":\"soot_patterns\",\"concept\":\"soot patterns on the surface\"},{\"id\":\"air_circulation\",\"concept\":\"air circulation through the room\"},{\"id\":\"air_collection\",\"concept\":\"areas of air collection\"},{\"id\":\"mold_locations\",\"concept\":\"locations of mold growth\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"lit\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"room_position\",\"relation\":\"AFFORDS\"},{\"source\":\"surface_position\",\"target\":\"soot_patterns\",\"relation\":\"AFFORDS\"},{\"source\":\"lit\",\"target\":\"soot_patterns\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soot_patterns\",\"target\":\"air_circulation\",\"relation\":\"AFFORDS\"},{\"source\":\"air_circulation\",\"target\":\"air_collection\",\"relation\":\"RESULTS_IN\"},{\"source\":\"air_circulation\",\"target\":\"mold_locations\",\"relation\":\"AFFORDS\"},{\"source\":\"mold_locations\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

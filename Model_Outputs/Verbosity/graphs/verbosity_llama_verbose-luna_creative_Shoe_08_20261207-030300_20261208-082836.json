@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_08_20261207-030300.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency rain cover",
+      "explanation": "In an emergency, a clean plastic bag can be used as a temporary rain cover for a shoe. Carefully slip the bag over the entire shoe so that it surrounds the footwear, then secure the open end around the ankle. This helps create a temporary waterproof covering that can protect the shoe from rain and wet conditions.",
+      "reply": "{\"nodes\": [{\"id\": \"obj\", \"concept\": \"Shoe\"}, {\"id\": \"use\", \"concept\": \"Emergency rain cover\"}, {\"id\": \"plastic_bag\", \"concept\": \"Plastic bag\"}, {\"id\": \"slipping\", \"concept\": \"Slipping over\"}, {\"id\": \"surrounding\", \"concept\": \"Surrounding\"}, {\"id\": \"securing\", \"concept\": \"Securing\"}, {\"id\": \"waterproof_covering\", \"concept\": \"Waterproof covering\"}], \"edges\": [{\"source\": \"obj\", \"target\": \"plastic_bag\", \"relation\": \"MODIFIES\"}, {\"source\": \"plastic_bag\", \"target\": \"slipping\", \"relation\": \"AFFORDS\"}, {\"source\": \"slipping\", \"target\": \"surrounding\", \"relation\": \"RESULTS_IN\"}, {\"source\": \"surrounding\", \"target\": \"securing\", \"relation\": \"AFFORDS\"}, {\"source\": \"securing\", \"target\": \"waterproof_covering\", \"relation\": \"RESULTS_IN\"}, {\"source\": \"waterproof_covering\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

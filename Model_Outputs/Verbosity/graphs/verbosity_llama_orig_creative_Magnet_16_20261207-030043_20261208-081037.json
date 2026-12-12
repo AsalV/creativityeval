@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_16_20261207-030043.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic board-game pieces",
+      "explanation": "Attach small magnets beneath game tokens and use them on a metal-backed board, helping pieces stay in position during travel or on a tilted playing surface.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic board-game pieces\"},\n    {\"id\": \"magnetic_force\", \"concept\": \"Magnetic force\"},\n    {\"id\": \"attraction_to_metal\", \"concept\": \"Attraction to metal\"},\n    {\"id\": \"attachment_to_tokens\", \"concept\": \"Attachment to game tokens\"},\n    {\"id\": \"metal_backed_board\", \"concept\": \"Metal-backed board\"},\n    {\"id\": \"staying_in_position\", \"concept\": \"Staying in position\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_force\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_force\", \"target\": \"attraction_to_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attraction_to_metal\", \"target\": \"attachment_to_tokens\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attachment_to_tokens\", \"target\": \"staying_in_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_backed_board\", \"target\": \"staying_in_position\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"staying_in_position\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

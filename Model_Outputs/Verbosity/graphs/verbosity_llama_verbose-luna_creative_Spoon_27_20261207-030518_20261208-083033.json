@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_27_20261207-030518.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Small mirror substitute",
+      "explanation": "A polished spoon can serve as a small substitute for a mirror because its smooth, shiny surface is capable of reflecting a rough image. Although the reflection may not be as clear or precise as the one produced by an actual mirror, it can still be useful for briefly checking your makeup, examining your teeth, or looking for something stuck near your face.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Small mirror substitute\"},\n    {\"id\": \"polished surface\", \"concept\": \"Smooth surface\"},\n    {\"id\": \"shiny surface\", \"concept\": \"Shiny surface\"},\n    {\"id\": \"reflection\", \"concept\": \"Reflection\"},\n    {\"id\": \"rough image\", \"concept\": \"Rough image\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"polished surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"polished surface\", \"target\": \"shiny surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"shiny surface\", \"target\": \"reflection\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"reflection\", \"target\": \"rough image\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rough image\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

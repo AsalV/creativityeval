@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_08_20261207-140053.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Jewelry holder",
+      "explanation": "A spoon can be repurposed as a small, convenient jewelry holder while getting ready. Earrings, rings, or bracelets can be hung from or draped over the handle, keeping them visible and within easy reach. The bowl of the spoon can also serve as a shallow resting place for smaller jewelry pieces, helping prevent them from being misplaced while they are temporarily taken off or waiting to be put on.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"handle\", \"concept\": \"handle\"},\n    {\"id\": \"bowl\", \"concept\": \"bowl\"},\n    {\"id\": \"hanging\", \"concept\": \"hanging\"},\n    {\"id\": \"draping\", \"concept\": \"draping\"},\n    {\"id\": \"resting\", \"concept\": \"resting\"},\n    {\"id\": \"visibility\", \"concept\": \"visibility\"},\n    {\"id\": \"reachability\", \"concept\": \"reachability\"},\n    {\"id\": \"use\", \"concept\": \"Jewelry holder\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"handle\", \"target\": \"hanging\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"handle\", \"target\": \"draping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hanging\", \"target\": \"visibility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"draping\", \"target\": \"visibility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hanging\", \"target\": \"reachability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"draping\", \"target\": \"reachability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"bowl\", \"target\": \"resting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"resting\", \"target\": \"visibility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"resting\", \"target\": \"reachability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visibility\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"reachability\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

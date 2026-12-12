@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_01_20261207-030414.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant label",
+      "explanation": "Write the name of the plant on the handle of the spoon, then place the spoon in the soil with its bowl end pushed downward. The exposed handle will display the plant name, allowing the spoon to serve as a durable marker for identifying the plant in the garden.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"plant label\"},{\"id\":\"handle\",\"concept\":\"handle\"},{\"id\":\"bowl\",\"concept\":\"bowl end\"},{\"id\":\"write_name\",\"concept\":\"writing the plant name on the handle\"},{\"id\":\"place_in_soil\",\"concept\":\"placing the spoon in soil\"},{\"id\":\"bowl_downward\",\"concept\":\"bowl end pushed downward\"},{\"id\":\"exposed_handle\",\"concept\":\"exposed handle\"},{\"id\":\"display_name\",\"concept\":\"displaying the plant name\"},{\"id\":\"identify_plant\",\"concept\":\"identifying the plant\"},{\"id\":\"durable_marker\",\"concept\":\"durable marker\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"write_name\",\"relation\":\"AFFORDS\"},{\"source\":\"write_name\",\"target\":\"place_in_soil\",\"relation\":\"RESULTS_IN\"},{\"source\":\"place_in_soil\",\"target\":\"bowl_downward\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bowl_downward\",\"target\":\"exposed_handle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"exposed_handle\",\"target\":\"display_name\",\"relation\":\"AFFORDS\"},{\"source\":\"display_name\",\"target\":\"identify_plant\",\"relation\":\"AFFORDS\"},{\"source\":\"identify_plant\",\"target\":\"durable_marker\",\"relation\":\"RESULTS_IN\"},{\"source\":\"durable_marker\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

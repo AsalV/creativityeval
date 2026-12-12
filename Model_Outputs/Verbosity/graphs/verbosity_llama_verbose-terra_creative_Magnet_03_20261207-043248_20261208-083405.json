@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_03_20261207-043248.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Fridge-based recipe display",
+      "explanation": "Decorative magnets can be used to keep recipe cards, grocery lists, and written cooking instructions securely displayed on the front of a refrigerator or on another magnetic board. By placing these materials at eye level, the information remains easy to see and consult while preparing food, helping keep recipes, ingredient reminders, and step-by-step directions in a convenient, visible location.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Fridge-based recipe display\"},\n    {\"id\": \"magnetic_property\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal objects\"},\n    {\"id\": \"holds_recipe_cards\", \"concept\": \"Holds recipe cards in place\"},\n    {\"id\": \"visible_location\", \"concept\": \"Visible location\"},\n    {\"id\": \"eye_level\", \"concept\": \"At eye level\"},\n    {\"id\": \"easy_to_consult\", \"concept\": \"Easy to consult\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_property\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_property\", \"target\": \"attracts_metal\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attracts_metal\", \"target\": \"holds_recipe_cards\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holds_recipe_cards\", \"target\": \"visible_location\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visible_location\", \"target\": \"eye_level\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"eye_level\", \"target\": \"easy_to_consult\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"easy_to_consult\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

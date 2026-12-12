@@ -1,0 +1,81 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Brick_15_20261119-040823.json",
+  "object": "Brick",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Construction material",
+      "explanation": "Bricks are stacked and bonded with mortar to create strong walls, foundations, chimneys, and other structural elements.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Construction material\"},{\"id\":\"stacking\",\"concept\":\"stacking bricks\"},{\"id\":\"bonding\",\"concept\":\"bonding bricks with mortar\"},{\"id\":\"walls\",\"concept\":\"walls\"},{\"id\":\"foundations\",\"concept\":\"foundations\"},{\"id\":\"chimneys\",\"concept\":\"chimneys\"},{\"id\":\"structural_elements\",\"concept\":\"structural elements\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"stacking\",\"relation\":\"AFFORDS\"},{\"source\":\"stacking\",\"target\":\"bonding\",\"relation\":\"MODIFIES\"},{\"source\":\"bonding\",\"target\":\"walls\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bonding\",\"target\":\"foundations\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bonding\",\"target\":\"chimneys\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bonding\",\"target\":\"structural_elements\",\"relation\":\"RESULTS_IN\"},{\"source\":\"walls\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"foundations\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"chimneys\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"structural_elements\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving",
+      "explanation": "Pavers made from brick are laid over a prepared base to form durable patios, walkways, driveways, and garden paths.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Paving\"},{\"id\":\"paver_form\",\"concept\":\"paver form\"},{\"id\":\"laying\",\"concept\":\"laying over a prepared base\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"paver_form\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"paver_form\",\"target\":\"laying\",\"relation\":\"AFFORDS\"},{\"source\":\"laying\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Landscaping edging",
+      "explanation": "Bricks can be partially buried along flower beds or paths to create a border that separates soil, mulch, grass, and paving.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Landscaping edging\"},{\"id\":\"partial_burial\",\"concept\":\"partial burial along flower beds or paths\"},{\"id\":\"border\",\"concept\":\"border\"},{\"id\":\"separation\",\"concept\":\"separation of soil, mulch, grass, and paving\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"partial_burial\",\"relation\":\"AFFORDS\"},{\"source\":\"partial_burial\",\"target\":\"border\",\"relation\":\"RESULTS_IN\"},{\"source\":\"border\",\"target\":\"separation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"separation\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fire pit construction",
+      "explanation": "Heat-resistant fire bricks can line or form a fire pit, helping contain the fire and protect surrounding materials from high temperatures.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Fire pit construction\"},{\"id\":\"heat_resistance\",\"concept\":\"heat resistance\"},{\"id\":\"pit_lining\",\"concept\":\"lining a fire pit\"},{\"id\":\"pit_forming\",\"concept\":\"forming a fire pit\"},{\"id\":\"fire_containment\",\"concept\":\"fire containment\"},{\"id\":\"surrounding_material_protection\",\"concept\":\"protection of surrounding materials from high temperatures\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heat_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heat_resistance\",\"target\":\"pit_lining\",\"relation\":\"AFFORDS\"},{\"source\":\"heat_resistance\",\"target\":\"pit_forming\",\"relation\":\"AFFORDS\"},{\"source\":\"pit_lining\",\"target\":\"fire_containment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pit_lining\",\"target\":\"surrounding_material_protection\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pit_forming\",\"target\":\"fire_containment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pit_forming\",\"target\":\"surrounding_material_protection\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pit_lining\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pit_forming\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Weight or ballast",
+      "explanation": "A brick can serve as a compact heavy object to hold down tarps, signs, temporary covers, or other items in windy conditions.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Weight or ballast\"},{\"id\":\"compact\",\"concept\":\"compact size\"},{\"id\":\"heavy\",\"concept\":\"high mass\"},{\"id\":\"hold_down\",\"concept\":\"holding down items\"},{\"id\":\"windy_conditions\",\"concept\":\"windy conditions\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"compact\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"heavy\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"compact\",\"target\":\"hold_down\",\"relation\":\"AFFORDS\"},{\"source\":\"heavy\",\"target\":\"hold_down\",\"relation\":\"AFFORDS\"},{\"source\":\"windy_conditions\",\"target\":\"hold_down\",\"relation\":\"MODIFIES\"},{\"source\":\"hold_down\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop",
+      "explanation": "Placed in front of or behind a door, a brick prevents the door from swinging or closing.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Doorstop\"},{\"id\":\"placement\",\"concept\":\"placed in front of or behind a door\"},{\"id\":\"door_contact\",\"concept\":\"door contacts brick\"},{\"id\":\"prevented_motion\",\"concept\":\"door swinging or closing prevented\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"door_contact\",\"relation\":\"RESULTS_IN\"},{\"source\":\"door_contact\",\"target\":\"prevented_motion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"prevented_motion\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "A brick placed at the end of a row of books provides enough weight to keep the books upright.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Bookend\"},{\"id\":\"placement\",\"concept\":\"placed at the end of a row of books\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"books_upright\",\"concept\":\"books upright\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"books_upright\",\"relation\":\"RESULTS_IN\"},{\"source\":\"weight\",\"target\":\"books_upright\",\"relation\":\"RESULTS_IN\"},{\"source\":\"books_upright\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant pot support",
+      "explanation": "Bricks can raise pots off the ground, improving drainage, reducing staining, and helping air circulate beneath the container.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Plant pot support\"},{\"id\":\"raise_pots\",\"concept\":\"raising pots\"},{\"id\":\"pots_off_ground\",\"concept\":\"pots off the ground\"},{\"id\":\"space_beneath_container\",\"concept\":\"space beneath the container\"},{\"id\":\"water_drainage\",\"concept\":\"water drainage\"},{\"id\":\"staining_reduction\",\"concept\":\"reduction of staining\"},{\"id\":\"air_circulation\",\"concept\":\"air circulation beneath the container\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"raise_pots\",\"relation\":\"AFFORDS\"},{\"source\":\"raise_pots\",\"target\":\"pots_off_ground\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pots_off_ground\",\"target\":\"space_beneath_container\",\"relation\":\"RESULTS_IN\"},{\"source\":\"space_beneath_container\",\"target\":\"water_drainage\",\"relation\":\"AFFORDS\"},{\"source\":\"pots_off_ground\",\"target\":\"staining_reduction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"space_beneath_container\",\"target\":\"air_circulation\",\"relation\":\"AFFORDS\"},{\"source\":\"raise_pots\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary leveling shim",
+      "explanation": "A brick can be placed under a stable object, such as outdoor furniture or equipment, to raise one side and help level it.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Temporary leveling shim\"},{\"id\":\"n1\",\"concept\":\"placement under a stable object\"},{\"id\":\"n2\",\"concept\":\"raising one side of a stable object\"},{\"id\":\"n3\",\"concept\":\"level position of a stable object\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Exercise weight",
+      "explanation": "A clean, intact brick can be held or carried during simple strength exercises, adding resistance because of its weight.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Exercise weight\"},{\"id\":\"clean_intact\",\"concept\":\"clean, intact condition\"},{\"id\":\"held_carried\",\"concept\":\"held or carried\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"resistance\",\"concept\":\"resistance\"},{\"id\":\"strength_exercises\",\"concept\":\"simple strength exercises\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean_intact\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"clean_intact\",\"target\":\"held_carried\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"weight\",\"target\":\"resistance\",\"relation\":\"RESULTS_IN\"},{\"source\":\"held_carried\",\"target\":\"strength_exercises\",\"relation\":\"MODIFIES\"},{\"source\":\"resistance\",\"target\":\"strength_exercises\",\"relation\":\"MODIFIES\"},{\"source\":\"strength_exercises\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Thermal mass",
+      "explanation": "Bricks absorb heat slowly and release it gradually, so they can help stabilize temperatures in masonry heaters, ovens, greenhouses, and sun-warmed spaces.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Thermal mass\"},{\"id\":\"n1\",\"concept\":\"slow heat absorption\"},{\"id\":\"n2\",\"concept\":\"gradual heat release\"},{\"id\":\"n3\",\"concept\":\"temperature stabilization\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative feature",
+      "explanation": "Bricks can be used for rustic decor, garden sculptures, raised-bed borders, or exposed interior walls because of their color and texture.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Decorative feature\"},{\"id\":\"color\",\"concept\":\"color\"},{\"id\":\"texture\",\"concept\":\"texture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"color\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"texture\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"color\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"texture\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

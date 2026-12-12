@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_34_20261207-030130.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Science experiment tool",
+      "explanation": "Magnets can be used in various science experiments to demonstrate concepts like magnetism, electromagnetic induction, or the behavior of magnetic fields.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Science experiment tool\"},\n    {\"id\": \"magnetism\", \"concept\": \"Magnetism\"},\n    {\"id\": \"electromagnetic_induction\", \"concept\": \"Electromagnetic induction\"},\n    {\"id\": \"magnetic_fields\", \"concept\": \"Magnetic fields\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetism\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetism\", \"target\": \"magnetic_fields\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"electromagnetic_induction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"magnetism\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"electromagnetic_induction\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"magnetic_fields\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

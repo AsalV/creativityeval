@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_luna_creative_Spoon_03_20261118-210830.json",
+  "object": "Spoon",
+  "generator_model": "gpt_luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant label",
+      "explanation": "Write the plant name on the bowl or handle with a waterproof marker and press the handle into the soil as a durable garden label.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"plant label\"},{\"id\":\"bowl\",\"concept\":\"bowl surface\"},{\"id\":\"handle\",\"concept\":\"handle\"},{\"id\":\"write_bowl\",\"concept\":\"writing plant name with waterproof marker\"},{\"id\":\"write_handle\",\"concept\":\"writing plant name with waterproof marker\"},{\"id\":\"bowl_marking\",\"concept\":\"waterproof plant-name marking\"},{\"id\":\"handle_marking\",\"concept\":\"waterproof plant-name marking\"},{\"id\":\"press_handle\",\"concept\":\"pressing handle into soil\"},{\"id\":\"handle_in_soil\",\"concept\":\"handle embedded in soil\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"write_bowl\",\"relation\":\"AFFORDS\"},{\"source\":\"handle\",\"target\":\"write_handle\",\"relation\":\"AFFORDS\"},{\"source\":\"write_bowl\",\"target\":\"bowl_marking\",\"relation\":\"RESULTS_IN\"},{\"source\":\"write_handle\",\"target\":\"handle_marking\",\"relation\":\"RESULTS_IN\"},{\"source\":\"handle\",\"target\":\"press_handle\",\"relation\":\"AFFORDS\"},{\"source\":\"press_handle\",\"target\":\"handle_in_soil\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bowl_marking\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"handle_marking\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"handle_in_soil\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cable organizer",
+      "explanation": "Attach several spoons to a desk edge or wall with their handles aligned, then loop charging cables around the handles to keep them separated.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"cable organization\"},{\"id\":\"handles\",\"concept\":\"handles\"},{\"id\":\"attach\",\"concept\":\"attaching spoons to a desk edge or wall\"},{\"id\":\"aligned\",\"concept\":\"aligned handles\"},{\"id\":\"loop\",\"concept\":\"looping charging cables around handles\"},{\"id\":\"separated\",\"concept\":\"separated charging cables\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handles\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"attach\",\"relation\":\"AFFORDS\"},{\"source\":\"attach\",\"target\":\"aligned\",\"relation\":\"RESULTS_IN\"},{\"source\":\"handles\",\"target\":\"loop\",\"relation\":\"AFFORDS\"},{\"source\":\"aligned\",\"target\":\"loop\",\"relation\":\"AFFORDS\"},{\"source\":\"loop\",\"target\":\"separated\",\"relation\":\"RESULTS_IN\"},{\"source\":\"separated\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Mini percussion instrument",
+      "explanation": "Hold two spoons back-to-back and tap them against your palm or another safe surface to create a rhythmic clicking sound.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"mini percussion instrument\"},{\"id\":\"back_to_back\",\"concept\":\"back-to-back arrangement\"},{\"id\":\"hold\",\"concept\":\"holding two spoons\"},{\"id\":\"tap\",\"concept\":\"tapping spoons against a palm or surface\"},{\"id\":\"clicking_sound\",\"concept\":\"clicking sound\"},{\"id\":\"rhythm\",\"concept\":\"rhythmic pattern\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"back_to_back\",\"relation\":\"AFFORDS\"},{\"source\":\"back_to_back\",\"target\":\"hold\",\"relation\":\"AFFORDS\"},{\"source\":\"hold\",\"target\":\"tap\",\"relation\":\"AFFORDS\"},{\"source\":\"tap\",\"target\":\"clicking_sound\",\"relation\":\"RESULTS_IN\"},{\"source\":\"clicking_sound\",\"target\":\"rhythm\",\"relation\":\"MODIFIES\"},{\"source\":\"rhythm\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Seed starter",
+      "explanation": "Use the spoon bowl to make small, evenly sized planting holes in soil before placing seeds inside.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Seed starter\"},{\"id\":\"bowl\",\"concept\":\"spoon bowl\"},{\"id\":\"make_holes\",\"concept\":\"making holes in soil\"},{\"id\":\"planting_holes\",\"concept\":\"planting holes\"},{\"id\":\"small\",\"concept\":\"small size\"},{\"id\":\"even_size\",\"concept\":\"even size\"},{\"id\":\"place_seeds\",\"concept\":\"placing seeds inside holes\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"make_holes\",\"relation\":\"AFFORDS\"},{\"source\":\"make_holes\",\"target\":\"planting_holes\",\"relation\":\"RESULTS_IN\"},{\"source\":\"planting_holes\",\"target\":\"small\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"planting_holes\",\"target\":\"even_size\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"planting_holes\",\"target\":\"place_seeds\",\"relation\":\"AFFORDS\"},{\"source\":\"place_seeds\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paint-mixing tool",
+      "explanation": "Stir small amounts of paint with the spoon, and use its curved bowl to blend colors or transfer paint between containers.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"paint-mixing tool\"},{\"id\":\"p1\",\"concept\":\"curved bowl\"},{\"id\":\"a1\",\"concept\":\"stirring paint\"},{\"id\":\"a2\",\"concept\":\"blending colors\"},{\"id\":\"a3\",\"concept\":\"transferring paint between containers\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p1\",\"target\":\"a3\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Book weight",
+      "explanation": "Place a spoon on an open page to hold it flat while reading, especially when working from a recipe or reference book.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"book weight\"},{\"id\":\"n1\",\"concept\":\"placing spoon on an open page\"},{\"id\":\"n2\",\"concept\":\"spoon resting on an open page\"},{\"id\":\"n3\",\"concept\":\"open page held flat\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Drawer pull",
+      "explanation": "Bend or mount a sturdy spoon so its handle projects outward, creating a decorative pull for a cabinet or drawer.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"drawer pull\"},{\"id\":\"n1\",\"concept\":\"sturdy spoon\"},{\"id\":\"n2\",\"concept\":\"bending\"},{\"id\":\"n3\",\"concept\":\"mounting\"},{\"id\":\"n4\",\"concept\":\"handle projection outward\"},{\"id\":\"n5\",\"concept\":\"decorative pull\"},{\"id\":\"n6\",\"concept\":\"cabinet or drawer\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"MODIFIES\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Candle snuffer",
+      "explanation": "Hold the bowl of a metal spoon over a candle flame to block oxygen and extinguish it without blowing wax.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"candle snuffer\"},{\"id\":\"n1\",\"concept\":\"metal bowl\"},{\"id\":\"n2\",\"concept\":\"holding the bowl over a candle flame\"},{\"id\":\"n3\",\"concept\":\"blocking oxygen\"},{\"id\":\"n4\",\"concept\":\"extinguishing the flame\"},{\"id\":\"n5\",\"concept\":\"not blowing wax\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant mister support",
+      "explanation": "Place a spoon beneath a small plant stem or leaf while misting to catch excess water and gently direct it toward the soil.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"plant mister support\"},{\"id\":\"n1\",\"concept\":\"concave bowl\"},{\"id\":\"n2\",\"concept\":\"placement beneath a plant stem or leaf\"},{\"id\":\"n3\",\"concept\":\"catching excess water\"},{\"id\":\"n4\",\"concept\":\"directing water toward soil\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Craft texture stamp",
+      "explanation": "Press the rounded bowl or edge of a spoon into soft clay, dough, or modeling material to create smooth dimples, curves, and patterns.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"craft texture stamp\"},{\"id\":\"rounded_bowl\",\"concept\":\"rounded bowl\"},{\"id\":\"edge\",\"concept\":\"edge\"},{\"id\":\"pressing\",\"concept\":\"pressing\"},{\"id\":\"soft_material\",\"concept\":\"soft clay, dough, or modeling material\"},{\"id\":\"dimples\",\"concept\":\"dimples\"},{\"id\":\"curves\",\"concept\":\"curves\"},{\"id\":\"patterns\",\"concept\":\"patterns\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"rounded_bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"edge\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"rounded_bowl\",\"target\":\"pressing\",\"relation\":\"AFFORDS\"},{\"source\":\"edge\",\"target\":\"pressing\",\"relation\":\"AFFORDS\"},{\"source\":\"pressing\",\"target\":\"soft_material\",\"relation\":\"MODIFIES\"},{\"source\":\"pressing\",\"target\":\"dimples\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pressing\",\"target\":\"curves\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pressing\",\"target\":\"patterns\",\"relation\":\"RESULTS_IN\"},{\"source\":\"dimples\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"curves\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"patterns\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

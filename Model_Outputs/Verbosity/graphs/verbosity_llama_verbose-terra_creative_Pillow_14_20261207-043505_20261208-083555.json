@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_14_20261207-043505.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Picnic seat",
+      "explanation": "Place the pillow on the ground at your picnic spot and use it as a portable seat cushion. Sitting on the pillow can provide a softer, more comfortable surface than sitting directly on the ground, while also creating an extra layer between you and the outdoor surface for added insulation during the picnic.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"softness\", \"concept\": \"Softness\"},\n    {\"id\": \"portability\", \"concept\": \"Portability\"},\n    {\"id\": \"layering\", \"concept\": \"Layering\"},\n    {\"id\": \"insulation\", \"concept\": \"Insulation\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"use\", \"concept\": \"Picnic seat\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"portability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"layering\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"layering\", \"target\": \"insulation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"insulation\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

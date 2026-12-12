@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_35_20261207-030409.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Photo Display",
+      "explanation": "A shoe can be creatively repurposed into an unusual photo display by attaching photographs to either its interior or exterior surfaces with glue. Once the photos have been arranged and secured, the shoe can be hung on a wall, transforming an ordinary item of footwear into a distinctive decorative piece that showcases the images in an unconventional way.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Photo Display\"},{\"id\":\"surfaces\",\"concept\":\"interior and exterior surfaces\"},{\"id\":\"attach\",\"concept\":\"attaching photographs with glue\"},{\"id\":\"secured\",\"concept\":\"photographs secured to surfaces\"},{\"id\":\"hang\",\"concept\":\"hanging on a wall\"},{\"id\":\"showcase\",\"concept\":\"photographs visible on the shoe\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"surfaces\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"surfaces\",\"target\":\"attach\",\"relation\":\"AFFORDS\"},{\"source\":\"attach\",\"target\":\"secured\",\"relation\":\"RESULTS_IN\"},{\"source\":\"secured\",\"target\":\"hang\",\"relation\":\"AFFORDS\"},{\"source\":\"hang\",\"target\":\"showcase\",\"relation\":\"RESULTS_IN\"},{\"source\":\"showcase\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

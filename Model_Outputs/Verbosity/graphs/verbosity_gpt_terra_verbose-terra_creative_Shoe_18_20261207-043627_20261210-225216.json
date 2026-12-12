@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_18_20261207-043627.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Improvised dustpan",
+      "explanation": "A shoe can serve as an improvised dustpan by using its flexible sole or the broad, curved area around the toe to gather loose material from the ground. Position the shoe so that the sole or toe edge lies close to the surface, then use it to push small piles of dirt, sand, or other light debris together. Once the debris has been collected into a manageable pile, continue guiding it with the shoe into a nearby container.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"improvised dustpan\"},{\"id\":\"sole\",\"concept\":\"flexible sole\"},{\"id\":\"toe_area\",\"concept\":\"broad curved toe area\"},{\"id\":\"positioning\",\"concept\":\"positioning sole or toe edge close to the surface\"},{\"id\":\"edge_proximity\",\"concept\":\"sole or toe edge near the ground\"},{\"id\":\"gathering\",\"concept\":\"gathering loose material from the ground\"},{\"id\":\"pushing\",\"concept\":\"pushing small piles of dirt, sand, or light debris together\"},{\"id\":\"collected_pile\",\"concept\":\"collected manageable pile of debris\"},{\"id\":\"guiding\",\"concept\":\"guiding debris into a nearby container\"},{\"id\":\"debris_in_container\",\"concept\":\"debris in a nearby container\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"sole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"toe_area\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"sole\",\"target\":\"positioning\",\"relation\":\"AFFORDS\"},{\"source\":\"toe_area\",\"target\":\"positioning\",\"relation\":\"AFFORDS\"},{\"source\":\"positioning\",\"target\":\"edge_proximity\",\"relation\":\"RESULTS_IN\"},{\"source\":\"edge_proximity\",\"target\":\"gathering\",\"relation\":\"AFFORDS\"},{\"source\":\"gathering\",\"target\":\"pushing\",\"relation\":\"AFFORDS\"},{\"source\":\"pushing\",\"target\":\"collected_pile\",\"relation\":\"RESULTS_IN\"},{\"source\":\"collected_pile\",\"target\":\"guiding\",\"relation\":\"AFFORDS\"},{\"source\":\"guiding\",\"target\":\"debris_in_container\",\"relation\":\"RESULTS_IN\"},{\"source\":\"debris_in_container\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

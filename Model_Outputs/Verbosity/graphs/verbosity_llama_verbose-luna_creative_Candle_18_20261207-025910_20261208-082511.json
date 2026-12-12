@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_18_20261207-025910.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Stabilizing a wobbly table",
+      "explanation": "Place a small piece of firm candle wax beneath the leg of the table, or under the furniture foot that is not resting evenly on the floor. The wax can fill the small gap between the leg and the surface, helping the table sit more steadily and providing temporary stability.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Candle Wax\"},\n    {\"id\": \"firmness\", \"concept\": \"Firmness\"},\n    {\"id\": \"filling_gap\", \"concept\": \"Filling Gap\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"use\", \"concept\": \"Stabilizing a Wobbly Table\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"firmness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"firmness\", \"target\": \"filling_gap\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filling_gap\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

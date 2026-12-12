@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_03_20261207-025648.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "Position a brick behind an open door to prevent wind or movement from closing it.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop\"},\n    {\"id\": \"positioned_behind_door\", \"concept\": \"Positioned behind door\"},\n    {\"id\": \"prevents_door_closing\", \"concept\": \"Prevents door closing\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"friction\", \"concept\": \"Friction\"},\n    {\"id\": \"resists_movement\", \"concept\": \"Resists movement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"resists_movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"resists_movement\", \"target\": \"prevents_door_closing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"positioned_behind_door\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"positioned_behind_door\", \"target\": \"friction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"friction\", \"target\": \"resists_movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevents_door_closing\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

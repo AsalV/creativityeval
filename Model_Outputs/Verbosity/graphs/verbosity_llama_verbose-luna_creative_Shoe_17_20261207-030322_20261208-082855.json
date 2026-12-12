@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_17_20261207-030322.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pet toy dispenser",
+      "explanation": "Place treats inside a clean, sturdy shoe, using the shoe’s existing opening as the access point. Allow the pet to work on getting the treats out through that opening, making the process an engaging activity that provides enrichment while remaining supervised.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Pet toy dispenser\"},\n    {\"id\": \"opening\", \"concept\": \"Existing opening\"},\n    {\"id\": \"treats\", \"concept\": \"Treats\"},\n    {\"id\": \"access\", \"concept\": \"Access point\"},\n    {\"id\": \"pet_action\", \"concept\": \"Pet getting treats out\"},\n    {\"id\": \"engaging_activity\", \"concept\": \"Engaging activity\"},\n    {\"id\": \"supervision\", \"concept\": \"Supervision\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"opening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"opening\", \"target\": \"access\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"access\", \"target\": \"pet_action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"treats\", \"target\": \"pet_action\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"pet_action\", \"target\": \"engaging_activity\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"supervision\", \"target\": \"engaging_activity\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"treats\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Magnet_12_20261119-042119.json",
+  "object": "Magnet",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Holding objects together",
+      "explanation": "Magnets attract ferromagnetic materials such as iron and steel, allowing them to hold doors, cabinet latches, tools, and refrigerator notes in place.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Holding objects together\"},{\"id\":\"p1\",\"concept\":\"magnetic attraction to ferromagnetic materials\"},{\"id\":\"a1\",\"concept\":\"holding doors, cabinet latches, tools, and refrigerator notes in place\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Compass navigation",
+      "explanation": "A freely rotating magnetized needle aligns with Earth's magnetic field, pointing approximately north and south to help determine direction.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Compass navigation\"},{\"id\":\"needle\",\"concept\":\"magnetized needle\"},{\"id\":\"rotation\",\"concept\":\"free rotation\"},{\"id\":\"alignment\",\"concept\":\"alignment with Earth's magnetic field\"},{\"id\":\"north_south\",\"concept\":\"north-south pointing\"},{\"id\":\"direction\",\"concept\":\"direction determination\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"needle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"needle\",\"target\":\"rotation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"rotation\",\"target\":\"alignment\",\"relation\":\"AFFORDS\"},{\"source\":\"alignment\",\"target\":\"north_south\",\"relation\":\"RESULTS_IN\"},{\"source\":\"north_south\",\"target\":\"direction\",\"relation\":\"AFFORDS\"},{\"source\":\"direction\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Electric motors",
+      "explanation": "Motors use magnetic fields from permanent magnets and electromagnets. The interaction between these fields creates a force that turns a shaft.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Electric motors\"},{\"id\":\"magnetic_field\",\"concept\":\"magnetic field\"},{\"id\":\"field_interaction\",\"concept\":\"magnetic-field interaction\"},{\"id\":\"force\",\"concept\":\"force\"},{\"id\":\"shaft_rotation\",\"concept\":\"shaft rotation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_field\",\"target\":\"field_interaction\",\"relation\":\"AFFORDS\"},{\"source\":\"field_interaction\",\"target\":\"force\",\"relation\":\"RESULTS_IN\"},{\"source\":\"force\",\"target\":\"shaft_rotation\",\"relation\":\"AFFORDS\"},{\"source\":\"shaft_rotation\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Electric generators",
+      "explanation": "Moving a magnet near coils of wire changes the magnetic field through the coils, inducing an electric current.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Electric generators\"},{\"id\":\"move_magnet\",\"concept\":\"moving near coils of wire\"},{\"id\":\"magnetic_field_change\",\"concept\":\"changing magnetic field through coils of wire\"},{\"id\":\"electric_current\",\"concept\":\"inducing electric current\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"move_magnet\",\"relation\":\"AFFORDS\"},{\"source\":\"move_magnet\",\"target\":\"magnetic_field_change\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnetic_field_change\",\"target\":\"electric_current\",\"relation\":\"RESULTS_IN\"},{\"source\":\"electric_current\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Speakers and headphones",
+      "explanation": "An electrical audio signal passes through a coil near a magnet. The changing magnetic force moves a diaphragm, producing sound waves.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"speakers and headphones\"},{\"id\":\"magnetic_force\",\"concept\":\"magnetic force\"},{\"id\":\"electrical_audio_signal\",\"concept\":\"electrical audio signal through a coil\"},{\"id\":\"changing_magnetic_force\",\"concept\":\"changing magnetic force\"},{\"id\":\"diaphragm_motion\",\"concept\":\"diaphragm movement\"},{\"id\":\"sound_waves\",\"concept\":\"sound waves\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_force\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"electrical_audio_signal\",\"target\":\"changing_magnetic_force\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnetic_force\",\"target\":\"changing_magnetic_force\",\"relation\":\"MODIFIES\"},{\"source\":\"changing_magnetic_force\",\"target\":\"diaphragm_motion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"diaphragm_motion\",\"target\":\"sound_waves\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sound_waves\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic locks",
+      "explanation": "Electromagnets can create a strong holding force when powered, securing doors. When power is removed, the magnetic force decreases and the lock releases.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic locks\"},{\"id\":\"power_applied\",\"concept\":\"electrical power application\"},{\"id\":\"holding_force\",\"concept\":\"strong holding force\"},{\"id\":\"door_secured\",\"concept\":\"door securing\"},{\"id\":\"power_removed\",\"concept\":\"electrical power removal\"},{\"id\":\"force_decrease\",\"concept\":\"magnetic force decrease\"},{\"id\":\"lock_release\",\"concept\":\"lock release\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"power_applied\",\"relation\":\"AFFORDS\"},{\"source\":\"power_applied\",\"target\":\"holding_force\",\"relation\":\"RESULTS_IN\"},{\"source\":\"holding_force\",\"target\":\"door_secured\",\"relation\":\"RESULTS_IN\"},{\"source\":\"door_secured\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"power_removed\",\"relation\":\"AFFORDS\"},{\"source\":\"power_removed\",\"target\":\"force_decrease\",\"relation\":\"RESULTS_IN\"},{\"source\":\"force_decrease\",\"target\":\"lock_release\",\"relation\":\"RESULTS_IN\"},{\"source\":\"lock_release\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Separating metal in recycling and industry",
+      "explanation": "Powerful magnets attract iron and steel from mixed materials, helping separate ferrous metals from plastic, glass, paper, or nonmagnetic metals.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"separating metal in recycling and industry\"},{\"id\":\"p1\",\"concept\":\"magnetic field strength\"},{\"id\":\"a1\",\"concept\":\"attracting iron and steel\"},{\"id\":\"s1\",\"concept\":\"separation of ferrous metals from mixed materials\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Data storage",
+      "explanation": "Hard drives and magnetic stripe cards store information by arranging tiny magnetic regions in different directions that represent digital data.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Data storage\"},{\"id\":\"p1\",\"concept\":\"magnetic regions\"},{\"id\":\"a1\",\"concept\":\"arranging magnetic regions in different directions\"},{\"id\":\"s1\",\"concept\":\"digital data\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Medical MRI scanners",
+      "explanation": "MRI machines use very strong magnets to align hydrogen atoms in the body. Radio signals disturb this alignment, and the returning signals are used to create detailed images.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"create detailed images\"},{\"id\":\"field\",\"concept\":\"strong magnetic field\"},{\"id\":\"align\",\"concept\":\"align hydrogen atoms\"},{\"id\":\"alignment\",\"concept\":\"hydrogen atom alignment\"},{\"id\":\"disturb\",\"concept\":\"disturb hydrogen atom alignment with radio signals\"},{\"id\":\"returning_signals\",\"concept\":\"returning signals\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"field\",\"target\":\"align\",\"relation\":\"AFFORDS\"},{\"source\":\"align\",\"target\":\"alignment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"alignment\",\"target\":\"disturb\",\"relation\":\"AFFORDS\"},{\"source\":\"disturb\",\"target\":\"returning_signals\",\"relation\":\"RESULTS_IN\"},{\"source\":\"returning_signals\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Picking up small metal objects",
+      "explanation": "Magnets can attract nails, screws, pins, and other steel objects, making them useful for cleanup, tool retrieval, and collecting metal debris.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Picking up small metal objects\"},{\"id\":\"magnetic_attraction\",\"concept\":\"magnetic attraction\"},{\"id\":\"steel_objects\",\"concept\":\"steel objects\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_attraction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_attraction\",\"target\":\"steel_objects\",\"relation\":\"MODIFIES\"},{\"source\":\"steel_objects\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

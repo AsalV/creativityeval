@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_12_20261207-043500.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Moving fragile objects",
+      "explanation": "When moving fragile or delicate objects, a pillow can be used as a source of soft padding to help protect them from impacts and pressure. Small breakable items can be wrapped in or cushioned with the pillow material, while larger or multiple fragile objects can be placed in a box with pillows positioned around them. The pillows fill empty space inside the box and create a padded barrier between the items and the sides of the container, helping reduce movement during transport and lowering the risk of damage.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"soft_padding\", \"concept\": \"Softness\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"filling_empty_space\", \"concept\": \"Filling empty space\"},\n    {\"id\": \"padded_barrier\", \"concept\": \"Padded barrier\"},\n    {\"id\": \"reduced_movement\", \"concept\": \"Reduced movement\"},\n    {\"id\": \"lowered_risk_of_damage\", \"concept\": \"Lowered risk of damage\"},\n    {\"id\": \"use\", \"concept\": \"Moving fragile objects\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"soft_padding\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"soft_padding\", \"target\": \"cushioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cushioning\", \"target\": \"padded_barrier\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"filling_empty_space\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filling_empty_space\", \"target\": \"padded_barrier\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"padded_barrier\", \"target\": \"reduced_movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_movement\", \"target\": \"lowered_risk_of_damage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lowered_risk_of_damage\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

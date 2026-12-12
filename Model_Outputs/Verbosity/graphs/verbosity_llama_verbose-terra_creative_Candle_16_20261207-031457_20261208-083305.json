@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_16_20261207-031457.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Creating temporary drawer dividers",
+      "explanation": "Melt the candle wax and pour it into shallow molds or into narrow channels formed from folded aluminum foil. Allow the melted wax to cool completely and harden into long, lightweight strips. Once solid, these wax strips can be placed inside a drawer to create simple temporary divisions, helping keep small items separated from one another and more neatly arranged.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Creating temporary drawer dividers\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"pouring\", \"concept\": \"Pouring\"},\n    {\"id\": \"cooling\", \"concept\": \"Cooling\"},\n    {\"id\": \"solid_wax\", \"concept\": \"Solid wax\"},\n    {\"id\": \"placement\", \"concept\": \"Placement\"},\n    {\"id\": \"division\", \"concept\": \"Division\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"pouring\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pouring\", \"target\": \"cooling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cooling\", \"target\": \"solid_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"solid_wax\", \"target\": \"placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement\", \"target\": \"division\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"division\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

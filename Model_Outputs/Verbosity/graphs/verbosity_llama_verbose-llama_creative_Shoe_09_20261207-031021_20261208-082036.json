@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_09_20261207-031021.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted storage pocket",
+      "explanation": "By suspending a shoe from its heel counter or laces upon a wall or pegboard, an ingenious storage solution is thereby created, wherein the shoe's interior cavity serves as a repository for an assortment of diminutive implements, hand coverings, or ancillary items, thus providing a novel and space-efficient means of organizing and retrieving such objects as may be required for a particular task or activity.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Wall-mounted storage pocket\"},\n    {\"id\": \"heel_counter\", \"concept\": \"Heel counter\"},\n    {\"id\": \"laces\", \"concept\": \"Laces\"},\n    {\"id\": \"suspension\", \"concept\": \"Suspension from a point\"},\n    {\"id\": \"wall\", \"concept\": \"Wall or pegboard\"},\n    {\"id\": \"interior_cavity\", \"concept\": \"Interior cavity\"},\n    {\"id\": \"storage\", \"concept\": \"Storage of small items\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heel_counter\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"laces\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heel_counter\", \"target\": \"suspension\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"laces\", \"target\": \"suspension\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"suspension\", \"target\": \"wall\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"interior_cavity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"interior_cavity\", \"target\": \"storage\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"storage\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

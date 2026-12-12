@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_01_20261207-043539.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant pot",
+      "explanation": "An old shoe can be repurposed as an unconventional plant pot by filling it with soil and using it as a container for small plants. If the shoe does not already allow excess water to escape, add a few drainage holes to the bottom so that water can drain out rather than remaining around the roots. Once it has been prepared, fill the shoe with soil and plant small flowers, herbs, or succulents inside it.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"plant pot\"},{\"id\":\"fill_soil\",\"concept\":\"filling the shoe with soil\"},{\"id\":\"soil_in_shoe\",\"concept\":\"soil inside the shoe\"},{\"id\":\"plant_small_plants\",\"concept\":\"planting small plants in the shoe\"},{\"id\":\"add_holes\",\"concept\":\"adding drainage holes to the bottom\"},{\"id\":\"drainage_holes\",\"concept\":\"drainage holes in the shoe bottom\"},{\"id\":\"water_drainage\",\"concept\":\"water draining out of the shoe\"},{\"id\":\"water_away_from_roots\",\"concept\":\"water not remaining around the roots\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fill_soil\",\"relation\":\"AFFORDS\"},{\"source\":\"fill_soil\",\"target\":\"soil_in_shoe\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soil_in_shoe\",\"target\":\"plant_small_plants\",\"relation\":\"AFFORDS\"},{\"source\":\"plant_small_plants\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"add_holes\",\"relation\":\"AFFORDS\"},{\"source\":\"add_holes\",\"target\":\"drainage_holes\",\"relation\":\"RESULTS_IN\"},{\"source\":\"drainage_holes\",\"target\":\"water_drainage\",\"relation\":\"AFFORDS\"},{\"source\":\"water_drainage\",\"target\":\"water_away_from_roots\",\"relation\":\"RESULTS_IN\"},{\"source\":\"water_away_from_roots\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_32_20261207-025802.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Rustic Candle Display",
+      "explanation": "A brick can be repurposed as a simple, rustic heat-resistant base for displaying candles, small lanterns, or other forms of decorative outdoor lighting. Its sturdy, substantial shape provides a stable surface on which these lights can be placed, while its unfinished appearance contributes a natural, weathered character that suits outdoor or rustic settings.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Rustic Candle Display\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"Heat Resistance\"},\n    {\"id\": \"sturdy_shape\", \"concept\": \"Sturdy Shape\"},\n    {\"id\": \"stable_surface\", \"concept\": \"Stable Surface\"},\n    {\"id\": \"unfinished_appearance\", \"concept\": \"Unfinished Appearance\"},\n    {\"id\": \"natural_character\", \"concept\": \"Natural Character\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"sturdy_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sturdy_shape\", \"target\": \"stable_surface\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stable_surface\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"unfinished_appearance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"unfinished_appearance\", \"target\": \"natural_character\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"natural_character\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

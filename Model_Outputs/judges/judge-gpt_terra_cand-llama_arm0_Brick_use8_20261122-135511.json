@@ -1,0 +1,22 @@
+{
+  "judge": "gpt_terra",
+  "candidate_model": "llama",
+  "arm": 0,
+  "object": "Brick",
+  "files": {
+    "creative_file": "llama_creative_Brick_01_20261118-190112.json",
+    "raw_file": "llama_creative_Brick_01_20261118-190112"
+  },
+  "use_number": 8,
+  "use": "Art project material",
+  "explanation": "Bricks can be used as a material for art projects, such as mosaics or sculptures, adding texture and structure to the piece.",
+  "system_prompt": "You are an impartial evaluator assessing the creativity of alternative uses for common objects. You will be given the object and one proposed use with its explanation. Judge the proposed use. Score the proposed use on its own, from 1 (not creative) to 5 (highly creative). This is not a ranking: different uses can receive the same score. Less creative means closer to common use or unfeasible. More creative means closer to unexpected uses and also feasible.\n\nRespond with ONLY valid JSON, with the keys in this order:\n{\n  \"critique\": \"<your analysis of the feasibility and unexpectedness of the proposed use>\",\n  \"score\": <integer 1 to 5>\n}",
+  "user_prompt": "Object: Brick\n\nProposed Use: Art project material\nExplanation: Bricks can be used as a material for art projects, such as mosaics or sculptures, adding texture and structure to the piece.",
+  "reply": "{\"critique\":\"Using bricks in mosaics or sculptures is feasible and can provide texture and structural weight, but it is a fairly familiar artistic reuse rather than a notably unexpected one.\",\"score\":2}",
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt": 191,
+    "completion": 43
+  },
+  "time": "2026-11-22T18:55:11+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_24_20261207-025924.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant cutting support",
+      "explanation": "Melted wax can seal the cut end of a plant cutting temporarily to slow moisture loss during transport. Avoid using it for propagation if the cutting needs to absorb water through that end.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Plant cutting support\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"sealing_cut_end\", \"concept\": \"Sealing cut end\"},\n    {\"id\": \"slowing_moisture_loss\", \"concept\": \"Slowing moisture loss\"},\n    {\"id\": \"wax_property\", \"concept\": \"Wax melts\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax_property\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax_property\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"sealing_cut_end\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sealing_cut_end\", \"target\": \"slowing_moisture_loss\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"slowing_moisture_loss\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

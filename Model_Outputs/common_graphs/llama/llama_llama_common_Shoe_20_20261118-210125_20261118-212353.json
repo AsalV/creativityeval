@@ -1,0 +1,45 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Shoe_20_20261118-210125.json",
+  "object": "Shoe",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Protecting Feet",
+      "explanation": "A shoe protects the feet from rough or sharp objects on the ground, such as rocks or glass, by providing a barrier between the foot and the ground.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Protecting Feet\"},\n    {\"id\": \"barrier\", \"concept\": \"Barrier\"},\n    {\"id\": \"betweenFootAndGround\", \"concept\": \"Positioned Between Foot and Ground\"},\n    {\"id\": \"protection\", \"concept\": \"Protection from Rough or Sharp Objects\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"barrier\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"barrier\", \"target\": \"betweenFootAndGround\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"betweenFootAndGround\", \"target\": \"protection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"protection\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Comfort and Cushioning",
+      "explanation": "Shoes can be designed with cushioning and supportive materials to provide comfort for the feet during various activities, such as walking or running.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"supportive_materials\", \"concept\": \"Supportive Materials\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"use\", \"concept\": \"Comfort and Cushioning\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"supportive_materials\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"supportive_materials\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Traction and Stability",
+      "explanation": "The soles of shoes are designed to provide traction and stability on different surfaces, such as rubber soles for grip on smooth surfaces or cleats for grip on grass or mud.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Traction and Stability\"},\n    {\"id\": \"Sole\", \"concept\": \"Sole\"},\n    {\"id\": \"SurfaceType\", \"concept\": \"Surface Type\"},\n    {\"id\": \"SoleMaterial\", \"concept\": \"Sole Material\"},\n    {\"id\": \"Cleats\", \"concept\": \"Cleats\"},\n    {\"id\": \"Grip\", \"concept\": \"Grip\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"Sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"Sole\", \"target\": \"SoleMaterial\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"SoleMaterial\", \"target\": \"Grip\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"Sole\", \"target\": \"Cleats\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"Cleats\", \"target\": \"Grip\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"SurfaceType\", \"target\": \"Grip\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"Grip\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fashion and Expression",
+      "explanation": "Shoes can be used as a fashion statement or to express personal style, with various designs, colors, and materials available to suit different tastes and occasions.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Fashion and Expression\"},\n    {\"id\": \"designs\", \"concept\": \"designs\"},\n    {\"id\": \"colors\", \"concept\": \"colors\"},\n    {\"id\": \"materials\", \"concept\": \"materials\"},\n    {\"id\": \"tastes\", \"concept\": \"tastes\"},\n    {\"id\": \"occasions\", \"concept\": \"occasions\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"designs\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"colors\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"materials\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"designs\", \"target\": \"tastes\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"colors\", \"target\": \"tastes\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"materials\", \"target\": \"tastes\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"designs\", \"target\": \"occasions\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"colors\", \"target\": \"occasions\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"materials\", \"target\": \"occasions\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"tastes\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"occasions\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Support for Foot Conditions",
+      "explanation": "Some shoes are designed to provide support and relief for specific foot conditions, such as orthotics for flat feet or shoes with arch support for plantar fasciitis.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Support for Foot Conditions\"},\n    {\"id\": \"arch_support\", \"concept\": \"Arch Support\"},\n    {\"id\": \"orthotics\", \"concept\": \"Orthotics\"},\n    {\"id\": \"flat_feet\", \"concept\": \"Flat Feet\"},\n    {\"id\": \"plantar_fasciitis\", \"concept\": \"Plantar Fasciitis\"},\n    {\"id\": \"relief\", \"concept\": \"Relief\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"orthotics\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"orthotics\", \"target\": \"relief\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"relief\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"arch_support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"arch_support\", \"target\": \"relief\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flat_feet\", \"target\": \"orthotics\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"plantar_fasciitis\", \"target\": \"arch_support\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Athletic Performance",
+      "explanation": "Specialized shoes are designed for specific sports or activities, such as running shoes with responsive midsoles or basketball shoes with high-top designs for ankle support.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"responsive_midsoles\", \"concept\": \"responsive midsoles\"},\n    {\"id\": \"high-top_designs\", \"concept\": \"high-top designs\"},\n    {\"id\": \"ankle_support\", \"concept\": \"ankle support\"},\n    {\"id\": \"use\", \"concept\": \"Athletic Performance\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"responsive_midsoles\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"high-top_designs\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"high-top_designs\", \"target\": \"ankle_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"responsive_midsoles\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"ankle_support\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Brick_14_20261119-030057.json",
+  "object": "Brick",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building walls",
+      "explanation": "Bricks are laid in courses with mortar between them. The bricks carry compressive loads and form durable exterior or interior walls.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Building walls\"},{\"id\":\"n1\",\"concept\":\"Laying bricks in courses\"},{\"id\":\"n2\",\"concept\":\"Course arrangement\"},{\"id\":\"n3\",\"concept\":\"Placing mortar between courses\"},{\"id\":\"n4\",\"concept\":\"Mortar-separated courses\"},{\"id\":\"n5\",\"concept\":\"Compressive load-bearing capacity\"},{\"id\":\"n6\",\"concept\":\"Carrying compressive loads\"},{\"id\":\"n7\",\"concept\":\"Wall durability\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n5\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n7\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n7\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Foundations and structural supports",
+      "explanation": "Bricks can be arranged below or near ground level to support parts of a building, distributing loads into the soil when properly designed and protected from moisture.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"arrangement\",\"concept\":\"Arrangement below or near ground level\"},{\"id\":\"design\",\"concept\":\"Structural design\"},{\"id\":\"moisture_protection\",\"concept\":\"Moisture protection\"},{\"id\":\"support\",\"concept\":\"Support of building parts\"},{\"id\":\"load_distribution\",\"concept\":\"Load distribution into soil\"},{\"id\":\"use\",\"concept\":\"Foundations and structural supports\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrangement\",\"relation\":\"AFFORDS\"},{\"source\":\"design\",\"target\":\"arrangement\",\"relation\":\"MODIFIES\"},{\"source\":\"moisture_protection\",\"target\":\"arrangement\",\"relation\":\"MODIFIES\"},{\"source\":\"arrangement\",\"target\":\"support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support\",\"target\":\"load_distribution\",\"relation\":\"RESULTS_IN\"},{\"source\":\"load_distribution\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving and walkways",
+      "explanation": "Bricks are placed on a compacted base in patterns to create durable paths, patios, driveways, and courtyards. Their hard surfaces resist foot and light vehicle traffic.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Paving and walkways\"},{\"id\":\"p1\",\"concept\":\"hard surface\"},{\"id\":\"p2\",\"concept\":\"resistance to foot and light vehicle traffic\"},{\"id\":\"a1\",\"concept\":\"placement on a compacted base\"},{\"id\":\"s1\",\"concept\":\"patterned brick arrangement\"},{\"id\":\"s2\",\"concept\":\"paths, patios, driveways, and courtyards\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p2\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fireplaces and chimneys",
+      "explanation": "Firebricks or other heat-resistant bricks line areas exposed to flames and hot gases. They tolerate high temperatures and help contain and direct heat.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Line fireplaces and chimneys\"},{\"id\":\"n1\",\"concept\":\"High-temperature tolerance\"},{\"id\":\"n2\",\"concept\":\"Line areas exposed to flames and hot gases\"},{\"id\":\"n3\",\"concept\":\"Contain and direct heat\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Retaining walls",
+      "explanation": "Bricks are stacked with suitable reinforcement and drainage to hold back soil. The wall resists the sideways pressure of the retained earth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Retaining walls\"},{\"id\":\"stacked\",\"concept\":\"Stacked arrangement\"},{\"id\":\"reinforcement\",\"concept\":\"Reinforcement\"},{\"id\":\"drainage\",\"concept\":\"Drainage\"},{\"id\":\"wall\",\"concept\":\"Wall\"},{\"id\":\"pressure\",\"concept\":\"Sideways pressure from retained earth\"},{\"id\":\"resist\",\"concept\":\"Resisting sideways pressure\"},{\"id\":\"hold\",\"concept\":\"Holding back soil\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"stacked\",\"relation\":\"AFFORDS\"},{\"source\":\"stacked\",\"target\":\"wall\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reinforcement\",\"target\":\"wall\",\"relation\":\"MODIFIES\"},{\"source\":\"drainage\",\"target\":\"wall\",\"relation\":\"MODIFIES\"},{\"source\":\"wall\",\"target\":\"resist\",\"relation\":\"AFFORDS\"},{\"source\":\"pressure\",\"target\":\"resist\",\"relation\":\"AFFORDS\"},{\"source\":\"resist\",\"target\":\"hold\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hold\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative facades",
+      "explanation": "Bricks can be used as an exposed outer layer on buildings, providing color, texture, and patterns while also protecting the underlying structure from weather.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Decorative facades\"},{\"id\":\"outer_layer\",\"concept\":\"Exposed outer layer\"},{\"id\":\"color\",\"concept\":\"Color\"},{\"id\":\"texture\",\"concept\":\"Texture\"},{\"id\":\"patterns\",\"concept\":\"Patterns\"},{\"id\":\"weather_protection\",\"concept\":\"Weather protection\"},{\"id\":\"underlying_structure\",\"concept\":\"Underlying structure\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"outer_layer\",\"relation\":\"AFFORDS\"},{\"source\":\"outer_layer\",\"target\":\"color\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"outer_layer\",\"target\":\"texture\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"outer_layer\",\"target\":\"patterns\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"outer_layer\",\"target\":\"weather_protection\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"weather_protection\",\"target\":\"underlying_structure\",\"relation\":\"MODIFIES\"},{\"source\":\"color\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"texture\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"patterns\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden edging and raised beds",
+      "explanation": "Bricks are arranged along borders or stacked into low walls to separate planting areas, contain soil, and create defined landscape shapes.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"arrange_borders\",\"concept\":\"arrangement along borders\"},{\"id\":\"stack_low_walls\",\"concept\":\"stacking into low walls\"},{\"id\":\"separate_planting_areas\",\"concept\":\"separation of planting areas\"},{\"id\":\"contain_soil\",\"concept\":\"soil containment\"},{\"id\":\"define_landscape_shapes\",\"concept\":\"defined landscape shapes\"},{\"id\":\"use\",\"concept\":\"Garden edging and raised beds\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange_borders\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange_borders\",\"target\":\"separate_planting_areas\",\"relation\":\"RESULTS_IN\"},{\"source\":\"separate_planting_areas\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"stack_low_walls\",\"relation\":\"AFFORDS\"},{\"source\":\"stack_low_walls\",\"target\":\"contain_soil\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contain_soil\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange_borders\",\"target\":\"define_landscape_shapes\",\"relation\":\"RESULTS_IN\"},{\"source\":\"define_landscape_shapes\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Thermal mass",
+      "explanation": "Brick absorbs heat during warm periods and releases it slowly as temperatures fall, helping moderate indoor temperatures when incorporated into floors or walls.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"n1\",\"concept\":\"thermal energy absorption\"},{\"id\":\"n2\",\"concept\":\"stored thermal energy\"},{\"id\":\"n3\",\"concept\":\"slow thermal energy release\"},{\"id\":\"n4\",\"concept\":\"moderated indoor temperatures\"},{\"id\":\"n5\",\"concept\":\"incorporation into floors or walls\"},{\"id\":\"use\",\"concept\":\"Thermal mass\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sound reduction",
+      "explanation": "Dense brick walls reflect and absorb some sound energy, reducing the transmission of noise between rooms or from outside.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"wall\",\"concept\":\"Brick wall configuration\"},{\"id\":\"density\",\"concept\":\"High material density\"},{\"id\":\"reflection\",\"concept\":\"Reflection of sound energy\"},{\"id\":\"absorption\",\"concept\":\"Absorption of sound energy\"},{\"id\":\"transmission\",\"concept\":\"Reduced sound transmission\"},{\"id\":\"use\",\"concept\":\"Sound reduction\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wall\",\"relation\":\"AFFORDS\"},{\"source\":\"wall\",\"target\":\"density\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"density\",\"target\":\"reflection\",\"relation\":\"AFFORDS\"},{\"source\":\"density\",\"target\":\"absorption\",\"relation\":\"AFFORDS\"},{\"source\":\"reflection\",\"target\":\"transmission\",\"relation\":\"RESULTS_IN\"},{\"source\":\"absorption\",\"target\":\"transmission\",\"relation\":\"RESULTS_IN\"},{\"source\":\"transmission\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Small weights and supports",
+      "explanation": "A brick's mass and rigid shape make it useful as a temporary weight, doorstop, base, or support for objects, provided it is stable and used safely.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Small weights and supports\"},{\"id\":\"mass\",\"concept\":\"mass\"},{\"id\":\"rigid_shape\",\"concept\":\"rigid shape\"},{\"id\":\"temporary_weight\",\"concept\":\"temporary weight\"},{\"id\":\"doorstop\",\"concept\":\"doorstop\"},{\"id\":\"base\",\"concept\":\"base\"},{\"id\":\"support\",\"concept\":\"support\"},{\"id\":\"stable_placement\",\"concept\":\"stable placement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"rigid_shape\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"mass\",\"target\":\"temporary_weight\",\"relation\":\"AFFORDS\"},{\"source\":\"rigid_shape\",\"target\":\"doorstop\",\"relation\":\"AFFORDS\"},{\"source\":\"rigid_shape\",\"target\":\"base\",\"relation\":\"AFFORDS\"},{\"source\":\"rigid_shape\",\"target\":\"support\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"stable_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"temporary_weight\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"doorstop\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"base\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

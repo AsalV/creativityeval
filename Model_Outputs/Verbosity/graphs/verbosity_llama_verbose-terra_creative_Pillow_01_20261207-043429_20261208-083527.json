@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_01_20261207-043429.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Laptop stand",
+      "explanation": "A pillow can be placed beneath a laptop to lift it to a higher position, raising the screen so that it may be more comfortable to view. This can be particularly useful when working from a bed or sofa, where the laptop might otherwise rest too low in the lap or on a soft surface. By using the pillow as a simple support, the screen can be elevated to a more convenient viewing height during use.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Laptop stand\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"laptop_height\", \"concept\": \"Laptop height\"},\n    {\"id\": \"screen_height\", \"concept\": \"Screen height\"},\n    {\"id\": \"viewing_height\", \"concept\": \"Viewing height\"},\n    {\"id\": \"elevation\", \"concept\": \"Elevation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"laptop_height\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"laptop_height\", \"target\": \"screen_height\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"screen_height\", \"target\": \"viewing_height\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"viewing_height\", \"target\": \"elevation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"elevation\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

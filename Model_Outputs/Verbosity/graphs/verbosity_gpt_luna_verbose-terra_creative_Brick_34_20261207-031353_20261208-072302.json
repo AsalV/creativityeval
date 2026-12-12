@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_34_20261207-031353.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY drum",
+      "explanation": "A brick can be incorporated into a simple DIY percussion instrument, such as a drum or shaker, by using it together with a container filled with small loose materials like beads or pebbles. The beads or pebbles inside the container create sound when the container is moved or shaken, while placing the brick on top can change the resulting sound. In this way, the brick serves as an added weight or surface that helps alter the character of the homemade instrument’s percussion.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"DIY drum\"},{\"id\":\"container\",\"concept\":\"Container\"},{\"id\":\"loose_materials\",\"concept\":\"Loose beads or pebbles\"},{\"id\":\"container_filled\",\"concept\":\"Container filled with loose beads or pebbles\"},{\"id\":\"container_shaking\",\"concept\":\"Container movement or shaking\"},{\"id\":\"percussion_sound\",\"concept\":\"Percussion sound\"},{\"id\":\"brick_placement\",\"concept\":\"Brick placed on top of container\"},{\"id\":\"added_weight\",\"concept\":\"Added weight\"},{\"id\":\"altered_sound\",\"concept\":\"Altered sound character\"}],\"edges\":[{\"source\":\"container\",\"target\":\"container_filled\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"loose_materials\",\"target\":\"container_filled\",\"relation\":\"MODIFIES\"},{\"source\":\"container_filled\",\"target\":\"container_shaking\",\"relation\":\"AFFORDS\"},{\"source\":\"container_shaking\",\"target\":\"percussion_sound\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"added_weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"brick_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"brick_placement\",\"target\":\"altered_sound\",\"relation\":\"RESULTS_IN\"},{\"source\":\"added_weight\",\"target\":\"altered_sound\",\"relation\":\"MODIFIES\"},{\"source\":\"altered_sound\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

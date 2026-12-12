@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_creative_Magnet_01_20261118-210551.json",
+  "object": "Magnet",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic jewelry organizer",
+      "explanation": "A magnet can be attached to a wall or a board to organize jewelry by holding small metal items like earrings, necklaces, or clasps.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"holds_metal_items\", \"concept\": \"Holds metal items\"},\n    {\"id\": \"attachment_to_surface\", \"concept\": \"Attachment to surface\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic jewelry organizer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"holds_metal_items\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"attachment_to_surface\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attachment_to_surface\", \"target\": \"holds_metal_items\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holds_metal_items\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY photo display",
+      "explanation": "Magnets can be used to hang photos on a metal surface like a fridge or a metal board, creating a unique and easy-to-change display.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"DIY photo display\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"attracts metal\"},\n    {\"id\": \"metal_surface\", \"concept\": \"metal surface\"},\n    {\"id\": \"hanging_photos\", \"concept\": \"hanging photos\"},\n    {\"id\": \"easy_to_change\", \"concept\": \"easy to change\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"hanging_photos\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"metal_surface\", \"target\": \"hanging_photos\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"hanging_photos\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hanging_photos\", \"target\": \"easy_to_change\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"easy_to_change\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cable manager",
+      "explanation": "Magnets can be used to manage cables by holding them together or attaching them to a metal surface, keeping them organized and untangled.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Cable manager\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal objects\"},\n    {\"id\": \"holds_cables\", \"concept\": \"Holds cables together\"},\n    {\"id\": \"attaches_to_metal\", \"concept\": \"Attaches to metal surface\"},\n    {\"id\": \"cables_organized\", \"concept\": \"Cables are organized\"},\n    {\"id\": \"cables_untangled\", \"concept\": \"Cables are untangled\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"holds_cables\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attracts_metal\", \"target\": \"attaches_to_metal\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holds_cables\", \"target\": \"cables_organized\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holds_cables\", \"target\": \"cables_untangled\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attaches_to_metal\", \"target\": \"cables_organized\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cables_organized\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cables_untangled\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic spice strips",
+      "explanation": "A magnet can be attached to a metal strip holding spice containers, allowing for easy attachment to a metal surface near a cooking area.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic spice strips\"},\n    {\"id\": \"magnetic_property\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"attaches_to_metal\", \"concept\": \"Attaches to metal\"},\n    {\"id\": \"metal_strip\", \"concept\": \"Metal strip\"},\n    {\"id\": \"attachment_to_surface\", \"concept\": \"Attachment to metal surface\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_property\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_property\", \"target\": \"attaches_to_metal\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attaches_to_metal\", \"target\": \"attachment_to_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_strip\", \"target\": \"attachment_to_surface\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"attachment_to_surface\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"metal_strip\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic bookmark",
+      "explanation": "A magnet can be used as a bookmark by attaching it to a metal clip or being embedded in a bookmark, keeping the reader's place in a metal-edged book or a book with a metal bookmark clip.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"metal_clip\", \"concept\": \"Metal clip\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to metal\"},\n    {\"id\": \"keeps_place\", \"concept\": \"Keeps reader's place\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic bookmark\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"attachment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment\", \"target\": \"keeps_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_clip\", \"target\": \"attachment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"keeps_place\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Securing curtains or drapes",
+      "explanation": "A strong magnet can be used to keep curtains or drapes closed by attaching to the metal parts of the curtain hooks or the metal tiebacks.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Securing curtains or drapes\"},\n    {\"id\": \"strength\", \"concept\": \"strong\"},\n    {\"id\": \"attraction\", \"concept\": \"attracts metal\"},\n    {\"id\": \"curtain_hooks\", \"concept\": \"metal parts of curtain hooks\"},\n    {\"id\": \"tiebacks\", \"concept\": \"metal tiebacks\"},\n    {\"id\": \"attachment\", \"concept\": \"attaching to metal parts\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"strength\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"strength\", \"target\": \"attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attraction\", \"target\": \"attachment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"curtain_hooks\", \"target\": \"attachment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"tiebacks\", \"target\": \"attachment\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tool holder",
+      "explanation": "Magnets can be used to hold tools like screwdrivers, pliers, or wrenches on a metal surface, keeping them within easy reach.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Tool holder\"},\n    {\"id\": \"magnetic_property\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal objects\"},\n    {\"id\": \"tools\", \"concept\": \"Metal tools\"},\n    {\"id\": \"metal_surface\", \"concept\": \"Metal surface\"},\n    {\"id\": \"tools_on_surface\", \"concept\": \"Tools on metal surface\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_property\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_property\", \"target\": \"attracts_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attracts_metal\", \"target\": \"tools_on_surface\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"tools\", \"target\": \"tools_on_surface\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"metal_surface\", \"target\": \"tools_on_surface\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"tools_on_surface\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic whiteboard",
+      "explanation": "A metal sheet with magnets can be used as a makeshift whiteboard by attaching a white surface to it, and using magnets to hold notes or reminders.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic whiteboard\"},\n    {\"id\": \"metal_sheet\", \"concept\": \"Metal sheet\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"white_surface\", \"concept\": \"White surface\"},\n    {\"id\": \"attached\", \"concept\": \"Attached to metal sheet\"},\n    {\"id\": \"holding_notes\", \"concept\": \"Holding notes or reminders\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"holding_notes\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_sheet\", \"target\": \"attached\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"attached\", \"target\": \"holding_notes\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_notes\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency flashlight holder",
+      "explanation": "A magnet can be attached to a flashlight or a flashlight holder, allowing it to be secured to a metal surface in emergency situations.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Emergency flashlight holder\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"attached_to_metal_surface\", \"concept\": \"Attached to metal surface\"},\n    {\"id\": \"secured_flashlight\", \"concept\": \"Secured flashlight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"attached_to_metal_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attached_to_metal_surface\", \"target\": \"secured_flashlight\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"secured_flashlight\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Science experiment tool",
+      "explanation": "Magnets can be used in various science experiments to demonstrate concepts like magnetism, electromagnetic induction, or the behavior of magnetic fields.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Science experiment tool\"},\n    {\"id\": \"magnetism\", \"concept\": \"Magnetism\"},\n    {\"id\": \"electromagnetic_induction\", \"concept\": \"Electromagnetic induction\"},\n    {\"id\": \"magnetic_fields\", \"concept\": \"Magnetic fields\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetism\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetism\", \"target\": \"magnetic_fields\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"electromagnetic_induction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"magnetism\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"electromagnetic_induction\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"magnetic_fields\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

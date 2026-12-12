@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_34_20261207-043418.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Science experiment tool",
+      "explanation": "Magnets can serve as useful tools in a wide range of science experiments, especially those designed to explore fundamental principles related to magnetism. By using a magnet, students and experimenters can observe how magnetic forces act on certain materials and how magnets attract or repel one another. Magnets may also be used in demonstrations of magnetic fields, helping make the invisible patterns of magnetic force easier to investigate. In addition, they can be included in experiments involving electromagnetic induction, where changing magnetic conditions are used to illustrate related scientific concepts.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Science experiment tool\"},\n    {\"id\": \"magnetic_forces\", \"concept\": \"Magnetic forces\"},\n    {\"id\": \"attract_or_repel\", \"concept\": \"Attract or repel\"},\n    {\"id\": \"magnetic_fields\", \"concept\": \"Magnetic fields\"},\n    {\"id\": \"electromagnetic_induction\", \"concept\": \"Electromagnetic induction\"},\n    {\"id\": \"changing_magnetic_conditions\", \"concept\": \"Changing magnetic conditions\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_forces\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_forces\", \"target\": \"attract_or_repel\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attract_or_repel\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"magnetic_fields\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_fields\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"electromagnetic_induction\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"electromagnetic_induction\", \"target\": \"changing_magnetic_conditions\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"changing_magnetic_conditions\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_11_20261207-140103.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Candle snuffer",
+      "explanation": "A spoon can be used as a simple improvised candle snuffer by carefully holding its bowl directly over the flame of a small candle. Covering the flame with the spoon limits the oxygen available to it, causing the flame to go out without needing to blow on it. This approach can be safer and less messy than blowing out the candle, since blowing may scatter or splash hot melted wax.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Extinguish candle flame\"},{\"id\":\"n1\",\"concept\":\"Concave bowl\"},{\"id\":\"n2\",\"concept\":\"Holding bowl over candle flame\"},{\"id\":\"n3\",\"concept\":\"Flame covered by spoon bowl\"},{\"id\":\"n4\",\"concept\":\"Limited oxygen availability\"},{\"id\":\"n5\",\"concept\":\"Candle flame goes out\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

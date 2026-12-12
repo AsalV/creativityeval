@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_32_20261207-030128.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic whiteboard",
+      "explanation": "A metal sheet can be adapted into a makeshift whiteboard by covering or attaching a white surface to it. Once the white surface is in place, the sheet can serve as a space for writing, while magnets can be placed on the surface to hold notes, reminders, or other small papers securely against it.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic whiteboard\"},{\"id\":\"metal_sheet\",\"concept\":\"Metal sheet\"},{\"id\":\"attach_white_surface\",\"concept\":\"Attaching a white surface\"},{\"id\":\"white_surface_in_place\",\"concept\":\"White surface in place\"},{\"id\":\"writing\",\"concept\":\"Writing\"},{\"id\":\"placing_magnets\",\"concept\":\"Placing magnets on the surface\"},{\"id\":\"papers_held_against_sheet\",\"concept\":\"Small papers held against the metal sheet\"}],\"edges\":[{\"source\":\"metal_sheet\",\"target\":\"attach_white_surface\",\"relation\":\"AFFORDS\"},{\"source\":\"attach_white_surface\",\"target\":\"white_surface_in_place\",\"relation\":\"RESULTS_IN\"},{\"source\":\"white_surface_in_place\",\"target\":\"writing\",\"relation\":\"AFFORDS\"},{\"source\":\"writing\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"placing_magnets\",\"relation\":\"AFFORDS\"},{\"source\":\"white_surface_in_place\",\"target\":\"placing_magnets\",\"relation\":\"AFFORDS\"},{\"source\":\"placing_magnets\",\"target\":\"papers_held_against_sheet\",\"relation\":\"RESULTS_IN\"},{\"source\":\"papers_held_against_sheet\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Candle_06_20261119-030840.json",
+  "object": "Candle",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Providing light",
+      "explanation": "A wick draws melted wax upward by capillary action. The wax vaporizes near the flame and burns, producing light.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Providing light\"},{\"id\":\"n1\",\"concept\":\"Wick structure\"},{\"id\":\"n2\",\"concept\":\"Melted wax\"},{\"id\":\"n3\",\"concept\":\"Capillary action\"},{\"id\":\"n4\",\"concept\":\"Upward wax movement\"},{\"id\":\"n5\",\"concept\":\"Wax vaporization\"},{\"id\":\"n6\",\"concept\":\"Wax vapor\"},{\"id\":\"n7\",\"concept\":\"Burning wax vapor\"},{\"id\":\"n8\",\"concept\":\"Light\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"AFFORDS\"},{\"source\":\"n7\",\"target\":\"n8\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n8\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Creating ambiance",
+      "explanation": "The warm glow and flickering flame provide soft, low-intensity illumination that can make a setting feel calm, cozy, or festive.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"warm_glow\",\"concept\":\"warm glow\"},{\"id\":\"flickering_flame\",\"concept\":\"flickering flame\"},{\"id\":\"soft_low_intensity_illumination\",\"concept\":\"soft low-intensity illumination\"},{\"id\":\"use\",\"concept\":\"Creating ambiance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"warm_glow\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"flickering_flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"warm_glow\",\"target\":\"soft_low_intensity_illumination\",\"relation\":\"AFFORDS\"},{\"source\":\"flickering_flame\",\"target\":\"soft_low_intensity_illumination\",\"relation\":\"AFFORDS\"},{\"source\":\"soft_low_intensity_illumination\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Religious or spiritual ceremonies",
+      "explanation": "A lit candle can symbolize light, hope, devotion, remembrance, or the presence of the divine during rituals and observances.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"lit_state\",\"concept\":\"Lit state\"},{\"id\":\"light_emission\",\"concept\":\"Visible light emission\"},{\"id\":\"use\",\"concept\":\"Religious or spiritual ceremonies\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"lit_state\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"lit_state\",\"target\":\"light_emission\",\"relation\":\"RESULTS_IN\"},{\"source\":\"light_emission\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Birthday celebrations",
+      "explanation": "Candles are placed on a cake and lit as part of a tradition. The person celebrating commonly blows them out, symbolically making a wish.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"placement\",\"concept\":\"Placement on cake\"},{\"id\":\"lighting\",\"concept\":\"Lighting\"},{\"id\":\"blowing\",\"concept\":\"Blowing\"},{\"id\":\"extinguishing\",\"concept\":\"Flame extinguishing\"},{\"id\":\"use\",\"concept\":\"Birthday celebrations\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"lighting\",\"relation\":\"RESULTS_IN\"},{\"source\":\"lighting\",\"target\":\"blowing\",\"relation\":\"AFFORDS\"},{\"source\":\"blowing\",\"target\":\"extinguishing\",\"relation\":\"RESULTS_IN\"},{\"source\":\"extinguishing\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scenting a room",
+      "explanation": "In a scented candle, fragrance compounds mixed into the wax are released into the air as the melted wax is heated by the flame.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Scenting a room\"},{\"id\":\"n1\",\"concept\":\"Fragrance compounds mixed into wax\"},{\"id\":\"n2\",\"concept\":\"Flame\"},{\"id\":\"n3\",\"concept\":\"Wax\"},{\"id\":\"n4\",\"concept\":\"Melted wax\"},{\"id\":\"n5\",\"concept\":\"Heated melted wax\"},{\"id\":\"n6\",\"concept\":\"Release of fragrance compounds into air\"},{\"id\":\"n7\",\"concept\":\"Fragrance compounds in air\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"MODIFIES\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n7\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency lighting",
+      "explanation": "A candle can provide temporary light during a power outage because its wax serves as a fuel source that burns without electricity.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Emergency lighting\"},{\"id\":\"n1\",\"concept\":\"Wax serves as a fuel source\"},{\"id\":\"n2\",\"concept\":\"Burning without electricity\"},{\"id\":\"n3\",\"concept\":\"Temporary light\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Signaling or commemorating",
+      "explanation": "A candle's visible flame can serve as a simple signal or represent remembrance during vigils, memorials, and commemorative events.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"flame\",\"concept\":\"visible flame\"},{\"id\":\"use\",\"concept\":\"signaling or commemorating\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Heating or warming small items",
+      "explanation": "The flame releases heat that can soften or melt materials such as sealing wax, though candles provide only limited heat and should be used carefully.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Heating or warming small items\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"heat_release\",\"concept\":\"release of heat\"},{\"id\":\"limited_heat_output\",\"concept\":\"limited heat output\"},{\"id\":\"softening_or_melting\",\"concept\":\"softening or melting\"},{\"id\":\"sealing_wax\",\"concept\":\"sealing wax\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"heat_release\",\"relation\":\"RESULTS_IN\"},{\"source\":\"heat_release\",\"target\":\"limited_heat_output\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heat_release\",\"target\":\"softening_or_melting\",\"relation\":\"RESULTS_IN\"},{\"source\":\"softening_or_melting\",\"target\":\"sealing_wax\",\"relation\":\"MODIFIES\"},{\"source\":\"heat_release\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

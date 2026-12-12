@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Spoon_32_20261207-030528.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bird Feeder",
+      "explanation": "Fill a spoon with birdseed, attach it to a tree using a string or twine, and watch the birds visit their new feeding spot.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Bird Feeder\"},\n    {\"id\": \"capacity\", \"concept\": \"Capacity to Hold\"},\n    {\"id\": \"birdseed\", \"concept\": \"Birdseed\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to Tree\"},\n    {\"id\": \"string\", \"concept\": \"String or Twine\"},\n    {\"id\": \"suspension\", \"concept\": \"Suspension in Air\"},\n    {\"id\": \"feeding\", \"concept\": \"Feeding Birds\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"capacity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"capacity\", \"target\": \"birdseed\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"attachment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"string\", \"target\": \"attachment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment\", \"target\": \"suspension\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"suspension\", \"target\": \"feeding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"birdseed\", \"target\": \"feeding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"feeding\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

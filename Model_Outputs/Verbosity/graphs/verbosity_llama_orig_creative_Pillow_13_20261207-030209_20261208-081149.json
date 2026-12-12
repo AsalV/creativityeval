@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_13_20261207-030209.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Reading support",
+      "explanation": "Position the pillow behind your back or under your arms to create a comfortable support while reading in bed or on the floor.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Reading support\"},\n    {\"id\": \"positioning\", \"concept\": \"Positioning\"},\n    {\"id\": \"behind_back\", \"concept\": \"Behind back\"},\n    {\"id\": \"under_arms\", \"concept\": \"Under arms\"},\n    {\"id\": \"comfortable_support\", \"concept\": \"Comfortable support\"},\n    {\"id\": \"support_while_reading\", \"concept\": \"Support while reading\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"positioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"positioning\", \"target\": \"behind_back\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioning\", \"target\": \"under_arms\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"behind_back\", \"target\": \"comfortable_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"under_arms\", \"target\": \"comfortable_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfortable_support\", \"target\": \"support_while_reading\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support_while_reading\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

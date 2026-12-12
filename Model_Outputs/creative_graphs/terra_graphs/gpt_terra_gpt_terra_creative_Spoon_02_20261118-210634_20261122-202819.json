@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_creative_Spoon_02_20261118-210634.json",
+  "object": "Spoon",
+  "generator_model": "gpt_terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Mini garden trowel",
+      "explanation": "Use the bowl of the spoon to dig small holes for seeds, transplant tiny seedlings, or scoop potting soil into narrow containers.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"mini garden trowel\"},{\"id\":\"bowl\",\"concept\":\"bowl\"},{\"id\":\"dig_holes\",\"concept\":\"digging small holes\"},{\"id\":\"transplant_seedlings\",\"concept\":\"transplanting tiny seedlings\"},{\"id\":\"scoop_soil\",\"concept\":\"scooping potting soil\"},{\"id\":\"narrow_containers\",\"concept\":\"narrow containers\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"dig_holes\",\"relation\":\"AFFORDS\"},{\"source\":\"bowl\",\"target\":\"transplant_seedlings\",\"relation\":\"AFFORDS\"},{\"source\":\"bowl\",\"target\":\"scoop_soil\",\"relation\":\"AFFORDS\"},{\"source\":\"scoop_soil\",\"target\":\"narrow_containers\",\"relation\":\"RESULTS_IN\"},{\"source\":\"dig_holes\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"transplant_seedlings\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"scoop_soil\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop",
+      "explanation": "Place the handle end under the bottom edge of a lightweight door to keep it from swinging shut.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"keeping a door from swinging shut\"},{\"id\":\"n1\",\"concept\":\"handle end\"},{\"id\":\"n2\",\"concept\":\"placing the handle end under the bottom edge of a lightweight door\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant label",
+      "explanation": "Write a plant name on the handle with a permanent marker and push the spoon handle-first into the soil beside the plant.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"plant label\"},{\"id\":\"handle\",\"concept\":\"handle\"},{\"id\":\"permanent_marker_writing\",\"concept\":\"permanent marker writing\"},{\"id\":\"plant_name\",\"concept\":\"plant name\"},{\"id\":\"handle_first_insertion\",\"concept\":\"handle-first insertion\"},{\"id\":\"soil\",\"concept\":\"soil\"},{\"id\":\"position_beside_plant\",\"concept\":\"position beside plant\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"permanent_marker_writing\",\"target\":\"plant_name\",\"relation\":\"RESULTS_IN\"},{\"source\":\"permanent_marker_writing\",\"target\":\"handle\",\"relation\":\"MODIFIES\"},{\"source\":\"handle\",\"target\":\"handle_first_insertion\",\"relation\":\"AFFORDS\"},{\"source\":\"handle_first_insertion\",\"target\":\"soil\",\"relation\":\"MODIFIES\"},{\"source\":\"handle_first_insertion\",\"target\":\"position_beside_plant\",\"relation\":\"RESULTS_IN\"},{\"source\":\"plant_name\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"position_beside_plant\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paint texture tool",
+      "explanation": "Drag, press, or swirl the rounded back and bowl through wet paint to create curved patterns, scales, or waves.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Paint texture tool\"},{\"id\":\"rounded_back\",\"concept\":\"rounded back\"},{\"id\":\"bowl\",\"concept\":\"bowl\"},{\"id\":\"dragging\",\"concept\":\"dragging through wet paint\"},{\"id\":\"pressing\",\"concept\":\"pressing through wet paint\"},{\"id\":\"swirling\",\"concept\":\"swirling through wet paint\"},{\"id\":\"curved_patterns\",\"concept\":\"curved patterns\"},{\"id\":\"scales\",\"concept\":\"scales\"},{\"id\":\"waves\",\"concept\":\"waves\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"rounded_back\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"rounded_back\",\"target\":\"dragging\",\"relation\":\"AFFORDS\"},{\"source\":\"rounded_back\",\"target\":\"pressing\",\"relation\":\"AFFORDS\"},{\"source\":\"rounded_back\",\"target\":\"swirling\",\"relation\":\"AFFORDS\"},{\"source\":\"bowl\",\"target\":\"dragging\",\"relation\":\"AFFORDS\"},{\"source\":\"bowl\",\"target\":\"pressing\",\"relation\":\"AFFORDS\"},{\"source\":\"bowl\",\"target\":\"swirling\",\"relation\":\"AFFORDS\"},{\"source\":\"dragging\",\"target\":\"curved_patterns\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pressing\",\"target\":\"scales\",\"relation\":\"RESULTS_IN\"},{\"source\":\"swirling\",\"target\":\"waves\",\"relation\":\"RESULTS_IN\"},{\"source\":\"curved_patterns\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"scales\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"waves\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Improvised shoehorn",
+      "explanation": "Slide the back of the spoon along the heel of your foot to help guide it into a tight shoe.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"improvised shoehorn\"},{\"id\":\"n1\",\"concept\":\"back surface\"},{\"id\":\"n2\",\"concept\":\"sliding back surface along heel\"},{\"id\":\"n3\",\"concept\":\"heel movement into shoe\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Small mirror substitute",
+      "explanation": "A polished spoon can reflect a rough image, making it useful for checking makeup, teeth, or something stuck near your face.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Small mirror substitute\"},{\"id\":\"n1\",\"concept\":\"polished surface\"},{\"id\":\"n2\",\"concept\":\"rough reflected image\"},{\"id\":\"n3\",\"concept\":\"checking makeup, teeth, or something near the face\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cable organizer",
+      "explanation": "Wrap a short charging cable around the handle and secure the plug through the spoon bowl to keep it from tangling.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"cable organizer\"},{\"id\":\"handle\",\"concept\":\"elongated handle\"},{\"id\":\"bowl\",\"concept\":\"spoon bowl\"},{\"id\":\"wrap\",\"concept\":\"wrapping cable around handle\"},{\"id\":\"secure\",\"concept\":\"securing plug through bowl\"},{\"id\":\"contained\",\"concept\":\"cable held in a loop\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"wrap\",\"relation\":\"AFFORDS\"},{\"source\":\"wrap\",\"target\":\"contained\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bowl\",\"target\":\"secure\",\"relation\":\"AFFORDS\"},{\"source\":\"secure\",\"target\":\"contained\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contained\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Ice scraper for small surfaces",
+      "explanation": "Use the edge of a sturdy spoon to gently scrape frost from a car side mirror, freezer shelf, or chilled container.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Ice scraper for small surfaces\"},{\"id\":\"edge\",\"concept\":\"sturdy edge\"},{\"id\":\"scrape\",\"concept\":\"gentle scraping\"},{\"id\":\"frost_removal\",\"concept\":\"frost removal\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"edge\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"edge\",\"target\":\"scrape\",\"relation\":\"AFFORDS\"},{\"source\":\"scrape\",\"target\":\"frost_removal\",\"relation\":\"RESULTS_IN\"},{\"source\":\"frost_removal\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sound-making instrument",
+      "explanation": "Tap two spoons together or hold them between your fingers and strike them against your knee to create rhythmic percussion.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Sound-making instrument\"},{\"id\":\"n1\",\"concept\":\"tapping two spoons together\"},{\"id\":\"n2\",\"concept\":\"holding spoons between fingers\"},{\"id\":\"n3\",\"concept\":\"striking spoons against knee\"},{\"id\":\"n4\",\"concept\":\"rhythmic percussion\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Glue spreader",
+      "explanation": "Use the back of the spoon to spread glue, paste, frosting, or other thick materials evenly across a small surface.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"glue spreader\"},{\"id\":\"back\",\"concept\":\"back surface\"},{\"id\":\"thick_material\",\"concept\":\"thick material\"},{\"id\":\"spreading\",\"concept\":\"spreading action\"},{\"id\":\"even_layer\",\"concept\":\"even layer\"},{\"id\":\"small_surface\",\"concept\":\"small surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"back\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"back\",\"target\":\"spreading\",\"relation\":\"AFFORDS\"},{\"source\":\"thick_material\",\"target\":\"spreading\",\"relation\":\"MODIFIES\"},{\"source\":\"spreading\",\"target\":\"even_layer\",\"relation\":\"RESULTS_IN\"},{\"source\":\"even_layer\",\"target\":\"small_surface\",\"relation\":\"MODIFIES\"},{\"source\":\"spreading\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

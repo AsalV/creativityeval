@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_18_20261207-030322.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Improvised dustpan",
+      "explanation": "Use the shoe's flexible sole or broad toe to push small piles of dirt, sand, or debris into a container.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Improvised dustpan\"},\n    {\"id\": \"flexible_sole\", \"concept\": \"Flexible sole\"},\n    {\"id\": \"broad_toe\", \"concept\": \"Broad toe\"},\n    {\"id\": \"pushing\", \"concept\": \"Pushing\"},\n    {\"id\": \"dirt_in_container\", \"concept\": \"Dirt in container\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flexible_sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"broad_toe\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flexible_sole\", \"target\": \"pushing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"broad_toe\", \"target\": \"pushing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pushing\", \"target\": \"dirt_in_container\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"dirt_in_container\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

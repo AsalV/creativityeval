@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_08_20261207-025843.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Decorative texture tool",
+      "explanation": "Drip or press softened candle wax onto paper, fabric, or a craft surface to create raised patterns, textured effects, or resist designs before adding paint.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Decorative texture tool\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"softened_wax\", \"concept\": \"Softened wax\"},\n    {\"id\": \"dripping\", \"concept\": \"Dripping\"},\n    {\"id\": \"pressing\", \"concept\": \"Pressing\"},\n    {\"id\": \"raised_patterns\", \"concept\": \"Raised patterns\"},\n    {\"id\": \"textured_effects\", \"concept\": \"Textured effects\"},\n    {\"id\": \"resist_designs\", \"concept\": \"Resist designs\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"softened_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"softened_wax\", \"target\": \"dripping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"softened_wax\", \"target\": \"pressing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"dripping\", \"target\": \"raised_patterns\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"dripping\", \"target\": \"textured_effects\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"dripping\", \"target\": \"resist_designs\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pressing\", \"target\": \"raised_patterns\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pressing\", \"target\": \"textured_effects\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pressing\", \"target\": \"resist_designs\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"raised_patterns\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"textured_effects\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"resist_designs\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

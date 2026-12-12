@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_23_20261207-025921.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Shoe polish substitute",
+      "explanation": "A small amount of clear or color-matched wax can be rubbed into scuffed leather shoes, then buffed with a soft cloth. It adds shine and offers minor moisture resistance.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"rubbing\", \"concept\": \"Rubbing into leather\"},\n    {\"id\": \"buffing\", \"concept\": \"Buffing with cloth\"},\n    {\"id\": \"shine\", \"concept\": \"Shine\"},\n    {\"id\": \"moisture_resistance\", \"concept\": \"Moisture resistance\"},\n    {\"id\": \"use\", \"concept\": \"Shoe polish substitute\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"rubbing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rubbing\", \"target\": \"buffing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"buffing\", \"target\": \"shine\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rubbing\", \"target\": \"moisture_resistance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"shine\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"moisture_resistance\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

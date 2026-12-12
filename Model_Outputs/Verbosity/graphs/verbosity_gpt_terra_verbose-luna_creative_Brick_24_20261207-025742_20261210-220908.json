@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_24_20261207-025742.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden border",
+      "explanation": "Bricks can be partially buried in a continuous line along the edge of a flower bed or garden path to form a clear, durable boundary. Set into the ground with part of each brick remaining visible, they help separate the planted area from the surrounding space while assisting in containing soil and mulch within the bed. Their solid construction makes them suitable for creating a long-lasting garden edge.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Garden border\"},{\"id\":\"partial_burial\",\"concept\":\"partially burying bricks in the ground\"},{\"id\":\"continuous_line\",\"concept\":\"arranging bricks in a continuous line\"},{\"id\":\"visible_portion\",\"concept\":\"visible portions of bricks above the ground\"},{\"id\":\"boundary\",\"concept\":\"boundary along the edge of a flower bed or garden path\"},{\"id\":\"separation\",\"concept\":\"separation between planted area and surrounding space\"},{\"id\":\"containment\",\"concept\":\"containment of soil and mulch within the bed\"},{\"id\":\"solid_construction\",\"concept\":\"solid construction\"},{\"id\":\"long_lasting_edge\",\"concept\":\"garden edge remaining in place over time\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"partial_burial\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"continuous_line\",\"relation\":\"AFFORDS\"},{\"source\":\"partial_burial\",\"target\":\"visible_portion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"continuous_line\",\"target\":\"boundary\",\"relation\":\"RESULTS_IN\"},{\"source\":\"visible_portion\",\"target\":\"boundary\",\"relation\":\"RESULTS_IN\"},{\"source\":\"boundary\",\"target\":\"separation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"boundary\",\"target\":\"containment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"separation\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"containment\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"solid_construction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"solid_construction\",\"target\":\"long_lasting_edge\",\"relation\":\"AFFORDS\"},{\"source\":\"long_lasting_edge\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Candle_09_20261207-030717.json",
+  "object": "Candle",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Thread conditioner",
+      "explanation": "By gently drawing a length of sewing thread across the surface of a candle that has been allowed to cool and solidify, one can effectively coat the thread with a thin, even layer of wax. This subtle application of wax serves to significantly enhance the thread's overall performance and handling characteristics, notably by reducing its propensity to become entangled or knotted, while also lending it a measure of added tensile strength and durability. Furthermore, the wax coating facilitates a smoother, more effortless passage of the thread through the fabric being sewn, thereby streamlining the sewing process and minimizing the risk of snags or other impediments.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Thread conditioner\"},\n    {\"id\": \"cool_surface\", \"concept\": \"Cool surface\"},\n    {\"id\": \"solid_wax\", \"concept\": \"Solid wax\"},\n    {\"id\": \"wax_coating\", \"concept\": \"Wax coating on thread\"},\n    {\"id\": \"reduced_entanglement\", \"concept\": \"Reduced entanglement\"},\n    {\"id\": \"increased_tensile_strength\", \"concept\": \"Increased tensile strength\"},\n    {\"id\": \"smooth_thread_passage\", \"concept\": \"Smooth thread passage\"},\n    {\"id\": \"thread_drawn_across_candle\", \"concept\": \"Thread drawn across candle\"},\n    {\"id\": \"wax_application\", \"concept\": \"Wax application to thread\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cool_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cool_surface\", \"target\": \"solid_wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"thread_drawn_across_candle\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"thread_drawn_across_candle\", \"target\": \"wax_application\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"solid_wax\", \"target\": \"wax_application\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wax_application\", \"target\": \"wax_coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_coating\", \"target\": \"reduced_entanglement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_coating\", \"target\": \"increased_tensile_strength\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_coating\", \"target\": \"smooth_thread_passage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_entanglement\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"increased_tensile_strength\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"smooth_thread_passage\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

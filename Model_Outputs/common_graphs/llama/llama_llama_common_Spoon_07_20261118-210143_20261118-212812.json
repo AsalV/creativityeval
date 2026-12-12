@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Spoon_07_20261118-210143.json",
+  "object": "Spoon",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating soups and cereals",
+      "explanation": "The spoon is used to scoop up liquid or semi-liquid foods, and its curved shape allows it to hold the food until it is brought to the mouth.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"curved shape\", \"concept\": \"curved shape\"},\n    {\"id\": \"hold food\", \"concept\": \"hold food\"},\n    {\"id\": \"scoop food\", \"concept\": \"scoop food\"},\n    {\"id\": \"use\", \"concept\": \"Eating soups and cereals\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"curved shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curved shape\", \"target\": \"hold food\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"scoop food\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scoop food\", \"target\": \"hold food\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hold food\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring mixtures",
+      "explanation": "The spoon is inserted into the mixture and moved in a circular motion, using its curved shape to distribute the ingredients evenly and blend them together.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"curved_shape\", \"concept\": \"curved shape\"},\n    {\"id\": \"insertion\", \"concept\": \"insertion into mixture\"},\n    {\"id\": \"circular_motion\", \"concept\": \"circular motion\"},\n    {\"id\": \"distribution\", \"concept\": \"distribution of ingredients\"},\n    {\"id\": \"blending\", \"concept\": \"blending of ingredients\"},\n    {\"id\": \"use\", \"concept\": \"stirring mixtures\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"curved_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curved_shape\", \"target\": \"insertion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"insertion\", \"target\": \"circular_motion\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"circular_motion\", \"target\": \"distribution\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"distribution\", \"target\": \"blending\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"blending\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "A spoon, especially a measuring spoon, is used to accurately measure the quantity of an ingredient by filling it to a marked level or to the brim.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"marked_level\", \"concept\": \"Marked Level\"},\n    {\"id\": \"brim\", \"concept\": \"Brim\"},\n    {\"id\": \"filling_to_level\", \"concept\": \"Filling to Level\"},\n    {\"id\": \"measured_quantity\", \"concept\": \"Measured Quantity\"},\n    {\"id\": \"use\", \"concept\": \"Measuring Ingredients\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"marked_level\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"brim\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"marked_level\", \"target\": \"filling_to_level\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"brim\", \"target\": \"filling_to_level\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filling_to_level\", \"target\": \"measured_quantity\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"measured_quantity\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Feeding infants or young children",
+      "explanation": "The spoon is used to gently feed small amounts of food to infants or young children, allowing for controlled portions and minimizing the risk of choking.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Feeding infants or young children\"},\n    {\"id\": \"controlledPortions\", \"concept\": \"Controlled portions\"},\n    {\"id\": \"smallAmounts\", \"concept\": \"Small amounts of food\"},\n    {\"id\": \"gentleAction\", \"concept\": \"Gentle action\"},\n    {\"id\": \"minimizeChokingRisk\", \"concept\": \"Minimizing choking risk\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"gentleAction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"gentleAction\", \"target\": \"smallAmounts\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smallAmounts\", \"target\": \"controlledPortions\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"controlledPortions\", \"target\": \"minimizeChokingRisk\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"minimizeChokingRisk\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tasting food while cooking",
+      "explanation": "The spoon is used to take a small sample of the food being prepared, allowing the cook to taste and adjust the seasoning or flavor as needed.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Tasting food while cooking\"},\n    {\"id\": \"sample\", \"concept\": \"Taking a small sample\"},\n    {\"id\": \"tasting\", \"concept\": \"Tasting\"},\n    {\"id\": \"adjusting\", \"concept\": \"Adjusting seasoning or flavor\"},\n    {\"id\": \"food\", \"concept\": \"Food being prepared\"},\n    {\"id\": \"capacity\", \"concept\": \"Holding capacity\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"capacity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"capacity\", \"target\": \"sample\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sample\", \"target\": \"tasting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tasting\", \"target\": \"adjusting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"food\", \"target\": \"sample\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"sample\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

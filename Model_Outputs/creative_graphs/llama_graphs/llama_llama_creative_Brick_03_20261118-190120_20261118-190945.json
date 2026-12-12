@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_creative_Brick_03_20261118-190120.json",
+  "object": "Brick",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "A brick can be used as a bookend by placing it on either side of a row of books to keep them upright and organized.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Bookend\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"placement\", \"concept\": \"Placement on either side\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"upright\", \"concept\": \"Upright position\"},\n    {\"id\": \"organization\", \"concept\": \"Organization\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement\", \"target\": \"support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"upright\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"upright\", \"target\": \"organization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"organization\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pest control weight",
+      "explanation": "A brick can be used to weigh down traps or deterrents for pests like rodents or birds, ensuring they remain in place.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Pest control weight\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"remaining_in_place\", \"concept\": \"Remaining in place\"},\n    {\"id\": \"traps_or_deterrents\", \"concept\": \"Traps or deterrents\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"remaining_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"remaining_in_place\", \"target\": \"traps_or_deterrents\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"traps_or_deterrents\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Improvised dumbbell",
+      "explanation": "A brick can be used as a makeshift dumbbell for light weightlifting or resistance exercises when proper equipment is not available.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Improvised dumbbell\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"lifting\", \"concept\": \"Lifting\"},\n    {\"id\": \"resistance\", \"concept\": \"Resistance\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"lifting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"weight\", \"target\": \"resistance\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"lifting\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"resistance\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden edge",
+      "explanation": "Bricks can be used to create a decorative edge for gardens or paths, adding a touch of rustic charm and defining different areas.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Garden edge\"},\n    {\"id\": \"arrangement\", \"concept\": \"arrangement\"},\n    {\"id\": \"decorative edge\", \"concept\": \"decorative edge\"},\n    {\"id\": \"defining areas\", \"concept\": \"defining areas\"},\n    {\"id\": \"rustic charm\", \"concept\": \"rustic charm\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arrangement\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"arrangement\", \"target\": \"decorative edge\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"decorative edge\", \"target\": \"defining areas\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"decorative edge\", \"target\": \"rustic charm\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"defining areas\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY press",
+      "explanation": "A brick can be used to apply pressure to items like flowers or leaves to dry them, or to press out excess moisture from items like paper mache.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"DIY press\"},\n    {\"id\": \"weight\", \"concept\": \"weight\"},\n    {\"id\": \"pressure\", \"concept\": \"pressure\"},\n    {\"id\": \"drying\", \"concept\": \"drying\"},\n    {\"id\": \"removing moisture\", \"concept\": \"removing moisture\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"pressure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pressure\", \"target\": \"drying\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pressure\", \"target\": \"removing moisture\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"drying\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"removing moisture\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fire pit border",
+      "explanation": "Bricks can be arranged in a circle to create a border for a fire pit, containing the fire and adding a decorative element.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Fire pit border\"},\n    {\"id\": \"arrangement\", \"concept\": \"Arranged in a circle\"},\n    {\"id\": \"containment\", \"concept\": \"Containing the fire\"},\n    {\"id\": \"decoration\", \"concept\": \"Decorative element\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arrangement\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"arrangement\", \"target\": \"containment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"containment\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"decoration\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"decoration\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pathway material",
+      "explanation": "Bricks can be used to create pathways in gardens or yards, providing a durable and attractive surface for walking.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Pathway material\"},\n    {\"id\": \"durability\", \"concept\": \"Durable surface\"},\n    {\"id\": \"attractiveness\", \"concept\": \"Attractive surface\"},\n    {\"id\": \"walking\", \"concept\": \"Walking\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"durability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"attractiveness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"durability\", \"target\": \"walking\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attractiveness\", \"target\": \"walking\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"walking\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop",
+      "explanation": "A brick can be used to hold a door open by placing it at the base of the door, preventing it from closing.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"friction\", \"concept\": \"Friction\"},\n    {\"id\": \"prevents_closing\", \"concept\": \"Prevents door from closing\"},\n    {\"id\": \"placed_at_base\", \"concept\": \"Placed at base of door\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"placed_at_base\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placed_at_base\", \"target\": \"friction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"friction\", \"target\": \"prevents_closing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevents_closing\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Erosion control",
+      "explanation": "Bricks can be used to help control erosion on slopes or embankments by creating a barrier that prevents soil from washing away.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"barrier\", \"concept\": \"barrier\"},\n    {\"id\": \"soil_stability\", \"concept\": \"soil stability\"},\n    {\"id\": \"erosion_prevention\", \"concept\": \"erosion prevention\"},\n    {\"id\": \"use\", \"concept\": \"erosion control\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"barrier\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"barrier\", \"target\": \"soil_stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soil_stability\", \"target\": \"erosion_prevention\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"erosion_prevention\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Art project material",
+      "explanation": "Bricks can be used as a material for art projects, such as mosaics or sculptures, adding texture and interest to the piece.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Art project material\"},\n    {\"id\": \"texture\", \"concept\": \"Texture\"},\n    {\"id\": \"mosaics\", \"concept\": \"Mosaics\"},\n    {\"id\": \"sculptures\", \"concept\": \"Sculptures\"},\n    {\"id\": \"interest\", \"concept\": \"Interest\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"mosaics\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"sculptures\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"texture\", \"target\": \"interest\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"mosaics\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sculptures\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"interest\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

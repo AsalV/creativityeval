@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_17_20261207-025725.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Rainwater diverter",
+      "explanation": "Place the brick directly beneath the end of a downspout or at the outlet of a gutter so that it serves as a simple diverter for the water as it flows out. By positioning the brick in this way, the stream of rainwater can be guided away from the foundation of the building or redirected away from an area of ground that has become muddy.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Rainwater diverter\"},\n    {\"id\": \"positioned_beneath_downspout\", \"concept\": \"Positioned beneath downspout\"},\n    {\"id\": \"stream_guided\", \"concept\": \"Stream of water guided\"},\n    {\"id\": \"water_flow\", \"concept\": \"Flow of water\"},\n    {\"id\": \"diversion\", \"concept\": \"Diversion of water flow\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"positioned_beneath_downspout\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"positioned_beneath_downspout\", \"target\": \"stream_guided\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"water_flow\", \"target\": \"diversion\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"stream_guided\", \"target\": \"diversion\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"diversion\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

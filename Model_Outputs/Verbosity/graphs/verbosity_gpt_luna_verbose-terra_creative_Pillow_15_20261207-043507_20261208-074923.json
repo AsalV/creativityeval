@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_15_20261207-043507.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Sound dampener",
+      "explanation": "Place pillows around the edges of a small recording area, or position them between the sound source and nearby walls, so that their soft material can absorb some of the sound that would otherwise bounce off hard surfaces. By reducing these reflections, the pillows can help lessen audible echoes and decrease the amount of reflected noise captured in the space.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"prop1\",\"concept\":\"soft material\"},{\"id\":\"place1\",\"concept\":\"placement around recording area edges or between sound source and nearby walls\"},{\"id\":\"action1\",\"concept\":\"sound absorption\"},{\"id\":\"state1\",\"concept\":\"reduced sound reflections\"},{\"id\":\"outcome1\",\"concept\":\"less audible echoes\"},{\"id\":\"outcome2\",\"concept\":\"decreased reflected noise captured in the space\"},{\"id\":\"use\",\"concept\":\"Sound dampener\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"prop1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"place1\",\"relation\":\"AFFORDS\"},{\"source\":\"prop1\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"place1\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"state1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state1\",\"target\":\"outcome1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state1\",\"target\":\"outcome2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"outcome1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"outcome2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

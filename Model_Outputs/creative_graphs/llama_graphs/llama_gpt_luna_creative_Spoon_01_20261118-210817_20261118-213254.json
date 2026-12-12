@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "gpt_luna_creative_Spoon_01_20261118-210817.json",
+  "object": "Spoon",
+  "generator_model": "gpt_luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant label",
+      "explanation": "Write the plant name on the spoon handle and push the bowl end into the soil as a durable garden marker.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"handle\", \"concept\": \"handle\"},\n    {\"id\": \"writeable surface\", \"concept\": \"writeable surface\"},\n    {\"id\": \"writing\", \"concept\": \"writing\"},\n    {\"id\": \"bowl end\", \"concept\": \"bowl end\"},\n    {\"id\": \"soil penetration\", \"concept\": \"soil penetration\"},\n    {\"id\": \"durable marker\", \"concept\": \"durable marker\"},\n    {\"id\": \"use\", \"concept\": \"Plant label\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"handle\", \"target\": \"writeable surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"writeable surface\", \"target\": \"writing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"bowl end\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"bowl end\", \"target\": \"soil penetration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"writing\", \"target\": \"durable marker\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"durable marker\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soil penetration\", \"target\": \"durable marker\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Mini percussion instrument",
+      "explanation": "Tap the spoon against a glass, table, or another spoon to create rhythmic sounds for music or games.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Mini percussion instrument\"},\n    {\"id\": \"rigid\", \"concept\": \"Rigidity\"},\n    {\"id\": \"metallic_sound\", \"concept\": \"Metallic sound\"},\n    {\"id\": \"tapping\", \"concept\": \"Tapping\"},\n    {\"id\": \"surface\", \"concept\": \"Hard surface\"},\n    {\"id\": \"sound_production\", \"concept\": \"Sound production\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"rigid\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"rigid\", \"target\": \"tapping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"tapping\", \"target\": \"sound_production\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sound_production\", \"target\": \"metallic_sound\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"tapping\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"surface\", \"target\": \"sound_production\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"metallic_sound\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Seedling scoop",
+      "explanation": "Use the bowl to gently lift small seedlings, bulbs, or soil plugs without disturbing their roots too much.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Seedling scoop\"},\n    {\"id\": \"bowl\", \"concept\": \"bowl shape\"},\n    {\"id\": \"lifting\", \"concept\": \"lifting action\"},\n    {\"id\": \"gentle_lifting\", \"concept\": \"gentle action\"},\n    {\"id\": \"seedlings\", \"concept\": \"small seedlings\"},\n    {\"id\": \"undisturbed_roots\", \"concept\": \"undisturbed roots\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"bowl\", \"target\": \"lifting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"lifting\", \"target\": \"gentle_lifting\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"gentle_lifting\", \"target\": \"undisturbed_roots\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"gentle_lifting\", \"target\": \"seedlings\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"seedlings\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paint-mixing tool",
+      "explanation": "Stir small amounts of paint with the spoon, using the bowl to blend colors and the handle to scrape the sides of a container.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Paint-mixing tool\"},\n    {\"id\": \"bowl\", \"concept\": \"Bowl\"},\n    {\"id\": \"handle\", \"concept\": \"Handle\"},\n    {\"id\": \"stirring\", \"concept\": \"Stirring\"},\n    {\"id\": \"blending\", \"concept\": \"Blending colors\"},\n    {\"id\": \"scraping\", \"concept\": \"Scraping sides\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"bowl\", \"target\": \"blending\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"handle\", \"target\": \"scraping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"stirring\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stirring\", \"target\": \"blending\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"scraping\", \"target\": \"blending\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"blending\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cable organizer",
+      "explanation": "Wrap thin charging cables around the handle and secure them with a twist tie to prevent tangling.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"handle\", \"concept\": \"handle\"},\n    {\"id\": \"wrap\", \"concept\": \"wrap around\"},\n    {\"id\": \"cables\", \"concept\": \"thin charging cables\"},\n    {\"id\": \"twist_tie\", \"concept\": \"twist tie\"},\n    {\"id\": \"secure\", \"concept\": \"secure with twist tie\"},\n    {\"id\": \"prevent_tangling\", \"concept\": \"prevent tangling\"},\n    {\"id\": \"use\", \"concept\": \"Cable organizer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"handle\", \"target\": \"wrap\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wrap\", \"target\": \"secure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cables\", \"target\": \"wrap\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"secure\", \"target\": \"prevent_tangling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"twist_tie\", \"target\": \"secure\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"prevent_tangling\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency phone stand",
+      "explanation": "Lean a phone against the curved bowl and handle, adjusting the angle so the spoon supports hands-free viewing.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Emergency phone stand\"},\n    {\"id\": \"curved_bowl\", \"concept\": \"Curved shape\"},\n    {\"id\": \"handle\", \"concept\": \"Handle shape\"},\n    {\"id\": \"support_phone\", \"concept\": \"Supports phone\"},\n    {\"id\": \"angle_adjustment\", \"concept\": \"Angle adjustment\"},\n    {\"id\": \"hands_free_viewing\", \"concept\": \"Hands-free viewing\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"curved_bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curved_bowl\", \"target\": \"support_phone\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"handle\", \"target\": \"support_phone\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support_phone\", \"target\": \"angle_adjustment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"angle_adjustment\", \"target\": \"hands_free_viewing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hands_free_viewing\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Ice scraper for small surfaces",
+      "explanation": "Use the edge of a sturdy spoon to loosen frost from a small windshield section, freezer shelf, or outdoor lock.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"edge\", \"concept\": \"edge\"},\n    {\"id\": \"sturdiness\", \"concept\": \"sturdiness\"},\n    {\"id\": \"loosening\", \"concept\": \"loosening\"},\n    {\"id\": \"frost removal\", \"concept\": \"frost removal\"},\n    {\"id\": \"use\", \"concept\": \"ice scraper for small surfaces\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"edge\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"sturdiness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"edge\", \"target\": \"loosening\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sturdiness\", \"target\": \"loosening\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"loosening\", \"target\": \"frost removal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"frost removal\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Jewelry holder",
+      "explanation": "Hang earrings, rings, or bracelets from the handle, or place small jewelry pieces in the bowl while getting ready.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"handle\", \"concept\": \"handle\"},\n    {\"id\": \"bowl\", \"concept\": \"bowl\"},\n    {\"id\": \"hanging\", \"concept\": \"hanging from\"},\n    {\"id\": \"placing\", \"concept\": \"placing in\"},\n    {\"id\": \"use\", \"concept\": \"jewelry holder\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"handle\", \"target\": \"hanging\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"bowl\", \"target\": \"placing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hanging\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placing\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Texture tool for crafts",
+      "explanation": "Press the bowl or handle into clay, modeling paste, or soft dough to create curved impressions and decorative patterns.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Texture tool for crafts\"},\n    {\"id\": \"bowl_or_handle\", \"concept\": \"Shape of bowl or handle\"},\n    {\"id\": \"curved_impression\", \"concept\": \"Curved impression\"},\n    {\"id\": \"pressing\", \"concept\": \"Pressing into material\"},\n    {\"id\": \"material\", \"concept\": \"Soft material like clay or dough\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"bowl_or_handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"bowl_or_handle\", \"target\": \"pressing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pressing\", \"target\": \"curved_impression\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pressing\", \"target\": \"material\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"curved_impression\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tiny measuring scoop",
+      "explanation": "Use the spoon to portion birdseed, fertilizer, pet treats, or craft materials when an exact measuring spoon is unavailable.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Tiny measuring scoop\"},\n    {\"id\": \"volume\", \"concept\": \"Volume\"},\n    {\"id\": \"portioning\", \"concept\": \"Portioning\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"volume\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"volume\", \"target\": \"portioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"portioning\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

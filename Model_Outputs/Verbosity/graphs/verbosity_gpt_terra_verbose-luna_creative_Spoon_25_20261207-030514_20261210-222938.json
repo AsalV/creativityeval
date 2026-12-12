@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_25_20261207-030514.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Ice cream softener",
+      "explanation": "Run a metal spoon under hot water for a short time so that the spoon becomes warm. Then dry the spoon thoroughly before using it. Press the warmed spoon into the hard ice cream, allowing it to make serving the ice cream easier.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"ice cream softener\"},{\"id\":\"metal\",\"concept\":\"metal material\"},{\"id\":\"hot_water_contact\",\"concept\":\"running under hot water\"},{\"id\":\"warm_spoon\",\"concept\":\"warm temperature\"},{\"id\":\"drying\",\"concept\":\"drying thoroughly\"},{\"id\":\"dry_surface\",\"concept\":\"dry surface\"},{\"id\":\"pressing\",\"concept\":\"pressing into hard ice cream\"},{\"id\":\"easier_serving\",\"concept\":\"easier ice cream serving\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"metal\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"hot_water_contact\",\"relation\":\"AFFORDS\"},{\"source\":\"hot_water_contact\",\"target\":\"warm_spoon\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"drying\",\"relation\":\"AFFORDS\"},{\"source\":\"drying\",\"target\":\"dry_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"warm_spoon\",\"target\":\"pressing\",\"relation\":\"AFFORDS\"},{\"source\":\"dry_surface\",\"target\":\"pressing\",\"relation\":\"AFFORDS\"},{\"source\":\"pressing\",\"target\":\"easier_serving\",\"relation\":\"RESULTS_IN\"},{\"source\":\"easier_serving\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

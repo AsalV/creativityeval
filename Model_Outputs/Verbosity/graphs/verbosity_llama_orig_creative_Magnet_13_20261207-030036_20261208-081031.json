@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_13_20261207-030036.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic picture frame hanger",
+      "explanation": "Place magnets on the back of a lightweight frame and mount a thin steel strip on the wall, allowing the frame to be displayed without nails and easily repositioned.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic picture frame hanger\"},\n    {\"id\": \"magnetic_force\", \"concept\": \"Magnetic force\"},\n    {\"id\": \"attracts_steel\", \"concept\": \"Attracts steel\"},\n    {\"id\": \"steel_strip\", \"concept\": \"Steel strip\"},\n    {\"id\": \"frame_attachment\", \"concept\": \"Frame attachment to magnet\"},\n    {\"id\": \"wall_mounting\", \"concept\": \"Wall mounting via steel strip\"},\n    {\"id\": \"repositioning\", \"concept\": \"Repositioning of frame\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_force\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_force\", \"target\": \"attracts_steel\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attracts_steel\", \"target\": \"steel_strip\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"frame_attachment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"steel_strip\", \"target\": \"wall_mounting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"frame_attachment\", \"target\": \"repositioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"repositioning\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

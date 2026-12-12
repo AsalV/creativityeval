@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_25_20261207-025745.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency wheel chock",
+      "explanation": "When a vehicle is parked on a slope and proper wheel chocks are not available, place a brick firmly and snugly against one of the tires. Positioned this way, the brick can serve as an emergency wheel chock and may help reduce the vehicle’s tendency to roll.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"serve as an emergency wheel chock\"},{\"id\":\"n1\",\"concept\":\"place brick against tire\"},{\"id\":\"n2\",\"concept\":\"snug contact with tire\"},{\"id\":\"n3\",\"concept\":\"tire movement blocked\"},{\"id\":\"n4\",\"concept\":\"vehicle tendency to roll reduced\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

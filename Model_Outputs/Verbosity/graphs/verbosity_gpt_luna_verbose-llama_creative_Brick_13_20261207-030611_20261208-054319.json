@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_13_20261207-030611.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden tool holder",
+      "explanation": "By utilizing a brick, either by drilling additional perforations or leveraging the existing cavities, one can create a clever and practical storage solution for an assortment of small gardening implements, whereby the handles of said tools are inserted into the holes, thus maintaining their upright posture and facilitating a tidy and accessible arrangement in close proximity to a designated work area, thereby streamlining one's gardening endeavors and enhancing overall efficiency.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Garden tool holder\"},{\"id\":\"cavities\",\"concept\":\"Existing cavities\"},{\"id\":\"drilling\",\"concept\":\"Drilling perforations\"},{\"id\":\"holes\",\"concept\":\"Holes\"},{\"id\":\"handles\",\"concept\":\"Gardening tool handles\"},{\"id\":\"insertion\",\"concept\":\"Insertion of handles into holes\"},{\"id\":\"upright\",\"concept\":\"Upright tool posture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"cavities\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"drilling\",\"relation\":\"AFFORDS\"},{\"source\":\"drilling\",\"target\":\"holes\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cavities\",\"target\":\"insertion\",\"relation\":\"AFFORDS\"},{\"source\":\"holes\",\"target\":\"insertion\",\"relation\":\"AFFORDS\"},{\"source\":\"handles\",\"target\":\"insertion\",\"relation\":\"MODIFIES\"},{\"source\":\"insertion\",\"target\":\"upright\",\"relation\":\"RESULTS_IN\"},{\"source\":\"upright\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

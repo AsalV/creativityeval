@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_25_20261207-043351.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paintbrush and tool holder",
+      "explanation": "Attach a magnetic strip securely to the wall of a workshop, studio, or easel area to create a simple and accessible holder for small metal-handled supplies. Metal tools such as palette knives, tweezers, scissors, and other lightweight metal items can be placed directly against the strip, where the magnet will hold them in position. This provides a convenient way to keep frequently used tools together, visible, and within easy reach while painting or working.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Paintbrush and tool holder\"},\n    {\"id\": \"magnetic_strip\", \"concept\": \"Magnetic strip\"},\n    {\"id\": \"attachment_to_wall\", \"concept\": \"Attachment to wall\"},\n    {\"id\": \"holding_metal_items\", \"concept\": \"Holding metal items\"},\n    {\"id\": \"magnetic_force\", \"concept\": \"Magnetic force\"},\n    {\"id\": \"metal_handled_supplies\", \"concept\": \"Metal handled supplies\"},\n    {\"id\": \"organization\", \"concept\": \"Organization of tools\"},\n    {\"id\": \"visibility\", \"concept\": \"Visibility of tools\"},\n    {\"id\": \"accessibility\", \"concept\": \"Accessibility of tools\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_strip\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetic_strip\", \"target\": \"attachment_to_wall\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment_to_wall\", \"target\": \"holding_metal_items\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_metal_items\", \"target\": \"magnetic_force\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetic_force\", \"target\": \"metal_handled_supplies\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"metal_handled_supplies\", \"target\": \"organization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"organization\", \"target\": \"visibility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visibility\", \"target\": \"accessibility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"accessibility\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

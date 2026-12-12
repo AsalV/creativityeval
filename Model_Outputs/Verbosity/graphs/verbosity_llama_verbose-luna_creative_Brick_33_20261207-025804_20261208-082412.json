@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_33_20261207-025804.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pest control weight",
+      "explanation": "A brick can serve as a simple pest-control weight by being placed on or attached to a trap or other deterrent intended for pests such as rodents or snakes. Its weight helps keep the device firmly positioned, reducing the likelihood that it will be shifted, knocked over, or moved from its intended location. This allows the trap or deterrent to remain in place and continue functioning as intended.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"being_placed\", \"concept\": \"Being placed\"},\n    {\"id\": \"firm_position\", \"concept\": \"Firm position\"},\n    {\"id\": \"not_moving\", \"concept\": \"Not moving\"},\n    {\"id\": \"trap_functioning\", \"concept\": \"Trap functioning\"},\n    {\"id\": \"use\", \"concept\": \"Pest control weight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"being_placed\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"being_placed\", \"target\": \"firm_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"firm_position\", \"target\": \"not_moving\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"not_moving\", \"target\": \"trap_functioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"trap_functioning\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

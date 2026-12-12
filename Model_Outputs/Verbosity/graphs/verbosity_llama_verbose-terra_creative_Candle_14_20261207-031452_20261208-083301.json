@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_14_20261207-031452.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Waterproofing shoelaces",
+      "explanation": "Begin with clean, dry shoelaces and use a cooled candle to rub wax evenly along their full length. Apply the wax by moving the candle back and forth over the laces so that a light coating is transferred onto the outer fibers. Once wax has been applied, gently flex the shoelaces or warm them slightly to help the wax settle into and coat the fibers more thoroughly. This wax coating can help the shoelaces repel water.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Waterproofing shoelaces\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"coating\", \"concept\": \"Wax coating on shoelaces\"},\n    {\"id\": \"repelling water\", \"concept\": \"Repelling water\"},\n    {\"id\": \"rubbing\", \"concept\": \"Rubbing candle on shoelaces\"},\n    {\"id\": \"transferring wax\", \"concept\": \"Transferring wax to shoelaces\"},\n    {\"id\": \"flexing or warming\", \"concept\": \"Flexing or warming shoelaces\"},\n    {\"id\": \"settling wax\", \"concept\": \"Settling wax into fibers\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"rubbing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rubbing\", \"target\": \"transferring wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"transferring wax\", \"target\": \"coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"coating\", \"target\": \"repelling water\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"flexing or warming\", \"target\": \"settling wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"settling wax\", \"target\": \"coating\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"repelling water\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

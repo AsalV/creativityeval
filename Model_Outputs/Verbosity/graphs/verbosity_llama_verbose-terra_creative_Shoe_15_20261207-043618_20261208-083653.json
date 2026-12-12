@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_15_20261207-043618.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "Place the shoe at one end of a row of books so that it acts as a support and helps prevent the books from leaning over or falling sideways. The shoe should be positioned firmly against the outermost book, with its weight and shape providing a barrier that keeps the rest of the row upright. A boot or a sturdy sneaker is especially useful for this purpose, since its more substantial construction can offer greater stability than a lighter or softer shoe.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"weight\", \"concept\": \"weight\"},\n    {\"id\": \"shape\", \"concept\": \"shape\"},\n    {\"id\": \"barrier\", \"concept\": \"barrier\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"use\", \"concept\": \"Bookend\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"barrier\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"shape\", \"target\": \"barrier\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"barrier\", \"target\": \"support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stability\", \"target\": \"support\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

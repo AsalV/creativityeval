@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_09_20261207-030302.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted storage pocket",
+      "explanation": "A shoe can be repurposed as a simple wall-mounted storage pocket by hanging it from a wall, hook, or pegboard using its heel or laces. Once secured in place, the shoe’s interior forms a convenient open compartment for holding small tools, gloves, accessories, or other similarly sized items. This arrangement keeps those items gathered in one accessible location while making use of the shoe’s existing shape and built-in opening as a practical storage space.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"wall-mounted storage pocket\"},{\"id\":\"heel\",\"concept\":\"heel\"},{\"id\":\"laces\",\"concept\":\"laces\"},{\"id\":\"interior\",\"concept\":\"interior cavity\"},{\"id\":\"opening\",\"concept\":\"built-in opening\"},{\"id\":\"shape\",\"concept\":\"existing shape\"},{\"id\":\"hanging\",\"concept\":\"hanging from a wall, hook, or pegboard\"},{\"id\":\"secured\",\"concept\":\"secured wall-mounted position\"},{\"id\":\"compartment\",\"concept\":\"open compartment\"},{\"id\":\"holding\",\"concept\":\"holding small items\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"laces\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heel\",\"target\":\"hanging\",\"relation\":\"AFFORDS\"},{\"source\":\"laces\",\"target\":\"hanging\",\"relation\":\"AFFORDS\"},{\"source\":\"hanging\",\"target\":\"secured\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"interior\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"opening\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"shape\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"interior\",\"target\":\"compartment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"opening\",\"target\":\"compartment\",\"relation\":\"MODIFIES\"},{\"source\":\"shape\",\"target\":\"compartment\",\"relation\":\"MODIFIES\"},{\"source\":\"compartment\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"secured\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"holding\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

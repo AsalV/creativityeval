@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_09_20261207-030025.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary tool holder",
+      "explanation": "Mount a magnet on a workshop wall or under a shelf to hold metal tools such as wrenches, scissors, or screwdrivers within easy reach.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Temporary tool holder\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal objects\"},\n    {\"id\": \"mounted\", \"concept\": \"Mounted on a surface\"},\n    {\"id\": \"holds_tools\", \"concept\": \"Holds metal tools\"},\n    {\"id\": \"tools_within_reach\", \"concept\": \"Tools are within easy reach\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"holds_tools\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"mounted\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"mounted\", \"target\": \"tools_within_reach\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holds_tools\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

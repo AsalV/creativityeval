@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_31_20261207-043409.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic spice strips",
+      "explanation": "A magnet can be used as part of a convenient spice storage system by attaching it to a metal strip designed to hold spice containers. The magnetic connection allows the strip and its containers to be secured to a nearby metal surface, such as one located close to the cooking area. This keeps the spices attached in an accessible location, making them easy to reach while preparing food.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic spice strips\"},\n    {\"id\": \"attracts metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"magnetic connection\", \"concept\": \"Magnetic connection\"},\n    {\"id\": \"attaches to metal surface\", \"concept\": \"Attaches to metal surface\"},\n    {\"id\": \"spices secured\", \"concept\": \"Spices secured\"},\n    {\"id\": \"accessible location\", \"concept\": \"Accessible location\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts metal\", \"target\": \"magnetic connection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetic connection\", \"target\": \"attaches to metal surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attaches to metal surface\", \"target\": \"spices secured\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"spices secured\", \"target\": \"accessible location\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"accessible location\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

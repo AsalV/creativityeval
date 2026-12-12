@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_19_20261207-043334.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Homemade magnetic stirrer",
+      "explanation": "A simple homemade magnetic stirrer can be made by placing a small magnet with a protective coating inside a container that is safe for contact with liquids. A second magnet is positioned underneath the container and then rotated. As the magnet below turns, it produces a changing magnetic field that acts on the magnet inside the container. The internal magnet follows this rotating magnetic field by spinning in place, and its motion circulates and stirs the liquid in the container.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Homemade magnetic stirrer\"},\n    {\"id\": \"protective_coating\", \"concept\": \"Protective coating\"},\n    {\"id\": \"container\", \"concept\": \"Container safe for liquids\"},\n    {\"id\": \"second_magnet\", \"concept\": \"Second magnet\"},\n    {\"id\": \"rotating_magnet\", \"concept\": \"Rotating motion\"},\n    {\"id\": \"changing_magnetic_field\", \"concept\": \"Changing magnetic field\"},\n    {\"id\": \"internal_magnet_motion\", \"concept\": \"Spinning in place\"},\n    {\"id\": \"liquid_circulation\", \"concept\": \"Liquid circulation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"protective_coating\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"protective_coating\", \"target\": \"container\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"container\", \"target\": \"second_magnet\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"second_magnet\", \"target\": \"rotating_magnet\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rotating_magnet\", \"target\": \"changing_magnetic_field\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"changing_magnetic_field\", \"target\": \"internal_magnet_motion\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"changing_magnetic_field\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"internal_magnet_motion\", \"target\": \"liquid_circulation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"liquid_circulation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

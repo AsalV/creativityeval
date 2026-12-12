@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_29_20261207-030354.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pencil Holder",
+      "explanation": "A shoe can be repurposed as a quirky and unconventional pencil holder for a desk. By simply placing pens, pencils, or markers inside the shoe, it becomes a container for keeping these writing tools together in one convenient place.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Pencil Holder\"},\n    {\"id\": \"container_property\", \"concept\": \"Container\"},\n    {\"id\": \"holding_pencils\", \"concept\": \"Holding Pencils\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"container_property\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"container_property\", \"target\": \"holding_pencils\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_pencils\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

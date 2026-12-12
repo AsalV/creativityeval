@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_27_20261207-030346.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pet Toy",
+      "explanation": "A clean old shoe can be used as a supervised chew or scent toy for some pets, especially when filled with a pet-safe treat or cloth.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Pet Toy\"},\n    {\"id\": \"old\", \"concept\": \"Age\"},\n    {\"id\": \"clean\", \"concept\": \"Cleanliness\"},\n    {\"id\": \"fillable\", \"concept\": \"Cavity\"},\n    {\"id\": \"filled\", \"concept\": \"Containing Treats\"},\n    {\"id\": \"supervised chew\", \"concept\": \"Chew Action\"},\n    {\"id\": \"scent toy\", \"concept\": \"Scent Release\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"old\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"clean\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"fillable\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"fillable\", \"target\": \"filled\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"filled\", \"target\": \"supervised chew\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"scent toy\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"supervised chew\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"scent toy\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

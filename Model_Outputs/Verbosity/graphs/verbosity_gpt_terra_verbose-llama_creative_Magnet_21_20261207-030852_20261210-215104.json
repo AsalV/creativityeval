@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Magnet_21_20261207-030852.json",
+  "object": "Magnet",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Retrieve objects from tight spaces",
+      "explanation": "By affixing a magnet to the extremity of a suitably rigid or flexible appendage, such as a stick, a length of string, or a pliable wire, one can effectively extend the magnet's reach and thereby facilitate the retrieval of metallic objects that have become lodged in inaccessible or confined areas, including, but not limited to, the narrow passages of drains, the slender interstices between adjacent surfaces, or the obscured recesses situated behind bulky items of furniture, thereby allowing for the recovery of items such as screws, keys, or other metal objects that might otherwise remain irretrievably lost.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Retrieve objects from tight spaces\"},{\"id\":\"attach\",\"concept\":\"affixing magnet to appendage extremity\"},{\"id\":\"appendage\",\"concept\":\"rigid or flexible appendage\"},{\"id\":\"reach\",\"concept\":\"extended magnet reach\"},{\"id\":\"metal\",\"concept\":\"magnetic attraction to metallic objects\"},{\"id\":\"confined\",\"concept\":\"metallic objects lodged in confined areas\"},{\"id\":\"recovery\",\"concept\":\"recovery of metallic objects\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"attach\",\"relation\":\"AFFORDS\"},{\"source\":\"appendage\",\"target\":\"attach\",\"relation\":\"AFFORDS\"},{\"source\":\"attach\",\"target\":\"reach\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"metal\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"reach\",\"target\":\"recovery\",\"relation\":\"AFFORDS\"},{\"source\":\"metal\",\"target\":\"recovery\",\"relation\":\"AFFORDS\"},{\"source\":\"confined\",\"target\":\"recovery\",\"relation\":\"AFFORDS\"},{\"source\":\"recovery\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

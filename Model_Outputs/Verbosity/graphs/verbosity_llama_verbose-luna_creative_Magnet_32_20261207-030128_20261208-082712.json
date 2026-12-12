@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_32_20261207-030128.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic whiteboard",
+      "explanation": "A metal sheet can be adapted into a makeshift whiteboard by covering or attaching a white surface to it. Once the white surface is in place, the sheet can serve as a space for writing, while magnets can be placed on the surface to hold notes, reminders, or other small papers securely against it.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic whiteboard\"},\n    {\"id\": \"metal_sheet\", \"concept\": \"Metal sheet\"},\n    {\"id\": \"white_surface\", \"concept\": \"White surface\"},\n    {\"id\": \"magnetic_property\", \"concept\": \"Magnetic property\"},\n    {\"id\": \"attracting_force\", \"concept\": \"Attracting force\"},\n    {\"id\": \"holding_papers\", \"concept\": \"Holding papers\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_property\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_property\", \"target\": \"attracting_force\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attracting_force\", \"target\": \"holding_papers\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_sheet\", \"target\": \"white_surface\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"holding_papers\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"white_surface\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

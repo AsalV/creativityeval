@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_12_20261207-030036.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Lost-item finder",
+      "explanation": "Tie a strong magnet securely to the end of a string, or fasten it to a telescoping handle so that it can reach areas that are difficult to access directly. Move the magnet slowly and methodically across surfaces or through spaces where small steel objects—such as screws, needles, or keys—may have fallen. As the magnet passes near these objects, its attraction can help locate them and, when possible, pick them up.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Lost-item finder\"},\n    {\"id\": \"attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"movement\", \"concept\": \"Movement across surfaces\"},\n    {\"id\": \"reach\", \"concept\": \"Extended reach\"},\n    {\"id\": \"location\", \"concept\": \"Location of steel objects\"},\n    {\"id\": \"retrieval\", \"concept\": \"Retrieval of steel objects\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attraction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attraction\", \"target\": \"location\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"movement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"movement\", \"target\": \"location\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"reach\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"reach\", \"target\": \"movement\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"location\", \"target\": \"retrieval\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"retrieval\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

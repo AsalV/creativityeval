@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_12_20261207-030036.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Lost-item finder",
+      "explanation": "Tie a strong magnet securely to the end of a string, or fasten it to a telescoping handle so that it can reach areas that are difficult to access directly. Move the magnet slowly and methodically across surfaces or through spaces where small steel objects—such as screws, needles, or keys—may have fallen. As the magnet passes near these objects, its attraction can help locate them and, when possible, pick them up.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Locate and pick up lost steel objects\"},{\"id\":\"magnetic_attraction\",\"concept\":\"Magnetic attraction\"},{\"id\":\"string_attachment\",\"concept\":\"Secure attachment to a string\"},{\"id\":\"handle_attachment\",\"concept\":\"Attachment to a telescoping handle\"},{\"id\":\"extended_reach\",\"concept\":\"Extended reach\"},{\"id\":\"difficult_access\",\"concept\":\"Access to difficult-to-access areas\"},{\"id\":\"surface_space_movement\",\"concept\":\"Movement across surfaces and through spaces\"},{\"id\":\"object_proximity\",\"concept\":\"Proximity to steel objects\"},{\"id\":\"steel_attraction\",\"concept\":\"Attraction of steel objects\"},{\"id\":\"object_movement\",\"concept\":\"Movement of steel objects toward the magnet\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_attraction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"string_attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"handle_attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"string_attachment\",\"target\":\"extended_reach\",\"relation\":\"RESULTS_IN\"},{\"source\":\"handle_attachment\",\"target\":\"extended_reach\",\"relation\":\"RESULTS_IN\"},{\"source\":\"extended_reach\",\"target\":\"difficult_access\",\"relation\":\"AFFORDS\"},{\"source\":\"difficult_access\",\"target\":\"surface_space_movement\",\"relation\":\"AFFORDS\"},{\"source\":\"surface_space_movement\",\"target\":\"object_proximity\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnetic_attraction\",\"target\":\"steel_attraction\",\"relation\":\"AFFORDS\"},{\"source\":\"object_proximity\",\"target\":\"steel_attraction\",\"relation\":\"AFFORDS\"},{\"source\":\"steel_attraction\",\"target\":\"object_movement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"object_movement\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

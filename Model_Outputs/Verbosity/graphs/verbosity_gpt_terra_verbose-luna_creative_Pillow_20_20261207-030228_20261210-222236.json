@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_20_20261207-030228.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Indoor fort building block",
+      "explanation": "Pillows can serve as versatile building materials for an indoor fort or play area. They may be arranged along the sides to create soft walls, placed across the top to help form a cushioned roof, and spread along the floor to provide comfortable padding. In this way, pillows can help define the fort’s structure while also making the space softer and more comfortable for play.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Indoor fort building block\"},{\"id\":\"arrange_sides\",\"concept\":\"arranging along sides\"},{\"id\":\"soft_walls\",\"concept\":\"soft walls\"},{\"id\":\"place_top\",\"concept\":\"placing across top\"},{\"id\":\"cushioned_roof\",\"concept\":\"cushioned roof\"},{\"id\":\"spread_floor\",\"concept\":\"spreading along floor\"},{\"id\":\"floor_padding\",\"concept\":\"floor padding\"},{\"id\":\"fort_structure\",\"concept\":\"defined fort structure\"},{\"id\":\"softer_space\",\"concept\":\"softer play space\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange_sides\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange_sides\",\"target\":\"soft_walls\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"place_top\",\"relation\":\"AFFORDS\"},{\"source\":\"place_top\",\"target\":\"cushioned_roof\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"spread_floor\",\"relation\":\"AFFORDS\"},{\"source\":\"spread_floor\",\"target\":\"floor_padding\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soft_walls\",\"target\":\"fort_structure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cushioned_roof\",\"target\":\"fort_structure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"fort_structure\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"floor_padding\",\"target\":\"softer_space\",\"relation\":\"RESULTS_IN\"},{\"source\":\"softer_space\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

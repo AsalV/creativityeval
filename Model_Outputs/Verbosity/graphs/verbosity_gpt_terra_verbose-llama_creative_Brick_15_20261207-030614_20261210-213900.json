@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_15_20261207-030614.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden doorstop",
+      "explanation": "By positioning the brick in a strategic location adjacent to the gate or shed door, one can effectively utilize its substantial mass to maintain the door in a stationary position, thereby preventing it from swinging freely in the wind or, conversely, holding it in a fixed open position to facilitate unobstructed access to the garden or shed, as the case may be.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Garden doorstop\"},{\"id\":\"mass\",\"concept\":\"substantial mass\"},{\"id\":\"positioning\",\"concept\":\"positioning adjacent to a gate or shed door\"},{\"id\":\"adjacency\",\"concept\":\"adjacent location\"},{\"id\":\"stationary\",\"concept\":\"maintaining a door in a stationary position\"},{\"id\":\"prevent_swinging\",\"concept\":\"preventing a door from swinging freely in the wind\"},{\"id\":\"fixed_open\",\"concept\":\"holding a door in a fixed open position\"},{\"id\":\"access\",\"concept\":\"unobstructed access to a garden or shed\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"positioning\",\"relation\":\"AFFORDS\"},{\"source\":\"positioning\",\"target\":\"adjacency\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mass\",\"target\":\"stationary\",\"relation\":\"AFFORDS\"},{\"source\":\"adjacency\",\"target\":\"stationary\",\"relation\":\"AFFORDS\"},{\"source\":\"stationary\",\"target\":\"prevent_swinging\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stationary\",\"target\":\"fixed_open\",\"relation\":\"RESULTS_IN\"},{\"source\":\"fixed_open\",\"target\":\"access\",\"relation\":\"RESULTS_IN\"},{\"source\":\"prevent_swinging\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"access\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

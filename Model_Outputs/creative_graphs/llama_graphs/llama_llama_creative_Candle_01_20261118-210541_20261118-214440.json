@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_creative_Candle_01_20261118-210541.json",
+  "object": "Candle",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pest Control",
+      "explanation": "The smoke and heat from a candle can be used to deter pests like mosquitoes and moths, helping to keep them away from a particular area.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"smoke\", \"concept\": \"Smoke\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"deter_pests\", \"concept\": \"Deter Pests\"},\n    {\"id\": \"use\", \"concept\": \"Pest Control\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"smoke\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smoke\", \"target\": \"deter_pests\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"heat\", \"target\": \"deter_pests\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"deter_pests\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Air Purifier",
+      "explanation": "Some candles, especially those made from certain types of wax like beeswax, can release negative ions when burned, which can help purify the air by attracting and trapping pollutants.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"burning\", \"concept\": \"Burning\"},\n    {\"id\": \"negative_ions\", \"concept\": \"Release of negative ions\"},\n    {\"id\": \"attracting_pollutants\", \"concept\": \"Attracting pollutants\"},\n    {\"id\": \"trapping_pollutants\", \"concept\": \"Trapping pollutants\"},\n    {\"id\": \"air_purification\", \"concept\": \"Air purification\"},\n    {\"id\": \"use\", \"concept\": \"Air Purifier\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"burning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"burning\", \"target\": \"negative_ions\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"negative_ions\", \"target\": \"attracting_pollutants\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attracting_pollutants\", \"target\": \"trapping_pollutants\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"trapping_pollutants\", \"target\": \"air_purification\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"air_purification\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Mold Test",
+      "explanation": "By placing a candle in a room and observing the soot patterns on a piece of aluminum foil or a white surface nearby, one can potentially identify air circulation patterns and areas where mold might be growing.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Mold Test\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"soot\", \"concept\": \"Soot\"},\n    {\"id\": \"air_circulation\", \"concept\": \"Air Circulation\"},\n    {\"id\": \"soot_patterns\", \"concept\": \"Soot Patterns\"},\n    {\"id\": \"observation\", \"concept\": \"Observation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"soot\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soot\", \"target\": \"soot_patterns\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"air_circulation\", \"target\": \"soot_patterns\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"soot_patterns\", \"target\": \"observation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"observation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Height Measurement",
+      "explanation": "A candle can be marked with measurements and burned at a consistent rate to measure the passage of time or used as a makeshift ruler if the length is known.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"length\", \"concept\": \"Length\"},\n    {\"id\": \"markings\", \"concept\": \"Measurement Markings\"},\n    {\"id\": \"ruler\", \"concept\": \"Ruler Functionality\"},\n    {\"id\": \"use\", \"concept\": \"Height Measurement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"length\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"markings\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"length\", \"target\": \"ruler\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"markings\", \"target\": \"ruler\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"ruler\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency Signal",
+      "explanation": "A candle can be used as a signal for help in emergency situations, especially at night or in low-visibility conditions, as the flame can be seen from a distance.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"visibility\", \"concept\": \"Visibility at a distance\"},\n    {\"id\": \"use\", \"concept\": \"Emergency Signal\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flame\", \"target\": \"visibility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visibility\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant Care",
+      "explanation": "The heat from a candle can be used to warm plants in cold conditions or to help germinate seeds by maintaining a warm environment.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"warm environment\", \"concept\": \"Warm Environment\"},\n    {\"id\": \"germination\", \"concept\": \"Seed Germination\"},\n    {\"id\": \"use\", \"concept\": \"Plant Care\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"warm environment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"warm environment\", \"target\": \"germination\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"germination\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Melting Wax for Crafts",
+      "explanation": "The wax from a candle can be melted down and reused for various craft projects, such as making new candles, wax sculptures, or other decorative items.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"reuse\", \"concept\": \"Reuse\"},\n    {\"id\": \"crafts\", \"concept\": \"Crafts\"},\n    {\"id\": \"use\", \"concept\": \"Melting Wax for Crafts\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"reuse\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reuse\", \"target\": \"crafts\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"crafts\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sealing Letters",
+      "explanation": "Melted wax from a candle can be used to seal envelopes or letters, providing a traditional and decorative method of authentication or tamper-evidence.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax_melting\", \"concept\": \"Wax Melting\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted Wax\"},\n    {\"id\": \"sealing_envelope\", \"concept\": \"Sealing Envelope\"},\n    {\"id\": \"use\", \"concept\": \"Sealing Letters\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax_melting\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax_melting\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"sealing_envelope\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sealing_envelope\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wax for Ski or Snowboard",
+      "explanation": "The wax from certain types of candles can be melted and applied to skis or snowboards to improve their glide and performance on snow.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"application\", \"concept\": \"Application to skis or snowboards\"},\n    {\"id\": \"improved_glide\", \"concept\": \"Improved glide\"},\n    {\"id\": \"use\", \"concept\": \"Wax for Ski or Snowboard\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"application\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"application\", \"target\": \"improved_glide\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"improved_glide\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fire Starter",
+      "explanation": "A candle can be used as a reliable fire starter for campfires, fireplaces, or other situations where a flame is needed, as it provides a consistent and controlled source of ignition.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Fire Starter\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"consistency\", \"concept\": \"Consistent Flame\"},\n    {\"id\": \"control\", \"concept\": \"Controlled Flame\"},\n    {\"id\": \"ignition\", \"concept\": \"Ignition\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flame\", \"target\": \"consistency\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flame\", \"target\": \"control\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"consistency\", \"target\": \"ignition\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"control\", \"target\": \"ignition\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"ignition\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

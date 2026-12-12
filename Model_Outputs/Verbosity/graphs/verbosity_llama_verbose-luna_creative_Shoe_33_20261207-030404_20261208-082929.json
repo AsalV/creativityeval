@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_33_20261207-030404.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wind Chime",
+      "explanation": "A shoe can be repurposed as a simple wind chime by placing metal washers, keys, or other objects capable of making noise inside it. Once the shoe has been filled with these items, it can be hung from a tree or another suitable structure, allowing it to serve as a suspended arrangement of sound-producing objects.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Wind Chime\"},\n    {\"id\": \"noise_making_objects\", \"concept\": \"Objects capable of making noise\"},\n    {\"id\": \"filled_shoe\", \"concept\": \"Shoe filled with objects\"},\n    {\"id\": \"suspended_arrangement\", \"concept\": \"Shoe suspended from a structure\"},\n    {\"id\": \"contains_noise_objects\", \"concept\": \"Contains noise-making objects\"},\n    {\"id\": \"being_hung\", \"concept\": \"Being hung from a structure\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"filled_shoe\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"filled_shoe\", \"target\": \"contains_noise_objects\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"contains_noise_objects\", \"target\": \"being_hung\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"being_hung\", \"target\": \"suspended_arrangement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"suspended_arrangement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"being_hung\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"noise_making_objects\", \"target\": \"contains_noise_objects\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

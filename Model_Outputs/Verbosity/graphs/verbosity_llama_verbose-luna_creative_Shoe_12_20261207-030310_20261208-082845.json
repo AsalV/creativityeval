@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_12_20261207-030310.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "Place the shoe directly in front of the door so that it rests against the door and helps keep it propped open. For this purpose, a heavier shoe works best, as its greater weight helps hold the door in the open position.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"position\", \"concept\": \"Position in front of door\"},\n    {\"id\": \"resting\", \"concept\": \"Resting against door\"},\n    {\"id\": \"door_open\", \"concept\": \"Door propped open\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"door_open\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"position\", \"target\": \"resting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"resting\", \"target\": \"door_open\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"door_open\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

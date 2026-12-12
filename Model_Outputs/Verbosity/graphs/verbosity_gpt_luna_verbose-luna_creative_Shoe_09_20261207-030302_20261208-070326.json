@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_09_20261207-030302.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted storage pocket",
+      "explanation": "A shoe can be repurposed as a simple wall-mounted storage pocket by hanging it from a wall, hook, or pegboard using its heel or laces. Once secured in place, the shoe’s interior forms a convenient open compartment for holding small tools, gloves, accessories, or other similarly sized items. This arrangement keeps those items gathered in one accessible location while making use of the shoe’s existing shape and built-in opening as a practical storage space.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Wall-mounted storage pocket\"},{\"id\":\"heel\",\"concept\":\"Heel\"},{\"id\":\"laces\",\"concept\":\"Laces\"},{\"id\":\"interior\",\"concept\":\"Interior\"},{\"id\":\"opening\",\"concept\":\"Built-in opening\"},{\"id\":\"hanging\",\"concept\":\"Hanging from a wall, hook, or pegboard\"},{\"id\":\"secured_position\",\"concept\":\"Secured wall-mounted position\"},{\"id\":\"open_compartment\",\"concept\":\"Open compartment\"},{\"id\":\"holding_items\",\"concept\":\"Holding similarly sized items\"},{\"id\":\"gathered_location\",\"concept\":\"Gathered item location\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"laces\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"interior\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"opening\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heel\",\"target\":\"hanging\",\"relation\":\"AFFORDS\"},{\"source\":\"laces\",\"target\":\"hanging\",\"relation\":\"AFFORDS\"},{\"source\":\"hanging\",\"target\":\"secured_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"secured_position\",\"target\":\"interior\",\"relation\":\"MODIFIES\"},{\"source\":\"interior\",\"target\":\"open_compartment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"open_compartment\",\"target\":\"holding_items\",\"relation\":\"AFFORDS\"},{\"source\":\"opening\",\"target\":\"holding_items\",\"relation\":\"AFFORDS\"},{\"source\":\"holding_items\",\"target\":\"gathered_location\",\"relation\":\"RESULTS_IN\"},{\"source\":\"gathered_location\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

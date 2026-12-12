@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_03_20261207-030245.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bird feeder",
+      "explanation": "Attach a shoe securely to a tree or post, fill it with birdseed, and let its cavity hold the food.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Bird feeder\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to tree or post\"},\n    {\"id\": \"cavity\", \"concept\": \"Cavity\"},\n    {\"id\": \"holding seed\", \"concept\": \"Holding birdseed\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attachment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attachment\", \"target\": \"holding seed\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"cavity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cavity\", \"target\": \"holding seed\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding seed\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

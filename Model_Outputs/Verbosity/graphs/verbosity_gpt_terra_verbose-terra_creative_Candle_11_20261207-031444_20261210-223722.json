@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_11_20261207-031444.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency light",
+      "explanation": "During a power outage, a candle can be used as a source of temporary emergency lighting. Place the candle securely in a stable holder that is designed to withstand heat, helping it remain upright while it burns and providing illumination until other lighting is available.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"candle\"},{\"id\":\"use\",\"concept\":\"emergency light\"},{\"id\":\"holder\",\"concept\":\"stable holder\"},{\"id\":\"heat_resistance\",\"concept\":\"heat resistance\"},{\"id\":\"upright_position\",\"concept\":\"upright position\"},{\"id\":\"burning\",\"concept\":\"burning\"},{\"id\":\"illumination\",\"concept\":\"illumination\"},{\"id\":\"temporary_duration\",\"concept\":\"temporary duration\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"burning\",\"relation\":\"AFFORDS\"},{\"source\":\"holder\",\"target\":\"heat_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"holder\",\"target\":\"upright_position\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"upright_position\",\"relation\":\"MODIFIES\"},{\"source\":\"burning\",\"target\":\"illumination\",\"relation\":\"RESULTS_IN\"},{\"source\":\"illumination\",\"target\":\"temporary_duration\",\"relation\":\"MODIFIES\"},{\"source\":\"temporary_duration\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_36_20261207-043718.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Theatrical Prop",
+      "explanation": "A shoe can serve as a useful theatrical prop in a performance in several straightforward or imaginative ways. It may simply be worn by an actor as part of a character’s costume, helping to present that character as intended within the scene. Alternatively, the shoe can be incorporated directly into the action of the performance, where its presence, handling, or placement contributes creatively to what happens onstage.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Theatrical Prop\"},\n    {\"id\": \"worn_by_actor\", \"concept\": \"Worn by Actor\"},\n    {\"id\": \"part_of_costume\", \"concept\": \"Part of Costume\"},\n    {\"id\": \"character_presentation\", \"concept\": \"Character Presentation\"},\n    {\"id\": \"incorporated_into_action\", \"concept\": \"Incorporated into Action\"},\n    {\"id\": \"presence_onstage\", \"concept\": \"Presence on Stage\"},\n    {\"id\": \"handling_onstage\", \"concept\": \"Handling on Stage\"},\n    {\"id\": \"placement_onstage\", \"concept\": \"Placement on Stage\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"worn_by_actor\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"worn_by_actor\", \"target\": \"part_of_costume\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"part_of_costume\", \"target\": \"character_presentation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"character_presentation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"incorporated_into_action\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"incorporated_into_action\", \"target\": \"presence_onstage\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"incorporated_into_action\", \"target\": \"handling_onstage\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"incorporated_into_action\", \"target\": \"placement_onstage\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"presence_onstage\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"handling_onstage\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement_onstage\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

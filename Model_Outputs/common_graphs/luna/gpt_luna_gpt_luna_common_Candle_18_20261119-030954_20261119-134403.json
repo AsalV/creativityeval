@@ -1,0 +1,57 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Candle_18_20261119-030954.json",
+  "object": "Candle",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Providing light",
+      "explanation": "A candle's wick draws melted wax upward, where the wax vaporizes and burns, producing a visible flame that illuminates nearby areas.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"n1\",\"concept\":\"wick\"},{\"id\":\"n2\",\"concept\":\"drawing melted wax upward\"},{\"id\":\"n3\",\"concept\":\"wax vaporization\"},{\"id\":\"n4\",\"concept\":\"wax burning\"},{\"id\":\"n5\",\"concept\":\"visible flame\"},{\"id\":\"n6\",\"concept\":\"illuminating nearby areas\"},{\"id\":\"use\",\"concept\":\"Providing light\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Creating ambiance",
+      "explanation": "The warm, flickering light from a candle can make a room feel more relaxing, intimate, or festive.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"warm_light\",\"concept\":\"Warm light\"},{\"id\":\"flickering_light\",\"concept\":\"Flickering light\"},{\"id\":\"use\",\"concept\":\"Creating ambiance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"warm_light\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"flickering_light\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"warm_light\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"flickering_light\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Adding fragrance",
+      "explanation": "Scented candles contain fragrance oils that are released into the air as the wax is warmed and melted by the flame.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Adding fragrance\"},{\"id\":\"n1\",\"concept\":\"Fragrance oil content\"},{\"id\":\"n2\",\"concept\":\"Flame\"},{\"id\":\"n3\",\"concept\":\"Wax warming\"},{\"id\":\"n4\",\"concept\":\"Wax melting\"},{\"id\":\"n5\",\"concept\":\"Fragrance oils released into air\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Celebrating events",
+      "explanation": "Candles are placed on birthday cakes, religious objects, and ceremonial displays to mark special occasions or express symbolic meanings.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Celebrating events\"},{\"id\":\"n1\",\"concept\":\"Placement on birthday cakes\"},{\"id\":\"n2\",\"concept\":\"Placement on religious objects\"},{\"id\":\"n3\",\"concept\":\"Placement in ceremonial displays\"},{\"id\":\"n4\",\"concept\":\"Marking special occasions\"},{\"id\":\"n5\",\"concept\":\"Expressing symbolic meanings\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency lighting",
+      "explanation": "During a power outage, a candle can provide temporary illumination without requiring electricity or batteries.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"p1\",\"concept\":\"Produces light\"},{\"id\":\"p2\",\"concept\":\"Does not require electricity\"},{\"id\":\"p3\",\"concept\":\"Does not require batteries\"},{\"id\":\"a1\",\"concept\":\"Provides temporary illumination\"},{\"id\":\"use\",\"concept\":\"Emergency lighting\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p3\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Religious or spiritual practice",
+      "explanation": "Candles are often lit during prayers, rituals, vigils, and meditation as symbols of hope, devotion, remembrance, or spiritual presence.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"n1\",\"concept\":\"Being lit\"},{\"id\":\"n2\",\"concept\":\"Visible light emission\"},{\"id\":\"use\",\"concept\":\"Religious or spiritual practice\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decoration",
+      "explanation": "Candles in different shapes, colors, and holders can be used as decorative elements in homes, restaurants, events, and holiday displays.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Decoration\"},{\"id\":\"shape_variation\",\"concept\":\"Different shapes\"},{\"id\":\"color_variation\",\"concept\":\"Different colors\"},{\"id\":\"holder_placement\",\"concept\":\"Placement in holders\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"shape_variation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"color_variation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"holder_placement\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"shape_variation\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"color_variation\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"holder_placement\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Insect deterrence",
+      "explanation": "Some candles contain substances such as citronella that release scents intended to discourage certain insects from approaching.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"p1\",\"concept\":\"Citronella content\"},{\"id\":\"a1\",\"concept\":\"Release citronella scent\"},{\"id\":\"s1\",\"concept\":\"Citronella scent\"},{\"id\":\"a2\",\"concept\":\"Discourage insect approach\"},{\"id\":\"use\",\"concept\":\"Insect deterrence\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

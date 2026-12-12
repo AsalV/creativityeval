@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_20_20261207-043633.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency hammer",
+      "explanation": "A shoe with a sufficiently firm, solid heel can serve as a makeshift tool for light hammering in situations where no actual hammer is available. By holding the shoe securely and using the heel as the striking surface, it may be possible to tap small stakes into place, help loosen objects that are only lightly stuck, or carry out other gentle tasks that require a modest amount of impact. This use is best suited to careful, controlled tapping rather than forceful striking, since the shoe is not designed to replace a proper hammer.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Emergency hammer\"},{\"id\":\"heel\",\"concept\":\"heel\"},{\"id\":\"firmness\",\"concept\":\"firmness\"},{\"id\":\"solidity\",\"concept\":\"solidity\"},{\"id\":\"secure_holding\",\"concept\":\"holding the shoe securely\"},{\"id\":\"heel_striking_surface\",\"concept\":\"using the heel as a striking surface\"},{\"id\":\"controlled_tapping\",\"concept\":\"controlled tapping\"},{\"id\":\"modest_impact\",\"concept\":\"modest impact\"},{\"id\":\"stake_placement\",\"concept\":\"tapping small stakes into place\"},{\"id\":\"loosening\",\"concept\":\"loosening lightly stuck objects\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heel\",\"target\":\"firmness\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heel\",\"target\":\"solidity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"secure_holding\",\"relation\":\"AFFORDS\"},{\"source\":\"secure_holding\",\"target\":\"heel_striking_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"firmness\",\"target\":\"heel_striking_surface\",\"relation\":\"AFFORDS\"},{\"source\":\"solidity\",\"target\":\"heel_striking_surface\",\"relation\":\"AFFORDS\"},{\"source\":\"heel_striking_surface\",\"target\":\"controlled_tapping\",\"relation\":\"AFFORDS\"},{\"source\":\"controlled_tapping\",\"target\":\"modest_impact\",\"relation\":\"RESULTS_IN\"},{\"source\":\"modest_impact\",\"target\":\"stake_placement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"modest_impact\",\"target\":\"loosening\",\"relation\":\"RESULTS_IN\"},{\"source\":\"controlled_tapping\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

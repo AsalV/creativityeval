@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_40_20261207-030008.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Furniture polish",
+      "explanation": "Candle wax can be melted and then applied to wooden furniture as a polishing and protective treatment. Once used in this way, the wax helps leave the wood’s surface feeling smooth while also giving it a glossy finish.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"applied_wax\", \"concept\": \"Applied wax\"},\n    {\"id\": \"smooth_surface\", \"concept\": \"Smooth surface\"},\n    {\"id\": \"glossy_finish\", \"concept\": \"Glossy finish\"},\n    {\"id\": \"use\", \"concept\": \"Furniture polish\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"applied_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"applied_wax\", \"target\": \"smooth_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"applied_wax\", \"target\": \"glossy_finish\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smooth_surface\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"glossy_finish\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

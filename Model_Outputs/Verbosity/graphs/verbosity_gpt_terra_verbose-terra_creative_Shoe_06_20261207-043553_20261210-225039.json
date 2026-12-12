@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_06_20261207-043553.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Improvised phone stand",
+      "explanation": "A shoe can be used as a simple improvised stand for holding a phone upright while you view the screen without needing to keep it in your hand. To do this, lean the phone against the heel portion of the shoe, using the raised back of the heel as support. Alternatively, place the phone partly inside the shoe’s opening and position it at an angle so that the shoe helps keep it propped up. In either arrangement, the shoe provides a basic hands-free viewing position for the phone.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"improvised phone stand\"},{\"id\":\"heel\",\"concept\":\"heel portion\"},{\"id\":\"raised_heel_back\",\"concept\":\"raised back of heel\"},{\"id\":\"phone_against_heel\",\"concept\":\"phone leaning against heel\"},{\"id\":\"shoe_opening\",\"concept\":\"shoe opening\"},{\"id\":\"phone_in_opening\",\"concept\":\"phone partly inside shoe opening\"},{\"id\":\"phone_angle\",\"concept\":\"phone positioned at an angle\"},{\"id\":\"phone_propped\",\"concept\":\"phone propped upright\"},{\"id\":\"hands_free_viewing\",\"concept\":\"hands-free phone viewing position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heel\",\"target\":\"raised_heel_back\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"raised_heel_back\",\"target\":\"phone_against_heel\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"shoe_opening\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"shoe_opening\",\"target\":\"phone_in_opening\",\"relation\":\"AFFORDS\"},{\"source\":\"phone_in_opening\",\"target\":\"phone_angle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"phone_against_heel\",\"target\":\"phone_propped\",\"relation\":\"RESULTS_IN\"},{\"source\":\"phone_angle\",\"target\":\"phone_propped\",\"relation\":\"RESULTS_IN\"},{\"source\":\"phone_propped\",\"target\":\"hands_free_viewing\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hands_free_viewing\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

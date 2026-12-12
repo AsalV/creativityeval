@@ -1,0 +1,63 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Brick_12_20261119-030041.json",
+  "object": "Brick",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building walls",
+      "explanation": "Bricks are stacked in overlapping courses and joined with mortar, creating strong, durable walls that support loads or enclose spaces.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Building walls\"},{\"id\":\"n1\",\"concept\":\"stacking bricks\"},{\"id\":\"n2\",\"concept\":\"overlapping courses\"},{\"id\":\"n3\",\"concept\":\"joining bricks with mortar\"},{\"id\":\"n4\",\"concept\":\"mortar-bonded courses\"},{\"id\":\"n5\",\"concept\":\"wall structure\"},{\"id\":\"n6\",\"concept\":\"structural strength\"},{\"id\":\"n7\",\"concept\":\"durability\"},{\"id\":\"n8\",\"concept\":\"supporting loads\"},{\"id\":\"n9\",\"concept\":\"enclosing spaces\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n5\",\"target\":\"n7\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n5\",\"target\":\"n8\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n9\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving paths and patios",
+      "explanation": "Bricks are laid on a compacted base in patterns such as herringbone or running bond, forming a stable surface for walking and outdoor activities.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"base\",\"concept\":\"Compacted base\"},{\"id\":\"laying\",\"concept\":\"Laying bricks on a compacted base\"},{\"id\":\"pattern\",\"concept\":\"Herringbone or running bond pattern\"},{\"id\":\"surface\",\"concept\":\"Stable surface\"},{\"id\":\"use\",\"concept\":\"Paving paths and patios\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"laying\",\"relation\":\"AFFORDS\"},{\"source\":\"laying\",\"target\":\"base\",\"relation\":\"MODIFIES\"},{\"source\":\"laying\",\"target\":\"pattern\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pattern\",\"target\":\"surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"surface\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Constructing fireplaces and chimneys",
+      "explanation": "Fire-rated bricks resist high temperatures, while mortar holds them together and the structure directs smoke and combustion gases safely outside.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Constructing fireplaces and chimneys\"},{\"id\":\"n1\",\"concept\":\"Fire-rated\"},{\"id\":\"n2\",\"concept\":\"Resistance to high temperatures\"},{\"id\":\"n3\",\"concept\":\"Mortar\"},{\"id\":\"n4\",\"concept\":\"Holding bricks together\"},{\"id\":\"n5\",\"concept\":\"Structure\"},{\"id\":\"n6\",\"concept\":\"Directing smoke and combustion gases outside\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Building foundations",
+      "explanation": "Bricks can be arranged in thick, reinforced courses to distribute the weight of a structure into the ground.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"n1\",\"concept\":\"arrangement in thick reinforced courses\"},{\"id\":\"n2\",\"concept\":\"distribution of structural weight into the ground\"},{\"id\":\"use\",\"concept\":\"Building foundations\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Creating retaining walls",
+      "explanation": "Bricks are stacked to hold back soil, with the wall's weight, shape, and drainage features resisting the pressure of the soil.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Creating retaining walls\"},{\"id\":\"n1\",\"concept\":\"Stacking bricks\"},{\"id\":\"n2\",\"concept\":\"Retaining wall\"},{\"id\":\"n3\",\"concept\":\"Wall weight\"},{\"id\":\"n4\",\"concept\":\"Wall shape\"},{\"id\":\"n5\",\"concept\":\"Drainage features\"},{\"id\":\"n6\",\"concept\":\"Soil pressure\"},{\"id\":\"n7\",\"concept\":\"Resisting soil pressure\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n5\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n3\",\"target\":\"n7\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n7\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n7\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"MODIFIES\"},{\"source\":\"n7\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative architectural features",
+      "explanation": "Bricks can be arranged in contrasting colors, textures, and patterns to create facades, arches, borders, and other visual details.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Decorative architectural features\"},{\"id\":\"color_contrast\",\"concept\":\"Contrasting colors\"},{\"id\":\"texture_contrast\",\"concept\":\"Contrasting textures\"},{\"id\":\"pattern_variation\",\"concept\":\"Contrasting patterns\"},{\"id\":\"arrangement\",\"concept\":\"Brick arrangement\"},{\"id\":\"facades\",\"concept\":\"Facades\"},{\"id\":\"arches\",\"concept\":\"Arches\"},{\"id\":\"borders\",\"concept\":\"Borders\"},{\"id\":\"visual_details\",\"concept\":\"Visual details\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"color_contrast\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"texture_contrast\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"pattern_variation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"color_contrast\",\"target\":\"arrangement\",\"relation\":\"AFFORDS\"},{\"source\":\"texture_contrast\",\"target\":\"arrangement\",\"relation\":\"AFFORDS\"},{\"source\":\"pattern_variation\",\"target\":\"arrangement\",\"relation\":\"AFFORDS\"},{\"source\":\"arrangement\",\"target\":\"facades\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arrangement\",\"target\":\"arches\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arrangement\",\"target\":\"borders\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arrangement\",\"target\":\"visual_details\",\"relation\":\"RESULTS_IN\"},{\"source\":\"facades\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"arches\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"borders\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"visual_details\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Thermal mass in buildings",
+      "explanation": "Brick absorbs heat during the day and releases it slowly as temperatures fall, helping moderate indoor temperature changes.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"n1\",\"concept\":\"absorbs heat\"},{\"id\":\"n2\",\"concept\":\"heat stored in brick\"},{\"id\":\"n3\",\"concept\":\"releases heat slowly\"},{\"id\":\"use\",\"concept\":\"moderate indoor temperature changes\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary weight or ballast",
+      "explanation": "A brick's mass can hold down objects such as tarps, signs, or outdoor furniture and help prevent them from moving.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Temporary weight or ballast\"},{\"id\":\"mass\",\"concept\":\"Mass\"},{\"id\":\"hold_down\",\"concept\":\"Holding down objects\"},{\"id\":\"prevent_movement\",\"concept\":\"Preventing object movement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"mass\",\"target\":\"hold_down\",\"relation\":\"AFFORDS\"},{\"source\":\"hold_down\",\"target\":\"prevent_movement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"prevent_movement\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop or bookend",
+      "explanation": "Its heavy, compact form resists movement, allowing it to keep a door open or support books upright.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"property1\",\"concept\":\"heavy form\"},{\"id\":\"property2\",\"concept\":\"compact form\"},{\"id\":\"action1\",\"concept\":\"resists movement\"},{\"id\":\"function1\",\"concept\":\"keeps a door open\"},{\"id\":\"function2\",\"concept\":\"supports books upright\"},{\"id\":\"use\",\"concept\":\"Doorstop or bookend\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"property1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"property2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"property1\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"property2\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"function1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"action1\",\"target\":\"function2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"function1\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"function2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

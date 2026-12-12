@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_21_20261207-025916.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Scented room freshener",
+      "explanation": "A scented candle can be warmed or burned to release fragrance into a room. For safety, use only as intended and never leave a burning candle unattended.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"fragrance_release\", \"concept\": \"Fragrance release\"},\n    {\"id\": \"wax_warming\", \"concept\": \"Wax warming\"},\n    {\"id\": \"burning\", \"concept\": \"Burning\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"scented_wax\", \"concept\": \"Scented wax\"},\n    {\"id\": \"use\", \"concept\": \"Scented room freshener\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"scented_wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"scented_wax\", \"target\": \"fragrance_release\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"burning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"burning\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"fragrance_release\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"wax_warming\", \"target\": \"fragrance_release\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"fragrance_release\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

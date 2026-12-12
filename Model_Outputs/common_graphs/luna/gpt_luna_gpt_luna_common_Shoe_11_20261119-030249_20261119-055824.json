@@ -1,0 +1,51 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Shoe_11_20261119-030249.json",
+  "object": "Shoe",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Protecting the feet",
+      "explanation": "A shoe covers the feet and helps shield them from sharp objects, rough surfaces, heat, cold, and other hazards.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"p1\",\"concept\":\"Foot-covering geometry\"},{\"id\":\"a1\",\"concept\":\"Covering the feet\"},{\"id\":\"a2\",\"concept\":\"Shielding the feet from sharp objects, rough surfaces, heat, cold, and other hazards\"},{\"id\":\"use\",\"concept\":\"Protecting the feet\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Providing comfort while walking",
+      "explanation": "Cushioning, padding, and supportive insoles reduce pressure and impact on the feet during standing and movement.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Providing comfort while walking\"},{\"id\":\"cushioning\",\"concept\":\"Cushioning\"},{\"id\":\"padding\",\"concept\":\"Padding\"},{\"id\":\"insole_support\",\"concept\":\"Insole support\"},{\"id\":\"pressure_reduction\",\"concept\":\"Reducing pressure on the feet\"},{\"id\":\"impact_reduction\",\"concept\":\"Reducing impact on the feet\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"cushioning\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"padding\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"insole_support\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"cushioning\",\"target\":\"pressure_reduction\",\"relation\":\"AFFORDS\"},{\"source\":\"cushioning\",\"target\":\"impact_reduction\",\"relation\":\"AFFORDS\"},{\"source\":\"padding\",\"target\":\"pressure_reduction\",\"relation\":\"AFFORDS\"},{\"source\":\"padding\",\"target\":\"impact_reduction\",\"relation\":\"AFFORDS\"},{\"source\":\"insole_support\",\"target\":\"pressure_reduction\",\"relation\":\"AFFORDS\"},{\"source\":\"pressure_reduction\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"impact_reduction\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Improving traction",
+      "explanation": "The outsole has patterns and materials that grip the ground, helping prevent slipping on various surfaces.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Improving traction\"},{\"id\":\"n1\",\"concept\":\"Outsole patterns\"},{\"id\":\"n2\",\"concept\":\"Gripping materials\"},{\"id\":\"n3\",\"concept\":\"Grip surfaces\"},{\"id\":\"n4\",\"concept\":\"Prevent slipping\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Supporting the feet and ankles",
+      "explanation": "A shoe can stabilize the foot, distribute weight, and help maintain alignment while walking, running, or standing.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Supporting the feet and ankles\"},{\"id\":\"action1\",\"concept\":\"Stabilizing the foot\"},{\"id\":\"action2\",\"concept\":\"Distributing weight\"},{\"id\":\"action3\",\"concept\":\"Maintaining alignment\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"action2\",\"relation\":\"AFFORDS\"},{\"source\":\"action2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"action3\",\"relation\":\"AFFORDS\"},{\"source\":\"action3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Enhancing athletic performance",
+      "explanation": "Specialized athletic shoes are designed with features such as lightweight materials, shock absorption, and sport-specific traction to support particular activities.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Enhancing athletic performance\"},{\"id\":\"p1\",\"concept\":\"Low mass\"},{\"id\":\"p2\",\"concept\":\"Shock absorption\"},{\"id\":\"p3\",\"concept\":\"Sport-specific traction\"},{\"id\":\"a1\",\"concept\":\"Supporting particular athletic activities\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p3\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Protecting against weather",
+      "explanation": "Water-resistant, insulated, or breathable materials help keep feet dry, warm, or cool in different weather conditions.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Protecting against weather\"},{\"id\":\"water_resistance\",\"concept\":\"Water resistance\"},{\"id\":\"thermal_insulation\",\"concept\":\"Thermal insulation\"},{\"id\":\"breathability\",\"concept\":\"Breathability\"},{\"id\":\"dry_feet\",\"concept\":\"Dry feet\"},{\"id\":\"warm_feet\",\"concept\":\"Warm feet\"},{\"id\":\"cool_feet\",\"concept\":\"Cool feet\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"water_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"water_resistance\",\"target\":\"dry_feet\",\"relation\":\"AFFORDS\"},{\"source\":\"dry_feet\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"thermal_insulation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"thermal_insulation\",\"target\":\"warm_feet\",\"relation\":\"AFFORDS\"},{\"source\":\"warm_feet\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"breathability\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"breathability\",\"target\":\"cool_feet\",\"relation\":\"AFFORDS\"},{\"source\":\"cool_feet\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Completing an outfit",
+      "explanation": "Shoes contribute to a person's appearance by adding color, style, and formality to clothing.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Completing an outfit\"},{\"id\":\"color\",\"concept\":\"Color\"},{\"id\":\"style\",\"concept\":\"Style\"},{\"id\":\"formality\",\"concept\":\"Formality\"},{\"id\":\"add_color\",\"concept\":\"Adding color\"},{\"id\":\"add_style\",\"concept\":\"Adding style\"},{\"id\":\"add_formality\",\"concept\":\"Adding formality\"},{\"id\":\"appearance\",\"concept\":\"Visual appearance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"color\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"style\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"formality\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"color\",\"target\":\"add_color\",\"relation\":\"AFFORDS\"},{\"source\":\"style\",\"target\":\"add_style\",\"relation\":\"AFFORDS\"},{\"source\":\"formality\",\"target\":\"add_formality\",\"relation\":\"AFFORDS\"},{\"source\":\"add_color\",\"target\":\"appearance\",\"relation\":\"RESULTS_IN\"},{\"source\":\"add_style\",\"target\":\"appearance\",\"relation\":\"RESULTS_IN\"},{\"source\":\"add_formality\",\"target\":\"appearance\",\"relation\":\"RESULTS_IN\"},{\"source\":\"appearance\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

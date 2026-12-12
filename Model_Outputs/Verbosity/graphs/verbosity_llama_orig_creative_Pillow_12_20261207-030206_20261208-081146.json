@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_12_20261207-030206.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Moving fragile objects",
+      "explanation": "Wrap delicate items in the pillow or place pillows around them inside a box to provide padding and reduce the risk of damage.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Moving fragile objects\"},\n    {\"id\": \"softness\", \"concept\": \"Softness\"},\n    {\"id\": \"padding\", \"concept\": \"Padding\"},\n    {\"id\": \"protection\", \"concept\": \"Protection\"},\n    {\"id\": \"damage_reduction\", \"concept\": \"Damage reduction\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"padding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"padding\", \"target\": \"protection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"protection\", \"target\": \"damage_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"damage_reduction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

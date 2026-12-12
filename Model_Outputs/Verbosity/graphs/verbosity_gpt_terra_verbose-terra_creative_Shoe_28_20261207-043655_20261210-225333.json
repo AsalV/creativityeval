@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_28_20261207-043655.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Water Scoop",
+      "explanation": "A waterproof shoe or boot can be used as a makeshift scoop for moving small amounts of water. By dipping the shoe into a puddle, bucket, or shallow flooded area and then lifting it carefully, the inside of the footwear can hold water long enough to carry it elsewhere. Repeating this process allows water to be transferred from one location to another, which may be useful for gradually clearing a small puddle or removing water from a limited flooded space.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Water Scoop\"},{\"id\":\"waterproof\",\"concept\":\"waterproof material\"},{\"id\":\"inside\",\"concept\":\"interior cavity\"},{\"id\":\"dipping\",\"concept\":\"dipping into water\"},{\"id\":\"water_holding\",\"concept\":\"water held inside footwear\"},{\"id\":\"lifting\",\"concept\":\"lifting footwear\"},{\"id\":\"carrying\",\"concept\":\"carrying water\"},{\"id\":\"repeating\",\"concept\":\"repeating water transfer\"},{\"id\":\"transferred_water\",\"concept\":\"water transferred between locations\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"waterproof\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"inside\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"waterproof\",\"target\":\"dipping\",\"relation\":\"AFFORDS\"},{\"source\":\"inside\",\"target\":\"water_holding\",\"relation\":\"AFFORDS\"},{\"source\":\"dipping\",\"target\":\"water_holding\",\"relation\":\"RESULTS_IN\"},{\"source\":\"water_holding\",\"target\":\"lifting\",\"relation\":\"AFFORDS\"},{\"source\":\"lifting\",\"target\":\"carrying\",\"relation\":\"RESULTS_IN\"},{\"source\":\"carrying\",\"target\":\"repeating\",\"relation\":\"AFFORDS\"},{\"source\":\"repeating\",\"target\":\"transferred_water\",\"relation\":\"RESULTS_IN\"},{\"source\":\"transferred_water\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

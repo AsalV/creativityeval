@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_16_20261207-043621.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Shoe-shaped door decoration",
+      "explanation": "Transform the shoe into an unusual door decoration by embellishing it with paint, fabric, or materials that suit a particular season. For example, its surface can be painted in decorative colors or patterns, covered with fabric accents, or dressed with seasonal items to give it a more festive appearance. Once decorated, hang the shoe on a door so that it functions as a quirky alternative to a traditional wreath or as a playful decorative sign.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"door decoration\"},\n    {\"id\": \"surface\", \"concept\": \"surface\"},\n    {\"id\": \"paint\", \"concept\": \"paint\"},\n    {\"id\": \"fabric\", \"concept\": \"fabric\"},\n    {\"id\": \"seasonal_items\", \"concept\": \"seasonal items\"},\n    {\"id\": \"decorative_appearance\", \"concept\": \"decorative appearance\"},\n    {\"id\": \"hanging\", \"concept\": \"hanging\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"surface\", \"target\": \"paint\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"surface\", \"target\": \"fabric\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"surface\", \"target\": \"seasonal_items\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"paint\", \"target\": \"decorative_appearance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fabric\", \"target\": \"decorative_appearance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"seasonal_items\", \"target\": \"decorative_appearance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"hanging\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"decorative_appearance\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hanging\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

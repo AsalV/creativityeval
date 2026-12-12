@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_22_20261207-031043.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Makeshift Scoop",
+      "explanation": "In situations where a more conventional receptacle is not readily available, a shoe, provided it has been thoroughly cleaned and is free from any residual debris or contaminants, can be repurposed as a makeshift scoop, thereby facilitating the collection and relocation of various loose materials, including, but not limited to, granular substances like sand, desiccated foliage such as dry leaves, the nutritional sustenance of domesticated animals, namely pet food, or diminutive playthings, often referred to as small toys.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"clean\", \"concept\": \"Cleanliness\"},\n    {\"id\": \"emptiness\", \"concept\": \"Emptiness\"},\n    {\"id\": \"containment\", \"concept\": \"Containment\"},\n    {\"id\": \"collection\", \"concept\": \"Collection\"},\n    {\"id\": \"relocation\", \"concept\": \"Relocation\"},\n    {\"id\": \"use\", \"concept\": \"Makeshift Scoop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"clean\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"emptiness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"clean\", \"target\": \"containment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"emptiness\", \"target\": \"containment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"containment\", \"target\": \"collection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"collection\", \"target\": \"relocation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"relocation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

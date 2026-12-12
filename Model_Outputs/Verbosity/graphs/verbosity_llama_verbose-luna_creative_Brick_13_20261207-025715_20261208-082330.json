@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_13_20261207-025715.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden tool holder",
+      "explanation": "A brick can be used as a simple garden tool holder by drilling holes into it or making use of holes that are already present. The handles of small garden tools can then be placed upright in these openings, allowing the tools to remain together in one organized location near the area where the gardening work is being done.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Garden tool holder\"},\n    {\"id\": \"holes\", \"concept\": \"Holes\"},\n    {\"id\": \"tool handles\", \"concept\": \"Tool handles\"},\n    {\"id\": \"tools being held\", \"concept\": \"Tools being held\"},\n    {\"id\": \"tools being organized\", \"concept\": \"Tools being organized\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"holes\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"holes\", \"target\": \"tool handles\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"tool handles\", \"target\": \"tools being held\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tools being held\", \"target\": \"tools being organized\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tools being organized\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

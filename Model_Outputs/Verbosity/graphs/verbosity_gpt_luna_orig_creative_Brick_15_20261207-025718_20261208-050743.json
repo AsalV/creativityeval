@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Brick_15_20261207-025718.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden doorstop",
+      "explanation": "Set the brick against a gate or shed door to hold it open or keep it from moving in the wind.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"positioned_against_door\",\"concept\":\"brick positioned against a gate or shed door\"},{\"id\":\"door_held_open\",\"concept\":\"door held open\"},{\"id\":\"door_movement_prevented\",\"concept\":\"door movement prevented\"},{\"id\":\"use\",\"concept\":\"hold a door open or keep it from moving in the wind\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"positioned_against_door\",\"relation\":\"AFFORDS\"},{\"source\":\"positioned_against_door\",\"target\":\"door_held_open\",\"relation\":\"RESULTS_IN\"},{\"source\":\"positioned_against_door\",\"target\":\"door_movement_prevented\",\"relation\":\"RESULTS_IN\"},{\"source\":\"door_held_open\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"door_movement_prevented\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

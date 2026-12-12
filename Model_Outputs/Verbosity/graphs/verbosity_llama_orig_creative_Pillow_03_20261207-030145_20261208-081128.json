@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_03_20261207-030145.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Door draft blocker",
+      "explanation": "Position a long pillow or body pillow along the bottom of a door to help reduce drafts, dust, and outside noise.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Door draft blocker\"},\n    {\"id\": \"long shape\", \"concept\": \"long shape\"},\n    {\"id\": \"positioned at door bottom\", \"concept\": \"positioned at door bottom\"},\n    {\"id\": \"blocking drafts\", \"concept\": \"blocking drafts\"},\n    {\"id\": \"reducing dust entry\", \"concept\": \"reducing dust entry\"},\n    {\"id\": \"reducing outside noise\", \"concept\": \"reducing outside noise\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"long shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"long shape\", \"target\": \"positioned at door bottom\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"positioned at door bottom\", \"target\": \"blocking drafts\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioned at door bottom\", \"target\": \"reducing dust entry\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioned at door bottom\", \"target\": \"reducing outside noise\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"blocking drafts\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"reducing dust entry\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"reducing outside noise\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

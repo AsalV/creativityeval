@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_02_20261207-030145.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Knee support during exercise",
+      "explanation": "Place the pillow beneath your knees while performing floor exercises, stretching routines, or yoga poses. It provides a cushioned surface between your knees and the floor, helping to soften contact, cushion the joints, and reduce the amount of pressure placed on the knees during these activities.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Knee support during exercise\"},\n    {\"id\": \"placement\", \"concept\": \"Placed beneath knees\"},\n    {\"id\": \"cushioned_surface\", \"concept\": \"Cushioned surface\"},\n    {\"id\": \"softened_contact\", \"concept\": \"Softened contact\"},\n    {\"id\": \"cushioned_joints\", \"concept\": \"Cushioned joints\"},\n    {\"id\": \"reduced_pressure\", \"concept\": \"Reduced pressure\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement\", \"target\": \"cushioned_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cushioned_surface\", \"target\": \"softened_contact\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"softened_contact\", \"target\": \"cushioned_joints\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cushioned_joints\", \"target\": \"reduced_pressure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_pressure\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

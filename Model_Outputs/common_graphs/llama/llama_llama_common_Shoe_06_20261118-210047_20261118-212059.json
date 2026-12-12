@@ -1,0 +1,45 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Shoe_06_20261118-210047.json",
+  "object": "Shoe",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Protecting feet",
+      "explanation": "A shoe protects the feet from rough or sharp objects on the ground, such as rocks or glass, by providing a barrier between the foot and the ground.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Protecting feet\"},\n    {\"id\": \"barrier\", \"concept\": \"Barrier\"},\n    {\"id\": \"between foot and ground\", \"concept\": \"Positioned between foot and ground\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"barrier\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"barrier\", \"target\": \"between foot and ground\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"between foot and ground\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Providing traction",
+      "explanation": "The soles of shoes are designed to provide traction on various surfaces, such as rubber for grip on smooth floors or lugs for grip on rough terrain, preventing slipping and falling.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Providing traction\"},\n    {\"id\": \"Soles\", \"concept\": \"Soles\"},\n    {\"id\": \"Rubber\", \"concept\": \"Rubber\"},\n    {\"id\": \"Lugs\", \"concept\": \"Lugs\"},\n    {\"id\": \"Grip on smooth floors\", \"concept\": \"Grip on smooth floors\"},\n    {\"id\": \"Grip on rough terrain\", \"concept\": \"Grip on rough terrain\"},\n    {\"id\": \"Preventing slipping\", \"concept\": \"Preventing slipping\"},\n    {\"id\": \"Preventing falling\", \"concept\": \"Preventing falling\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"Soles\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"Soles\", \"target\": \"Rubber\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"Soles\", \"target\": \"Lugs\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"Rubber\", \"target\": \"Grip on smooth floors\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"Lugs\", \"target\": \"Grip on rough terrain\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"Grip on smooth floors\", \"target\": \"Preventing slipping\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"Grip on rough terrain\", \"target\": \"Preventing slipping\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"Preventing slipping\", \"target\": \"Preventing falling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"Preventing falling\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Supporting feet",
+      "explanation": "Shoes provide arch support and cushioning to reduce the impact of each step on the feet, helping to prevent strain and discomfort.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"arch_support\", \"concept\": \"arch support\"},\n    {\"id\": \"cushioning\", \"concept\": \"cushioning\"},\n    {\"id\": \"reduce_impact\", \"concept\": \"reduce impact\"},\n    {\"id\": \"prevent_strain\", \"concept\": \"prevent strain\"},\n    {\"id\": \"use\", \"concept\": \"Supporting feet\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arch_support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"reduce_impact\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduce_impact\", \"target\": \"prevent_strain\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"arch_support\", \"target\": \"prevent_strain\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevent_strain\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Making a fashion statement",
+      "explanation": "Shoes come in a wide range of styles, colors, and designs, allowing wearers to express their personal style and complement their outfits.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Making a fashion statement\"},\n    {\"id\": \"style\", \"concept\": \"style\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"design\", \"concept\": \"design\"},\n    {\"id\": \"expression\", \"concept\": \"express personal style\"},\n    {\"id\": \"complement\", \"concept\": \"complement outfits\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"design\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"style\", \"target\": \"expression\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"color\", \"target\": \"expression\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"design\", \"target\": \"expression\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"expression\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"expression\", \"target\": \"complement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"complement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Enhancing athletic performance",
+      "explanation": "Specialized shoes, such as running or basketball shoes, are designed to provide support, stability, and traction for specific sports and activities, helping athletes perform at their best.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"traction\", \"concept\": \"traction\"},\n    {\"id\": \"use\", \"concept\": \"Enhancing athletic performance\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"traction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"traction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Signaling occupation or status",
+      "explanation": "Certain types of shoes, such as work boots or high heels, can signal a person's occupation or social status, conveying information about their profession or position.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"type\", \"concept\": \"type\"},\n    {\"id\": \"work boots\", \"concept\": \"work boots\"},\n    {\"id\": \"high heels\", \"concept\": \"high heels\"},\n    {\"id\": \"signal\", \"concept\": \"signal\"},\n    {\"id\": \"occupation\", \"concept\": \"occupation\"},\n    {\"id\": \"social status\", \"concept\": \"social status\"},\n    {\"id\": \"conveying information\", \"concept\": \"conveying information\"},\n    {\"id\": \"profession\", \"concept\": \"profession\"},\n    {\"id\": \"position\", \"concept\": \"position\"},\n    {\"id\": \"use\", \"concept\": \"Signaling occupation or status\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"type\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"type\", \"target\": \"work boots\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"type\", \"target\": \"high heels\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"work boots\", \"target\": \"signal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"high heels\", \"target\": \"signal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"signal\", \"target\": \"occupation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"signal\", \"target\": \"social status\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"occupation\", \"target\": \"conveying information\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"social status\", \"target\": \"conveying information\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"conveying information\", \"target\": \"profession\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"conveying information\", \"target\": \"position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"profession\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"position\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

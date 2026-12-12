@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_07_20261207-031432.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden label preservative",
+      "explanation": "To help paper or wooden plant labels last longer outdoors, melt a candle and carefully dip the labels into the melted wax. Once removed, allow the wax coating to cool and harden completely. The hardened layer of wax forms a protective coating around the label material, helping shield it from exposure to rain and moisture in the soil.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Garden label preservative\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"wax_coating\", \"concept\": \"Wax coating\"},\n    {\"id\": \"hardened_wax\", \"concept\": \"Hardened wax\"},\n    {\"id\": \"protective_coating\", \"concept\": \"Protective coating\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"dipping\", \"concept\": \"Dipping\"},\n    {\"id\": \"cooling\", \"concept\": \"Cooling\"},\n    {\"id\": \"hardening\", \"concept\": \"Hardening\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"melting\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"melting\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"dipping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"dipping\", \"target\": \"wax_coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_coating\", \"target\": \"cooling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cooling\", \"target\": \"hardening\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hardening\", \"target\": \"hardened_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hardened_wax\", \"target\": \"protective_coating\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"protective_coating\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Spoon_03_20261118-210132.json",
+  "object": "Spoon",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating soups and cereals",
+      "explanation": "The spoon is used to scoop up liquids or soft foods from a bowl and bring them to the mouth, allowing for easy consumption.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"curved_shape\", \"concept\": \"Curved Shape\"},\n    {\"id\": \"scooping_action\", \"concept\": \"Scooping Action\"},\n    {\"id\": \"holding_liquids\", \"concept\": \"Holding Liquids\"},\n    {\"id\": \"bringing_to_mouth\", \"concept\": \"Bringing to Mouth\"},\n    {\"id\": \"easy_consumption\", \"concept\": \"Easy Consumption\"},\n    {\"id\": \"use\", \"concept\": \"Eating Soups and Cereals\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"curved_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curved_shape\", \"target\": \"scooping_action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping_action\", \"target\": \"holding_liquids\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_liquids\", \"target\": \"bringing_to_mouth\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"bringing_to_mouth\", \"target\": \"easy_consumption\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"easy_consumption\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring mixtures",
+      "explanation": "The spoon is inserted into the mixture and moved in a circular or back-and-forth motion, helping to combine ingredients and distribute flavors or textures evenly.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"insertion\", \"concept\": \"Insertion into mixture\"},\n    {\"id\": \"motion\", \"concept\": \"Circular or back-and-forth motion\"},\n    {\"id\": \"combination\", \"concept\": \"Combination of ingredients\"},\n    {\"id\": \"distribution\", \"concept\": \"Even distribution of flavors or textures\"},\n    {\"id\": \"use\", \"concept\": \"Stirring mixtures\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"insertion\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"insertion\", \"target\": \"motion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"motion\", \"target\": \"combination\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"motion\", \"target\": \"distribution\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"combination\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"distribution\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "A spoon is used to scoop or pour ingredients into a measuring container, allowing for accurate measurement of the desired quantity.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Measuring ingredients\"},\n    {\"id\": \"volume\", \"concept\": \"Volume\"},\n    {\"id\": \"scooping\", \"concept\": \"Scooping\"},\n    {\"id\": \"pouring\", \"concept\": \"Pouring\"},\n    {\"id\": \"measurement\", \"concept\": \"Measurement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"scooping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"pouring\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping\", \"target\": \"measurement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pouring\", \"target\": \"measurement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"measurement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tasting food while cooking",
+      "explanation": "The spoon is used to sample a small amount of food, allowing the cook to assess the flavor, texture, and temperature of the dish and make adjustments as needed.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Tasting food while cooking\"},\n    {\"id\": \"sample_food\", \"concept\": \"Sampling a small amount of food\"},\n    {\"id\": \"assess_flavor\", \"concept\": \"Assessing flavor\"},\n    {\"id\": \"assess_texture\", \"concept\": \"Assessing texture\"},\n    {\"id\": \"assess_temperature\", \"concept\": \"Assessing temperature\"},\n    {\"id\": \"make_adjustments\", \"concept\": \"Making adjustments\"},\n    {\"id\": \"holds_contents\", \"concept\": \"Holding contents\"},\n    {\"id\": \"small_volume\", \"concept\": \"Small volume\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"holds_contents\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"holds_contents\", \"target\": \"sample_food\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sample_food\", \"target\": \"assess_flavor\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sample_food\", \"target\": \"assess_texture\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sample_food\", \"target\": \"assess_temperature\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"assess_flavor\", \"target\": \"make_adjustments\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"assess_texture\", \"target\": \"make_adjustments\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"assess_temperature\", \"target\": \"make_adjustments\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"small_volume\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"small_volume\", \"target\": \"sample_food\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"make_adjustments\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Feeding others",
+      "explanation": "A spoon is used to convey food from a container or plate to the mouth of another person, such as a child or someone who needs assistance with eating.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Feeding others\"},\n    {\"id\": \"container\", \"concept\": \"Container\"},\n    {\"id\": \"food\", \"concept\": \"Food\"},\n    {\"id\": \"plate\", \"concept\": \"Plate\"},\n    {\"id\": \"mouth\", \"concept\": \"Mouth\"},\n    {\"id\": \"holding_food\", \"concept\": \"Holding food\"},\n    {\"id\": \"conveying\", \"concept\": \"Conveying\"},\n    {\"id\": \"assistance\", \"concept\": \"Assistance with eating\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"holding_food\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"holding_food\", \"target\": \"conveying\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"conveying\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"conveying\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"container\", \"target\": \"conveying\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"plate\", \"target\": \"conveying\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"conveying\", \"target\": \"mouth\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"food\", \"target\": \"conveying\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"assistance\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Serving desserts",
+      "explanation": "A spoon is used to portion out and serve desserts such as ice cream, yogurt, or pudding, allowing for a neat and controlled serving.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Serving desserts\"},\n    {\"id\": \"portioning\", \"concept\": \"Portioning\"},\n    {\"id\": \"controlled serving\", \"concept\": \"Controlled serving\"},\n    {\"id\": \"shape\", \"concept\": \"Shape\"},\n    {\"id\": \"size\", \"concept\": \"Size\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"size\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"shape\", \"target\": \"portioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"size\", \"target\": \"portioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"portioning\", \"target\": \"controlled serving\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"controlled serving\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

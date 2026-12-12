@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Pillow_09_20261207-030935.json",
+  "object": "Pillow",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pet bed insert",
+      "explanation": "To repurpose a pillow as a comfortable resting place for a pet, one can simply position the pillow within a removable, washable encasement or a robust, enclosed container, thereby furnishing a plush and inviting surface upon which the animal can repose, the pillow's softness and loft providing a haven of relaxation for the pet as it rests within its newly designated sanctuary.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"softness\", \"concept\": \"softness\"},\n    {\"id\": \"loft\", \"concept\": \"loft\"},\n    {\"id\": \"encasement\", \"concept\": \"removable encasement\"},\n    {\"id\": \"container\", \"concept\": \"enclosed container\"},\n    {\"id\": \"plush surface\", \"concept\": \"plush surface\"},\n    {\"id\": \"resting\", \"concept\": \"resting\"},\n    {\"id\": \"use\", \"concept\": \"Pet bed insert\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"loft\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"resting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"loft\", \"target\": \"resting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"encasement\", \"target\": \"plush surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"container\", \"target\": \"plush surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"encasement\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"container\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"plush surface\", \"target\": \"resting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"resting\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

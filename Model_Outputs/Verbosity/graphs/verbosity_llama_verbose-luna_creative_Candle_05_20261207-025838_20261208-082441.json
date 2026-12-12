@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_05_20261207-025838.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY fire starter",
+      "explanation": "Melt the candle wax and use it to thoroughly soak materials such as cotton balls, shredded paper, or wood shavings. Once these materials have absorbed the wax, allow them to cool and harden completely. The hardened pieces can then be kept as compact fire starters, ready to use when starting a fire in a fireplace or outdoors.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"DIY fire starter\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"soaking\", \"concept\": \"Soaking\"},\n    {\"id\": \"absorption\", \"concept\": \"Absorption\"},\n    {\"id\": \"hardening\", \"concept\": \"Hardening\"},\n    {\"id\": \"fire_starting\", \"concept\": \"Fire starting\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melting\", \"target\": \"soaking\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soaking\", \"target\": \"absorption\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"absorption\", \"target\": \"hardening\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hardening\", \"target\": \"fire_starting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"fire_starting\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

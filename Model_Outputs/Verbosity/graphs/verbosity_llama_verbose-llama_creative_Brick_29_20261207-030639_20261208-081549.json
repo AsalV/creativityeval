@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_29_20261207-030639.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Campfire Cooking Support",
+      "explanation": "To utilize a brick as a support for campfire cooking, one must first carefully arrange a series of these sturdy, rectangular blocks in a deliberate configuration around the perimeter of the fire, thereby creating a stable foundation upon which a grill grate or cooking pan may be subsequently placed, elevated above the intense heat emanating from the flames, allowing for a more controlled and nuanced cooking experience.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"rectangular_shape\", \"concept\": \"rectangular shape\"},\n    {\"id\": \"sturdy\", \"concept\": \"sturdy\"},\n    {\"id\": \"configuration\", \"concept\": \"configuration around the perimeter of the fire\"},\n    {\"id\": \"stable_foundation\", \"concept\": \"stable foundation\"},\n    {\"id\": \"elevation\", \"concept\": \"elevation above the heat\"},\n    {\"id\": \"controlled_cooking\", \"concept\": \"controlled cooking experience\"},\n    {\"id\": \"use\", \"concept\": \"Campfire Cooking Support\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"rectangular_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"sturdy\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"rectangular_shape\", \"target\": \"configuration\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sturdy\", \"target\": \"configuration\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"configuration\", \"target\": \"stable_foundation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stable_foundation\", \"target\": \"elevation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"elevation\", \"target\": \"controlled_cooking\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"controlled_cooking\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

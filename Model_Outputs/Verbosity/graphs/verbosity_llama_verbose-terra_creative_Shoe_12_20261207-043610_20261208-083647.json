@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_12_20261207-043610.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "To use a shoe as a simple doorstop, place it on the floor directly in front of the door so that the door rests against it rather than closing completely. Position the shoe firmly enough that it helps keep the door propped open. A heavier shoe is generally more effective for this purpose, since its added weight can provide better resistance and make it less likely to move when the door presses against it.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"being_heavy\", \"concept\": \"Being heavy\"},\n    {\"id\": \"resistance\", \"concept\": \"Resistance\"},\n    {\"id\": \"staying_in_place\", \"concept\": \"Staying in place\"},\n    {\"id\": \"being_on_floor\", \"concept\": \"Being on floor\"},\n    {\"id\": \"door_resting\", \"concept\": \"Door resting against\"},\n    {\"id\": \"door_not_closing\", \"concept\": \"Door not closing\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"being_heavy\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"being_heavy\", \"target\": \"resistance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"resistance\", \"target\": \"staying_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"being_on_floor\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"being_on_floor\", \"target\": \"door_resting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"door_resting\", \"target\": \"door_not_closing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"staying_in_place\", \"target\": \"door_resting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"door_not_closing\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

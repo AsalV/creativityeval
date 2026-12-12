@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_24_20261207-043347.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Secret latch for a box",
+      "explanation": "Place a magnet on the inside of the small box’s lid and position a metal washer on the inside of the box base so that the two components align when the lid is closed. When the lid is brought down, the magnet’s attraction to the washer helps hold the box shut. Because both pieces are installed inside the box rather than on its exterior, the box can remain closed without requiring an obvious visible clasp or external latch.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Secret latch for a box\"},{\"id\":\"n1\",\"concept\":\"placement of magnet on the inside of the box lid\"},{\"id\":\"n2\",\"concept\":\"placement of metal washer on the inside of the box base\"},{\"id\":\"n3\",\"concept\":\"alignment of magnet and washer when the lid is closed\"},{\"id\":\"n4\",\"concept\":\"magnetic attraction to the metal washer\"},{\"id\":\"n5\",\"concept\":\"holding the box shut\"},{\"id\":\"n6\",\"concept\":\"internal installation of both components\"},{\"id\":\"n7\",\"concept\":\"absence of a visible exterior clasp\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n7\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n7\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_13_20261207-043612.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bird feeder",
+      "explanation": "Securely fasten the shoe to a tree trunk, fence post, or another stable outdoor surface so that it remains firmly in place. Once it is attached, pour birdseed into the shoe, using its opening and interior space as a small feeding area. Birds can then approach the shoe and eat the seed from the opening, allowing the shoe to serve as an improvised bird feeder.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Bird feeder\"},{\"id\":\"fasten\",\"concept\":\"fastening\"},{\"id\":\"stable_surface\",\"concept\":\"stable outdoor surface\"},{\"id\":\"attached\",\"concept\":\"attachment\"},{\"id\":\"fixed_position\",\"concept\":\"fixed position\"},{\"id\":\"opening\",\"concept\":\"opening\"},{\"id\":\"interior_space\",\"concept\":\"interior space\"},{\"id\":\"pour_seed\",\"concept\":\"pouring birdseed\"},{\"id\":\"seed_interior\",\"concept\":\"birdseed in interior space\"},{\"id\":\"feeding_area\",\"concept\":\"feeding area\"},{\"id\":\"bird_approach\",\"concept\":\"bird approach\"},{\"id\":\"seed_eating\",\"concept\":\"seed eating\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fasten\",\"relation\":\"AFFORDS\"},{\"source\":\"stable_surface\",\"target\":\"fasten\",\"relation\":\"AFFORDS\"},{\"source\":\"fasten\",\"target\":\"attached\",\"relation\":\"RESULTS_IN\"},{\"source\":\"attached\",\"target\":\"fixed_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"opening\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"interior_space\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"opening\",\"target\":\"pour_seed\",\"relation\":\"AFFORDS\"},{\"source\":\"interior_space\",\"target\":\"pour_seed\",\"relation\":\"AFFORDS\"},{\"source\":\"pour_seed\",\"target\":\"seed_interior\",\"relation\":\"RESULTS_IN\"},{\"source\":\"seed_interior\",\"target\":\"feeding_area\",\"relation\":\"RESULTS_IN\"},{\"source\":\"feeding_area\",\"target\":\"bird_approach\",\"relation\":\"AFFORDS\"},{\"source\":\"bird_approach\",\"target\":\"seed_eating\",\"relation\":\"AFFORDS\"},{\"source\":\"seed_eating\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

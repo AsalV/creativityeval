@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_19_20261207-030621.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Furniture leveler",
+      "explanation": "By situating a brick in a strategic position beneath a particular item of outdoor furniture that is either lower than desired or unevenly balanced, one can effectively elevate it to a more satisfactory height and concurrently stabilize it on a surface that is irregular or uneven, thereby ensuring a more stable and level configuration.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"uneven_surface\", \"concept\": \"uneven surface\"},\n    {\"id\": \"strategic_position\", \"concept\": \"strategic position\"},\n    {\"id\": \"elevation\", \"concept\": \"elevation\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"level_configuration\", \"concept\": \"level configuration\"},\n    {\"id\": \"use\", \"concept\": \"Furniture leveler\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"strategic_position\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"strategic_position\", \"target\": \"elevation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"elevation\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"uneven_surface\", \"target\": \"stability\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"stability\", \"target\": \"level_configuration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"level_configuration\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

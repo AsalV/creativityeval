@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_28_20261207-043400.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Stud finder alternative",
+      "explanation": "A small magnet can be used as a simple alternative to a dedicated stud finder by moving it slowly and carefully across the surface of a wall. As the magnet passes over areas where drywall screws or nails are present, it may be attracted to the metal fasteners concealed beneath the drywall. Because these screws or nails are used to secure the drywall to the wooden studs behind it, finding their locations can help indicate where the studs are likely positioned. By checking for multiple fasteners aligned in a vertical pattern, it may be possible to identify the approximate location of a stud.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"identifying approximate wall stud locations\"},{\"id\":\"p1\",\"concept\":\"small size\"},{\"id\":\"a1\",\"concept\":\"moving slowly across a wall surface\"},{\"id\":\"s1\",\"concept\":\"passing over concealed metal fasteners\"},{\"id\":\"p2\",\"concept\":\"magnetic attraction to metal\"},{\"id\":\"s2\",\"concept\":\"attraction to concealed metal fasteners\"},{\"id\":\"s3\",\"concept\":\"metal fastener locations\"},{\"id\":\"a2\",\"concept\":\"checking multiple fastener locations\"},{\"id\":\"p3\",\"concept\":\"vertical alignment of multiple fasteners\"},{\"id\":\"s4\",\"concept\":\"metal fasteners securing drywall to wooden studs\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"s1\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p2\",\"target\":\"s2\",\"relation\":\"AFFORDS\"},{\"source\":\"s2\",\"target\":\"s3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s3\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"p3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s4\",\"target\":\"p3\",\"relation\":\"AFFORDS\"},{\"source\":\"p3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_19_20261207-031038.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted organizer",
+      "explanation": "By affixing shoes to a wall or pegboard in a secure manner, an individual can repurpose these former foot coverings into a versatile organizational system, thereby enabling the storage and retrieval of a diverse array of small items, including, but not limited to, various tools, an assortment of art supplies, an collection of scarves, and other miscellaneous objects of a comparable size, which can then be neatly contained within the shoe's original compartmentalized structure.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Wall-mounted organizer\"},\n    {\"id\": \"compartmentalized structure\", \"concept\": \"compartmentalized structure\"},\n    {\"id\": \"secure affixation\", \"concept\": \"secure affixation\"},\n    {\"id\": \"storage of small items\", \"concept\": \"storage of small items\"},\n    {\"id\": \"retrieval of small items\", \"concept\": \"retrieval of small items\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"compartmentalized structure\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"compartmentalized structure\", \"target\": \"storage of small items\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"storage of small items\", \"target\": \"retrieval of small items\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"secure affixation\", \"target\": \"storage of small items\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"secure affixation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"retrieval of small items\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

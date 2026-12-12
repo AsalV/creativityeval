@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_33_20261207-025802.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pest control weight",
+      "explanation": "A brick can be used to weigh down a trap or a deterrent for pests like rodents or snakes, ensuring it stays in place.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Pest control weight\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"trap\", \"concept\": \"Trap or deterrent\"},\n    {\"id\": \"stays_in_place\", \"concept\": \"Stays in place\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"stays_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"trap\", \"target\": \"stays_in_place\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"stays_in_place\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"trap\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

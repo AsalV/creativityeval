@@ -1,0 +1,81 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Brick_14_20261119-040814.json",
+  "object": "Brick",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Construction",
+      "explanation": "Bricks are stacked and bonded with mortar to create strong, durable walls, foundations, chimneys, and other building structures.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Construction\"},{\"id\":\"stacking\",\"concept\":\"Stacking\"},{\"id\":\"stacked_arrangement\",\"concept\":\"Stacked brick arrangement\"},{\"id\":\"mortar_bonding\",\"concept\":\"Bonding with mortar\"},{\"id\":\"building_structure\",\"concept\":\"Building structure formation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"stacking\",\"relation\":\"AFFORDS\"},{\"source\":\"stacking\",\"target\":\"stacked_arrangement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stacked_arrangement\",\"target\":\"mortar_bonding\",\"relation\":\"AFFORDS\"},{\"source\":\"mortar_bonding\",\"target\":\"building_structure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"building_structure\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving",
+      "explanation": "Paving bricks are laid in patterns over a prepared base to form driveways, patios, sidewalks, and garden paths.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Paving\"},{\"id\":\"n1\",\"concept\":\"laid in patterns\"},{\"id\":\"n2\",\"concept\":\"prepared base\"},{\"id\":\"n3\",\"concept\":\"driveways, patios, sidewalks, and garden paths\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n1\",\"relation\":\"MODIFIES\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Landscaping borders",
+      "explanation": "Bricks can be placed along the edges of garden beds, lawns, or paths to create a defined border and help keep soil or mulch contained.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Landscaping borders\"},{\"id\":\"placement\",\"concept\":\"placement along garden bed, lawn, or path edges\"},{\"id\":\"defined_border\",\"concept\":\"defined border\"},{\"id\":\"soil_mulch_containment\",\"concept\":\"soil or mulch containment\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"defined_border\",\"relation\":\"RESULTS_IN\"},{\"source\":\"defined_border\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"placement\",\"target\":\"soil_mulch_containment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soil_mulch_containment\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Weight or ballast",
+      "explanation": "A brick can hold down lightweight objects such as tarps, outdoor covers, signs, or plastic sheeting by adding concentrated weight.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Weight or ballast\"},{\"id\":\"weight\",\"concept\":\"concentrated weight\"},{\"id\":\"hold_down\",\"concept\":\"holding down lightweight objects\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"weight\",\"target\":\"hold_down\",\"relation\":\"AFFORDS\"},{\"source\":\"hold_down\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop",
+      "explanation": "Placed in front of or behind a door, a brick prevents the door from moving due to wind or gravity.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Doorstop\"},{\"id\":\"placement\",\"concept\":\"placement in front of or behind a door\"},{\"id\":\"door_movement\",\"concept\":\"door movement due to wind or gravity\"},{\"id\":\"prevention\",\"concept\":\"prevention of door movement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"prevention\",\"relation\":\"RESULTS_IN\"},{\"source\":\"door_movement\",\"target\":\"prevention\",\"relation\":\"MODIFIES\"},{\"source\":\"prevention\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "A brick can support the ends of a row of books because its weight resists the sideways force from leaning books.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"brick\"},{\"id\":\"use\",\"concept\":\"supporting the ends of a row of books\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"resistance\",\"concept\":\"resistance to sideways force from leaning books\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"weight\",\"target\":\"resistance\",\"relation\":\"AFFORDS\"},{\"source\":\"resistance\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Raising objects",
+      "explanation": "Bricks can be used as temporary spacers or supports to lift pots, furniture, boards, or equipment slightly above the ground.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Raising objects\"},{\"id\":\"n1\",\"concept\":\"temporary spacer or support\"},{\"id\":\"n2\",\"concept\":\"lifting pots, furniture, boards, or equipment above the ground\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Heat retention",
+      "explanation": "Clay bricks absorb heat slowly and release it gradually, so they can help stabilize temperatures in fireplaces, ovens, greenhouses, and thermal-mass structures.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Heat retention\"},{\"id\":\"clay_material\",\"concept\":\"clay material\"},{\"id\":\"slow_heat_absorption\",\"concept\":\"slow heat absorption\"},{\"id\":\"gradual_heat_release\",\"concept\":\"gradual heat release\"},{\"id\":\"temperature_stabilization\",\"concept\":\"temperature stabilization\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clay_material\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"clay_material\",\"target\":\"slow_heat_absorption\",\"relation\":\"AFFORDS\"},{\"source\":\"slow_heat_absorption\",\"target\":\"gradual_heat_release\",\"relation\":\"RESULTS_IN\"},{\"source\":\"gradual_heat_release\",\"target\":\"temperature_stabilization\",\"relation\":\"RESULTS_IN\"},{\"source\":\"temperature_stabilization\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cooking surface or oven material",
+      "explanation": "Fire-rated bricks can line fireplaces, kilns, grills, and pizza ovens because they tolerate high temperatures and distribute heat evenly.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Cooking surface or oven material\"},{\"id\":\"fire_rated\",\"concept\":\"fire-rated construction\"},{\"id\":\"high_temperature_tolerance\",\"concept\":\"high-temperature tolerance\"},{\"id\":\"heat_distribution\",\"concept\":\"even heat distribution\"},{\"id\":\"lining\",\"concept\":\"lining fireplaces, kilns, grills, and pizza ovens\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fire_rated\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"fire_rated\",\"target\":\"high_temperature_tolerance\",\"relation\":\"RESULTS_IN\"},{\"source\":\"fire_rated\",\"target\":\"heat_distribution\",\"relation\":\"RESULTS_IN\"},{\"source\":\"high_temperature_tolerance\",\"target\":\"lining\",\"relation\":\"AFFORDS\"},{\"source\":\"heat_distribution\",\"target\":\"lining\",\"relation\":\"AFFORDS\"},{\"source\":\"lining\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Exercise weight",
+      "explanation": "A brick can be used as a small improvised weight for controlled strength exercises, although purpose-made exercise equipment is generally safer.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Exercise weight\"},{\"id\":\"p1\",\"concept\":\"small mass\"},{\"id\":\"a1\",\"concept\":\"controlled strength exercises\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Craft or decorative object",
+      "explanation": "Bricks can be painted, engraved, or arranged into sculptures, house numbers, garden markers, and rustic decorative features.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Craft or decorative object\"},{\"id\":\"paint\",\"concept\":\"painting\"},{\"id\":\"engrave\",\"concept\":\"engraving\"},{\"id\":\"arrange\",\"concept\":\"arranging\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"paint\",\"relation\":\"AFFORDS\"},{\"source\":\"paint\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"engrave\",\"relation\":\"AFFORDS\"},{\"source\":\"engrave\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Leveling and shimming",
+      "explanation": "A brick can provide a stable temporary support under an object that needs to be raised or roughly leveled, provided the load is appropriate and secure.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Leveling and shimming\"},{\"id\":\"under_object\",\"concept\":\"placement under an object\"},{\"id\":\"support\",\"concept\":\"temporary support from below\"},{\"id\":\"raised\",\"concept\":\"raised object\"},{\"id\":\"leveled\",\"concept\":\"roughly leveled object\"},{\"id\":\"load\",\"concept\":\"load on the brick\"},{\"id\":\"secure_contact\",\"concept\":\"secure contact between the brick and object\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"under_object\",\"relation\":\"AFFORDS\"},{\"source\":\"under_object\",\"target\":\"support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"load\",\"target\":\"support\",\"relation\":\"MODIFIES\"},{\"source\":\"secure_contact\",\"target\":\"support\",\"relation\":\"MODIFIES\"},{\"source\":\"support\",\"target\":\"raised\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support\",\"target\":\"leveled\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"leveled\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

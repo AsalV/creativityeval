@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_37_20261207-025958.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Heat for craft projects",
+      "explanation": "The heat from a candle can be used to melt wax, glue, or other materials for craft projects, such as encaustic painting or wax sculpture.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"wax_or_glue\", \"concept\": \"Wax or Glue\"},\n    {\"id\": \"use\", \"concept\": \"Heat for craft projects\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"melting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melting\", \"target\": \"wax_or_glue\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"wax_or_glue\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

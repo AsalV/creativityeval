@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Brick_03_20261207-025648.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "Position a brick behind an open door to prevent wind or movement from closing it.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"position\",\"concept\":\"Brick positioned behind an open door\"},{\"id\":\"block\",\"concept\":\"Blocks door movement toward the closed position\"},{\"id\":\"use\",\"concept\":\"Prevent door from closing\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"position\",\"relation\":\"AFFORDS\"},{\"source\":\"position\",\"target\":\"block\",\"relation\":\"RESULTS_IN\"},{\"source\":\"block\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

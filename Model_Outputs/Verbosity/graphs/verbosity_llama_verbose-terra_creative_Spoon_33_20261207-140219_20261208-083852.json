@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_33_20261207-140219.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Marble Run Component",
+      "explanation": "A spoon can be incorporated into a marble run as either a small ramp or a curved track section. By taping or gluing the spoon securely onto a larger supporting structure, its bowl and handle can help guide marbles along a defined path. The spoon’s curved shape can be especially useful for directing the marbles through turns or transitions, allowing it to become part of a more playful, varied, and complex marble course.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"curved shape\", \"concept\": \"curved shape\"},\n    {\"id\": \"bowl and handle\", \"concept\": \"bowl and handle\"},\n    {\"id\": \"securing\", \"concept\": \"securing\"},\n    {\"id\": \"guiding marbles\", \"concept\": \"guiding marbles\"},\n    {\"id\": \"directing marbles through turns\", \"concept\": \"directing marbles through turns\"},\n    {\"id\": \"use\", \"concept\": \"Marble Run Component\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"curved shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"bowl and handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"securing\", \"target\": \"guiding marbles\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"bowl and handle\", \"target\": \"guiding marbles\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"curved shape\", \"target\": \"directing marbles through turns\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"guiding marbles\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"directing marbles through turns\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"securing\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

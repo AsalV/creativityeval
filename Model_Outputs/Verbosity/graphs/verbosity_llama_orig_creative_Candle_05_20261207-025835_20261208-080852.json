@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_05_20261207-025835.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY fire starter",
+      "explanation": "Soak cotton balls, shredded paper, or wood shavings in melted candle wax and let them harden. They can then serve as compact fire starters for fireplaces or outdoor fires.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"DIY fire starter\"},\n    {\"id\": \"wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"material\", \"concept\": \"Cotton balls or shredded paper or wood shavings\"},\n    {\"id\": \"soaked_material\", \"concept\": \"Material soaked in wax\"},\n    {\"id\": \"hardened_material\", \"concept\": \"Hardened wax-soaked material\"},\n    {\"id\": \"fire_starting\", \"concept\": \"Fire starting\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax\", \"target\": \"soaked_material\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"material\", \"target\": \"soaked_material\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"soaked_material\", \"target\": \"hardened_material\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hardened_material\", \"target\": \"fire_starting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fire_starting\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

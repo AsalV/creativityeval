@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_16_20261207-030320.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Shoe-shaped door decoration",
+      "explanation": "Transform the shoe into a distinctive door decoration by embellishing it with paint, fabric, or other seasonal materials. Once it has been decorated to suit the occasion or desired style, hang it on the door so that it serves as a playful, unconventional wreath or as a charming sign.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"door decoration\"},\n    {\"id\": \"decoration\", \"concept\": \"embellishment with paint, fabric, or other materials\"},\n    {\"id\": \"hanging\", \"concept\": \"hanging on the door\"},\n    {\"id\": \"decorated_shoe\", \"concept\": \"shoe decorated to suit the occasion or style\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"decoration\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"decoration\", \"target\": \"decorated_shoe\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"decorated_shoe\", \"target\": \"hanging\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hanging\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

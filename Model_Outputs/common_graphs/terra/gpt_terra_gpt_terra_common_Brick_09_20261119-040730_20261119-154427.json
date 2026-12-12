@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Brick_09_20261119-040730.json",
+  "object": "Brick",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building walls",
+      "explanation": "Bricks are stacked in overlapping rows and bonded with mortar to create strong, durable walls for houses, buildings, and boundary structures.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Building walls\"},{\"id\":\"stacking\",\"concept\":\"stacking bricks\"},{\"id\":\"overlapping_rows\",\"concept\":\"overlapping rows\"},{\"id\":\"bonding\",\"concept\":\"bonding with mortar\"},{\"id\":\"mortar_bond\",\"concept\":\"mortar bond\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"stacking\",\"relation\":\"AFFORDS\"},{\"source\":\"stacking\",\"target\":\"overlapping_rows\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"bonding\",\"relation\":\"AFFORDS\"},{\"source\":\"bonding\",\"target\":\"mortar_bond\",\"relation\":\"RESULTS_IN\"},{\"source\":\"overlapping_rows\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mortar_bond\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving patios and walkways",
+      "explanation": "Paver bricks are laid over a compacted base in patterns such as herringbone or running bond, creating a hard, drainable walking or driving surface.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Paving patios and walkways\"},{\"id\":\"n1\",\"concept\":\"laying over a compacted base\"},{\"id\":\"n2\",\"concept\":\"herringbone or running-bond pattern\"},{\"id\":\"n3\",\"concept\":\"hard drainable surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Constructing fireplaces and chimneys",
+      "explanation": "Heat-resistant fire bricks line areas exposed to high temperatures, while ordinary bricks can form the outer structure of a fireplace or chimney.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Constructing fireplaces and chimneys\"},{\"id\":\"heat_resistance\",\"concept\":\"heat resistance\"},{\"id\":\"lining\",\"concept\":\"lining areas exposed to high temperatures\"},{\"id\":\"outer_structure\",\"concept\":\"forming an outer structure\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heat_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heat_resistance\",\"target\":\"lining\",\"relation\":\"AFFORDS\"},{\"source\":\"lining\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"outer_structure\",\"relation\":\"AFFORDS\"},{\"source\":\"outer_structure\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Landscaping borders",
+      "explanation": "Bricks can be placed along garden beds, lawns, or paths to make a neat edge that helps keep soil, mulch, and paving materials in place.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Landscaping borders\"},{\"id\":\"placement\",\"concept\":\"placement along garden beds, lawns, or paths\"},{\"id\":\"edge\",\"concept\":\"edge\"},{\"id\":\"retention\",\"concept\":\"soil, mulch, and paving materials remaining in place\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"edge\",\"relation\":\"RESULTS_IN\"},{\"source\":\"edge\",\"target\":\"retention\",\"relation\":\"AFFORDS\"},{\"source\":\"edge\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Making retaining walls",
+      "explanation": "Bricks or brick-shaped blocks can be stacked to hold back soil on sloped ground, reducing erosion and creating level planting or seating areas.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Making retaining walls\"},{\"id\":\"n1\",\"concept\":\"brick shape\"},{\"id\":\"n2\",\"concept\":\"stacking\"},{\"id\":\"n3\",\"concept\":\"stacked brick wall\"},{\"id\":\"n4\",\"concept\":\"soil retention\"},{\"id\":\"n5\",\"concept\":\"reduced soil erosion\"},{\"id\":\"n6\",\"concept\":\"level ground areas\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Adding thermal mass",
+      "explanation": "Brick absorbs heat during warm periods and releases it slowly later, helping stabilize indoor temperatures in walls, floors, ovens, and passive-solar designs.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Adding thermal mass\"},{\"id\":\"n1\",\"concept\":\"heat absorption during warm periods\"},{\"id\":\"n2\",\"concept\":\"stored heat\"},{\"id\":\"n3\",\"concept\":\"slow heat release\"},{\"id\":\"n4\",\"concept\":\"stabilized indoor temperatures\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Building outdoor ovens and grills",
+      "explanation": "Bricks form insulated enclosures that retain and distribute heat, allowing food to be cooked with charcoal, wood, or gas.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Building outdoor ovens and grills\"},{\"id\":\"enclosure_formation\",\"concept\":\"forming enclosures\"},{\"id\":\"insulated_enclosure\",\"concept\":\"insulated enclosure\"},{\"id\":\"heat_retention\",\"concept\":\"heat retention\"},{\"id\":\"heat_distribution\",\"concept\":\"heat distribution\"},{\"id\":\"food_cooking\",\"concept\":\"cooking food with charcoal, wood, or gas\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"enclosure_formation\",\"relation\":\"AFFORDS\"},{\"source\":\"enclosure_formation\",\"target\":\"insulated_enclosure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"insulated_enclosure\",\"target\":\"heat_retention\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"insulated_enclosure\",\"target\":\"heat_distribution\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heat_retention\",\"target\":\"food_cooking\",\"relation\":\"AFFORDS\"},{\"source\":\"heat_distribution\",\"target\":\"food_cooking\",\"relation\":\"AFFORDS\"},{\"source\":\"insulated_enclosure\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Using as a weight or support",
+      "explanation": "A brick's compact weight makes it useful for holding down tarps, tent edges, signs, or other objects, provided it is placed safely and securely.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"using as a weight or support\"},{\"id\":\"p1\",\"concept\":\"compact weight\"},{\"id\":\"a1\",\"concept\":\"holding down tarps, tent edges, signs, or other objects\"},{\"id\":\"a2\",\"concept\":\"safe and secure placement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"a1\",\"relation\":\"MODIFIES\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Serving as a doorstop or bookend",
+      "explanation": "A clean brick can prevent a door from moving or support books on a shelf because its weight and flat surfaces keep it stable.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Serving as a doorstop or bookend\"},{\"id\":\"clean\",\"concept\":\"clean surface\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"flat_surfaces\",\"concept\":\"flat surfaces\"},{\"id\":\"stability\",\"concept\":\"stability\"},{\"id\":\"prevent_door_movement\",\"concept\":\"preventing door movement\"},{\"id\":\"support_books\",\"concept\":\"supporting books\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"flat_surfaces\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"weight\",\"target\":\"stability\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flat_surfaces\",\"target\":\"stability\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stability\",\"target\":\"prevent_door_movement\",\"relation\":\"AFFORDS\"},{\"source\":\"stability\",\"target\":\"support_books\",\"relation\":\"AFFORDS\"},{\"source\":\"prevent_door_movement\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support_books\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Creating decorative features",
+      "explanation": "Bricks can be arranged in patterns for accent walls, garden features, planters, arches, or rustic interior decorations.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Creating decorative features\"},{\"id\":\"arrange\",\"concept\":\"arranging bricks\"},{\"id\":\"pattern\",\"concept\":\"patterns\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange\",\"target\":\"pattern\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pattern\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

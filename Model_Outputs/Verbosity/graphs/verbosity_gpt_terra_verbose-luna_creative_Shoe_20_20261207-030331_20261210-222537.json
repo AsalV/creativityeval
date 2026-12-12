@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_20_20261207-030331.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency hammer",
+      "explanation": "A shoe with a firm, solid heel can serve as a makeshift emergency hammer when a proper hammer is not available. By gripping the shoe securely and using the heel as the striking surface, it may be used to tap stakes into place, loosen objects that are only lightly stuck, or carry out other similarly gentle hammering tasks. Its usefulness is limited to light-duty impacts, so it is best suited to simple situations that do not require substantial force.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"emergency hammer\"},{\"id\":\"heel\",\"concept\":\"heel\"},{\"id\":\"firmness\",\"concept\":\"firmness\"},{\"id\":\"solidity\",\"concept\":\"solidity\"},{\"id\":\"gripping\",\"concept\":\"gripping the shoe\"},{\"id\":\"striking_surface\",\"concept\":\"striking surface\"},{\"id\":\"light_impact\",\"concept\":\"light-duty impact\"},{\"id\":\"tapping_stakes\",\"concept\":\"tapping stakes\"},{\"id\":\"loosening_objects\",\"concept\":\"loosening lightly stuck objects\"},{\"id\":\"gentle_hammering\",\"concept\":\"gentle hammering\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heel\",\"target\":\"firmness\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heel\",\"target\":\"solidity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"gripping\",\"relation\":\"AFFORDS\"},{\"source\":\"heel\",\"target\":\"striking_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"striking_surface\",\"target\":\"light_impact\",\"relation\":\"AFFORDS\"},{\"source\":\"light_impact\",\"target\":\"tapping_stakes\",\"relation\":\"AFFORDS\"},{\"source\":\"light_impact\",\"target\":\"loosening_objects\",\"relation\":\"AFFORDS\"},{\"source\":\"light_impact\",\"target\":\"gentle_hammering\",\"relation\":\"AFFORDS\"},{\"source\":\"tapping_stakes\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"loosening_objects\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"gentle_hammering\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

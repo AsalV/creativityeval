@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Shoe_18_20261207-030322.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Improvised dustpan",
+      "explanation": "Use the shoe's flexible sole or broad toe to push small piles of dirt, sand, or debris into a container.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Move small piles of dirt, sand, or debris into a container\"},{\"id\":\"flexible_sole\",\"concept\":\"Flexible sole\"},{\"id\":\"broad_toe\",\"concept\":\"Broad toe\"},{\"id\":\"push_debris\",\"concept\":\"Push small piles of dirt, sand, or debris\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flexible_sole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"broad_toe\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flexible_sole\",\"target\":\"push_debris\",\"relation\":\"AFFORDS\"},{\"source\":\"broad_toe\",\"target\":\"push_debris\",\"relation\":\"AFFORDS\"},{\"source\":\"push_debris\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

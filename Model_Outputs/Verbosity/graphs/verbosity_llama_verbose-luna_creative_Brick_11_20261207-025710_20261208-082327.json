@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_11_20261207-025710.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary workout weight",
+      "explanation": "A brick can be used as a temporary workout weight by placing it securely inside a sturdy bag, or by holding the brick directly for controlled lifting exercises. In this way, it can serve as a makeshift hand weight for simple movements performed with deliberate control.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"has_mass\", \"concept\": \"mass\"},\n    {\"id\": \"being_held\", \"concept\": \"being held\"},\n    {\"id\": \"lifting\", \"concept\": \"lifting\"},\n    {\"id\": \"resistance\", \"concept\": \"resistance\"},\n    {\"id\": \"workout\", \"concept\": \"workout\"},\n    {\"id\": \"use\", \"concept\": \"temporary workout weight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"has_mass\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"has_mass\", \"target\": \"being_held\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"being_held\", \"target\": \"lifting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"lifting\", \"target\": \"resistance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"resistance\", \"target\": \"workout\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"workout\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_40_20261207-043240.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Furniture polish",
+      "explanation": "Candle wax can be melted down and applied to wooden furniture as a simple form of furniture polish. When spread over the wood and worked into the surface, the melted wax can help create a protective coating while also smoothing the appearance of the furniture. After it has been applied, the wax can leave the wood with a more polished, glossy-looking finish.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Candle wax\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"application\", \"concept\": \"Application to wooden furniture\"},\n    {\"id\": \"protective_coating\", \"concept\": \"Protective coating\"},\n    {\"id\": \"smoothed_appearance\", \"concept\": \"Smoothed appearance\"},\n    {\"id\": \"polished_finish\", \"concept\": \"Polished finish\"},\n    {\"id\": \"use\", \"concept\": \"Furniture polish\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"application\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"application\", \"target\": \"protective_coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"application\", \"target\": \"smoothed_appearance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"protective_coating\", \"target\": \"polished_finish\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smoothed_appearance\", \"target\": \"polished_finish\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"polished_finish\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

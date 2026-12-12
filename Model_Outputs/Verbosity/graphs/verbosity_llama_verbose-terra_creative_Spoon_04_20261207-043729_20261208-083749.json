@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_04_20261207-043729.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paint-mixing tool",
+      "explanation": "A spoon can be used as a simple tool for mixing small quantities of paint. The rounded bowl of the spoon can be moved through the paint to stir different colors together, helping blend them into a more even mixture. Its shape also makes it useful for gathering and working the paint within a small container. In addition, the handle can be used to reach along the inner sides of the container and scrape off paint that has collected there, bringing it back into the mixture so the colors can be blended more thoroughly.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Paint-mixing tool\"},\n    {\"id\": \"rounded_bowl\", \"concept\": \"Rounded bowl\"},\n    {\"id\": \"movement\", \"concept\": \"Movement through paint\"},\n    {\"id\": \"stirring\", \"concept\": \"Stirring different colors\"},\n    {\"id\": \"blending\", \"concept\": \"Blending into a mixture\"},\n    {\"id\": \"shape\", \"concept\": \"Shape\"},\n    {\"id\": \"gathering\", \"concept\": \"Gathering paint\"},\n    {\"id\": \"handle\", \"concept\": \"Handle\"},\n    {\"id\": \"reaching\", \"concept\": \"Reaching along inner sides\"},\n    {\"id\": \"scraping\", \"concept\": \"Scraping off paint\"},\n    {\"id\": \"paint_collection\", \"concept\": \"Paint collection on container sides\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"rounded_bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"rounded_bowl\", \"target\": \"movement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"movement\", \"target\": \"stirring\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stirring\", \"target\": \"blending\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"shape\", \"target\": \"gathering\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"handle\", \"target\": \"reaching\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"reaching\", \"target\": \"scraping\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"scraping\", \"target\": \"paint_collection\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"paint_collection\", \"target\": \"blending\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"blending\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

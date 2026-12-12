@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_15_20261207-030213.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Sound dampener",
+      "explanation": "Position pillows around a small recording area or between a sound source and a wall to absorb some echoes and reduce reflected noise.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"positioned_around_recording_area\", \"concept\": \"Positioned around recording area\"},\n    {\"id\": \"between_sound_source_and_wall\", \"concept\": \"Between sound source and wall\"},\n    {\"id\": \"absorbs_echoes\", \"concept\": \"Absorbs echoes\"},\n    {\"id\": \"reduces_reflected_noise\", \"concept\": \"Reduces reflected noise\"},\n    {\"id\": \"use\", \"concept\": \"Sound dampener\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"positioned_around_recording_area\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"between_sound_source_and_wall\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioned_around_recording_area\", \"target\": \"absorbs_echoes\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"between_sound_source_and_wall\", \"target\": \"absorbs_echoes\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"absorbs_echoes\", \"target\": \"reduces_reflected_noise\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduces_reflected_noise\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_24_20261207-025927.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant cutting support",
+      "explanation": "Melted candle wax can be used to temporarily seal the cut end of a plant cutting, helping to slow the loss of moisture while the cutting is being transported. This use should be limited to situations in which sealing the end is appropriate, because the wax creates a barrier over the cut surface. If the cutting needs to absorb water through that end for propagation, it should not be sealed with wax.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"wax\",\"concept\":\"candle wax\"},{\"id\":\"melted_wax\",\"concept\":\"melted candle wax\"},{\"id\":\"seal_cut_end\",\"concept\":\"temporarily seal the cut end of a plant cutting\"},{\"id\":\"barrier\",\"concept\":\"barrier over the cut surface\"},{\"id\":\"slow_moisture_loss\",\"concept\":\"slowed moisture loss\"},{\"id\":\"transport\",\"concept\":\"transport of the plant cutting\"},{\"id\":\"use\",\"concept\":\"plant cutting support\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"melted_wax\",\"relation\":\"MODIFIES\"},{\"source\":\"melted_wax\",\"target\":\"seal_cut_end\",\"relation\":\"AFFORDS\"},{\"source\":\"seal_cut_end\",\"target\":\"barrier\",\"relation\":\"RESULTS_IN\"},{\"source\":\"barrier\",\"target\":\"slow_moisture_loss\",\"relation\":\"RESULTS_IN\"},{\"source\":\"slow_moisture_loss\",\"target\":\"transport\",\"relation\":\"AFFORDS\"},{\"source\":\"transport\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

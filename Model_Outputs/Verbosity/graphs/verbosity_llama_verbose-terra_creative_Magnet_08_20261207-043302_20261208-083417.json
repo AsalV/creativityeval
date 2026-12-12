@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_08_20261207-043302.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic board-game token storage",
+      "explanation": "Attach small magnets to the underside of individual board-game pieces, then keep those pieces on a metal sheet or within a magnetic storage container. The magnetic attraction helps hold each token in place, reducing the likelihood that the pieces will slide around, become mixed together, or scatter when the game is being stored or moved.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic board-game token storage\"},\n    {\"id\": \"magnetic_attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"metal_sheet\", \"concept\": \"Metal sheet\"},\n    {\"id\": \"magnetic_storage_container\", \"concept\": \"Magnetic storage container\"},\n    {\"id\": \"holding_in_place\", \"concept\": \"Holding in place\"},\n    {\"id\": \"small_magnets\", \"concept\": \"Small magnets\"},\n    {\"id\": \"board_game_pieces\", \"concept\": \"Board game pieces\"},\n    {\"id\": \"reduction_in_movement\", \"concept\": \"Reduction in movement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"small_magnets\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"small_magnets\", \"target\": \"magnetic_attraction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"board_game_pieces\", \"target\": \"holding_in_place\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"magnetic_attraction\", \"target\": \"holding_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_in_place\", \"target\": \"reduction_in_movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_sheet\", \"target\": \"magnetic_attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"magnetic_storage_container\", \"target\": \"magnetic_attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"reduction_in_movement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

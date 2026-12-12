@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_16_20261207-025903.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Creating temporary drawer dividers",
+      "explanation": "Melt candle wax into shallow molds or folded foil channels, let it harden, and use the resulting lightweight strips to separate small items in a drawer.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Creating temporary drawer dividers\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"mold\", \"concept\": \"Mold\"},\n    {\"id\": \"hardening\", \"concept\": \"Hardening\"},\n    {\"id\": \"strips\", \"concept\": \"Lightweight strips\"},\n    {\"id\": \"separating\", \"concept\": \"Separating small items\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melting\", \"target\": \"mold\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"mold\", \"target\": \"hardening\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hardening\", \"target\": \"strips\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"strips\", \"target\": \"separating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"separating\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

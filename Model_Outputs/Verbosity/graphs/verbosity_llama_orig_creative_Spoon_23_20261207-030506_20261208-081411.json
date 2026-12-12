@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Spoon_23_20261207-030506.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Improvised shoehorn",
+      "explanation": "Place the back of the spoon against the heel of a shoe and slide your foot in to reduce friction.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"back_of_spoon\", \"concept\": \"Back surface\"},\n    {\"id\": \"heel_of_shoe\", \"concept\": \"Heel surface\"},\n    {\"id\": \"friction_reduction\", \"concept\": \"Reduced friction\"},\n    {\"id\": \"sliding_foot\", \"concept\": \"Sliding action\"},\n    {\"id\": \"use\", \"concept\": \"Improvised shoehorn\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"back_of_spoon\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"back_of_spoon\", \"target\": \"sliding_foot\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sliding_foot\", \"target\": \"friction_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"back_of_spoon\", \"target\": \"heel_of_shoe\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"friction_reduction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

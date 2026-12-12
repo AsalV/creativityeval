@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_11_20261207-030307.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant pot",
+      "explanation": "A shoe can be repurposed as a small, informal plant pot by filling its interior with soil and using it as a container for flowers, herbs, or succulents. Once the shoe has been filled with an appropriate amount of soil, the chosen plant can be placed inside and grown there as it would be in a small planter. If necessary, drainage holes can be added to the shoe to allow excess water to escape.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Plant pot\"},{\"id\":\"interior\",\"concept\":\"interior cavity\"},{\"id\":\"fill_soil\",\"concept\":\"filling with soil\"},{\"id\":\"soil_inside\",\"concept\":\"soil inside the shoe\"},{\"id\":\"place_plant\",\"concept\":\"placing a plant\"},{\"id\":\"plant_inside\",\"concept\":\"plant inside the shoe\"},{\"id\":\"grow_plant\",\"concept\":\"plant growth\"},{\"id\":\"add_holes\",\"concept\":\"adding drainage holes\"},{\"id\":\"drainage_holes\",\"concept\":\"drainage holes\"},{\"id\":\"water_escape\",\"concept\":\"excess water escape\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"interior\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"interior\",\"target\":\"fill_soil\",\"relation\":\"AFFORDS\"},{\"source\":\"fill_soil\",\"target\":\"soil_inside\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soil_inside\",\"target\":\"place_plant\",\"relation\":\"AFFORDS\"},{\"source\":\"place_plant\",\"target\":\"plant_inside\",\"relation\":\"RESULTS_IN\"},{\"source\":\"plant_inside\",\"target\":\"grow_plant\",\"relation\":\"AFFORDS\"},{\"source\":\"grow_plant\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"add_holes\",\"relation\":\"AFFORDS\"},{\"source\":\"add_holes\",\"target\":\"drainage_holes\",\"relation\":\"RESULTS_IN\"},{\"source\":\"drainage_holes\",\"target\":\"water_escape\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

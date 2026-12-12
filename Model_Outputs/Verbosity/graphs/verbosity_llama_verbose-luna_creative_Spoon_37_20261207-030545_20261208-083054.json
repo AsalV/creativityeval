@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_37_20261207-030545.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Guitar Slide",
+      "explanation": "A spoon can serve as an improvised guitar slide by being moved smoothly along the guitar strings. As it slides over the strings, it produces a distinctive, smooth sound, giving the instrument a unique tonal effect.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"smooth_movement\", \"concept\": \"Smooth Movement\"},\n    {\"id\": \"string_interaction\", \"concept\": \"Interaction with Strings\"},\n    {\"id\": \"smooth_sound\", \"concept\": \"Smooth Sound\"},\n    {\"id\": \"unique_tonal_effect\", \"concept\": \"Unique Tonal Effect\"},\n    {\"id\": \"use\", \"concept\": \"Guitar Slide\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"smooth_movement\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"smooth_movement\", \"target\": \"string_interaction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"string_interaction\", \"target\": \"smooth_sound\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smooth_sound\", \"target\": \"unique_tonal_effect\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"unique_tonal_effect\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

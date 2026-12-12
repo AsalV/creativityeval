@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_19_20261207-030054.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Homemade magnetic stirrer",
+      "explanation": "Place a small, coated magnet inside a container that is safe for use with the liquid being stirred. Position a second magnet beneath the container, outside of it, and rotate that external magnet. As the magnet underneath turns, it produces a rotating magnetic field that interacts with the magnet inside the container. The internal magnet responds by spinning as well, and its movement stirs and mixes the liquid.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"stirring and mixing liquid\"},{\"id\":\"internal_magnet\",\"concept\":\"coated magnet inside container\"},{\"id\":\"external_magnet\",\"concept\":\"magnet beneath container\"},{\"id\":\"external_rotation\",\"concept\":\"rotation of external magnet\"},{\"id\":\"rotating_field\",\"concept\":\"rotating magnetic field\"},{\"id\":\"magnetic_interaction\",\"concept\":\"magnetic interaction between magnets\"},{\"id\":\"internal_spin\",\"concept\":\"spinning of internal magnet\"},{\"id\":\"liquid_motion\",\"concept\":\"movement of liquid\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"internal_magnet\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"external_magnet\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"external_magnet\",\"target\":\"external_rotation\",\"relation\":\"AFFORDS\"},{\"source\":\"external_rotation\",\"target\":\"rotating_field\",\"relation\":\"RESULTS_IN\"},{\"source\":\"rotating_field\",\"target\":\"magnetic_interaction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnetic_interaction\",\"target\":\"internal_spin\",\"relation\":\"RESULTS_IN\"},{\"source\":\"internal_magnet\",\"target\":\"internal_spin\",\"relation\":\"AFFORDS\"},{\"source\":\"internal_spin\",\"target\":\"liquid_motion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"liquid_motion\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

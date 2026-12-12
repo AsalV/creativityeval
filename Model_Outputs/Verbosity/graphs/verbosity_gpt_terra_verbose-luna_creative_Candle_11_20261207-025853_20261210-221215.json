@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_11_20261207-025853.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency light",
+      "explanation": "During a power outage, place the candle securely in a stable, heat-resistant holder. Once positioned in this holder, the candle can provide temporary illumination while the usual electric lighting is unavailable.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Emergency light\"},{\"id\":\"place\",\"concept\":\"placing the candle in a holder\"},{\"id\":\"stable\",\"concept\":\"stable holder\"},{\"id\":\"heat_resistant\",\"concept\":\"heat-resistant holder\"},{\"id\":\"positioned\",\"concept\":\"candle positioned in holder\"},{\"id\":\"illumination\",\"concept\":\"temporary illumination\"},{\"id\":\"electric_unavailable\",\"concept\":\"electric lighting unavailable\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"stable\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"heat_resistant\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"place\",\"target\":\"positioned\",\"relation\":\"RESULTS_IN\"},{\"source\":\"positioned\",\"target\":\"illumination\",\"relation\":\"AFFORDS\"},{\"source\":\"illumination\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

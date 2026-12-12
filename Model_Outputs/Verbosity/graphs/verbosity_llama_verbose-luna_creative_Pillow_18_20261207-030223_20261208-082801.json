@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_18_20261207-030223.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Knee support during sleep",
+      "explanation": "When sleeping on your side, place a pillow between your knees so that it supports the space between your legs and helps improve their alignment while you rest. If you sleep on your back, place the pillow underneath your knees instead, providing support in that position. Using the pillow in either of these ways can help promote better alignment and greater comfort during sleep.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Knee support during sleep\"},\n    {\"id\": \"placement_between_knees\", \"concept\": \"Placement between knees\"},\n    {\"id\": \"support_between_legs\", \"concept\": \"Support between legs\"},\n    {\"id\": \"alignment_improvement\", \"concept\": \"Improvement in leg alignment\"},\n    {\"id\": \"placement_underneath_knees\", \"concept\": \"Placement underneath knees\"},\n    {\"id\": \"support_in_back_sleeping\", \"concept\": \"Support for knees while sleeping on back\"},\n    {\"id\": \"comfort_during_sleep\", \"concept\": \"Comfort during sleep\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement_between_knees\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement_between_knees\", \"target\": \"support_between_legs\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support_between_legs\", \"target\": \"alignment_improvement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"alignment_improvement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"placement_underneath_knees\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement_underneath_knees\", \"target\": \"support_in_back_sleeping\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support_in_back_sleeping\", \"target\": \"comfort_during_sleep\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort_during_sleep\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

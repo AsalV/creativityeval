@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_09_20261207-043305.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary tool holder",
+      "explanation": "A magnet can be mounted on a workshop wall or attached beneath a shelf to create a simple, convenient temporary storage area for commonly used metal tools. Once installed, it can hold items such as wrenches, scissors, and screwdrivers securely against its surface, keeping them visible and within easy reach while work is being done. This allows frequently needed tools to be set aside quickly and retrieved without searching through drawers, toolboxes, or work surfaces.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Temporary tool holder\"},\n    {\"id\": \"magnetic_property\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"attraction_to_metal\", \"concept\": \"Attracts metal objects\"},\n    {\"id\": \"holding_tools\", \"concept\": \"Holding metal tools\"},\n    {\"id\": \"visibility_and_access\", \"concept\": \"Tools are visible and accessible\"},\n    {\"id\": \"installation\", \"concept\": \"Mounted or attached\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_property\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_property\", \"target\": \"attraction_to_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attraction_to_metal\", \"target\": \"holding_tools\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_tools\", \"target\": \"visibility_and_access\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"installation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"installation\", \"target\": \"holding_tools\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"visibility_and_access\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

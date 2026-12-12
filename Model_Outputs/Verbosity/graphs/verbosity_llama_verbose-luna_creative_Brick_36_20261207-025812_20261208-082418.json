@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_36_20261207-025812.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary anchor",
+      "explanation": "A brick can serve as a temporary anchor when a rope or line needs to be secured in place for a limited period of time. Its weight and solid, stable form provide a dependable object around which the rope or line can be tied, helping to keep it from moving freely. In this way, the brick functions as a simple temporary point of attachment for securing ropes or lines.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"weight\", \"concept\": \"weight\"},\n    {\"id\": \"stable_form\", \"concept\": \"stable form\"},\n    {\"id\": \"tying_rope\", \"concept\": \"tying rope\"},\n    {\"id\": \"securing_rope\", \"concept\": \"securing rope\"},\n    {\"id\": \"use\", \"concept\": \"Temporary anchor\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"stable_form\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"stable_form\", \"target\": \"tying_rope\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"weight\", \"target\": \"securing_rope\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"tying_rope\", \"target\": \"securing_rope\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"securing_rope\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

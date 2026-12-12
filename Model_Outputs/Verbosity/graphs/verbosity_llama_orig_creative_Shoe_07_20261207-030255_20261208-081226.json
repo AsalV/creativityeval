@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_07_20261207-030255.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Weighted bookend",
+      "explanation": "Fill the shoe with sand, pebbles, or other heavy material, then place it beside books to keep them upright.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Weighted bookend\"},\n    {\"id\": \"filled_with_heavy_material\", \"concept\": \"Filled with heavy material\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"placed_beside_books\", \"concept\": \"Placed beside books\"},\n    {\"id\": \"keeping_books_upright\", \"concept\": \"Keeping books upright\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"filled_with_heavy_material\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"filled_with_heavy_material\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"placed_beside_books\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placed_beside_books\", \"target\": \"keeping_books_upright\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"keeping_books_upright\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

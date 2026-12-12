@@ -1,0 +1,51 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Candle_15_20261119-030937.json",
+  "object": "Candle",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Providing light",
+      "explanation": "A wick draws melted wax upward, where the wax vaporizes and burns in a flame, producing light that can illuminate a small area.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Providing light\"},{\"id\":\"n1\",\"concept\":\"Wick capillary structure\"},{\"id\":\"n2\",\"concept\":\"Upward wax movement\"},{\"id\":\"n3\",\"concept\":\"Melted wax\"},{\"id\":\"n4\",\"concept\":\"Wax vaporization\"},{\"id\":\"n5\",\"concept\":\"Wax vapor burning\"},{\"id\":\"n6\",\"concept\":\"Flame\"},{\"id\":\"n7\",\"concept\":\"Light emission\"},{\"id\":\"n8\",\"concept\":\"Small-area illumination\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n7\",\"target\":\"n8\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n8\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Creating ambiance",
+      "explanation": "The warm, flickering flame and soft illumination can make a room feel more relaxing, intimate, or decorative.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"warmth\",\"concept\":\"warmth\"},{\"id\":\"flickering_flame\",\"concept\":\"flickering flame\"},{\"id\":\"soft_illumination\",\"concept\":\"soft illumination\"},{\"id\":\"relaxing_feeling\",\"concept\":\"relaxing feeling\"},{\"id\":\"intimate_feeling\",\"concept\":\"intimate feeling\"},{\"id\":\"decorative_feeling\",\"concept\":\"decorative feeling\"},{\"id\":\"use\",\"concept\":\"Creating ambiance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"warmth\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"flickering_flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"soft_illumination\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"warmth\",\"target\":\"relaxing_feeling\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flickering_flame\",\"target\":\"relaxing_feeling\",\"relation\":\"RESULTS_IN\"},{\"source\":\"warmth\",\"target\":\"intimate_feeling\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flickering_flame\",\"target\":\"intimate_feeling\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soft_illumination\",\"target\":\"decorative_feeling\",\"relation\":\"RESULTS_IN\"},{\"source\":\"relaxing_feeling\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"intimate_feeling\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"decorative_feeling\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Adding fragrance",
+      "explanation": "In scented candles, fragrance oils mixed into the wax are released as the wax melts and evaporates near the flame.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Adding fragrance\"},{\"id\":\"n1\",\"concept\":\"Fragrance oils mixed into wax\"},{\"id\":\"n2\",\"concept\":\"Wax melting\"},{\"id\":\"n3\",\"concept\":\"Wax evaporation near flame\"},{\"id\":\"n4\",\"concept\":\"Fragrance oil release\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Marking celebrations",
+      "explanation": "Candles are used on birthday cakes, holiday displays, and other celebrations because lighting or extinguishing them can symbolize joy, remembrance, or wishes.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"lighting\",\"concept\":\"Lighting\"},{\"id\":\"extinguishing\",\"concept\":\"Extinguishing\"},{\"id\":\"use\",\"concept\":\"Marking celebrations\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"lighting\",\"relation\":\"AFFORDS\"},{\"source\":\"lighting\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"extinguishing\",\"relation\":\"AFFORDS\"},{\"source\":\"extinguishing\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Religious or ceremonial practices",
+      "explanation": "Candles may represent prayer, remembrance, hope, devotion, or spiritual presence in religious services and personal rituals.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Religious or ceremonial practices\"}],\"edges\":[]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency lighting",
+      "explanation": "When electrical power is unavailable, a candle can provide a small, portable source of light for navigating or performing simple tasks.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Emergency lighting\"},{\"id\":\"n1\",\"concept\":\"Electrical power unavailable\"},{\"id\":\"n2\",\"concept\":\"Portability\"},{\"id\":\"n3\",\"concept\":\"Small light output\"},{\"id\":\"n4\",\"concept\":\"Light emission\"},{\"id\":\"n5\",\"concept\":\"Navigation\"},{\"id\":\"n6\",\"concept\":\"Simple task performance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative display",
+      "explanation": "Candles come in various shapes, colors, containers, and arrangements, allowing them to serve as visual decorations even when unlit.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Decorative display\"},{\"id\":\"shape\",\"concept\":\"Various shapes\"},{\"id\":\"color\",\"concept\":\"Various colors\"},{\"id\":\"container\",\"concept\":\"Various containers\"},{\"id\":\"arrangement\",\"concept\":\"Various arrangements\"},{\"id\":\"unlit\",\"concept\":\"Unlit state\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"shape\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"color\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"container\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"arrangement\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"unlit\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"shape\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"color\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"container\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"arrangement\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"unlit\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

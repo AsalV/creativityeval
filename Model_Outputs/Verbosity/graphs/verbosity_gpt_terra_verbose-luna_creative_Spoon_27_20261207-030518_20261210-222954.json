@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_27_20261207-030518.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Small mirror substitute",
+      "explanation": "A polished spoon can serve as a small substitute for a mirror because its smooth, shiny surface is capable of reflecting a rough image. Although the reflection may not be as clear or precise as the one produced by an actual mirror, it can still be useful for briefly checking your makeup, examining your teeth, or looking for something stuck near your face.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"small mirror substitute\"},{\"id\":\"surface\",\"concept\":\"polished surface\"},{\"id\":\"smooth\",\"concept\":\"smoothness\"},{\"id\":\"shiny\",\"concept\":\"shininess\"},{\"id\":\"reflection\",\"concept\":\"reflecting an image\"},{\"id\":\"rough_image\",\"concept\":\"rough image\"},{\"id\":\"check_makeup\",\"concept\":\"checking makeup\"},{\"id\":\"examine_teeth\",\"concept\":\"examining teeth\"},{\"id\":\"look_near_face\",\"concept\":\"looking near the face\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"surface\",\"target\":\"smooth\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"surface\",\"target\":\"shiny\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"surface\",\"target\":\"reflection\",\"relation\":\"AFFORDS\"},{\"source\":\"reflection\",\"target\":\"rough_image\",\"relation\":\"RESULTS_IN\"},{\"source\":\"rough_image\",\"target\":\"check_makeup\",\"relation\":\"AFFORDS\"},{\"source\":\"rough_image\",\"target\":\"examine_teeth\",\"relation\":\"AFFORDS\"},{\"source\":\"rough_image\",\"target\":\"look_near_face\",\"relation\":\"AFFORDS\"},{\"source\":\"check_makeup\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"examine_teeth\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"look_near_face\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

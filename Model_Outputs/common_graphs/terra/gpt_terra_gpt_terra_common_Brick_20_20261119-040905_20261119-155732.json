@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Brick_20_20261119-040905.json",
+  "object": "Brick",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building walls",
+      "explanation": "Bricks are stacked in bonded patterns and held together with mortar to create strong, durable walls for houses, buildings, and boundary structures.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Building walls\"},{\"id\":\"n1\",\"concept\":\"stacking\"},{\"id\":\"n2\",\"concept\":\"bonded patterns\"},{\"id\":\"n3\",\"concept\":\"mortar\"},{\"id\":\"n4\",\"concept\":\"holding together\"},{\"id\":\"n5\",\"concept\":\"walls\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving paths and driveways",
+      "explanation": "Paver bricks are laid over a compacted base, often with sand-filled joints, to form hard-wearing surfaces that distribute vehicle and foot traffic loads.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Paving paths and driveways\"},{\"id\":\"paver_form\",\"concept\":\"paver brick form\"},{\"id\":\"laying\",\"concept\":\"laying over a compacted base\"},{\"id\":\"sand_joints\",\"concept\":\"sand-filled joints\"},{\"id\":\"surface\",\"concept\":\"hard-wearing surface\"},{\"id\":\"load_distribution\",\"concept\":\"distributing vehicle and foot traffic loads\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"paver_form\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"paver_form\",\"target\":\"laying\",\"relation\":\"AFFORDS\"},{\"source\":\"laying\",\"target\":\"sand_joints\",\"relation\":\"RESULTS_IN\"},{\"source\":\"laying\",\"target\":\"surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sand_joints\",\"target\":\"surface\",\"relation\":\"MODIFIES\"},{\"source\":\"surface\",\"target\":\"load_distribution\",\"relation\":\"AFFORDS\"},{\"source\":\"load_distribution\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Constructing fireplaces and chimneys",
+      "explanation": "Heat-resistant fire bricks line fireplaces, ovens, and chimneys because they can withstand high temperatures without cracking or degrading quickly.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Constructing fireplaces and chimneys\"},{\"id\":\"p1\",\"concept\":\"heat resistance\"},{\"id\":\"a1\",\"concept\":\"withstand high temperatures\"},{\"id\":\"o1\",\"concept\":\"absence of cracking\"},{\"id\":\"o2\",\"concept\":\"slow degradation\"},{\"id\":\"a2\",\"concept\":\"line fireplaces and chimneys\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"o1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a1\",\"target\":\"o2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"o1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"o2\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Building retaining walls",
+      "explanation": "Bricks can be arranged into reinforced or gravity-based walls that hold back soil on slopes, terraces, or raised garden areas.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Building retaining walls\"},{\"id\":\"arrange\",\"concept\":\"arranging into walls\"},{\"id\":\"reinforced_wall\",\"concept\":\"reinforced wall configuration\"},{\"id\":\"gravity_wall\",\"concept\":\"gravity-based wall configuration\"},{\"id\":\"hold_soil\",\"concept\":\"holding back soil\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange\",\"target\":\"reinforced_wall\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arrange\",\"target\":\"gravity_wall\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reinforced_wall\",\"target\":\"hold_soil\",\"relation\":\"AFFORDS\"},{\"source\":\"gravity_wall\",\"target\":\"hold_soil\",\"relation\":\"AFFORDS\"},{\"source\":\"hold_soil\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Landscaping and garden edging",
+      "explanation": "Bricks are placed along flower beds, lawns, and walkways to create neat borders that help separate soil, mulch, grass, and paving materials.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Landscaping and garden edging\"},{\"id\":\"n1\",\"concept\":\"placement along flower beds, lawns, and walkways\"},{\"id\":\"n2\",\"concept\":\"borders\"},{\"id\":\"n3\",\"concept\":\"separation of soil, mulch, grass, and paving materials\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Making outdoor ovens and barbecue pits",
+      "explanation": "Bricks, especially refractory bricks, are assembled into enclosed cooking chambers that retain and radiate heat for baking, grilling, or smoking food.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Making outdoor ovens and barbecue pits\"},{\"id\":\"refractory\",\"concept\":\"refractory material\"},{\"id\":\"assembly\",\"concept\":\"assembling bricks\"},{\"id\":\"chamber\",\"concept\":\"enclosed cooking chamber\"},{\"id\":\"heatRetention\",\"concept\":\"heat retention\"},{\"id\":\"heatRadiation\",\"concept\":\"heat radiation\"},{\"id\":\"baking\",\"concept\":\"baking food\"},{\"id\":\"grilling\",\"concept\":\"grilling food\"},{\"id\":\"smoking\",\"concept\":\"smoking food\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"refractory\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"assembly\",\"relation\":\"AFFORDS\"},{\"source\":\"assembly\",\"target\":\"chamber\",\"relation\":\"RESULTS_IN\"},{\"source\":\"chamber\",\"target\":\"heatRetention\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"chamber\",\"target\":\"heatRadiation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heatRetention\",\"target\":\"baking\",\"relation\":\"AFFORDS\"},{\"source\":\"heatRadiation\",\"target\":\"baking\",\"relation\":\"AFFORDS\"},{\"source\":\"heatRetention\",\"target\":\"grilling\",\"relation\":\"AFFORDS\"},{\"source\":\"heatRadiation\",\"target\":\"grilling\",\"relation\":\"AFFORDS\"},{\"source\":\"heatRetention\",\"target\":\"smoking\",\"relation\":\"AFFORDS\"},{\"source\":\"heatRadiation\",\"target\":\"smoking\",\"relation\":\"AFFORDS\"},{\"source\":\"chamber\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Providing ballast or weight",
+      "explanation": "A brick can serve as a compact, readily available weight to hold down tarps, signs, outdoor furniture covers, or other objects in windy conditions.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Providing ballast or weight\"},{\"id\":\"p1\",\"concept\":\"compact form\"},{\"id\":\"p2\",\"concept\":\"mass\"},{\"id\":\"a1\",\"concept\":\"holding down objects\"},{\"id\":\"s1\",\"concept\":\"objects remain in place in windy conditions\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p2\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Supporting or leveling objects",
+      "explanation": "Bricks can be placed under furniture, planters, temporary structures, or equipment to raise them off the ground or compensate for uneven surfaces.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"supporting or leveling objects\"},{\"id\":\"placement\",\"concept\":\"placement under furniture, planters, temporary structures, or equipment\"},{\"id\":\"raised_position\",\"concept\":\"raised position off the ground\"},{\"id\":\"uneven_surface_compensation\",\"concept\":\"compensation for uneven surfaces\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"raised_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised_position\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"placement\",\"target\":\"uneven_surface_compensation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"uneven_surface_compensation\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Creating decorative architectural features",
+      "explanation": "Exposed bricks can be arranged in patterns, arches, columns, facades, or accent walls to provide texture, color, and visual interest.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Creating decorative architectural features\"},{\"id\":\"arrange_patterns\",\"concept\":\"arranging bricks in patterns\"},{\"id\":\"form_arches\",\"concept\":\"forming arches\"},{\"id\":\"form_columns\",\"concept\":\"forming columns\"},{\"id\":\"form_facades\",\"concept\":\"forming facades\"},{\"id\":\"form_accent_walls\",\"concept\":\"forming accent walls\"},{\"id\":\"surface_texture\",\"concept\":\"surface texture\"},{\"id\":\"brick_color\",\"concept\":\"color\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange_patterns\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"form_arches\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"form_columns\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"form_facades\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"form_accent_walls\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange_patterns\",\"target\":\"surface_texture\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arrange_patterns\",\"target\":\"brick_color\",\"relation\":\"RESULTS_IN\"},{\"source\":\"form_arches\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"form_columns\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"form_facades\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"form_accent_walls\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"surface_texture\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"brick_color\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Craft and art projects",
+      "explanation": "Individual bricks can be painted, carved, labeled, or used as sturdy bases for garden art, house-number markers, bookends, and similar projects.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Craft and art projects\"},{\"id\":\"paint\",\"concept\":\"painting\"},{\"id\":\"carve\",\"concept\":\"carving\"},{\"id\":\"label\",\"concept\":\"labeling\"},{\"id\":\"rigidity\",\"concept\":\"rigidity\"},{\"id\":\"base\",\"concept\":\"use as a base\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"paint\",\"relation\":\"AFFORDS\"},{\"source\":\"paint\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"carve\",\"relation\":\"AFFORDS\"},{\"source\":\"carve\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"label\",\"relation\":\"AFFORDS\"},{\"source\":\"label\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"rigidity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"rigidity\",\"target\":\"base\",\"relation\":\"AFFORDS\"},{\"source\":\"base\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_12_20261207-030036.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Lost-item finder",
+      "explanation": "Tie a strong magnet securely to the end of a string, or fasten it to a telescoping handle so that it can reach areas that are difficult to access directly. Move the magnet slowly and methodically across surfaces or through spaces where small steel objects—such as screws, needles, or keys—may have fallen. As the magnet passes near these objects, its attraction can help locate them and, when possible, pick them up.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Lost-item finder\"},{\"id\":\"p1\",\"concept\":\"magnetic attraction\"},{\"id\":\"a1\",\"concept\":\"secure fastening to a string\"},{\"id\":\"a2\",\"concept\":\"fastening to a telescoping handle\"},{\"id\":\"s1\",\"concept\":\"extended reach into difficult-to-access areas\"},{\"id\":\"a3\",\"concept\":\"slow movement across surfaces and through spaces\"},{\"id\":\"s2\",\"concept\":\"passing near small steel objects\"},{\"id\":\"a4\",\"concept\":\"attraction of small steel objects\"},{\"id\":\"s3\",\"concept\":\"location of fallen steel objects\"},{\"id\":\"a5\",\"concept\":\"pickup of steel objects\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"a3\",\"relation\":\"AFFORDS\"},{\"source\":\"a3\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p1\",\"target\":\"a4\",\"relation\":\"AFFORDS\"},{\"source\":\"s2\",\"target\":\"a4\",\"relation\":\"AFFORDS\"},{\"source\":\"a4\",\"target\":\"s3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a4\",\"target\":\"a5\",\"relation\":\"AFFORDS\"},{\"source\":\"s3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_06_20261207-030154.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Packing material",
+      "explanation": "For use as packing material during a move, pillows can help cushion fragile items and provide a layer of protection inside a box. Delicate belongings may be wrapped in pillowcases, while additional pillows can be placed around them to surround the items. This cushioning helps protect the fragile objects as they are packed and moved.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Packing material\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"protection\", \"concept\": \"Protection\"},\n    {\"id\": \"fragile_items\", \"concept\": \"Fragile items\"},\n    {\"id\": \"wrapped_items\", \"concept\": \"Wrapped items\"},\n    {\"id\": \"pillowcases\", \"concept\": \"Pillowcases\"},\n    {\"id\": \"surrounding\", \"concept\": \"Surrounding\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"protection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"protection\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"pillowcases\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"pillowcases\", \"target\": \"wrapped_items\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"wrapped_items\", \"target\": \"surrounding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"surrounding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"surrounding\", \"target\": \"protection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"protection\", \"target\": \"fragile_items\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

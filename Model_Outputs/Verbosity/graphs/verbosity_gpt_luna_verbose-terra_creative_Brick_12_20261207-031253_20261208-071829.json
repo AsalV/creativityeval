@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_12_20261207-031253.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Picnic-table paperweight",
+      "explanation": "A brick can serve as a simple, sturdy paperweight for a picnic table by placing it directly on top of items that might otherwise be carried away by the wind. For example, it can be set on a stack of napkins, positioned over the corner of a tablecloth, placed on menus, or used to hold down lightweight outdoor decorations. Its weight helps keep these items in place and prevents them from blowing off the table during an outdoor meal or gathering.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"keeping items in place on a picnic table\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"placement\",\"concept\":\"placing the brick directly on top of items\"},{\"id\":\"held\",\"concept\":\"items kept in place\"},{\"id\":\"wind_prevention\",\"concept\":\"items prevented from blowing off the table\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"weight\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"held\",\"relation\":\"RESULTS_IN\"},{\"source\":\"held\",\"target\":\"wind_prevention\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wind_prevention\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

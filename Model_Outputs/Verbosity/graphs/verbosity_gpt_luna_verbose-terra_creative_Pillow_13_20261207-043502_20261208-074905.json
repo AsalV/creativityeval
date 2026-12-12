@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_13_20261207-043502.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Reading support",
+      "explanation": "Place the pillow behind your back or tuck it beneath your arms to provide additional cushioning and support while you read. Whether you are sitting up in bed or reading while seated on the floor, the pillow can help create a more comfortable position by supporting the areas that might otherwise become tired or strained during a longer reading session.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Reading support\"},{\"id\":\"place_behind_back\",\"concept\":\"Placement behind the back\"},{\"id\":\"tuck_beneath_arms\",\"concept\":\"Tucking beneath the arms\"},{\"id\":\"additional_cushioning\",\"concept\":\"Additional cushioning\"},{\"id\":\"back_support\",\"concept\":\"Back support\"},{\"id\":\"arm_support\",\"concept\":\"Arm support\"},{\"id\":\"comfortable_position\",\"concept\":\"Comfortable position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place_behind_back\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"tuck_beneath_arms\",\"relation\":\"AFFORDS\"},{\"source\":\"place_behind_back\",\"target\":\"additional_cushioning\",\"relation\":\"RESULTS_IN\"},{\"source\":\"place_behind_back\",\"target\":\"back_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"tuck_beneath_arms\",\"target\":\"additional_cushioning\",\"relation\":\"RESULTS_IN\"},{\"source\":\"tuck_beneath_arms\",\"target\":\"arm_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"additional_cushioning\",\"target\":\"comfortable_position\",\"relation\":\"AFFORDS\"},{\"source\":\"back_support\",\"target\":\"comfortable_position\",\"relation\":\"AFFORDS\"},{\"source\":\"arm_support\",\"target\":\"comfortable_position\",\"relation\":\"AFFORDS\"},{\"source\":\"comfortable_position\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

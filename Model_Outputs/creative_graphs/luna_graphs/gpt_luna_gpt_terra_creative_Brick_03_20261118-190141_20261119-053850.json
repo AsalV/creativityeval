@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_terra_creative_Brick_03_20261118-190141.json",
+  "object": "Brick",
+  "generator_model": "gpt_terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "Place the brick behind a door to keep it from swinging shut or opening too far.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"n1\",\"concept\":\"Place brick behind door\"},{\"id\":\"n2\",\"concept\":\"Door swing blocked\"},{\"id\":\"use\",\"concept\":\"Keep door from swinging shut or opening too far\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "Set a brick at each end of a row of books to keep them upright on a shelf.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"n1\",\"concept\":\"placement at each end of a row of books\"},{\"id\":\"n2\",\"concept\":\"lateral support of books\"},{\"id\":\"use\",\"concept\":\"keep books upright on a shelf\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden Edging",
+      "explanation": "Partially bury bricks along a flower bed or path to create a durable border that separates soil, mulch, and grass.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Garden Edging\"},{\"id\":\"n1\",\"concept\":\"durability\"},{\"id\":\"n2\",\"concept\":\"partial burial\"},{\"id\":\"n3\",\"concept\":\"border\"},{\"id\":\"n4\",\"concept\":\"separation of soil, mulch, and grass\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant Pot Riser",
+      "explanation": "Put bricks beneath outdoor pots to raise them off the ground, improving drainage and reducing surface stains.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Plant Pot Riser\"},{\"id\":\"positioning\",\"concept\":\"placing bricks beneath outdoor pots\"},{\"id\":\"raised\",\"concept\":\"pots raised off the ground\"},{\"id\":\"drainage\",\"concept\":\"improved drainage\"},{\"id\":\"stains\",\"concept\":\"reduced surface stains\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"positioning\",\"relation\":\"AFFORDS\"},{\"source\":\"positioning\",\"target\":\"raised\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised\",\"target\":\"drainage\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised\",\"target\":\"stains\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Exercise Weight",
+      "explanation": "A brick can be held during squats, lunges, or twisting exercises to add resistance, provided it is clean and handled securely.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"mass\",\"concept\":\"mass\"},{\"id\":\"clean_surface\",\"concept\":\"clean surface\"},{\"id\":\"secure_handling\",\"concept\":\"secure handling\"},{\"id\":\"holding\",\"concept\":\"holding during exercise\"},{\"id\":\"added_resistance\",\"concept\":\"added resistance\"},{\"id\":\"use\",\"concept\":\"Exercise Weight\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"clean_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"secure_handling\",\"relation\":\"AFFORDS\"},{\"source\":\"secure_handling\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"mass\",\"target\":\"added_resistance\",\"relation\":\"AFFORDS\"},{\"source\":\"holding\",\"target\":\"added_resistance\",\"relation\":\"RESULTS_IN\"},{\"source\":\"added_resistance\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Campfire Cooking Support",
+      "explanation": "Arrange several bricks around a fire to support a grill grate or cooking pan above the heat.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"arrange\",\"concept\":\"arranging several bricks around a fire\"},{\"id\":\"support\",\"concept\":\"grill grate or cooking pan supported above heat\"},{\"id\":\"use\",\"concept\":\"Campfire Cooking Support\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange\",\"target\":\"support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY Phone Stand",
+      "explanation": "Cut or use an existing groove in a brick to hold a phone upright for watching videos or making calls.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"groove\",\"concept\":\"groove\"},{\"id\":\"upright\",\"concept\":\"phone held upright\"},{\"id\":\"use\",\"concept\":\"hold a phone upright for watching videos or making calls\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"groove\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"groove\",\"target\":\"upright\",\"relation\":\"AFFORDS\"},{\"source\":\"upright\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Painted Garden Marker",
+      "explanation": "Paint the names of herbs, flowers, or vegetables onto bricks and place them near the corresponding plants.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"n1\",\"concept\":\"paintable surface\"},{\"id\":\"n2\",\"concept\":\"painting names onto the surface\"},{\"id\":\"n3\",\"concept\":\"name-marked brick\"},{\"id\":\"n4\",\"concept\":\"placing the brick near corresponding plants\"},{\"id\":\"use\",\"concept\":\"Painted Garden Marker\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Umbrella Stand Weight",
+      "explanation": "Place bricks on the base of a patio umbrella stand to add stability in breezy conditions.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"p1\",\"concept\":\"mass\"},{\"id\":\"a1\",\"concept\":\"placing bricks on the base of a patio umbrella stand\"},{\"id\":\"s1\",\"concept\":\"increased stability of the patio umbrella stand in breezy conditions\"},{\"id\":\"use\",\"concept\":\"Umbrella Stand Weight\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Rustic Candle Display",
+      "explanation": "Use a brick as a heat-resistant base for candles, small lanterns, or decorative outdoor lighting.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"p1\",\"concept\":\"Heat resistance\"},{\"id\":\"p2\",\"concept\":\"Flat supporting surface\"},{\"id\":\"a1\",\"concept\":\"Placement of candles, small lanterns, or decorative outdoor lighting\"},{\"id\":\"use\",\"concept\":\"Rustic Candle Display\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

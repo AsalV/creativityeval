@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_30_20261207-031342.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Painted Garden Marker",
+      "explanation": "Paint the names of individual herbs, flowers, or vegetables directly onto bricks, using each brick as a simple and durable garden marker. Once the paint has dried, place the labeled bricks near the appropriate plants so that each area of the garden is clearly identified. This allows the bricks to serve as visible markers indicating which herbs, flowers, or vegetables are growing in each location.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Painted Garden Marker\"},{\"id\":\"durability\",\"concept\":\"durability\"},{\"id\":\"paint_names\",\"concept\":\"painting plant names\"},{\"id\":\"painted_text\",\"concept\":\"painted text\"},{\"id\":\"dried_paint\",\"concept\":\"dried paint\"},{\"id\":\"placement\",\"concept\":\"placing labeled bricks near plants\"},{\"id\":\"plant_adjacent_position\",\"concept\":\"position near plants\"},{\"id\":\"visible_markings\",\"concept\":\"visible markings\"},{\"id\":\"garden_identification\",\"concept\":\"garden area identification\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"durability\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"paint_names\",\"relation\":\"AFFORDS\"},{\"source\":\"paint_names\",\"target\":\"painted_text\",\"relation\":\"RESULTS_IN\"},{\"source\":\"painted_text\",\"target\":\"dried_paint\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"dried_paint\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"plant_adjacent_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"painted_text\",\"target\":\"visible_markings\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"plant_adjacent_position\",\"target\":\"garden_identification\",\"relation\":\"AFFORDS\"},{\"source\":\"visible_markings\",\"target\":\"garden_identification\",\"relation\":\"AFFORDS\"},{\"source\":\"durability\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"garden_identification\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

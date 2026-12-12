@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_38_20261207-030000.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Mood lighting for photography",
+      "explanation": "The warm, soft light produced by a candle can be used to create a flattering and atmospheric lighting effect for photography, especially for portraits or still-life shots.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"light\", \"concept\": \"Light\"},\n    {\"id\": \"warm_light\", \"concept\": \"Warm light\"},\n    {\"id\": \"soft_light\", \"concept\": \"Soft light\"},\n    {\"id\": \"atmospheric_lighting\", \"concept\": \"Atmospheric lighting\"},\n    {\"id\": \"use\", \"concept\": \"Mood lighting for photography\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"light\", \"target\": \"warm_light\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"light\", \"target\": \"soft_light\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"warm_light\", \"target\": \"atmospheric_lighting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soft_light\", \"target\": \"atmospheric_lighting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"atmospheric_lighting\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

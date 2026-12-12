@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_13_20261207-030039.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic picture frame hanger",
+      "explanation": "Place magnets on the back of a lightweight picture frame, positioning them so they can make contact with a thin steel strip mounted on the wall. The magnetic attraction between the magnets and the steel strip will hold the frame in place, allowing it to be displayed without using nails. Because the frame is held magnetically rather than permanently fastened, it can also be removed and repositioned easily whenever desired.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic picture frame hanger\"},\n    {\"id\": \"magnetic_attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"contact_with_steel\", \"concept\": \"Contact with steel\"},\n    {\"id\": \"steel_strip_on_wall\", \"concept\": \"Steel strip on wall\"},\n    {\"id\": \"frame_held_in_place\", \"concept\": \"Frame held in place\"},\n    {\"id\": \"removability\", \"concept\": \"Removability\"},\n    {\"id\": \"magnets_on_frame_back\", \"concept\": \"Magnets on frame back\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnets_on_frame_back\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnets_on_frame_back\", \"target\": \"contact_with_steel\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"contact_with_steel\", \"target\": \"magnetic_attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"steel_strip_on_wall\", \"target\": \"contact_with_steel\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"magnetic_attraction\", \"target\": \"frame_held_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"frame_held_in_place\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"frame_held_in_place\", \"target\": \"removability\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"removability\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

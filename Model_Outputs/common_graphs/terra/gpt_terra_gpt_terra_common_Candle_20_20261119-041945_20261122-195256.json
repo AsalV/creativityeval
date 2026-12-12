@@ -1,0 +1,81 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Candle_20_20261119-041945.json",
+  "object": "Candle",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Lighting",
+      "explanation": "A candle produces light when its wick is lit. Heat melts the wax, the liquid wax travels up the wick, and the wax vapor burns to create a flame.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Lighting\"},{\"id\":\"wick\",\"concept\":\"wick material\"},{\"id\":\"wax\",\"concept\":\"wax material\"},{\"id\":\"wick_lit\",\"concept\":\"wick ignition\"},{\"id\":\"heat\",\"concept\":\"heat\"},{\"id\":\"wax_melting\",\"concept\":\"wax melting\"},{\"id\":\"liquid_wax\",\"concept\":\"liquid wax\"},{\"id\":\"wax_travel\",\"concept\":\"liquid wax travel up wick\"},{\"id\":\"wax_vapor\",\"concept\":\"wax vapor\"},{\"id\":\"wax_burning\",\"concept\":\"wax vapor combustion\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"light\",\"concept\":\"light\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wick\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wick\",\"target\":\"wick_lit\",\"relation\":\"AFFORDS\"},{\"source\":\"wick_lit\",\"target\":\"heat\",\"relation\":\"RESULTS_IN\"},{\"source\":\"heat\",\"target\":\"wax_melting\",\"relation\":\"MODIFIES\"},{\"source\":\"wax_melting\",\"target\":\"liquid_wax\",\"relation\":\"RESULTS_IN\"},{\"source\":\"liquid_wax\",\"target\":\"wax_travel\",\"relation\":\"AFFORDS\"},{\"source\":\"wax_travel\",\"target\":\"wax_vapor\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_vapor\",\"target\":\"wax_burning\",\"relation\":\"AFFORDS\"},{\"source\":\"wax_burning\",\"target\":\"flame\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flame\",\"target\":\"light\",\"relation\":\"RESULTS_IN\"},{\"source\":\"light\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency illumination",
+      "explanation": "During a power outage or when electric lighting is unavailable, a candle can provide a small portable source of light without requiring batteries or electricity.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Emergency illumination\"},{\"id\":\"n1\",\"concept\":\"combustible wax\"},{\"id\":\"n2\",\"concept\":\"wick\"},{\"id\":\"n3\",\"concept\":\"flame\"},{\"id\":\"n4\",\"concept\":\"light emission\"},{\"id\":\"n5\",\"concept\":\"portable size\"},{\"id\":\"n6\",\"concept\":\"operation without batteries or electricity\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n5\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n6\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Creating ambiance",
+      "explanation": "The soft, flickering light from a candle can make a space feel warmer, calmer, or more intimate, such as during meals, baths, or gatherings.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"light\",\"concept\":\"soft flickering light\"},{\"id\":\"use\",\"concept\":\"Creating ambiance\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"light\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"light\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scenting a room",
+      "explanation": "Scented candles contain fragrance oils mixed into the wax. As the candle burns, heat melts and warms the wax, releasing fragrance into the surrounding air.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Scenting a room\"},{\"id\":\"fragrance_oils\",\"concept\":\"fragrance oils mixed into wax\"},{\"id\":\"burning\",\"concept\":\"burning\"},{\"id\":\"heat\",\"concept\":\"heat\"},{\"id\":\"wax_melting\",\"concept\":\"wax melting\"},{\"id\":\"wax_warming\",\"concept\":\"wax warming\"},{\"id\":\"fragrance_release\",\"concept\":\"fragrance release into surrounding air\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fragrance_oils\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"burning\",\"relation\":\"AFFORDS\"},{\"source\":\"burning\",\"target\":\"heat\",\"relation\":\"RESULTS_IN\"},{\"source\":\"heat\",\"target\":\"wax_melting\",\"relation\":\"RESULTS_IN\"},{\"source\":\"heat\",\"target\":\"wax_warming\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_warming\",\"target\":\"fragrance_release\",\"relation\":\"RESULTS_IN\"},{\"source\":\"fragrance_oils\",\"target\":\"fragrance_release\",\"relation\":\"MODIFIES\"},{\"source\":\"fragrance_release\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Aromatherapy and relaxation",
+      "explanation": "Candles scented with oils such as lavender, eucalyptus, or citrus are often used to support relaxation or create a desired mood through their fragrance and gentle light.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Aromatherapy and relaxation\"},{\"id\":\"scented_oils\",\"concept\":\"scented oils\"},{\"id\":\"fragrance\",\"concept\":\"fragrance\"},{\"id\":\"gentle_light\",\"concept\":\"gentle light\"},{\"id\":\"desired_mood\",\"concept\":\"desired mood\"},{\"id\":\"relaxation\",\"concept\":\"relaxation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"scented_oils\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"scented_oils\",\"target\":\"fragrance\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"gentle_light\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"fragrance\",\"target\":\"relaxation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"fragrance\",\"target\":\"desired_mood\",\"relation\":\"RESULTS_IN\"},{\"source\":\"gentle_light\",\"target\":\"desired_mood\",\"relation\":\"RESULTS_IN\"},{\"source\":\"relaxation\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"desired_mood\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Religious or ceremonial practice",
+      "explanation": "Candles are used in many religious services, vigils, memorials, and celebrations as symbols of prayer, remembrance, hope, devotion, or spiritual presence.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Religious or ceremonial practice\"}],\"edges\":[]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Birthday celebrations",
+      "explanation": "Small candles are placed on a cake and lit to mark a person's age or celebrate an occasion. They are traditionally blown out after making a wish.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Birthday celebrations\"},{\"id\":\"small_size\",\"concept\":\"small size\"},{\"id\":\"placement_on_cake\",\"concept\":\"placement on a cake\"},{\"id\":\"lighting\",\"concept\":\"lighting\"},{\"id\":\"blowing_out\",\"concept\":\"blowing out\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"small_size\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"small_size\",\"target\":\"placement_on_cake\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"lighting\",\"relation\":\"AFFORDS\"},{\"source\":\"lighting\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"lighting\",\"target\":\"blowing_out\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wax sealing",
+      "explanation": "A candle flame can melt sealing wax, which is dripped onto an envelope, package, or document. A seal is then pressed into the soft wax to create a decorative closure.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"candle\"},{\"id\":\"use\",\"concept\":\"wax sealing\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"melting\",\"concept\":\"melting sealing wax\"},{\"id\":\"soft_wax\",\"concept\":\"soft sealing wax\"},{\"id\":\"dripping\",\"concept\":\"dripping wax\"},{\"id\":\"wax_deposit\",\"concept\":\"wax deposit on an envelope, package, or document\"},{\"id\":\"pressing\",\"concept\":\"pressing a seal into wax\"},{\"id\":\"seal_impression\",\"concept\":\"seal impression in wax\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"melting\",\"relation\":\"AFFORDS\"},{\"source\":\"melting\",\"target\":\"soft_wax\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soft_wax\",\"target\":\"dripping\",\"relation\":\"AFFORDS\"},{\"source\":\"dripping\",\"target\":\"wax_deposit\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_deposit\",\"target\":\"pressing\",\"relation\":\"AFFORDS\"},{\"source\":\"pressing\",\"target\":\"seal_impression\",\"relation\":\"RESULTS_IN\"},{\"source\":\"seal_impression\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Candlelight dining",
+      "explanation": "Candles placed on or near a dining table provide low-level decorative illumination and help create a formal, romantic, or relaxed atmosphere.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Candlelight dining\"},{\"id\":\"placement\",\"concept\":\"placement on or near a dining table\"},{\"id\":\"illumination\",\"concept\":\"low-level illumination\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"illumination\",\"relation\":\"RESULTS_IN\"},{\"source\":\"illumination\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Meditation or focus",
+      "explanation": "A steady candle flame can serve as a visual focal point during meditation, prayer, breathing exercises, or quiet reflection.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Meditation or focus\"},{\"id\":\"steady_flame\",\"concept\":\"steady flame\"},{\"id\":\"visual_focal_point\",\"concept\":\"visual focal point\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"steady_flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"steady_flame\",\"target\":\"visual_focal_point\",\"relation\":\"AFFORDS\"},{\"source\":\"visual_focal_point\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Heat for small practical tasks",
+      "explanation": "A candle flame can provide limited heat for tasks such as warming wax, loosening wax residue, or carefully melting small amounts of material. It should not be relied on as a primary heat source.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"candle\"},{\"id\":\"use\",\"concept\":\"heat for small practical tasks\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"limited_heat\",\"concept\":\"limited heat\"},{\"id\":\"warming_wax\",\"concept\":\"warming wax\"},{\"id\":\"loosening_wax_residue\",\"concept\":\"loosening wax residue\"},{\"id\":\"melting_small_material_amounts\",\"concept\":\"melting small amounts of material\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"limited_heat\",\"relation\":\"RESULTS_IN\"},{\"source\":\"limited_heat\",\"target\":\"warming_wax\",\"relation\":\"AFFORDS\"},{\"source\":\"limited_heat\",\"target\":\"loosening_wax_residue\",\"relation\":\"AFFORDS\"},{\"source\":\"limited_heat\",\"target\":\"melting_small_material_amounts\",\"relation\":\"AFFORDS\"},{\"source\":\"warming_wax\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"loosening_wax_residue\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"melting_small_material_amounts\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Insect deterrence",
+      "explanation": "Some outdoor candles contain ingredients such as citronella. When burned, they release a scent intended to help discourage mosquitoes and other insects in the nearby area.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Insect deterrence\"},{\"id\":\"citronella_content\",\"concept\":\"citronella content\"},{\"id\":\"burning\",\"concept\":\"burning\"},{\"id\":\"scent_release\",\"concept\":\"scent release\"},{\"id\":\"nearby_scent\",\"concept\":\"scent in nearby area\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"citronella_content\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"burning\",\"relation\":\"AFFORDS\"},{\"source\":\"burning\",\"target\":\"scent_release\",\"relation\":\"RESULTS_IN\"},{\"source\":\"scent_release\",\"target\":\"nearby_scent\",\"relation\":\"RESULTS_IN\"},{\"source\":\"nearby_scent\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

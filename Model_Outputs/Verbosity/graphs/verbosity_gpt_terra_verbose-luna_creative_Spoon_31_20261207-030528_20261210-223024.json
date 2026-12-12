@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_31_20261207-030528.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pencil Holder",
+      "explanation": "Secure the spoon to a flat, stable surface using glue or tape, positioning it so that the bowl faces upward. Once it is firmly attached, the spoon can serve as a small, quirky holder for pencils, allowing them to rest inside the bowl.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"pencil holder\"},{\"id\":\"bowl\",\"concept\":\"bowl\"},{\"id\":\"secure\",\"concept\":\"securing the spoon to a flat stable surface with glue or tape\"},{\"id\":\"attachment\",\"concept\":\"firm attachment to a flat stable surface\"},{\"id\":\"upward_bowl\",\"concept\":\"upward-facing bowl orientation\"},{\"id\":\"pencil_rest\",\"concept\":\"pencils resting inside the bowl\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"secure\",\"relation\":\"AFFORDS\"},{\"source\":\"secure\",\"target\":\"attachment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"secure\",\"target\":\"upward_bowl\",\"relation\":\"RESULTS_IN\"},{\"source\":\"upward_bowl\",\"target\":\"pencil_rest\",\"relation\":\"AFFORDS\"},{\"source\":\"pencil_rest\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

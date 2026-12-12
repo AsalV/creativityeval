@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_10_20261207-025706.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Candle or lantern base",
+      "explanation": "Set a candle in a holder or place a lantern on top of a brick to raise it from the ground and provide a stable, heat-resistant platform.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"height\", \"concept\": \"height\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"heat resistance\"},\n    {\"id\": \"platform\", \"concept\": \"platform\"},\n    {\"id\": \"use\", \"concept\": \"Candle or lantern base\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"height\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"height\", \"target\": \"platform\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"platform\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat_resistance\", \"target\": \"platform\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"platform\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_10_20261207-140100.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Tiny measuring scoop",
+      "explanation": "A spoon can serve as a simple, convenient tiny measuring scoop when a dedicated measuring spoon is not available. Use it to portion out small amounts of materials such as birdseed, fertilizer, pet treats, or craft supplies. By filling the spoon and transferring its contents as needed, you can divide these materials into manageable, roughly consistent small portions for feeding, gardening, or craft projects.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"p1\",\"concept\":\"Concave bowl\"},{\"id\":\"p2\",\"concept\":\"Small capacity\"},{\"id\":\"a1\",\"concept\":\"Filling the spoon\"},{\"id\":\"s1\",\"concept\":\"Spoon containing material\"},{\"id\":\"a2\",\"concept\":\"Transferring contents\"},{\"id\":\"s2\",\"concept\":\"Small portions\"},{\"id\":\"use\",\"concept\":\"Tiny measuring scoop\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

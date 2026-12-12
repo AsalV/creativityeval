@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_12_20261207-030209.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Moving fragile objects",
+      "explanation": "Use the pillow as protective padding when moving fragile objects. Delicate items can be wrapped securely in the pillow so that the soft material surrounds them, or pillows can be placed around the items inside a box to create cushioning on the sides and between the objects and the box. This added padding helps protect the fragile items and reduces the risk of damage while they are being moved.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Moving fragile objects\"},{\"id\":\"soft_material\",\"concept\":\"soft material\"},{\"id\":\"padding\",\"concept\":\"protective padding\"},{\"id\":\"wrapping\",\"concept\":\"wrapping fragile objects\"},{\"id\":\"surrounding\",\"concept\":\"soft material surrounding fragile objects\"},{\"id\":\"placement\",\"concept\":\"placing pillows around fragile objects inside a box\"},{\"id\":\"side_cushioning\",\"concept\":\"cushioning on the sides of fragile objects\"},{\"id\":\"between_cushioning\",\"concept\":\"cushioning between fragile objects and a box\"},{\"id\":\"reduced_damage\",\"concept\":\"reduced damage to fragile objects during movement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"soft_material\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"padding\",\"relation\":\"AFFORDS\"},{\"source\":\"soft_material\",\"target\":\"wrapping\",\"relation\":\"AFFORDS\"},{\"source\":\"wrapping\",\"target\":\"surrounding\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"side_cushioning\",\"relation\":\"RESULTS_IN\"},{\"source\":\"placement\",\"target\":\"between_cushioning\",\"relation\":\"RESULTS_IN\"},{\"source\":\"surrounding\",\"target\":\"reduced_damage\",\"relation\":\"RESULTS_IN\"},{\"source\":\"side_cushioning\",\"target\":\"reduced_damage\",\"relation\":\"RESULTS_IN\"},{\"source\":\"between_cushioning\",\"target\":\"reduced_damage\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_damage\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Spoon_13_20261207-030441.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Drawer or lid pry tool",
+      "explanation": "Slide the rounded edge carefully under a stuck, lightweight lid or drawer edge and use gentle leverage to loosen it without sharp metal edges.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Drawer or lid pry tool\"},\n    {\"id\": \"rounded_edge\", \"concept\": \"Rounded edge\"},\n    {\"id\": \"sliding\", \"concept\": \"Sliding\"},\n    {\"id\": \"leverage\", \"concept\": \"Leverage\"},\n    {\"id\": \"loosening\", \"concept\": \"Loosening\"},\n    {\"id\": \"stuck_lid_or_drawer\", \"concept\": \"Stuck lid or drawer edge\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"rounded_edge\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"rounded_edge\", \"target\": \"sliding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sliding\", \"target\": \"leverage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"leverage\", \"target\": \"loosening\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"loosening\", \"target\": \"stuck_lid_or_drawer\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"stuck_lid_or_drawer\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

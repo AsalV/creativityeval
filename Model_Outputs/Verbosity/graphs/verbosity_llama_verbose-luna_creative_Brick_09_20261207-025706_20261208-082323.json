@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_09_20261207-025706.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Workout step",
+      "explanation": "An intact brick may be used as a low step for gentle balance exercises or step-up movements, but only when it has been placed securely on a stable surface. Before using it, ensure that the brick is sound and undamaged, positioned firmly, and unable to shift, slide, or wobble during the exercise.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Workout step\"},\n    {\"id\": \"intact\", \"concept\": \"Intact\"},\n    {\"id\": \"stable surface\", \"concept\": \"Stable surface\"},\n    {\"id\": \"firmly positioned\", \"concept\": \"Firmly positioned\"},\n    {\"id\": \"unable to shift\", \"concept\": \"Unable to shift\"},\n    {\"id\": \"step for exercise\", \"concept\": \"Step for exercise\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"intact\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"intact\", \"target\": \"step for exercise\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stable surface\", \"target\": \"firmly positioned\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"firmly positioned\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"firmly positioned\", \"target\": \"unable to shift\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"unable to shift\", \"target\": \"step for exercise\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"step for exercise\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

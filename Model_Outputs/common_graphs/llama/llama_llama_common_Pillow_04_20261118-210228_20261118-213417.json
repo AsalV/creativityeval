@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Pillow_04_20261118-210228.json",
+  "object": "Pillow",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Sleeping",
+      "explanation": "A pillow provides support and comfort for the head and neck while sleeping, promoting a restful night's sleep by maintaining proper spinal alignment and alleviating pressure points.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Sleeping\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"head_and_neck_support\", \"concept\": \"Head and Neck Support\"},\n    {\"id\": \"spinal_alignment\", \"concept\": \"Spinal Alignment\"},\n    {\"id\": \"alleviating_pressure\", \"concept\": \"Alleviating Pressure\"},\n    {\"id\": \"restful_sleep\", \"concept\": \"Restful Sleep\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"comfort\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"head_and_neck_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"head_and_neck_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"head_and_neck_support\", \"target\": \"spinal_alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"head_and_neck_support\", \"target\": \"alleviating_pressure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"spinal_alignment\", \"target\": \"restful_sleep\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"alleviating_pressure\", \"target\": \"restful_sleep\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"restful_sleep\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative purposes",
+      "explanation": "Pillows can be used as decorative accents on beds, sofas, and chairs, adding color, texture, and style to a room's décor.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"texture\", \"concept\": \"texture\"},\n    {\"id\": \"style\", \"concept\": \"style\"},\n    {\"id\": \"decoration\", \"concept\": \"decoration\"},\n    {\"id\": \"use\", \"concept\": \"Decorative purposes\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"color\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"texture\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"style\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"decoration\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Support while sitting",
+      "explanation": "Pillows can be used to provide lumbar support or comfort while sitting on a couch or chair, helping to maintain good posture and reduce strain on the back.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"lumbar_support\", \"concept\": \"Lumbar Support\"},\n    {\"id\": \"posture\", \"concept\": \"Good Posture\"},\n    {\"id\": \"strain_reduction\", \"concept\": \"Strain Reduction\"},\n    {\"id\": \"use\", \"concept\": \"Support while sitting\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"comfort\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"lumbar_support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"lumbar_support\", \"target\": \"posture\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"strain_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"posture\", \"target\": \"strain_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"strain_reduction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fort or play structure building",
+      "explanation": "Pillows can be used as building blocks for forts, play structures, or other creative constructions, providing a soft and cushioned material for kids to play with.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"soft\", \"concept\": \"softness\"},\n    {\"id\": \"cushioned\", \"concept\": \"cushioning\"},\n    {\"id\": \"building_block\", \"concept\": \"being a building block\"},\n    {\"id\": \"use\", \"concept\": \"fort or play structure building\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"soft\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"cushioned\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"soft\", \"target\": \"building_block\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cushioned\", \"target\": \"building_block\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"building_block\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Throwing or tossing games",
+      "explanation": "Pillows can be used as soft, safe projectiles for indoor games, such as pillow fights or tossing games, providing a fun and harmless way to engage in playful activity.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"soft\", \"concept\": \"softness\"},\n    {\"id\": \"safe_projectile\", \"concept\": \"safe projectile\"},\n    {\"id\": \"tossing\", \"concept\": \"tossing\"},\n    {\"id\": \"playful_activity\", \"concept\": \"playful activity\"},\n    {\"id\": \"use\", \"concept\": \"throwing or tossing games\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"soft\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"soft\", \"target\": \"safe_projectile\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"safe_projectile\", \"target\": \"tossing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"tossing\", \"target\": \"playful_activity\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"playful_activity\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

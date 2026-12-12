@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_18_20261207-031309.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Outdoor cooking support",
+      "explanation": "Arrange suitable heat-resistant bricks in a stable, level configuration so that they can safely support a grill grate, cooking pan, or other cooking surface above a small, carefully controlled fire. The bricks should be positioned securely enough to hold the cooking equipment without shifting, while leaving appropriate space beneath the grate or pan for the fire. This use should be limited to bricks that are appropriate for exposure to heat, and it should be carried out with proper fire-safety precautions in place.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Outdoor cooking support\"},{\"id\":\"heat_resistance\",\"concept\":\"heat resistance\"},{\"id\":\"arranging\",\"concept\":\"arranging bricks\"},{\"id\":\"stable_level_configuration\",\"concept\":\"stable level configuration\"},{\"id\":\"secure_positioning\",\"concept\":\"secure positioning\"},{\"id\":\"cooking_surface_support\",\"concept\":\"supporting a cooking surface\"},{\"id\":\"space_beneath_surface\",\"concept\":\"space beneath the cooking surface\"},{\"id\":\"controlled_fire\",\"concept\":\"controlled fire\"},{\"id\":\"cooking_surface_above_fire\",\"concept\":\"cooking surface above a fire\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heat_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"arranging\",\"relation\":\"AFFORDS\"},{\"source\":\"arranging\",\"target\":\"stable_level_configuration\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stable_level_configuration\",\"target\":\"secure_positioning\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"stable_level_configuration\",\"target\":\"cooking_surface_support\",\"relation\":\"AFFORDS\"},{\"source\":\"stable_level_configuration\",\"target\":\"space_beneath_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"space_beneath_surface\",\"target\":\"controlled_fire\",\"relation\":\"AFFORDS\"},{\"source\":\"cooking_surface_support\",\"target\":\"cooking_surface_above_fire\",\"relation\":\"RESULTS_IN\"},{\"source\":\"controlled_fire\",\"target\":\"cooking_surface_above_fire\",\"relation\":\"MODIFIES\"},{\"source\":\"cooking_surface_above_fire\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_23_20261207-030336.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Hidden Storage",
+      "explanation": "Store small objects inside an old shoe in a closet or under a bed, where it blends in with ordinary footwear.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Hidden Storage\"},\n    {\"id\": \"n1\", \"concept\": \"Internal Space\"},\n    {\"id\": \"n2\", \"concept\": \"Ordinary Appearance\"},\n    {\"id\": \"n3\", \"concept\": \"Concealment\"},\n    {\"id\": \"n4\", \"concept\": \"Storage\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"n1\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"n2\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"n1\", \"target\": \"n4\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"n2\", \"target\": \"n3\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"n4\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

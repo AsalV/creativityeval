@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_10_20261207-030201.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Furniture corner protector",
+      "explanation": "Secure the pillow around a sharp furniture edge with fabric ties or a cover to create temporary padding in areas where children play.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"sharp_edge\", \"concept\": \"Sharp Edge\"},\n    {\"id\": \"padding\", \"concept\": \"Padding\"},\n    {\"id\": \"softness\", \"concept\": \"Softness\"},\n    {\"id\": \"securing\", \"concept\": \"Securing\"},\n    {\"id\": \"use\", \"concept\": \"Furniture Corner Protector\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"padding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"padding\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sharp_edge\", \"target\": \"securing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"securing\", \"target\": \"padding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"securing\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

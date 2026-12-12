@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_09_20261207-043305.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary tool holder",
+      "explanation": "A magnet can be mounted on a workshop wall or attached beneath a shelf to create a simple, convenient temporary storage area for commonly used metal tools. Once installed, it can hold items such as wrenches, scissors, and screwdrivers securely against its surface, keeping them visible and within easy reach while work is being done. This allows frequently needed tools to be set aside quickly and retrieved without searching through drawers, toolboxes, or work surfaces.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Temporary tool holder\"},{\"id\":\"mount\",\"concept\":\"mounting on a workshop wall\"},{\"id\":\"attach\",\"concept\":\"attachment beneath a shelf\"},{\"id\":\"installed\",\"concept\":\"installed position\"},{\"id\":\"storage\",\"concept\":\"temporary storage area\"},{\"id\":\"hold\",\"concept\":\"holding metal tools against its surface\"},{\"id\":\"tool_position\",\"concept\":\"tools positioned against the magnet surface\"},{\"id\":\"visible\",\"concept\":\"tool visibility\"},{\"id\":\"reach\",\"concept\":\"tool reachability\"},{\"id\":\"set_aside\",\"concept\":\"setting tools aside\"},{\"id\":\"retrieve\",\"concept\":\"retrieving tools\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mount\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"attach\",\"relation\":\"AFFORDS\"},{\"source\":\"mount\",\"target\":\"installed\",\"relation\":\"RESULTS_IN\"},{\"source\":\"attach\",\"target\":\"installed\",\"relation\":\"RESULTS_IN\"},{\"source\":\"installed\",\"target\":\"storage\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"hold\",\"relation\":\"AFFORDS\"},{\"source\":\"hold\",\"target\":\"tool_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"tool_position\",\"target\":\"visible\",\"relation\":\"RESULTS_IN\"},{\"source\":\"tool_position\",\"target\":\"reach\",\"relation\":\"RESULTS_IN\"},{\"source\":\"storage\",\"target\":\"set_aside\",\"relation\":\"AFFORDS\"},{\"source\":\"reach\",\"target\":\"retrieve\",\"relation\":\"AFFORDS\"},{\"source\":\"hold\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

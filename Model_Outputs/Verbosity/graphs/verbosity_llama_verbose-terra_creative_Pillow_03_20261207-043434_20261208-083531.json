@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_03_20261207-043434.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Door draft blocker",
+      "explanation": "Place a long pillow, such as a body pillow, directly along the bottom edge of a closed door so that it rests against the gap between the door and the floor. Positioned this way, the pillow can act as a simple draft blocker by helping to limit the amount of cold or warm air that passes underneath the door. It may also help reduce the amount of dust entering through the gap and can provide some additional buffering against outside noise.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"long shape\", \"concept\": \"long shape\"},\n    {\"id\": \"placed along door edge\", \"concept\": \"placed along door edge\"},\n    {\"id\": \"rests against gap\", \"concept\": \"rests against gap\"},\n    {\"id\": \"limits air passage\", \"concept\": \"limits air passage\"},\n    {\"id\": \"reduces dust entry\", \"concept\": \"reduces dust entry\"},\n    {\"id\": \"buffers outside noise\", \"concept\": \"buffers outside noise\"},\n    {\"id\": \"use\", \"concept\": \"Door draft blocker\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"long shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"long shape\", \"target\": \"placed along door edge\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placed along door edge\", \"target\": \"rests against gap\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rests against gap\", \"target\": \"limits air passage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"limits air passage\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rests against gap\", \"target\": \"reduces dust entry\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rests against gap\", \"target\": \"buffers outside noise\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

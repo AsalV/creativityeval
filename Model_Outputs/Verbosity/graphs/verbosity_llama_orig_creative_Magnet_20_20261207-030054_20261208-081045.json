@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_20_20261207-030054.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Hidden key holder",
+      "explanation": "Attach a strong magnet to a spare key and place it on a concealed metal surface, such as beneath a metal railing or inside a steel utility box.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Hidden key holder\"},\n    {\"id\": \"key\", \"concept\": \"spare key\"},\n    {\"id\": \"magnetism\", \"concept\": \"magnetism\"},\n    {\"id\": \"metal surface\", \"concept\": \"metal surface\"},\n    {\"id\": \"concealment\", \"concept\": \"concealment\"},\n    {\"id\": \"attachment\", \"concept\": \"attachment\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetism\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetism\", \"target\": \"attachment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment\", \"target\": \"key\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"attachment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"metal surface\", \"target\": \"concealment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"key\", \"target\": \"concealment\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

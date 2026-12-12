@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_06_20261207-030021.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Reusable curtain tieback",
+      "explanation": "Place magnets inside holders made from or covered with fabric, and position the holders on opposite sides of the curtain. When brought together, the magnets will snap into alignment and attract one another through the curtain material, securing the curtain in an open position. This creates a reusable curtain tieback without requiring hooks.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Reusable curtain tieback\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"attraction\", \"concept\": \"Attraction between magnets\"},\n    {\"id\": \"alignment\", \"concept\": \"Alignment of magnets\"},\n    {\"id\": \"holders\", \"concept\": \"Holders with magnets\"},\n    {\"id\": \"curtain_secured\", \"concept\": \"Curtain secured\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"attraction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attraction\", \"target\": \"alignment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"holders\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"holders\", \"target\": \"alignment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"alignment\", \"target\": \"curtain_secured\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"curtain_secured\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_18_20261207-043516.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Knee support during sleep",
+      "explanation": "When sleeping on your side, place a pillow gently between your knees so that your legs are supported and kept in a more comfortable position. If you sleep on your back instead, position the pillow underneath your knees to provide support there. Using the pillow in either of these ways can help improve your overall alignment while lying down and may make your sleeping position feel more comfortable.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Knee support during sleep\"},\n    {\"id\": \"placement_between_knees\", \"concept\": \"Placement between knees\"},\n    {\"id\": \"leg_support\", \"concept\": \"Leg support\"},\n    {\"id\": \"comfortable_position\", \"concept\": \"Comfortable position\"},\n    {\"id\": \"placement_underneath_knees\", \"concept\": \"Placement underneath knees\"},\n    {\"id\": \"knee_support\", \"concept\": \"Knee support\"},\n    {\"id\": \"improved_alignment\", \"concept\": \"Improved alignment\"},\n    {\"id\": \"comfortable_sleeping_position\", \"concept\": \"Comfortable sleeping position\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement_between_knees\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement_between_knees\", \"target\": \"leg_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"leg_support\", \"target\": \"comfortable_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"placement_underneath_knees\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement_underneath_knees\", \"target\": \"knee_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"knee_support\", \"target\": \"improved_alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfortable_position\", \"target\": \"comfortable_sleeping_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"improved_alignment\", \"target\": \"comfortable_sleeping_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfortable_sleeping_position\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

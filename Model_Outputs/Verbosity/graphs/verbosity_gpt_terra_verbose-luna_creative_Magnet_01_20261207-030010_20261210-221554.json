@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_01_20261207-030010.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic cable organizer",
+      "explanation": "Attach small magnets to cable clips or to metal tabs with adhesive backing, then use the magnetic connection to hold charging cords together in an orderly, neatly gathered position. This arrangement keeps the cords organized while still allowing them to be detached easily whenever they are needed.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic cable organizer\"},{\"id\":\"magnetic_attraction\",\"concept\":\"magnetic attraction\"},{\"id\":\"adhesive_backing\",\"concept\":\"adhesive backing\"},{\"id\":\"magnet_attachment\",\"concept\":\"attachment of magnets\"},{\"id\":\"magnetic_connection\",\"concept\":\"magnetic connection\"},{\"id\":\"cord_holding\",\"concept\":\"holding charging cords together\"},{\"id\":\"gathered_cord_position\",\"concept\":\"gathered cord position\"},{\"id\":\"cord_detachment\",\"concept\":\"detachment of charging cords\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_attraction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"adhesive_backing\",\"target\":\"magnet_attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"magnetic_attraction\",\"target\":\"magnetic_connection\",\"relation\":\"AFFORDS\"},{\"source\":\"magnet_attachment\",\"target\":\"magnetic_connection\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnetic_connection\",\"target\":\"cord_holding\",\"relation\":\"AFFORDS\"},{\"source\":\"cord_holding\",\"target\":\"gathered_cord_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"gathered_cord_position\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnetic_connection\",\"target\":\"cord_detachment\",\"relation\":\"AFFORDS\"},{\"source\":\"cord_detachment\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

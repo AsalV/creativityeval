@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Spoon_18_20261207-030453.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Craft texture stamp",
+      "explanation": "Press the rounded bowl or edge of a spoon into soft clay, dough, or modeling material to create smooth dimples, curves, and patterns.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Craft texture stamp\"},\n    {\"id\": \"rounded_bowl_or_edge\", \"concept\": \"Rounded edge\"},\n    {\"id\": \"soft_material\", \"concept\": \"Soft material\"},\n    {\"id\": \"pressing\", \"concept\": \"Pressing\"},\n    {\"id\": \"dimples_and_curves\", \"concept\": \"Dimples and curves\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"rounded_bowl_or_edge\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"rounded_bowl_or_edge\", \"target\": \"pressing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"soft_material\", \"target\": \"pressing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pressing\", \"target\": \"dimples_and_curves\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"dimples_and_curves\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

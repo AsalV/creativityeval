@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Spoon_27_20261207-030516.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Small mirror substitute",
+      "explanation": "A polished spoon can reflect a rough image, making it useful for checking makeup, teeth, or something stuck near your face.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Small mirror substitute\"},\n    {\"id\": \"polished\", \"concept\": \"Polished surface\"},\n    {\"id\": \"reflection\", \"concept\": \"Reflection\"},\n    {\"id\": \"image\", \"concept\": \"Rough image\"},\n    {\"id\": \"checking\", \"concept\": \"Checking appearance\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"polished\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"polished\", \"target\": \"reflection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reflection\", \"target\": \"image\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"image\", \"target\": \"checking\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"checking\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

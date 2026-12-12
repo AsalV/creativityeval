@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "llama_creative_Spoon_03_20261118-210526.json",
+  "object": "Spoon",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Guitar Slide",
+      "explanation": "A spoon can be used as a guitar slide by sliding it along the strings to create a unique, smooth sound.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"slide\",\"concept\":\"Sliding along guitar strings\"},{\"id\":\"use\",\"concept\":\"Creating a smooth sound\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"slide\",\"relation\":\"AFFORDS\"},{\"source\":\"slide\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pencil Holder",
+      "explanation": "A spoon can be repurposed as a desk organizer by using it to hold pens or pencils.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"bowl\",\"concept\":\"Concave bowl\"},{\"id\":\"hold\",\"concept\":\"Holding pens or pencils\"},{\"id\":\"use\",\"concept\":\"Pencil Holder\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"hold\",\"relation\":\"AFFORDS\"},{\"source\":\"hold\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant Label",
+      "explanation": "A spoon can be used to label plants by writing on it with a marker and sticking it into the soil next to the corresponding plant.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Plant Label\"},{\"id\":\"n1\",\"concept\":\"Writable surface\"},{\"id\":\"n2\",\"concept\":\"Writing with a marker\"},{\"id\":\"n3\",\"concept\":\"Identifying text\"},{\"id\":\"n4\",\"concept\":\"Elongated handle\"},{\"id\":\"n5\",\"concept\":\"Sticking into soil\"},{\"id\":\"n6\",\"concept\":\"Position next to corresponding plant\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY Wind Chime",
+      "explanation": "Spoons can be used to create a unique wind chime by attaching them to a metal ring or a piece of wood and hanging them from a tree or a porch.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"attach\",\"concept\":\"Attaching spoons to a metal ring or piece of wood\"},{\"id\":\"attached\",\"concept\":\"Attachment to a metal ring or piece of wood\"},{\"id\":\"hang\",\"concept\":\"Hanging attached spoons from a tree or porch\"},{\"id\":\"suspended\",\"concept\":\"Suspension from a tree or porch\"},{\"id\":\"use\",\"concept\":\"DIY Wind Chime\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"attach\",\"relation\":\"AFFORDS\"},{\"source\":\"attach\",\"target\":\"attached\",\"relation\":\"RESULTS_IN\"},{\"source\":\"attached\",\"target\":\"hang\",\"relation\":\"AFFORDS\"},{\"source\":\"hang\",\"target\":\"suspended\",\"relation\":\"RESULTS_IN\"},{\"source\":\"suspended\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bird Feeder Tool",
+      "explanation": "A spoon can be used to fill and shape bird feeders, or to spread birdseed on the ground or on a bird feeder tray.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Bird Feeder Tool\"},{\"id\":\"fill\",\"concept\":\"Filling bird feeders\"},{\"id\":\"shape\",\"concept\":\"Shaping bird feeders\"},{\"id\":\"spread_ground\",\"concept\":\"Spreading birdseed on the ground\"},{\"id\":\"spread_tray\",\"concept\":\"Spreading birdseed on a bird feeder tray\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"shape\",\"relation\":\"AFFORDS\"},{\"source\":\"shape\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"spread_ground\",\"relation\":\"AFFORDS\"},{\"source\":\"spread_ground\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"spread_tray\",\"relation\":\"AFFORDS\"},{\"source\":\"spread_tray\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cable Organizer",
+      "explanation": "A spoon can be used to manage cables by wrapping them around the handle or using it as a clip to keep them in place.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Cable Organizer\"},{\"id\":\"handle\",\"concept\":\"Elongated handle\"},{\"id\":\"wrap\",\"concept\":\"Wrapping cables around the handle\"},{\"id\":\"clip\",\"concept\":\"Clipping cables\"},{\"id\":\"retained\",\"concept\":\"Cables kept in place\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"wrap\",\"relation\":\"AFFORDS\"},{\"source\":\"wrap\",\"target\":\"retained\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"clip\",\"relation\":\"AFFORDS\"},{\"source\":\"clip\",\"target\":\"retained\",\"relation\":\"RESULTS_IN\"},{\"source\":\"retained\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Painting Tool",
+      "explanation": "A spoon can be used as a painting tool for creating textured effects or for applying paint to small areas.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Painting Tool\"},{\"id\":\"n1\",\"concept\":\"Concave surface\"},{\"id\":\"n2\",\"concept\":\"Applying paint to small areas\"},{\"id\":\"n3\",\"concept\":\"Creating textured effects\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cookie Mold",
+      "explanation": "A spoon can be used to shape and mold cookie dough into desired shapes and sizes.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"action\",\"concept\":\"Shape and mold cookie dough\"},{\"id\":\"outcome\",\"concept\":\"Desired cookie shapes and sizes\"},{\"id\":\"use\",\"concept\":\"Cookie molding\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"action\",\"relation\":\"AFFORDS\"},{\"source\":\"action\",\"target\":\"outcome\",\"relation\":\"RESULTS_IN\"},{\"source\":\"outcome\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookmark",
+      "explanation": "A spoon can be used as a bookmark by placing it between the pages of a book to mark the current reading position.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Bookmark\"},{\"id\":\"n1\",\"concept\":\"physical placement between book pages\"},{\"id\":\"n2\",\"concept\":\"marked current reading position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Marble Run Component",
+      "explanation": "A spoon can be used to create a marble run by attaching it to a wall or a board and using it as a ramp or a curve for marbles to follow.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Marble Run Component\"},{\"id\":\"n1\",\"concept\":\"Curved surface\"},{\"id\":\"n2\",\"concept\":\"Attaching spoon to a wall or board\"},{\"id\":\"n3\",\"concept\":\"Spoon attached to a wall or board\"},{\"id\":\"n4\",\"concept\":\"Marble rolling along the spoon\"},{\"id\":\"n5\",\"concept\":\"Ramp or curve for marbles\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

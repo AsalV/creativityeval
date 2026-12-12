@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_23_20261207-025924.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Shoe polish substitute",
+      "explanation": "A small amount of clear candle wax, or wax that closely matches the color of the leather, can be applied to scuffed leather shoes as a substitute for shoe polish. Rub the wax gently and evenly into the affected areas, using only a modest quantity so that it does not build up excessively on the surface. Afterward, buff the shoes thoroughly with a soft cloth to distribute the wax and bring out a smoother, more noticeable shine. This treatment can also provide the leather with a limited degree of resistance to moisture, although its primary effect is to improve the shoes’ appearance by reducing the visibility of scuffs and adding luster.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Shoe polish substitute\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"color_match\", \"concept\": \"Color match with leather\"},\n    {\"id\": \"application\", \"concept\": \"Application to scuffed leather\"},\n    {\"id\": \"rubbing\", \"concept\": \"Rubbing wax into leather\"},\n    {\"id\": \"buffing\", \"concept\": \"Buffing with soft cloth\"},\n    {\"id\": \"shine\", \"concept\": \"Smoother, more noticeable shine\"},\n    {\"id\": \"moisture_resistance\", \"concept\": \"Limited degree of resistance to moisture\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"color_match\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"color_match\", \"target\": \"application\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"application\", \"target\": \"rubbing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rubbing\", \"target\": \"buffing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"buffing\", \"target\": \"shine\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"application\", \"target\": \"moisture_resistance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"shine\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

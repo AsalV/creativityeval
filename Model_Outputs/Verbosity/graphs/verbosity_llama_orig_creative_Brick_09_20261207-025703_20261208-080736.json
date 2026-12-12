@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_09_20261207-025703.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Workout step",
+      "explanation": "Use a securely placed, intact brick as a low step for gentle balance or step-up exercises, provided it is stable and cannot shift.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"intact\", \"concept\": \"intact\"},\n    {\"id\": \"stable\", \"concept\": \"stable\"},\n    {\"id\": \"securely_placed\", \"concept\": \"securely placed\"},\n    {\"id\": \"low_step\", \"concept\": \"low step\"},\n    {\"id\": \"step_up_exercise\", \"concept\": \"step-up exercise\"},\n    {\"id\": \"balance_exercise\", \"concept\": \"balance exercise\"},\n    {\"id\": \"use\", \"concept\": \"workout step\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"intact\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"securely_placed\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"securely_placed\", \"target\": \"stable\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"intact\", \"target\": \"stable\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"stable\", \"target\": \"low_step\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"low_step\", \"target\": \"step_up_exercise\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"low_step\", \"target\": \"balance_exercise\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"step_up_exercise\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"balance_exercise\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

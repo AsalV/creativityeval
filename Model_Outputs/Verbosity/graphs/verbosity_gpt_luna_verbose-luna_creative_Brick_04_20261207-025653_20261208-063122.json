@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_04_20261207-025653.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant stand",
+      "explanation": "Arrange the bricks in stable, evenly balanced stacks to create sturdy supports at the desired height. Then place a strong, level board or tray across the tops of the brick supports, making sure it rests securely and evenly. The board or tray will provide a raised surface on which to place potted plants, allowing the plants to be elevated while the bricks support the structure beneath them.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"arrange_stacks\",\"concept\":\"Arrange bricks in stable, evenly balanced stacks\"},{\"id\":\"supports\",\"concept\":\"Sturdy supports at the desired height\"},{\"id\":\"place_board\",\"concept\":\"Place a strong, level board or tray across the tops of the brick supports\"},{\"id\":\"secure_rest\",\"concept\":\"Board or tray rests securely and evenly\"},{\"id\":\"raised_surface\",\"concept\":\"Raised surface\"},{\"id\":\"place_plants\",\"concept\":\"Place potted plants on the raised surface\"},{\"id\":\"elevated_plants\",\"concept\":\"Plants are elevated\"},{\"id\":\"use\",\"concept\":\"Plant stand\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange_stacks\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange_stacks\",\"target\":\"supports\",\"relation\":\"RESULTS_IN\"},{\"source\":\"supports\",\"target\":\"place_board\",\"relation\":\"AFFORDS\"},{\"source\":\"place_board\",\"target\":\"secure_rest\",\"relation\":\"RESULTS_IN\"},{\"source\":\"secure_rest\",\"target\":\"raised_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised_surface\",\"target\":\"place_plants\",\"relation\":\"AFFORDS\"},{\"source\":\"place_plants\",\"target\":\"elevated_plants\",\"relation\":\"RESULTS_IN\"},{\"source\":\"elevated_plants\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

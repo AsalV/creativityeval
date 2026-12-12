@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Magnet_21_20261207-030056.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Retrieve objects from tight spaces",
+      "explanation": "Tape or tie a magnet to a stick, string, or flexible wire to pull metal items such as screws or keys out of drains, gaps, or behind furniture.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Retrieve objects from tight spaces\"},{\"id\":\"attach_action\",\"concept\":\"Taping or tying the magnet to a stick, string, or flexible wire\"},{\"id\":\"attached_state\",\"concept\":\"Magnet attached to a stick, string, or flexible wire\"},{\"id\":\"magnetic_attraction\",\"concept\":\"Magnetic attraction to metal items\"},{\"id\":\"pull_action\",\"concept\":\"Pulling metal items out of drains, gaps, or behind furniture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"attach_action\",\"relation\":\"AFFORDS\"},{\"source\":\"attach_action\",\"target\":\"attached_state\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"magnetic_attraction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"attached_state\",\"target\":\"pull_action\",\"relation\":\"AFFORDS\"},{\"source\":\"magnetic_attraction\",\"target\":\"pull_action\",\"relation\":\"AFFORDS\"},{\"source\":\"pull_action\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_26_20261207-031331.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Cooking surface stabilizer",
+      "explanation": "On uneven outdoor ground, bricks can be placed beneath the legs of a portable grill or outdoor table to help bring the surface into a more level position. By positioning individual bricks under the lower legs as needed, the grill or table can be supported more evenly, reducing wobbling and helping it remain stable while it is being used.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"brick\"},{\"id\":\"use\",\"concept\":\"cooking surface stabilization\"},{\"id\":\"ground\",\"concept\":\"uneven outdoor ground\"},{\"id\":\"placement\",\"concept\":\"placement beneath lower grill or table legs\"},{\"id\":\"support\",\"concept\":\"even support of grill or table legs\"},{\"id\":\"wobbling\",\"concept\":\"wobbling\"},{\"id\":\"stability\",\"concept\":\"stable grill or table position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"ground\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support\",\"target\":\"wobbling\",\"relation\":\"MODIFIES\"},{\"source\":\"support\",\"target\":\"stability\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stability\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

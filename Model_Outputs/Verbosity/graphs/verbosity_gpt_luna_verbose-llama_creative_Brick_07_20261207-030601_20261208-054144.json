@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_07_20261207-030601.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY phone or tablet stand",
+      "explanation": "By positioning a device in such a manner that it is supported by and leaning against a brick, one can effectively establish a stable and desirable viewing angle, thereby facilitating an optimal visual experience. The incorporation of a folded cloth or the presence of a shallow groove within the brick can serve to further enhance the stability and overall efficacy of this improvised arrangement, allowing the device to rest securely and maintain its intended orientation with greater reliability and precision.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"supporting a phone or tablet for viewing\"},{\"id\":\"supporting_device\",\"concept\":\"supporting a device\"},{\"id\":\"leaning_device\",\"concept\":\"device leaning against brick\"},{\"id\":\"viewing_angle\",\"concept\":\"viewing angle\"},{\"id\":\"stability\",\"concept\":\"stability\"},{\"id\":\"orientation\",\"concept\":\"maintaining device orientation\"},{\"id\":\"folded_cloth\",\"concept\":\"folded cloth\"},{\"id\":\"cloth_placement\",\"concept\":\"placement of folded cloth\"},{\"id\":\"shallow_groove\",\"concept\":\"shallow groove\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"supporting_device\",\"relation\":\"AFFORDS\"},{\"source\":\"supporting_device\",\"target\":\"leaning_device\",\"relation\":\"RESULTS_IN\"},{\"source\":\"leaning_device\",\"target\":\"viewing_angle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"leaning_device\",\"target\":\"stability\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stability\",\"target\":\"orientation\",\"relation\":\"AFFORDS\"},{\"source\":\"orientation\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"cloth_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"cloth_placement\",\"target\":\"folded_cloth\",\"relation\":\"RESULTS_IN\"},{\"source\":\"folded_cloth\",\"target\":\"stability\",\"relation\":\"MODIFIES\"},{\"source\":\"obj\",\"target\":\"shallow_groove\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"shallow_groove\",\"target\":\"stability\",\"relation\":\"MODIFIES\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

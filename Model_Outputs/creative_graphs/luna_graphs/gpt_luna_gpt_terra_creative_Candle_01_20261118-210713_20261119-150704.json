@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_terra_creative_Candle_01_20261118-210713.json",
+  "object": "Candle",
+  "generator_model": "gpt_terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency light source",
+      "explanation": "A lit candle can provide several hours of low-level illumination during a power outage. Place it in a stable holder on a nonflammable surface away from curtains, paper, pets, and children.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Emergency light source\"},{\"id\":\"lit_state\",\"concept\":\"Lit state\"},{\"id\":\"illumination\",\"concept\":\"Low-level illumination\"},{\"id\":\"burn_duration\",\"concept\":\"Several-hour burn duration\"},{\"id\":\"stable_holder\",\"concept\":\"Stable holder\"},{\"id\":\"nonflammable_surface\",\"concept\":\"Nonflammable surface\"},{\"id\":\"curtain_separation\",\"concept\":\"Separation from curtains\"},{\"id\":\"paper_separation\",\"concept\":\"Separation from paper\"},{\"id\":\"pet_separation\",\"concept\":\"Separation from pets\"},{\"id\":\"child_separation\",\"concept\":\"Separation from children\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"lit_state\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"burn_duration\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"lit_state\",\"target\":\"illumination\",\"relation\":\"RESULTS_IN\"},{\"source\":\"illumination\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"stable_holder\",\"relation\":\"AFFORDS\"},{\"source\":\"stable_holder\",\"target\":\"nonflammable_surface\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"curtain_separation\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"paper_separation\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"pet_separation\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"child_separation\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wax seal maker",
+      "explanation": "Melt a small amount of candle wax onto an envelope flap or document, then press a seal, coin, or textured object into the cooling wax to create a decorative closure.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"wax\",\"concept\":\"wax\"},{\"id\":\"low_melting_temperature\",\"concept\":\"low melting temperature\"},{\"id\":\"melting_wax\",\"concept\":\"melting wax\"},{\"id\":\"wax_on_flap\",\"concept\":\"molten wax on envelope flap or document\"},{\"id\":\"pressing_object\",\"concept\":\"pressing a seal, coin, or textured object into cooling wax\"},{\"id\":\"decorative_closure\",\"concept\":\"decorative wax closure\"},{\"id\":\"use\",\"concept\":\"wax seal maker\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"low_melting_temperature\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"low_melting_temperature\",\"target\":\"melting_wax\",\"relation\":\"AFFORDS\"},{\"source\":\"melting_wax\",\"target\":\"wax_on_flap\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_on_flap\",\"target\":\"pressing_object\",\"relation\":\"AFFORDS\"},{\"source\":\"pressing_object\",\"target\":\"decorative_closure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"decorative_closure\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Drawer and zipper lubricant",
+      "explanation": "Rub unlit candle wax along a sticky wooden drawer runner or the teeth of a stubborn zipper. The wax reduces friction and can help the mechanism move more smoothly.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Drawer and zipper lubricant\"},{\"id\":\"wax\",\"concept\":\"Candle wax\"},{\"id\":\"rub\",\"concept\":\"Rubbing wax along drawer runner or zipper teeth\"},{\"id\":\"reduced_friction\",\"concept\":\"Reduced friction\"},{\"id\":\"smooth_motion\",\"concept\":\"Smoother mechanism movement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"rub\",\"relation\":\"AFFORDS\"},{\"source\":\"rub\",\"target\":\"reduced_friction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_friction\",\"target\":\"smooth_motion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"smooth_motion\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Thread conditioner",
+      "explanation": "Pull sewing thread lightly across an unlit candle before stitching. A thin wax coating helps reduce tangling, fraying, and knotting.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Thread conditioner\"},{\"id\":\"p1\",\"concept\":\"wax surface\"},{\"id\":\"p2\",\"concept\":\"unlit state\"},{\"id\":\"a1\",\"concept\":\"pull sewing thread across candle\"},{\"id\":\"s1\",\"concept\":\"thin wax coating on thread\"},{\"id\":\"o1\",\"concept\":\"reduced thread tangling\"},{\"id\":\"o2\",\"concept\":\"reduced thread fraying\"},{\"id\":\"o3\",\"concept\":\"reduced thread knotting\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"o1\",\"relation\":\"MODIFIES\"},{\"source\":\"s1\",\"target\":\"o2\",\"relation\":\"MODIFIES\"},{\"source\":\"s1\",\"target\":\"o3\",\"relation\":\"MODIFIES\"},{\"source\":\"o1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"o2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"o3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fire starter",
+      "explanation": "Candle wax can help extend the burn time of tinder. Coat cotton, paper, or dry wood shavings with melted wax so they burn longer while larger kindling catches.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"wax\",\"concept\":\"candle wax\"},{\"id\":\"melted_wax\",\"concept\":\"melted wax\"},{\"id\":\"tinder\",\"concept\":\"tinder\"},{\"id\":\"coating_action\",\"concept\":\"coating tinder with melted wax\"},{\"id\":\"coated_tinder\",\"concept\":\"wax-coated tinder\"},{\"id\":\"longer_burn_time\",\"concept\":\"longer burn time\"},{\"id\":\"kindling_catches\",\"concept\":\"larger kindling catches\"},{\"id\":\"use\",\"concept\":\"Fire starter\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"melted_wax\",\"relation\":\"MODIFIES\"},{\"source\":\"melted_wax\",\"target\":\"coating_action\",\"relation\":\"AFFORDS\"},{\"source\":\"coating_action\",\"target\":\"coated_tinder\",\"relation\":\"RESULTS_IN\"},{\"source\":\"coated_tinder\",\"target\":\"longer_burn_time\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"longer_burn_time\",\"target\":\"kindling_catches\",\"relation\":\"AFFORDS\"},{\"source\":\"kindling_catches\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary waterproofing",
+      "explanation": "Rub wax from an unlit candle onto the seams or edges of items such as paper labels, match containers, or small fabric areas. The wax creates a short-term water-resistant barrier.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"n1\",\"concept\":\"Wax composition\"},{\"id\":\"n2\",\"concept\":\"Rubbing wax onto seams or edges\"},{\"id\":\"n3\",\"concept\":\"Wax layer on seams or edges\"},{\"id\":\"n4\",\"concept\":\"Short-term water-resistant barrier\"},{\"id\":\"use\",\"concept\":\"Temporary waterproofing\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scented room freshener",
+      "explanation": "A scented candle can be warmed or burned to release fragrance into a room. For safety, use only as intended and never leave a burning candle unattended.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Scented room freshener\"},{\"id\":\"n1\",\"concept\":\"Fragrance\"},{\"id\":\"n2\",\"concept\":\"Warming candle\"},{\"id\":\"n3\",\"concept\":\"Burning candle\"},{\"id\":\"n4\",\"concept\":\"Fragrance release\"},{\"id\":\"n5\",\"concept\":\"Fragrance in room\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Crayon-style art medium",
+      "explanation": "Colored candle wax can be melted carefully and dripped or brushed onto paper, canvas, or other suitable surfaces to create layered wax art and textured designs.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Create layered wax art and textured designs\"},{\"id\":\"n1\",\"concept\":\"Colored wax\"},{\"id\":\"n2\",\"concept\":\"Melt wax\"},{\"id\":\"n3\",\"concept\":\"Melted wax\"},{\"id\":\"n4\",\"concept\":\"Paper or canvas surface\"},{\"id\":\"n5\",\"concept\":\"Drip wax\"},{\"id\":\"n6\",\"concept\":\"Brush wax\"},{\"id\":\"n7\",\"concept\":\"Wax applied to surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n7\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n7\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n7\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Shoe polish substitute",
+      "explanation": "A small amount of clear or color-matched wax can be rubbed into scuffed leather shoes, then buffed with a soft cloth. It adds shine and offers minor moisture resistance.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"p1\",\"concept\":\"Wax content\"},{\"id\":\"a1\",\"concept\":\"Applying wax to scuffed leather\"},{\"id\":\"s1\",\"concept\":\"Wax layer on leather\"},{\"id\":\"a2\",\"concept\":\"Buffing with a soft cloth\"},{\"id\":\"p2\",\"concept\":\"Shine\"},{\"id\":\"p3\",\"concept\":\"Minor moisture resistance\"},{\"id\":\"use\",\"concept\":\"Shoe polish substitute\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"p2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"p3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant cutting support",
+      "explanation": "Melted wax can seal the cut end of a plant cutting temporarily to slow moisture loss during transport. Avoid using it for propagation if the cutting needs to absorb water through that end.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"wax\",\"concept\":\"wax\"},{\"id\":\"melting\",\"concept\":\"wax melting\"},{\"id\":\"melted_wax\",\"concept\":\"melted wax\"},{\"id\":\"sealing\",\"concept\":\"sealing cut end\"},{\"id\":\"sealed_end\",\"concept\":\"sealed cut end\"},{\"id\":\"slowed_moisture_loss\",\"concept\":\"slowed moisture loss\"},{\"id\":\"water_absorption\",\"concept\":\"water absorption through cut end\"},{\"id\":\"use\",\"concept\":\"Plant cutting support\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"melting\",\"relation\":\"AFFORDS\"},{\"source\":\"melting\",\"target\":\"melted_wax\",\"relation\":\"RESULTS_IN\"},{\"source\":\"melted_wax\",\"target\":\"sealing\",\"relation\":\"AFFORDS\"},{\"source\":\"sealing\",\"target\":\"sealed_end\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sealed_end\",\"target\":\"slowed_moisture_loss\",\"relation\":\"RESULTS_IN\"},{\"source\":\"slowed_moisture_loss\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"sealed_end\",\"target\":\"water_absorption\",\"relation\":\"MODIFIES\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

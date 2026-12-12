@@ -1,0 +1,45 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Brick_08_20261115-211243.json",
+  "object": "Brick",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building construction",
+      "explanation": "Bricks are used as a primary building material due to their durability and strength. They are laid in a pattern with mortar to form walls, foundations, and other structural elements.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Building construction\"},\n    {\"id\": \"durability\", \"concept\": \"Durability\"},\n    {\"id\": \"strength\", \"concept\": \"Strength\"},\n    {\"id\": \"pattern\", \"concept\": \"Pattern\"},\n    {\"id\": \"mortar\", \"concept\": \"Mortar\"},\n    {\"id\": \"walls\", \"concept\": \"Walls\"},\n    {\"id\": \"foundations\", \"concept\": \"Foundations\"},\n    {\"id\": \"structural_elements\", \"concept\": \"Structural elements\"},\n    {\"id\": \"laying\", \"concept\": \"Laying\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"durability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"strength\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"durability\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"strength\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"laying\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"laying\", \"target\": \"pattern\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pattern\", \"target\": \"walls\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pattern\", \"target\": \"foundations\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pattern\", \"target\": \"structural_elements\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"mortar\", \"target\": \"pattern\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"walls\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"foundations\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"structural_elements\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving",
+      "explanation": "Bricks can be used to create durable and visually appealing pathways, driveways, and patios. They are laid in a pattern on a sand or gravel base, often with sand or mortar filling the gaps between them.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"pattern\", \"concept\": \"pattern\"},\n    {\"id\": \"sand_base\", \"concept\": \"sand base\"},\n    {\"id\": \"gravel_base\", \"concept\": \"gravel base\"},\n    {\"id\": \"sand_filling\", \"concept\": \"sand filling\"},\n    {\"id\": \"mortar_filling\", \"concept\": \"mortar filling\"},\n    {\"id\": \"laid\", \"concept\": \"laid\"},\n    {\"id\": \"gaps_filled\", \"concept\": \"gaps filled\"},\n    {\"id\": \"use\", \"concept\": \"Paving\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"laid\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"laid\", \"target\": \"pattern\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pattern\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"sand_base\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"gravel_base\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"sand_base\", \"target\": \"laid\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"gravel_base\", \"target\": \"laid\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sand_filling\", \"target\": \"gaps_filled\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"mortar_filling\", \"target\": \"gaps_filled\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"gaps_filled\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fireplace or BBQ construction",
+      "explanation": "Bricks are often used to build fireplaces and BBQs due to their heat resistance. They can withstand high temperatures and help to contain and radiate heat.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Fireplace or BBQ construction\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"heat resistance\"},\n    {\"id\": \"withstand_high_temperatures\", \"concept\": \"withstand high temperatures\"},\n    {\"id\": \"contain_heat\", \"concept\": \"contain heat\"},\n    {\"id\": \"radiate_heat\", \"concept\": \"radiate heat\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heat_resistance\", \"target\": \"withstand_high_temperatures\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"withstand_high_temperatures\", \"target\": \"contain_heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"contain_heat\", \"target\": \"radiate_heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"radiate_heat\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden edging",
+      "explanation": "Bricks can be used to create decorative and functional edging for gardens and flower beds. They are often laid on their side or end to create a border.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Garden edging\"},\n    {\"id\": \"laid_on_side\", \"concept\": \"Laid on side\"},\n    {\"id\": \"laid_on_end\", \"concept\": \"Laid on end\"},\n    {\"id\": \"border_creation\", \"concept\": \"Border creation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"laid_on_side\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"laid_on_end\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"laid_on_side\", \"target\": \"border_creation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"laid_on_end\", \"target\": \"border_creation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"border_creation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Retaining walls",
+      "explanation": "Bricks can be used to build retaining walls to hold back soil and prevent erosion. They are often used in conjunction with other materials, such as geogrids or drainage systems.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Retaining walls\"},\n    {\"id\": \"build\", \"concept\": \"Building\"},\n    {\"id\": \"hold_back_soil\", \"concept\": \"Holding back soil\"},\n    {\"id\": \"prevent_erosion\", \"concept\": \"Preventing erosion\"},\n    {\"id\": \"used_with_geogrids\", \"concept\": \"Being used with geogrids\"},\n    {\"id\": \"used_with_drainage\", \"concept\": \"Being used with drainage systems\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"build\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"build\", \"target\": \"hold_back_soil\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hold_back_soil\", \"target\": \"prevent_erosion\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"used_with_geogrids\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"used_with_drainage\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"used_with_geogrids\", \"target\": \"hold_back_soil\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"used_with_drainage\", \"target\": \"prevent_erosion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"prevent_erosion\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative features",
+      "explanation": "Bricks can be used to create decorative features such as arches, columns, and other architectural details. They can be used to add visual interest and texture to a building or garden.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Decorative features\"},\n    {\"id\": \"texture\", \"concept\": \"Texture\"},\n    {\"id\": \"visual_interest\", \"concept\": \"Visual interest\"},\n    {\"id\": \"architectural_details\", \"concept\": \"Architectural details\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"architectural_details\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"texture\", \"target\": \"visual_interest\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"architectural_details\", \"target\": \"visual_interest\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visual_interest\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Pillow_20_20261118-210305.json",
+  "object": "Pillow",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Sleeping Support",
+      "explanation": "A pillow provides comfort and support for the head and neck while sleeping, promoting proper spinal alignment and reducing strain on the body.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"head_and_neck_support\", \"concept\": \"Head and Neck Support\"},\n    {\"id\": \"spinal_alignment\", \"concept\": \"Spinal Alignment\"},\n    {\"id\": \"reduced_strain\", \"concept\": \"Reduced Strain\"},\n    {\"id\": \"use\", \"concept\": \"Sleeping Support\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"comfort\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"head_and_neck_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"head_and_neck_support\", \"target\": \"spinal_alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"spinal_alignment\", \"target\": \"reduced_strain\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_strain\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative Accent",
+      "explanation": "Pillows can be used as decorative accents on beds, couches, and chairs, adding color, texture, and style to a room's décor.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"texture\", \"concept\": \"texture\"},\n    {\"id\": \"style\", \"concept\": \"style\"},\n    {\"id\": \"decoration\", \"concept\": \"decoration\"},\n    {\"id\": \"use\", \"concept\": \"Decorative Accent\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"color\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"texture\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"style\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"decoration\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lumbar Support",
+      "explanation": "A pillow can be used to provide additional support for the lower back while sitting, helping to maintain proper posture and reduce discomfort.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Lumbar Support\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"posture\", \"concept\": \"Proper Posture\"},\n    {\"id\": \"discomfort\", \"concept\": \"Reduced Discomfort\"},\n    {\"id\": \"sitting\", \"concept\": \"Sitting Position\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"posture\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"posture\", \"target\": \"discomfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"sitting\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"sitting\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Crying or Comfort",
+      "explanation": "A pillow can serve as a comfort object, providing a sense of security and reassurance when crying or feeling emotional.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"softness\", \"concept\": \"softness\"},\n    {\"id\": \"comfort\", \"concept\": \"comfort\"},\n    {\"id\": \"security\", \"concept\": \"security\"},\n    {\"id\": \"reassurance\", \"concept\": \"reassurance\"},\n    {\"id\": \"use\", \"concept\": \"Crying or Comfort\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"comfort\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"comfort\", \"target\": \"reassurance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"security\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reassurance\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"security\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Propping or Elevating",
+      "explanation": "Pillows can be used to prop up or elevate parts of the body, such as the legs or back, while sitting or lying down, promoting comfort and relaxation.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Propping or Elevating\"},\n    {\"id\": \"supporting_surface\", \"concept\": \"supporting surface\"},\n    {\"id\": \"lifting_body_part\", \"concept\": \"lifting body part\"},\n    {\"id\": \"comfort\", \"concept\": \"comfort\"},\n    {\"id\": \"relaxation\", \"concept\": \"relaxation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"supporting_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"supporting_surface\", \"target\": \"lifting_body_part\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lifting_body_part\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"use\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"relaxation\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

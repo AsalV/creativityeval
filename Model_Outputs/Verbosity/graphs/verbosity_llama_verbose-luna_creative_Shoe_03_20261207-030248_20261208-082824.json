@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_03_20261207-030248.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bird feeder",
+      "explanation": "Securely attach the shoe to the side of a tree or to a post, positioning it so that it remains firmly in place. Once it has been fastened, fill the shoe’s existing cavity with birdseed. The hollow interior of the shoe will then serve as a small container, holding the food so it can function as a bird feeder.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Bird feeder\"},\n    {\"id\": \"cavity\", \"concept\": \"Cavity\"},\n    {\"id\": \"hollow_interior\", \"concept\": \"Hollow interior\"},\n    {\"id\": \"container\", \"concept\": \"Container\"},\n    {\"id\": \"holding_food\", \"concept\": \"Holding food\"},\n    {\"id\": \"being_fastened\", \"concept\": \"Being fastened\"},\n    {\"id\": \"firmly_in_place\", \"concept\": \"Firmly in place\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cavity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cavity\", \"target\": \"hollow_interior\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"hollow_interior\", \"target\": \"container\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"container\", \"target\": \"holding_food\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_food\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"being_fastened\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"being_fastened\", \"target\": \"firmly_in_place\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

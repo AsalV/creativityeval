@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Shoe_10_20261207-030302.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Percussion instrument",
+      "explanation": "Tap the sole, heel, and sides with your hands or sticks to produce different rhythms and tones.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"sole\",\"concept\":\"Sole surface\"},{\"id\":\"heel\",\"concept\":\"Heel surface\"},{\"id\":\"sides\",\"concept\":\"Side surfaces\"},{\"id\":\"tap\",\"concept\":\"Tapping with hands or sticks\"},{\"id\":\"rhythms\",\"concept\":\"Different rhythms\"},{\"id\":\"tones\",\"concept\":\"Different tones\"},{\"id\":\"use\",\"concept\":\"Percussion instrument\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"sole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"heel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"sides\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"sole\",\"target\":\"tap\",\"relation\":\"AFFORDS\"},{\"source\":\"heel\",\"target\":\"tap\",\"relation\":\"AFFORDS\"},{\"source\":\"sides\",\"target\":\"tap\",\"relation\":\"AFFORDS\"},{\"source\":\"tap\",\"target\":\"rhythms\",\"relation\":\"RESULTS_IN\"},{\"source\":\"tap\",\"target\":\"tones\",\"relation\":\"RESULTS_IN\"},{\"source\":\"rhythms\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"tones\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

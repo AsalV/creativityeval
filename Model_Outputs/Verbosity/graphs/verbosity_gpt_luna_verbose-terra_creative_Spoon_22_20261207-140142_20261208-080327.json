@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_22_20261207-140142.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Cookie dough portioner",
+      "explanation": "Use the spoon to scoop up portions of cookie dough, batter, or other soft mixtures, aiming to fill it to roughly the same level each time. Repeating this process with similarly filled spoonfuls helps create portions that are close in size and shape. This can be useful when making cookies, muffins, or meatballs, since more evenly portioned pieces will be more consistent with one another.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Portion cookie dough\"},{\"id\":\"bowl\",\"concept\":\"Concave bowl\"},{\"id\":\"rim\",\"concept\":\"Bowl rim\"},{\"id\":\"scoop\",\"concept\":\"Scoop soft mixture\"},{\"id\":\"fill\",\"concept\":\"Fill spoon bowl to a common level\"},{\"id\":\"repeat\",\"concept\":\"Repeat scooping\"},{\"id\":\"level\",\"concept\":\"Common fill level\"},{\"id\":\"shape\",\"concept\":\"Similar portion size and shape\"},{\"id\":\"consistency\",\"concept\":\"Consistent piece size\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"scoop\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"rim\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"rim\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"scoop\",\"target\":\"fill\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bowl\",\"target\":\"repeat\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"level\",\"relation\":\"RESULTS_IN\"},{\"source\":\"repeat\",\"target\":\"level\",\"relation\":\"RESULTS_IN\"},{\"source\":\"level\",\"target\":\"shape\",\"relation\":\"RESULTS_IN\"},{\"source\":\"shape\",\"target\":\"consistency\",\"relation\":\"RESULTS_IN\"},{\"source\":\"consistency\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

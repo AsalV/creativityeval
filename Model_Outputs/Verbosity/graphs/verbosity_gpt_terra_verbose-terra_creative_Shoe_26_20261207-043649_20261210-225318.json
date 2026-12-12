@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_26_20261207-043649.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Ice Scraper Substitute",
+      "explanation": "When a proper ice scraper is not available, the firm, flat edge of a shoe sole can be used as a temporary substitute for clearing light frost or a thin layer of snow from a car window. By holding the shoe securely and using the sturdier edge of the sole, it is possible to scrape across the glass and loosen or push away the accumulated frost or snow. This is most suitable for minor buildup, where the material on the window is light enough to be removed without specialized scraping equipment.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"clearing light frost or a thin layer of snow from a car window\"},{\"id\":\"p1\",\"concept\":\"firm, flat sole edge\"},{\"id\":\"a1\",\"concept\":\"holding the shoe securely\"},{\"id\":\"a2\",\"concept\":\"scraping across glass\"},{\"id\":\"a3\",\"concept\":\"loosening accumulated frost or snow\"},{\"id\":\"a4\",\"concept\":\"pushing away accumulated frost or snow\"},{\"id\":\"p2\",\"concept\":\"light frost or thin snow buildup\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"a3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"a4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p2\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"a3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

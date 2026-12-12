@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Spoon_04_20261207-030418.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paint-mixing tool",
+      "explanation": "Stir small amounts of paint with the spoon, using the bowl to blend colors and the handle to scrape the sides of a container.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Paint-mixing tool\"},\n    {\"id\": \"bowl\", \"concept\": \"Bowl\"},\n    {\"id\": \"handle\", \"concept\": \"Handle\"},\n    {\"id\": \"stirring\", \"concept\": \"Stirring\"},\n    {\"id\": \"blending\", \"concept\": \"Blending colors\"},\n    {\"id\": \"scraping\", \"concept\": \"Scraping\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"bowl\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"bowl\", \"target\": \"blending\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"handle\", \"target\": \"scraping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"blending\", \"target\": \"stirring\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"scraping\", \"target\": \"stirring\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stirring\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

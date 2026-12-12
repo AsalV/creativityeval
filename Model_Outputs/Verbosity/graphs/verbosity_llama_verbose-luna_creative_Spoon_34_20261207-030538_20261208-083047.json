@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_34_20261207-030538.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Soap or Lotions Scoop",
+      "explanation": "A spoon can be used as a simple scoop for soap or lotion. It may be attached to the wall of the container, allowing it to remain readily available for dispensing, or it can be kept as a separate utensil and used whenever soap or lotion is needed. In either arrangement, the spoon provides a practical way to collect and dispense an appropriate amount of the product.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Soap or Lotions Scoop\"},\n    {\"id\": \"curved_shape\", \"concept\": \"Curved Shape\"},\n    {\"id\": \"collecting\", \"concept\": \"Collecting\"},\n    {\"id\": \"dispensing\", \"concept\": \"Dispensing\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to Container\"},\n    {\"id\": \"availability\", \"concept\": \"Readily Available\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"curved_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curved_shape\", \"target\": \"collecting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"collecting\", \"target\": \"dispensing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"attachment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attachment\", \"target\": \"availability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"dispensing\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"availability\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

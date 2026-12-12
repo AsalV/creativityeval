@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_13_20261207-025715.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden tool holder",
+      "explanation": "A brick can be used as a simple garden tool holder by drilling holes into it or making use of holes that are already present. The handles of small garden tools can then be placed upright in these openings, allowing the tools to remain together in one organized location near the area where the gardening work is being done.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Garden tool holder\"},{\"id\":\"drill\",\"concept\":\"Drilling holes\"},{\"id\":\"openings\",\"concept\":\"Openings\"},{\"id\":\"handles\",\"concept\":\"Garden tool handles\"},{\"id\":\"placement\",\"concept\":\"Upright handle placement\"},{\"id\":\"tools\",\"concept\":\"Garden tools\"},{\"id\":\"together\",\"concept\":\"Co-located garden tools\"},{\"id\":\"location\",\"concept\":\"Location near gardening work\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"drill\",\"relation\":\"AFFORDS\"},{\"source\":\"drill\",\"target\":\"openings\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"openings\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"openings\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"handles\",\"target\":\"placement\",\"relation\":\"MODIFIES\"},{\"source\":\"placement\",\"target\":\"tools\",\"relation\":\"RESULTS_IN\"},{\"source\":\"tools\",\"target\":\"together\",\"relation\":\"RESULTS_IN\"},{\"source\":\"together\",\"target\":\"location\",\"relation\":\"RESULTS_IN\"},{\"source\":\"location\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

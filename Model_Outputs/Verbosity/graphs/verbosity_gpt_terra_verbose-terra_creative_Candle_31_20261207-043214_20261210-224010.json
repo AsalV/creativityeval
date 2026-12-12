@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_31_20261207-043214.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Height Measurement",
+      "explanation": "A candle can be adapted for simple measurement purposes by placing marks along its length at known intervals. If it burns at a reasonably consistent rate, the gradual reduction in its height can be used to indicate the passage of time, with each marked section corresponding to a particular amount of burning. Alternatively, if the candle’s overall length or the spacing between its marks is known, it can be used as a basic makeshift ruler for comparing or estimating the height or length of another object.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Height Measurement\"},{\"id\":\"length\",\"concept\":\"overall length\"},{\"id\":\"marking\",\"concept\":\"placing marks along its length\"},{\"id\":\"marked_spacing\",\"concept\":\"spacing between marks at known intervals\"},{\"id\":\"comparison\",\"concept\":\"comparing the height or length of another object\"},{\"id\":\"estimation\",\"concept\":\"estimating the height or length of another object\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"length\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"length\",\"target\":\"marking\",\"relation\":\"AFFORDS\"},{\"source\":\"marking\",\"target\":\"marked_spacing\",\"relation\":\"RESULTS_IN\"},{\"source\":\"length\",\"target\":\"comparison\",\"relation\":\"AFFORDS\"},{\"source\":\"marked_spacing\",\"target\":\"comparison\",\"relation\":\"AFFORDS\"},{\"source\":\"comparison\",\"target\":\"estimation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"estimation\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

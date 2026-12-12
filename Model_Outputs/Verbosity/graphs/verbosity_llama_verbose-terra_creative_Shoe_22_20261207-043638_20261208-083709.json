@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_22_20261207-043638.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Makeshift Scoop",
+      "explanation": "If the shoe is clean, it can serve as a simple makeshift scoop for gathering loose materials or small scattered objects. By using the open interior of the shoe as a container, it can be used to pick up things such as sand, dry leaves, pet food, or small toys and move them from one place to another.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Makeshift Scoop\"},\n    {\"id\": \"cleanliness\", \"concept\": \"Clean\"},\n    {\"id\": \"interior\", \"concept\": \"Open Interior\"},\n    {\"id\": \"container\", \"concept\": \"Container\"},\n    {\"id\": \"gathering\", \"concept\": \"Gathering\"},\n    {\"id\": \"moving\", \"concept\": \"Moving\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cleanliness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cleanliness\", \"target\": \"container\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"interior\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"interior\", \"target\": \"container\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"container\", \"target\": \"gathering\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"gathering\", \"target\": \"moving\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"moving\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

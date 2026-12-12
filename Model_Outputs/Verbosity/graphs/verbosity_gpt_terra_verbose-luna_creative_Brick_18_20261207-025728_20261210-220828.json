@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_18_20261207-025728.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Outdoor cooking support",
+      "explanation": "Arrange suitable, heat-resistant bricks in a stable configuration so that they can support a grill grate or cooking pan above a small, controlled fire. The bricks should be positioned securely and evenly, with the grate or pan resting firmly on top rather than balancing precariously. Use only bricks that are appropriate for exposure to heat, and follow proper safety precautions while setting up and using the cooking support.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Outdoor cooking support\"},{\"id\":\"heat_resistance\",\"concept\":\"heat resistance\"},{\"id\":\"positioning\",\"concept\":\"positioning bricks securely and evenly\"},{\"id\":\"stable_configuration\",\"concept\":\"stable configuration\"},{\"id\":\"firm_resting\",\"concept\":\"firm resting of a grill grate or cooking pan\"},{\"id\":\"supporting_above_fire\",\"concept\":\"supporting a grill grate or cooking pan above a small controlled fire\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heat_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"positioning\",\"relation\":\"AFFORDS\"},{\"source\":\"positioning\",\"target\":\"stable_configuration\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stable_configuration\",\"target\":\"firm_resting\",\"relation\":\"AFFORDS\"},{\"source\":\"firm_resting\",\"target\":\"supporting_above_fire\",\"relation\":\"AFFORDS\"},{\"source\":\"heat_resistance\",\"target\":\"supporting_above_fire\",\"relation\":\"AFFORDS\"},{\"source\":\"supporting_above_fire\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

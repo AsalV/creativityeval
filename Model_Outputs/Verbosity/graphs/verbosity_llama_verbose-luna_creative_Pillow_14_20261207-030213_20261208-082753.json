@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_14_20261207-030213.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Picnic seat",
+      "explanation": "Place the pillow on the ground at your picnic spot and use it as a portable seat cushion. It provides a softer, more comfortable surface to sit on than the ground alone, while also offering some insulation from the ground beneath you. This makes it easier to remain seated and enjoy your outdoor picnic in greater comfort.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"softness\", \"concept\": \"Softness\"},\n    {\"id\": \"portability\", \"concept\": \"Portability\"},\n    {\"id\": \"insulation\", \"concept\": \"Insulation\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"ease_of_sitting\", \"concept\": \"Ease of sitting\"},\n    {\"id\": \"use\", \"concept\": \"Picnic seat\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"portability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"insulation\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"insulation\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"ease_of_sitting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"portability\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"ease_of_sitting\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

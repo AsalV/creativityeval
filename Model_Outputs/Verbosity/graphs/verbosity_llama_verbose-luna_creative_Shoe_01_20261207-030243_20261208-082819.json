@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_01_20261207-030243.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant pot",
+      "explanation": "An old shoe can be repurposed as a small, unconventional plant pot. Begin by filling the inside of the shoe with an appropriate amount of soil, making sure there is enough room for the plant’s roots. If the shoe does not already allow excess water to escape, add drainage holes as needed. Once the soil is in place, plant small flowers, herbs, or succulents inside the shoe, creating a simple decorative container for growing them.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"has_inside\", \"concept\": \"Inside space\"},\n    {\"id\": \"soil\", \"concept\": \"Soil\"},\n    {\"id\": \"roots\", \"concept\": \"Roots space\"},\n    {\"id\": \"drainage_holes\", \"concept\": \"Drainage holes\"},\n    {\"id\": \"excess_water_escape\", \"concept\": \"Excess water escape\"},\n    {\"id\": \"plant\", \"concept\": \"Planting\"},\n    {\"id\": \"decorative_container\", \"concept\": \"Decorative container\"},\n    {\"id\": \"use\", \"concept\": \"Plant pot\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"has_inside\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"has_inside\", \"target\": \"soil\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"soil\", \"target\": \"roots\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"drainage_holes\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"drainage_holes\", \"target\": \"excess_water_escape\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soil\", \"target\": \"plant\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"plant\", \"target\": \"decorative_container\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"decorative_container\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

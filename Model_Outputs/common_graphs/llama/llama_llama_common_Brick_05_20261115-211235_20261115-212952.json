@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Brick_05_20261115-211235.json",
+  "object": "Brick",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building construction",
+      "explanation": "Bricks are used to build walls, foundations, and other structural elements due to their strength, durability, and aesthetic appeal. They are laid in a pattern with mortar holding them together.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"strength\", \"concept\": \"strength\"},\n    {\"id\": \"durability\", \"concept\": \"durability\"},\n    {\"id\": \"aesthetic appeal\", \"concept\": \"aesthetic appeal\"},\n    {\"id\": \"pattern\", \"concept\": \"pattern\"},\n    {\"id\": \"mortar\", \"concept\": \"mortar\"},\n    {\"id\": \"holding together\", \"concept\": \"holding together\"},\n    {\"id\": \"use\", \"concept\": \"Building construction\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"strength\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"durability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"aesthetic appeal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"strength\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"durability\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"aesthetic appeal\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"pattern\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pattern\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"mortar\", \"target\": \"holding together\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding together\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving",
+      "explanation": "Bricks can be used to create pathways, driveways, and patios. They are arranged in a pattern and often set in sand or mortar to provide a stable and attractive surface.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Paving\"},\n    {\"id\": \"arrangement\", \"concept\": \"arranged in a pattern\"},\n    {\"id\": \"stability\", \"concept\": \"stable surface\"},\n    {\"id\": \"setting\", \"concept\": \"set in sand or mortar\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arrangement\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"arrangement\", \"target\": \"setting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"setting\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fireplace or BBQ construction",
+      "explanation": "Bricks are often used to build fireplaces and BBQs due to their heat resistance. They can withstand high temperatures and are used to contain and direct the heat.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"heat resistance\"},\n    {\"id\": \"withstand_high_temperatures\", \"concept\": \"withstand high temperatures\"},\n    {\"id\": \"contain_heat\", \"concept\": \"contain heat\"},\n    {\"id\": \"direct_heat\", \"concept\": \"direct heat\"},\n    {\"id\": \"use\", \"concept\": \"Fireplace or BBQ construction\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heat_resistance\", \"target\": \"withstand_high_temperatures\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"withstand_high_temperatures\", \"target\": \"contain_heat\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"contain_heat\", \"target\": \"direct_heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"direct_heat\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden edging",
+      "explanation": "Bricks can be used to create decorative edges around gardens and flower beds. They are often set into the ground or laid on top of the soil to define the boundary.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Garden edging\"},\n    {\"id\": \"being_set_into_ground\", \"concept\": \"being set into ground\"},\n    {\"id\": \"being_laid_on_soil\", \"concept\": \"being laid on soil\"},\n    {\"id\": \"defining_boundary\", \"concept\": \"defining boundary\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"being_set_into_ground\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"being_laid_on_soil\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"being_set_into_ground\", \"target\": \"defining_boundary\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"being_laid_on_soil\", \"target\": \"defining_boundary\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"defining_boundary\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Retaining walls",
+      "explanation": "Bricks can be used to build retaining walls to hold back soil and prevent erosion. They are often used in landscaping to create level areas or to stabilize slopes.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Retaining walls\"},\n    {\"id\": \"arrangement\", \"concept\": \"Arrangement\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"holding_back_soil\", \"concept\": \"Holding back soil\"},\n    {\"id\": \"preventing_erosion\", \"concept\": \"Preventing erosion\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arrangement\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"arrangement\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"holding_back_soil\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_back_soil\", \"target\": \"preventing_erosion\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"preventing_erosion\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

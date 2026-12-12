@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Pillow_10_20261207-030936.json",
+  "object": "Pillow",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Furniture corner protector",
+      "explanation": "By affixing a pillow around the protruding edge of a piece of furniture utilizing fabric ties or encasing it within a cover, one can effectively establish a provisional cushioning barrier in locales where children are wont to play, thereby mitigating the risk of injury posed by the otherwise sharp corner.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"edge\", \"concept\": \"protruding edge\"},\n    {\"id\": \"cushioning\", \"concept\": \"cushioning barrier\"},\n    {\"id\": \"sharp_corner\", \"concept\": \"sharp corner\"},\n    {\"id\": \"injury\", \"concept\": \"injury\"},\n    {\"id\": \"affixing\", \"concept\": \"affixing\"},\n    {\"id\": \"cover\", \"concept\": \"cover\"},\n    {\"id\": \"use\", \"concept\": \"Furniture corner protector\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"affixing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"affixing\", \"target\": \"cushioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"edge\", \"target\": \"sharp_corner\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sharp_corner\", \"target\": \"injury\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cushioning\", \"target\": \"injury\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"cover\", \"target\": \"affixing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"cover\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

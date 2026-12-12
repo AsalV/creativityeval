@@ -1,0 +1,63 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Brick_18_20261119-030128.json",
+  "object": "Brick",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building walls",
+      "explanation": "Bricks are laid in courses and bonded with mortar to form strong, durable walls for houses, buildings, and other structures.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Building walls\"},{\"id\":\"n1\",\"concept\":\"Laying bricks in courses\"},{\"id\":\"n2\",\"concept\":\"Course arrangement\"},{\"id\":\"n3\",\"concept\":\"Bonding bricks with mortar\"},{\"id\":\"n4\",\"concept\":\"Wall structure\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving walkways and patios",
+      "explanation": "Bricks are arranged on a prepared base to create hard, stable surfaces for paths, patios, driveways, and courtyards.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"n1\",\"concept\":\"prepared base\"},{\"id\":\"n2\",\"concept\":\"arrangement of bricks\"},{\"id\":\"n3\",\"concept\":\"hard surface\"},{\"id\":\"n4\",\"concept\":\"stable surface\"},{\"id\":\"use\",\"concept\":\"Paving walkways and patios\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"MODIFIES\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fireplaces and chimneys",
+      "explanation": "Fire-resistant bricks withstand high temperatures and help contain heat, flames, and combustion gases.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Fireplaces and chimneys\"},{\"id\":\"n1\",\"concept\":\"Fire resistance\"},{\"id\":\"n2\",\"concept\":\"High-temperature resistance\"},{\"id\":\"n3\",\"concept\":\"Heat containment\"},{\"id\":\"n4\",\"concept\":\"Flame containment\"},{\"id\":\"n5\",\"concept\":\"Combustion gas containment\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative facades",
+      "explanation": "Bricks can be used as an exterior finish to provide color, texture, and visual character while also protecting the underlying structure.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Decorative facades\"},{\"id\":\"n1\",\"concept\":\"Exterior finish\"},{\"id\":\"n2\",\"concept\":\"Color\"},{\"id\":\"n3\",\"concept\":\"Texture\"},{\"id\":\"n4\",\"concept\":\"Visual character\"},{\"id\":\"n5\",\"concept\":\"Protection of underlying structure\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden borders and raised beds",
+      "explanation": "Bricks are placed around planting areas to define boundaries, hold soil in place, and create neat, durable edges.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Garden borders and raised beds\"},{\"id\":\"placement\",\"concept\":\"Placement around planting areas\"},{\"id\":\"boundary_definition\",\"concept\":\"Boundary definition\"},{\"id\":\"soil_retention\",\"concept\":\"Soil retention\"},{\"id\":\"edge_formation\",\"concept\":\"Edge formation\"},{\"id\":\"durability\",\"concept\":\"Durability\"},{\"id\":\"edge_alignment\",\"concept\":\"Edge alignment\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"boundary_definition\",\"relation\":\"RESULTS_IN\"},{\"source\":\"placement\",\"target\":\"soil_retention\",\"relation\":\"RESULTS_IN\"},{\"source\":\"placement\",\"target\":\"edge_formation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"durability\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"durability\",\"target\":\"edge_formation\",\"relation\":\"MODIFIES\"},{\"source\":\"edge_formation\",\"target\":\"edge_alignment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"boundary_definition\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soil_retention\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"edge_formation\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Retaining walls",
+      "explanation": "Bricks are stacked with appropriate reinforcement and drainage to resist soil pressure and prevent erosion on slopes.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Retaining walls\"},{\"id\":\"n1\",\"concept\":\"Stacking bricks\"},{\"id\":\"n2\",\"concept\":\"Stacked brick wall\"},{\"id\":\"n3\",\"concept\":\"Reinforcement\"},{\"id\":\"n4\",\"concept\":\"Drainage\"},{\"id\":\"n5\",\"concept\":\"Soil pressure resistance\"},{\"id\":\"n6\",\"concept\":\"Erosion prevention on slopes\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n2\",\"relation\":\"MODIFIES\"},{\"source\":\"n4\",\"target\":\"n2\",\"relation\":\"MODIFIES\"},{\"source\":\"n2\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Noise and heat insulation",
+      "explanation": "The mass of brick walls helps block sound and slows heat transfer, improving comfort inside buildings.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Noise and heat insulation\"},{\"id\":\"mass\",\"concept\":\"Mass\"},{\"id\":\"sound_blocking\",\"concept\":\"Sound blocking\"},{\"id\":\"slowed_heat_transfer\",\"concept\":\"Slowed heat transfer\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"mass\",\"target\":\"sound_blocking\",\"relation\":\"AFFORDS\"},{\"source\":\"mass\",\"target\":\"slowed_heat_transfer\",\"relation\":\"AFFORDS\"},{\"source\":\"sound_blocking\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"slowed_heat_transfer\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookends and weights",
+      "explanation": "A brick's substantial weight makes it useful for holding books upright, securing materials, or serving as a temporary counterweight.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Bookends and weights\"},{\"id\":\"weight\",\"concept\":\"substantial weight\"},{\"id\":\"holding_books_upright\",\"concept\":\"holding books upright\"},{\"id\":\"securing_materials\",\"concept\":\"securing materials\"},{\"id\":\"temporary_counterweight\",\"concept\":\"serving as a temporary counterweight\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"weight\",\"target\":\"holding_books_upright\",\"relation\":\"AFFORDS\"},{\"source\":\"weight\",\"target\":\"securing_materials\",\"relation\":\"AFFORDS\"},{\"source\":\"weight\",\"target\":\"temporary_counterweight\",\"relation\":\"AFFORDS\"},{\"source\":\"holding_books_upright\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"securing_materials\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"temporary_counterweight\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Construction supports and bases",
+      "explanation": "Bricks can provide temporary or permanent raised platforms for equipment, posts, outdoor structures, and other loads when properly arranged.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"arrange\",\"concept\":\"Arranging bricks\"},{\"id\":\"platform\",\"concept\":\"Temporary or permanent raised platform\"},{\"id\":\"support\",\"concept\":\"Supporting equipment, posts, outdoor structures, and other loads\"},{\"id\":\"use\",\"concept\":\"Construction supports and bases\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange\",\"target\":\"platform\",\"relation\":\"RESULTS_IN\"},{\"source\":\"platform\",\"target\":\"support\",\"relation\":\"AFFORDS\"},{\"source\":\"support\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

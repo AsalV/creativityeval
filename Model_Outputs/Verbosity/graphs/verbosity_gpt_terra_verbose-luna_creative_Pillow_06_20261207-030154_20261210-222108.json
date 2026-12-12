@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_06_20261207-030154.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Packing material",
+      "explanation": "For use as packing material during a move, pillows can help cushion fragile items and provide a layer of protection inside a box. Delicate belongings may be wrapped in pillowcases, while additional pillows can be placed around them to surround the items. This cushioning helps protect the fragile objects as they are packed and moved.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Packing material\"},{\"id\":\"n1\",\"concept\":\"cushioning\"},{\"id\":\"n2\",\"concept\":\"placement around items\"},{\"id\":\"n3\",\"concept\":\"surrounding items\"},{\"id\":\"n4\",\"concept\":\"layer of protection inside a box\"},{\"id\":\"n5\",\"concept\":\"wrapping belongings in pillowcases\"},{\"id\":\"n6\",\"concept\":\"protection of fragile objects\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

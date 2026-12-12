@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Spoon_25_20261207-030511.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Ice cream softener",
+      "explanation": "Warm a metal spoon under hot water, dry it, and press it into hard ice cream to make serving easier.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Ice cream softener\"},\n    {\"id\": \"warm_spoon\", \"concept\": \"Warmth\"},\n    {\"id\": \"hot_water\", \"concept\": \"Hot water\"},\n    {\"id\": \"dry_spoon\", \"concept\": \"Dryness\"},\n    {\"id\": \"pressing\", \"concept\": \"Pressing\"},\n    {\"id\": \"hard_ice_cream\", \"concept\": \"Hardness\"},\n    {\"id\": \"softened_ice_cream\", \"concept\": \"Softness\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"warm_spoon\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"hot_water\", \"target\": \"warm_spoon\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"dry_spoon\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"dry_spoon\", \"target\": \"pressing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hard_ice_cream\", \"target\": \"pressing\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"pressing\", \"target\": \"softened_ice_cream\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"softened_ice_cream\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

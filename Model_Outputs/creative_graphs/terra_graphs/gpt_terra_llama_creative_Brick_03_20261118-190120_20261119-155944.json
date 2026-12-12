@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "llama_creative_Brick_03_20261118-190120.json",
+  "object": "Brick",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "A brick can be used as a bookend by placing it on either side of a row of books to keep them upright and organized.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Bookend\"},{\"id\":\"placement\",\"concept\":\"placing on either side of a row of books\"},{\"id\":\"book_position\",\"concept\":\"books upright and organized\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"book_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"book_position\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pest control weight",
+      "explanation": "A brick can be used to weigh down traps or deterrents for pests like rodents or birds, ensuring they remain in place.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Pest control weight\"},{\"id\":\"n1\",\"concept\":\"weight\"},{\"id\":\"n2\",\"concept\":\"weighing down traps or deterrents\"},{\"id\":\"n3\",\"concept\":\"traps or deterrents remaining in place\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Improvised dumbbell",
+      "explanation": "A brick can be used as a makeshift dumbbell for light weightlifting or resistance exercises when proper equipment is not available.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Improvised dumbbell\"},{\"id\":\"n1\",\"concept\":\"mass\"},{\"id\":\"n2\",\"concept\":\"holding\"},{\"id\":\"n3\",\"concept\":\"lifting\"},{\"id\":\"n4\",\"concept\":\"resistance exercise\"},{\"id\":\"n5\",\"concept\":\"light weightlifting\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden edge",
+      "explanation": "Bricks can be used to create a decorative edge for gardens or paths, adding a touch of rustic charm and defining different areas.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Garden edge\"},{\"id\":\"arrange\",\"concept\":\"arranging bricks\"},{\"id\":\"boundary\",\"concept\":\"linear boundary\"},{\"id\":\"separation\",\"concept\":\"spatial separation of areas\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange\",\"target\":\"boundary\",\"relation\":\"RESULTS_IN\"},{\"source\":\"boundary\",\"target\":\"separation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"separation\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY press",
+      "explanation": "A brick can be used to apply pressure to items like flowers or leaves to dry them, or to press out excess moisture from items like paper mache.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"DIY press\"},{\"id\":\"pressure\",\"concept\":\"applying pressure\"},{\"id\":\"drying\",\"concept\":\"drying flowers or leaves\"},{\"id\":\"moisture_removal\",\"concept\":\"removing excess moisture from paper mache\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"pressure\",\"relation\":\"AFFORDS\"},{\"source\":\"pressure\",\"target\":\"drying\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pressure\",\"target\":\"moisture_removal\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pressure\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fire pit border",
+      "explanation": "Bricks can be arranged in a circle to create a border for a fire pit, containing the fire and adding a decorative element.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Fire pit border\"},{\"id\":\"arrange_circle\",\"concept\":\"arranging bricks in a circle\"},{\"id\":\"circular_border\",\"concept\":\"circular border\"},{\"id\":\"contain_fire\",\"concept\":\"containing fire\"},{\"id\":\"decorative_element\",\"concept\":\"decorative element\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange_circle\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange_circle\",\"target\":\"circular_border\",\"relation\":\"RESULTS_IN\"},{\"source\":\"circular_border\",\"target\":\"contain_fire\",\"relation\":\"AFFORDS\"},{\"source\":\"contain_fire\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"circular_border\",\"target\":\"decorative_element\",\"relation\":\"RESULTS_IN\"},{\"source\":\"decorative_element\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pathway material",
+      "explanation": "Bricks can be used to create pathways in gardens or yards, providing a durable and attractive surface for walking.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Pathway material\"},{\"id\":\"wear_resistance\",\"concept\":\"wear resistance\"},{\"id\":\"pathway_construction\",\"concept\":\"pathway construction\"},{\"id\":\"walking_surface\",\"concept\":\"walking surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wear_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wear_resistance\",\"target\":\"pathway_construction\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"pathway_construction\",\"relation\":\"AFFORDS\"},{\"source\":\"pathway_construction\",\"target\":\"walking_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"walking_surface\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop",
+      "explanation": "A brick can be used to hold a door open by placing it at the base of the door, preventing it from closing.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"hold a door open\"},{\"id\":\"place\",\"concept\":\"placing at the base of the door\"},{\"id\":\"prevent\",\"concept\":\"preventing door closing\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"place\",\"target\":\"prevent\",\"relation\":\"RESULTS_IN\"},{\"source\":\"prevent\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Erosion control",
+      "explanation": "Bricks can be used to help control erosion on slopes or embankments by creating a barrier that prevents soil from washing away.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Erosion control\"},{\"id\":\"n1\",\"concept\":\"barrier\"},{\"id\":\"n2\",\"concept\":\"soil washing away\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"MODIFIES\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Art project material",
+      "explanation": "Bricks can be used as a material for art projects, such as mosaics or sculptures, adding texture and interest to the piece.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Art project material\"},{\"id\":\"texture\",\"concept\":\"texture\"},{\"id\":\"interest\",\"concept\":\"visual interest\"},{\"id\":\"piece\",\"concept\":\"art piece\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"texture\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"texture\",\"target\":\"interest\",\"relation\":\"RESULTS_IN\"},{\"source\":\"interest\",\"target\":\"piece\",\"relation\":\"MODIFIES\"},{\"source\":\"obj\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

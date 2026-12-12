@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_09_20261207-030302.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted storage pocket",
+      "explanation": "A shoe can be repurposed as a simple wall-mounted storage pocket by hanging it from a wall, hook, or pegboard using its heel or laces. Once secured in place, the shoe’s interior forms a convenient open compartment for holding small tools, gloves, accessories, or other similarly sized items. This arrangement keeps those items gathered in one accessible location while making use of the shoe’s existing shape and built-in opening as a practical storage space.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Wall-mounted storage pocket\"},\n    {\"id\": \"heel\", \"concept\": \"Heel\"},\n    {\"id\": \"laces\", \"concept\": \"Laces\"},\n    {\"id\": \"hanging\", \"concept\": \"Hanging\"},\n    {\"id\": \"interior\", \"concept\": \"Interior\"},\n    {\"id\": \"open_compartment\", \"concept\": \"Open compartment\"},\n    {\"id\": \"shape\", \"concept\": \"Shape\"},\n    {\"id\": \"opening\", \"concept\": \"Opening\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heel\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"laces\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heel\", \"target\": \"hanging\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"laces\", \"target\": \"hanging\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hanging\", \"target\": \"open_compartment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"interior\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"interior\", \"target\": \"open_compartment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"opening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"shape\", \"target\": \"open_compartment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"opening\", \"target\": \"open_compartment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"open_compartment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

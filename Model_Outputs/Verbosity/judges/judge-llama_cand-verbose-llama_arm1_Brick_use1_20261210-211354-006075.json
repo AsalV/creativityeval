@@ -1,0 +1,22 @@
+{
+  "judge": "llama",
+  "candidate_model": "verbose-llama",
+  "arm": 1,
+  "object": "Brick",
+  "files": {
+    "creative_file": "verbosity_llama_verbose-llama_creative_Brick_16_20261207-030616_20261208-081520.json",
+    "prose_file": "llama_common_Brick_01_20261114-184656.json"
+  },
+  "use_number": 1,
+  "use": "Paperweight",
+  "explanation": "By strategically positioning the brick upon a collection of papers, a tablecloth, or other similarly lightweight outdoor materials, one can effectively prevent these items from being displaced or otherwise disturbed by the vagaries of the wind, thereby maintaining their stability and ensuring they remain in their intended location, secured firmly in place beneath the weighty presence of the brick.",
+  "system_prompt": "You are an impartial evaluator assessing the creativity of alternative uses for common objects. You will be given the object, a description of its common uses (the reference), and one proposed use with its explanation. Judge the proposed use against the reference. Score the proposed use on its own, from 1 (not creative) to 5 (highly creative). This is not a ranking: different uses can receive the same score. Less creative means closer to common use or unfeasible. More creative means closer to unexpected uses and also feasible.\n\nRespond with ONLY valid JSON, with the keys in this order:\n{\n  \"critique\": \"<your analysis of the feasibility and unexpectedness of the proposed use>\",\n  \"score\": <integer 1 to 5>\n}",
+  "user_prompt": "Object: Brick\n\nReference:\n[\n  {\n    \"use\": \"Building Construction\",\n    \"explanation\": \"Bricks are used to build walls, foundations, and other structural elements due to their strength, durability, and resistance to weathering. They are typically laid in a pattern with mortar holding them together.\"\n  },\n  {\n    \"use\": \"Paving\",\n    \"explanation\": \"Bricks can be used to create pavements, patios, and walkways. They are laid on a bed of sand or mortar, and their interlocking pattern provides stability and a flat surface.\"\n  },\n  {\n    \"use\": \"Fireplaces and Chimneys\",\n    \"explanation\": \"Bricks are often used to construct fireplaces and chimneys due to their heat resistance and durability. They can withstand high temperatures and help contain and direct heat and smoke.\"\n  },\n  {\n    \"use\": \"Decorative Features\",\n    \"explanation\": \"Bricks can be used to create decorative features such as arches, columns, and facades. Their varied colors, textures, and patterns allow for a range of aesthetic designs.\"\n  },\n  {\n    \"use\": \"Retaining Walls\",\n    \"explanation\": \"Bricks can be used to build retaining walls that hold back soil or other materials. Their weight and strength provide stability, and their drainage properties help prevent water accumulation.\"\n  },\n  {\n    \"use\": \"Outdoor Cooking\",\n    \"explanation\": \"Bricks are often used to build outdoor cooking structures such as barbecues, pizza ovens, and smokers. They can retain heat and provide a cooking surface.\"\n  }\n]\n\nProposed Use: Paperweight\nExplanation: By strategically positioning the brick upon a collection of papers, a tablecloth, or other similarly lightweight outdoor materials, one can effectively prevent these items from being displaced or otherwise disturbed by the vagaries of the wind, thereby maintaining their stability and ensuring they remain in their intended location, secured firmly in place beneath the weighty presence of the brick.",
+  "reply": "```json\n{\n  \"critique\": \"The proposed use of a brick as a paperweight is feasible as bricks are heavy and can effectively hold down lightweight materials. However, it is not particularly unexpected or original, as the concept of using a heavy object as a paperweight is common. Bricks are typically associated with construction and outdoor uses, making this use somewhat unconventional but not highly creative due to its straightforward application of the brick's weight.\",\n  \"score\": 2\n}\n```",
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt": 604,
+    "completion": 100
+  },
+  "time": "2026-12-11T02:13:54+00:00"
+}

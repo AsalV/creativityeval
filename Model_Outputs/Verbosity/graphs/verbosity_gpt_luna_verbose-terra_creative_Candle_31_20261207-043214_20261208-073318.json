@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_31_20261207-043214.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Height Measurement",
+      "explanation": "A candle can be adapted for simple measurement purposes by placing marks along its length at known intervals. If it burns at a reasonably consistent rate, the gradual reduction in its height can be used to indicate the passage of time, with each marked section corresponding to a particular amount of burning. Alternatively, if the candle’s overall length or the spacing between its marks is known, it can be used as a basic makeshift ruler for comparing or estimating the height or length of another object.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Height Measurement\"},{\"id\":\"marks\",\"concept\":\"Marks along length\"},{\"id\":\"intervals\",\"concept\":\"Known mark intervals\"},{\"id\":\"consistent_burning\",\"concept\":\"Consistent burning rate\"},{\"id\":\"height_reduction\",\"concept\":\"Gradual height reduction\"},{\"id\":\"time_indication\",\"concept\":\"Passage of time indication\"},{\"id\":\"burning_duration\",\"concept\":\"Burning duration per marked section\"},{\"id\":\"known_length\",\"concept\":\"Known overall length\"},{\"id\":\"ruler_comparison\",\"concept\":\"Comparison of another object's height or length\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"marks\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"marks\",\"target\":\"intervals\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"consistent_burning\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"consistent_burning\",\"target\":\"height_reduction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"height_reduction\",\"target\":\"time_indication\",\"relation\":\"AFFORDS\"},{\"source\":\"intervals\",\"target\":\"burning_duration\",\"relation\":\"AFFORDS\"},{\"source\":\"burning_duration\",\"target\":\"time_indication\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"known_length\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"known_length\",\"target\":\"ruler_comparison\",\"relation\":\"AFFORDS\"},{\"source\":\"intervals\",\"target\":\"ruler_comparison\",\"relation\":\"AFFORDS\"},{\"source\":\"ruler_comparison\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"time_indication\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_34_20261207-025951.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Melting Wax for Crafts",
+      "explanation": "The wax from a candle can be melted down and reused for various craft projects, such as making new candles, wax sculptures, or other decorative items.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"reusing\", \"concept\": \"Reusing\"},\n    {\"id\": \"crafts\", \"concept\": \"Crafts\"},\n    {\"id\": \"use\", \"concept\": \"Melting Wax for Crafts\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"reusing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reusing\", \"target\": \"crafts\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"crafts\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_20_20261207-043633.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency hammer",
+      "explanation": "A shoe with a sufficiently firm, solid heel can serve as a makeshift tool for light hammering in situations where no actual hammer is available. By holding the shoe securely and using the heel as the striking surface, it may be possible to tap small stakes into place, help loosen objects that are only lightly stuck, or carry out other gentle tasks that require a modest amount of impact. This use is best suited to careful, controlled tapping rather than forceful striking, since the shoe is not designed to replace a proper hammer.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"heel\", \"concept\": \"firm heel\"},\n    {\"id\": \"solidity\", \"concept\": \"solidity\"},\n    {\"id\": \"holding\", \"concept\": \"holding securely\"},\n    {\"id\": \"striking\", \"concept\": \"striking\"},\n    {\"id\": \"impact\", \"concept\": \"impact\"},\n    {\"id\": \"use\", \"concept\": \"emergency hammer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heel\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heel\", \"target\": \"solidity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"solidity\", \"target\": \"striking\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"holding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding\", \"target\": \"striking\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"striking\", \"target\": \"impact\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"impact\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

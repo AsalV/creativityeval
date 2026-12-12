@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Brick_01_20261115-211225.json",
+  "object": "Brick",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building construction",
+      "explanation": "Bricks are used as a primary building material due to their durability and strength. They are laid in a pattern with mortar to form walls, partitions, and other structural elements.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Building construction\"},\n    {\"id\": \"durability\", \"concept\": \"Durability\"},\n    {\"id\": \"strength\", \"concept\": \"Strength\"},\n    {\"id\": \"pattern\", \"concept\": \"Pattern\"},\n    {\"id\": \"mortar\", \"concept\": \"Mortar\"},\n    {\"id\": \"walls\", \"concept\": \"Walls\"},\n    {\"id\": \"partitions\", \"concept\": \"Partitions\"},\n    {\"id\": \"structural_elements\", \"concept\": \"Structural elements\"},\n    {\"id\": \"laid\", \"concept\": \"Laid\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"durability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"strength\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"durability\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"strength\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"laid\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"laid\", \"target\": \"pattern\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pattern\", \"target\": \"walls\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pattern\", \"target\": \"partitions\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pattern\", \"target\": \"structural_elements\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"mortar\", \"target\": \"pattern\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"walls\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"partitions\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"structural_elements\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving",
+      "explanation": "Bricks can be used to create pavements, patios, and driveways. They are laid in a pattern on a prepared base, often with sand or mortar between them, to create a durable and attractive surface.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"pattern\", \"concept\": \"pattern\"},\n    {\"id\": \"base\", \"concept\": \"prepared base\"},\n    {\"id\": \"sand/mortar\", \"concept\": \"sand or mortar\"},\n    {\"id\": \"surface\", \"concept\": \"durable and attractive surface\"},\n    {\"id\": \"use\", \"concept\": \"Paving\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"pattern\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pattern\", \"target\": \"surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"base\", \"target\": \"surface\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"sand/mortar\", \"target\": \"surface\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"surface\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fireplace or BBQ construction",
+      "explanation": "Bricks are often used to build fireplaces and BBQs due to their heat resistance and durability. They can withstand high temperatures and are used to construct the structure, chimney, and surrounding areas.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"heat resistance\"},\n    {\"id\": \"durability\", \"concept\": \"durability\"},\n    {\"id\": \"withstanding_high_temperatures\", \"concept\": \"withstanding high temperatures\"},\n    {\"id\": \"constructing_structure\", \"concept\": \"constructing structure\"},\n    {\"id\": \"use\", \"concept\": \"Fireplace or BBQ construction\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"durability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heat_resistance\", \"target\": \"withstanding_high_temperatures\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"withstanding_high_temperatures\", \"target\": \"constructing_structure\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"durability\", \"target\": \"constructing_structure\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"constructing_structure\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden edging",
+      "explanation": "Bricks can be used to create a decorative edge around gardens, paths, and other landscaping features. They are often laid on their side or used to create a short wall to define the boundary.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"flat_side\", \"concept\": \"flat side\"},\n    {\"id\": \"being_laid\", \"concept\": \"being laid on side\"},\n    {\"id\": \"short_wall\", \"concept\": \"short wall\"},\n    {\"id\": \"boundary_definition\", \"concept\": \"defining boundary\"},\n    {\"id\": \"use\", \"concept\": \"garden edging\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flat_side\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flat_side\", \"target\": \"being_laid\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"being_laid\", \"target\": \"short_wall\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"short_wall\", \"target\": \"boundary_definition\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"boundary_definition\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Retaining walls",
+      "explanation": "Bricks can be used to build retaining walls to hold back soil and prevent erosion. They are often used in conjunction with other materials, such as geotextiles and drainage systems, to create a stable structure.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"retaining walls\"},\n    {\"id\": \"structure\", \"concept\": \"stable structure\"},\n    {\"id\": \"material_combination\", \"concept\": \"combination with other materials\"},\n    {\"id\": \"erosion_prevention\", \"concept\": \"prevention of erosion\"},\n    {\"id\": \"soil_retention\", \"concept\": \"holding back soil\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"material_combination\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"material_combination\", \"target\": \"structure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"structure\", \"target\": \"soil_retention\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soil_retention\", \"target\": \"erosion_prevention\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"erosion_prevention\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

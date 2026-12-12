@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Brick_11_20261119-040749.json",
+  "object": "Brick",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building walls",
+      "explanation": "Bricks are stacked in overlapping patterns and bonded with mortar to create strong, durable walls for houses, buildings, and boundary structures.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Building walls\"},{\"id\":\"stacking\",\"concept\":\"stacking in overlapping patterns\"},{\"id\":\"bonding\",\"concept\":\"bonding with mortar\"},{\"id\":\"wall\",\"concept\":\"wall\"},{\"id\":\"strength\",\"concept\":\"strength\"},{\"id\":\"durability\",\"concept\":\"durability\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"stacking\",\"relation\":\"AFFORDS\"},{\"source\":\"stacking\",\"target\":\"bonding\",\"relation\":\"MODIFIES\"},{\"source\":\"bonding\",\"target\":\"wall\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wall\",\"target\":\"strength\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wall\",\"target\":\"durability\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wall\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving paths and driveways",
+      "explanation": "Paving bricks are laid over a compacted base, often with sand between joints, to form hard-wearing walkways, patios, roads, and driveways.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Paving paths and driveways\"},{\"id\":\"laying\",\"concept\":\"laying bricks over a compacted base\"},{\"id\":\"brick_layer\",\"concept\":\"brick layer over a compacted base\"},{\"id\":\"sand_placement\",\"concept\":\"placing sand between joints\"},{\"id\":\"sand_filled_joints\",\"concept\":\"sand between brick joints\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"laying\",\"relation\":\"AFFORDS\"},{\"source\":\"laying\",\"target\":\"brick_layer\",\"relation\":\"RESULTS_IN\"},{\"source\":\"brick_layer\",\"target\":\"sand_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"sand_placement\",\"target\":\"sand_filled_joints\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sand_filled_joints\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Constructing fireplaces and ovens",
+      "explanation": "Heat-resistant fire bricks are used to line fireplaces, kilns, chimneys, and pizza ovens because they can withstand high temperatures without breaking down.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Constructing fireplaces and ovens\"},{\"id\":\"p1\",\"concept\":\"heat resistance\"},{\"id\":\"a1\",\"concept\":\"withstanding high temperatures\"},{\"id\":\"o1\",\"concept\":\"remaining intact at high temperatures\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"o1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"o1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Landscaping borders",
+      "explanation": "Bricks can be placed along garden beds, lawns, and paths to create neat edges that help separate soil, mulch, grass, and paving materials.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Landscaping borders\"},{\"id\":\"placement\",\"concept\":\"placing along garden beds, lawns, and paths\"},{\"id\":\"edge\",\"concept\":\"edges\"},{\"id\":\"separation\",\"concept\":\"separation of soil, mulch, grass, and paving materials\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"edge\",\"relation\":\"RESULTS_IN\"},{\"source\":\"edge\",\"target\":\"separation\",\"relation\":\"AFFORDS\"},{\"source\":\"edge\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Retaining small areas of soil",
+      "explanation": "Bricks can be arranged into low retaining walls that hold back soil on raised beds, slopes, or terraced garden areas.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"arrange\",\"concept\":\"arranging bricks\"},{\"id\":\"wall\",\"concept\":\"low retaining wall\"},{\"id\":\"hold\",\"concept\":\"holding back soil\"},{\"id\":\"use\",\"concept\":\"retaining small areas of soil\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange\",\"target\":\"wall\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wall\",\"target\":\"hold\",\"relation\":\"AFFORDS\"},{\"source\":\"hold\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Adding thermal mass",
+      "explanation": "Brick absorbs heat during warm periods and releases it gradually as temperatures fall, helping stabilize indoor temperatures in some buildings.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Adding thermal mass\"},{\"id\":\"thermal_mass\",\"concept\":\"thermal mass\"},{\"id\":\"heat_absorption\",\"concept\":\"heat absorption during warm periods\"},{\"id\":\"heat_release\",\"concept\":\"gradual heat release as temperatures fall\"},{\"id\":\"temperature_stabilization\",\"concept\":\"indoor temperature stabilization\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"thermal_mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"thermal_mass\",\"target\":\"heat_absorption\",\"relation\":\"AFFORDS\"},{\"source\":\"heat_absorption\",\"target\":\"heat_release\",\"relation\":\"RESULTS_IN\"},{\"source\":\"heat_release\",\"target\":\"temperature_stabilization\",\"relation\":\"RESULTS_IN\"},{\"source\":\"thermal_mass\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Providing weight or support",
+      "explanation": "A brick can serve as a simple heavy object for holding down tarps, weighing paper, stabilizing temporary structures, or propping up an item.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Providing weight or support\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"hold_tarps\",\"concept\":\"holding down tarps\"},{\"id\":\"weigh_paper\",\"concept\":\"weighing paper\"},{\"id\":\"stabilize_structures\",\"concept\":\"stabilizing temporary structures\"},{\"id\":\"prop_item\",\"concept\":\"propping up an item\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"weight\",\"target\":\"hold_tarps\",\"relation\":\"AFFORDS\"},{\"source\":\"weight\",\"target\":\"weigh_paper\",\"relation\":\"AFFORDS\"},{\"source\":\"weight\",\"target\":\"stabilize_structures\",\"relation\":\"AFFORDS\"},{\"source\":\"weight\",\"target\":\"prop_item\",\"relation\":\"AFFORDS\"},{\"source\":\"hold_tarps\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"weigh_paper\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stabilize_structures\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"prop_item\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Creating decorative features",
+      "explanation": "Bricks can be used to make decorative walls, arches, planters, garden sculptures, and patterned surfaces because of their color, texture, and modular shape.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Creating decorative features\"},{\"id\":\"color\",\"concept\":\"color\"},{\"id\":\"texture\",\"concept\":\"texture\"},{\"id\":\"modular_shape\",\"concept\":\"modular shape\"},{\"id\":\"decorative_walls\",\"concept\":\"make decorative walls\"},{\"id\":\"arches\",\"concept\":\"make arches\"},{\"id\":\"planters\",\"concept\":\"make planters\"},{\"id\":\"garden_sculptures\",\"concept\":\"make garden sculptures\"},{\"id\":\"patterned_surfaces\",\"concept\":\"make patterned surfaces\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"color\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"texture\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"modular_shape\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"color\",\"target\":\"decorative_walls\",\"relation\":\"AFFORDS\"},{\"source\":\"texture\",\"target\":\"decorative_walls\",\"relation\":\"AFFORDS\"},{\"source\":\"modular_shape\",\"target\":\"decorative_walls\",\"relation\":\"AFFORDS\"},{\"source\":\"color\",\"target\":\"arches\",\"relation\":\"AFFORDS\"},{\"source\":\"texture\",\"target\":\"arches\",\"relation\":\"AFFORDS\"},{\"source\":\"modular_shape\",\"target\":\"arches\",\"relation\":\"AFFORDS\"},{\"source\":\"color\",\"target\":\"planters\",\"relation\":\"AFFORDS\"},{\"source\":\"texture\",\"target\":\"planters\",\"relation\":\"AFFORDS\"},{\"source\":\"modular_shape\",\"target\":\"planters\",\"relation\":\"AFFORDS\"},{\"source\":\"color\",\"target\":\"garden_sculptures\",\"relation\":\"AFFORDS\"},{\"source\":\"texture\",\"target\":\"garden_sculptures\",\"relation\":\"AFFORDS\"},{\"source\":\"modular_shape\",\"target\":\"garden_sculptures\",\"relation\":\"AFFORDS\"},{\"source\":\"color\",\"target\":\"patterned_surfaces\",\"relation\":\"AFFORDS\"},{\"source\":\"texture\",\"target\":\"patterned_surfaces\",\"relation\":\"AFFORDS\"},{\"source\":\"modular_shape\",\"target\":\"patterned_surfaces\",\"relation\":\"AFFORDS\"},{\"source\":\"decorative_walls\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arches\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"planters\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"garden_sculptures\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"patterned_surfaces\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Making raised garden beds",
+      "explanation": "Bricks can be stacked to form the perimeter of a raised bed, containing soil at a useful height for growing vegetables, flowers, or herbs.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Making raised garden beds\"},{\"id\":\"stacking\",\"concept\":\"stacking bricks\"},{\"id\":\"perimeter\",\"concept\":\"perimeter\"},{\"id\":\"soil_containment\",\"concept\":\"soil containment\"},{\"id\":\"elevated_soil\",\"concept\":\"elevated soil\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"stacking\",\"relation\":\"AFFORDS\"},{\"source\":\"stacking\",\"target\":\"perimeter\",\"relation\":\"RESULTS_IN\"},{\"source\":\"perimeter\",\"target\":\"soil_containment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soil_containment\",\"target\":\"elevated_soil\",\"relation\":\"RESULTS_IN\"},{\"source\":\"elevated_soil\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY exercise equipment",
+      "explanation": "A brick can be used as a makeshift weight for simple strength or balance exercises, although it should be handled carefully because it can chip or cause injury if dropped.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"DIY exercise equipment\"},{\"id\":\"mass\",\"concept\":\"mass\"},{\"id\":\"lifting\",\"concept\":\"lifting the brick\"},{\"id\":\"strength_exercise\",\"concept\":\"strength exercise\"},{\"id\":\"holding\",\"concept\":\"holding the brick\"},{\"id\":\"balance_exercise\",\"concept\":\"balance exercise\"},{\"id\":\"chipping\",\"concept\":\"chipping\"},{\"id\":\"dropping\",\"concept\":\"dropping the brick\"},{\"id\":\"impact\",\"concept\":\"impact\"},{\"id\":\"injury\",\"concept\":\"injury\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"mass\",\"target\":\"lifting\",\"relation\":\"AFFORDS\"},{\"source\":\"lifting\",\"target\":\"strength_exercise\",\"relation\":\"RESULTS_IN\"},{\"source\":\"strength_exercise\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mass\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"holding\",\"target\":\"balance_exercise\",\"relation\":\"RESULTS_IN\"},{\"source\":\"balance_exercise\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"chipping\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"dropping\",\"relation\":\"AFFORDS\"},{\"source\":\"dropping\",\"target\":\"impact\",\"relation\":\"RESULTS_IN\"},{\"source\":\"impact\",\"target\":\"injury\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

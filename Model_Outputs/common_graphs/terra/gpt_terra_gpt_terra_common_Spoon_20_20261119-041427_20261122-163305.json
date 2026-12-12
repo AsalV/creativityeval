@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Spoon_20_20261119-041427.json",
+  "object": "Spoon",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating soups and liquids",
+      "explanation": "The bowl-shaped head holds a small amount of liquid or soft food so it can be lifted from a bowl to the mouth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Eating soups and liquids\"},{\"id\":\"n1\",\"concept\":\"bowl-shaped head\"},{\"id\":\"n2\",\"concept\":\"holds a small amount of liquid or soft food\"},{\"id\":\"n3\",\"concept\":\"lifting liquid or soft food from a bowl to the mouth\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Eating foods like cereal, yogurt, or ice cream",
+      "explanation": "A spoon scoops soft or small foods that are difficult to pick up with a fork.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"eating foods like cereal, yogurt, or ice cream\"},{\"id\":\"p1\",\"concept\":\"scooping action\"},{\"id\":\"p2\",\"concept\":\"soft or small foods\"},{\"id\":\"p3\",\"concept\":\"fork pickup difficulty\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"AFFORDS\"},{\"source\":\"p1\",\"target\":\"p2\",\"relation\":\"MODIFIES\"},{\"source\":\"p2\",\"target\":\"p3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring drinks",
+      "explanation": "Moving the spoon through a drink mixes ingredients, such as sugar, milk, or flavoring, into the liquid.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"stirring drinks\"},{\"id\":\"action_move\",\"concept\":\"moving through a drink\"},{\"id\":\"action_mix\",\"concept\":\"mixing ingredients into liquid\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"action_move\",\"relation\":\"AFFORDS\"},{\"source\":\"action_move\",\"target\":\"action_mix\",\"relation\":\"RESULTS_IN\"},{\"source\":\"action_mix\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring cooking ingredients",
+      "explanation": "A spoon can move ingredients around in a pot, bowl, or pan to combine them and help prevent sticking.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"stirring cooking ingredients\"},{\"id\":\"move\",\"concept\":\"moving ingredients around in a pot, bowl, or pan\"},{\"id\":\"combine\",\"concept\":\"combined ingredients\"},{\"id\":\"prevent_sticking\",\"concept\":\"prevented sticking\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"move\",\"relation\":\"AFFORDS\"},{\"source\":\"move\",\"target\":\"combine\",\"relation\":\"RESULTS_IN\"},{\"source\":\"move\",\"target\":\"prevent_sticking\",\"relation\":\"RESULTS_IN\"},{\"source\":\"move\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "Measuring spoons hold standardized amounts, such as teaspoons and tablespoons, for cooking and baking.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Measuring ingredients\"},{\"id\":\"p1\",\"concept\":\"standardized volume\"},{\"id\":\"a1\",\"concept\":\"holding an amount of ingredient\"},{\"id\":\"s1\",\"concept\":\"teaspoon or tablespoon amount\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Serving food",
+      "explanation": "Larger serving spoons transfer foods such as vegetables, rice, sauces, or casseroles from a shared dish to individual plates.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"serving food\"},{\"id\":\"prop1\",\"concept\":\"large size\"},{\"id\":\"action1\",\"concept\":\"transferring food\"},{\"id\":\"state1\",\"concept\":\"food moved from a shared dish to individual plates\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"prop1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"prop1\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"state1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scooping ingredients",
+      "explanation": "A spoon can lift and portion loose ingredients such as sugar, flour, spices, coffee grounds, or pet food.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"scooping ingredients\"},{\"id\":\"action_lift\",\"concept\":\"lifting loose ingredients\"},{\"id\":\"action_portion\",\"concept\":\"portioning loose ingredients\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"action_lift\",\"relation\":\"AFFORDS\"},{\"source\":\"action_lift\",\"target\":\"action_portion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"action_portion\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tasting food while cooking",
+      "explanation": "A small spoon allows a cook to take a sample of food to check seasoning, temperature, or texture.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Tasting food while cooking\"},{\"id\":\"prop1\",\"concept\":\"small size\"},{\"id\":\"action1\",\"concept\":\"taking a sample of food\"},{\"id\":\"action2\",\"concept\":\"checking seasoning\"},{\"id\":\"action3\",\"concept\":\"checking temperature\"},{\"id\":\"action4\",\"concept\":\"checking texture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"prop1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"prop1\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"action2\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"action3\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"action4\",\"relation\":\"AFFORDS\"},{\"source\":\"action2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"action3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"action4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Removing foam or fat from liquids",
+      "explanation": "A spoon can skim floating foam, oil, or fat from the surface of soups, stocks, and sauces.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"removing foam or fat from liquids\"},{\"id\":\"surface_material\",\"concept\":\"floating foam, oil, or fat on liquid surfaces\"},{\"id\":\"skim_action\",\"concept\":\"skimming floating material from a liquid surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"skim_action\",\"relation\":\"AFFORDS\"},{\"source\":\"surface_material\",\"target\":\"skim_action\",\"relation\":\"MODIFIES\"},{\"source\":\"skim_action\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Making rounded portions",
+      "explanation": "A spoon can shape and portion soft foods such as cookie dough, mashed potatoes, melon, or ice cream.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Making rounded portions\"},{\"id\":\"prop1\",\"concept\":\"concave bowl\"},{\"id\":\"action1\",\"concept\":\"shaping soft foods\"},{\"id\":\"action2\",\"concept\":\"portioning soft foods\"},{\"id\":\"outcome1\",\"concept\":\"rounded portions\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"prop1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"prop1\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"prop1\",\"target\":\"action2\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"outcome1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"action2\",\"target\":\"outcome1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"outcome1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

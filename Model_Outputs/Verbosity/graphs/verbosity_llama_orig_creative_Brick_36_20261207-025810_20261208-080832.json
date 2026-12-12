@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_36_20261207-025810.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary anchor",
+      "explanation": "A brick can be used as a temporary anchor for securing ropes or lines, providing a stable and heavy object to tie to.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Temporary anchor\"},\n    {\"id\": \"weight\", \"concept\": \"Heavy\"},\n    {\"id\": \"stability\", \"concept\": \"Stable\"},\n    {\"id\": \"tying\", \"concept\": \"Tying to object\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"tying\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stability\", \"target\": \"tying\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"tying\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

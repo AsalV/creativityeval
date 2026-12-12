@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_28_20261207-025749.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Art stamp or sculpture base",
+      "explanation": "Dip the textured face of a brick in washable paint to make repeating patterns, or use it as a sturdy base for a small outdoor sculpture.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"textured_face\", \"concept\": \"textured face\"},\n    {\"id\": \"washable_paint\", \"concept\": \"washable paint\"},\n    {\"id\": \"repeating_patterns\", \"concept\": \"repeating patterns\"},\n    {\"id\": \"sturdy_base\", \"concept\": \"sturdy base\"},\n    {\"id\": \"small_outdoor_sculpture\", \"concept\": \"small outdoor sculpture\"},\n    {\"id\": \"use\", \"concept\": \"Art stamp or sculpture base\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"textured_face\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"textured_face\", \"target\": \"repeating_patterns\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"washable_paint\", \"target\": \"repeating_patterns\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"sturdy_base\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sturdy_base\", \"target\": \"small_outdoor_sculpture\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"repeating_patterns\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"small_outdoor_sculpture\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

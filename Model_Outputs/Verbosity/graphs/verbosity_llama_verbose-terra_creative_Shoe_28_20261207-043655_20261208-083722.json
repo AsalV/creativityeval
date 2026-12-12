@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_28_20261207-043655.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Water Scoop",
+      "explanation": "A waterproof shoe or boot can be used as a makeshift scoop for moving small amounts of water. By dipping the shoe into a puddle, bucket, or shallow flooded area and then lifting it carefully, the inside of the footwear can hold water long enough to carry it elsewhere. Repeating this process allows water to be transferred from one location to another, which may be useful for gradually clearing a small puddle or removing water from a limited flooded space.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"waterproof\", \"concept\": \"waterproof\"},\n    {\"id\": \"dipping\", \"concept\": \"dipping into water\"},\n    {\"id\": \"lifting\", \"concept\": \"lifting\"},\n    {\"id\": \"holding water\", \"concept\": \"holding water\"},\n    {\"id\": \"carrying\", \"concept\": \"carrying water\"},\n    {\"id\": \"repeating\", \"concept\": \"repeating the process\"},\n    {\"id\": \"water transfer\", \"concept\": \"transferring water\"},\n    {\"id\": \"use\", \"concept\": \"water scoop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"waterproof\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"waterproof\", \"target\": \"dipping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"dipping\", \"target\": \"holding water\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lifting\", \"target\": \"carrying\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding water\", \"target\": \"carrying\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"carrying\", \"target\": \"water transfer\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"repeating\", \"target\": \"water transfer\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"water transfer\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

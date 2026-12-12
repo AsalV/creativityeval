@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_24_20261207-043643.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Phone Amplifier",
+      "explanation": "Place the phone inside a clean shoe with the phone’s speaker end facing into the hollow interior. The empty space within the shoe can help direct the sound outward through the opening, making the audio seem slightly louder than it would when the phone is sitting uncovered on its own.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Phone Amplifier\"},{\"id\":\"interior\",\"concept\":\"hollow interior\"},{\"id\":\"empty_space\",\"concept\":\"empty space within the shoe\"},{\"id\":\"opening\",\"concept\":\"opening\"},{\"id\":\"place_phone\",\"concept\":\"placing the phone inside the shoe\"},{\"id\":\"speaker_orientation\",\"concept\":\"phone speaker end facing into the hollow interior\"},{\"id\":\"direct_sound\",\"concept\":\"directing sound outward through the opening\"},{\"id\":\"louder_audio\",\"concept\":\"audio seeming slightly louder\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"interior\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"empty_space\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"opening\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"interior\",\"target\":\"place_phone\",\"relation\":\"AFFORDS\"},{\"source\":\"place_phone\",\"target\":\"speaker_orientation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"empty_space\",\"target\":\"direct_sound\",\"relation\":\"AFFORDS\"},{\"source\":\"opening\",\"target\":\"direct_sound\",\"relation\":\"AFFORDS\"},{\"source\":\"direct_sound\",\"target\":\"louder_audio\",\"relation\":\"RESULTS_IN\"},{\"source\":\"louder_audio\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

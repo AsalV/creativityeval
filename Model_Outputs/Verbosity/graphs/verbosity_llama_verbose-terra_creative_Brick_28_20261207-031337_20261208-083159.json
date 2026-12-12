@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_28_20261207-031337.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Art stamp or sculpture base",
+      "explanation": "A brick can be used creatively either as a simple art stamp or as a stable foundation for a small outdoor sculpture. To use it as a stamp, dip one of the brick’s textured faces into washable paint, making sure the raised and uneven surface is lightly coated. Press the painted face onto a suitable surface to leave a patterned impression, and repeat the process to build rows or larger designs from the brick’s natural texture. Alternatively, the brick can serve as a sturdy base for a small sculpture intended for outdoor display, providing a solid, weighty support beneath the sculptural piece.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Art stamp or sculpture base\"},\n    {\"id\": \"textured_face\", \"concept\": \"Textured face\"},\n    {\"id\": \"raised_surface\", \"concept\": \"Raised surface\"},\n    {\"id\": \"uneven_surface\", \"concept\": \"Uneven surface\"},\n    {\"id\": \"paint_coating\", \"concept\": \"Paint coating\"},\n    {\"id\": \"patterned_impression\", \"concept\": \"Patterned impression\"},\n    {\"id\": \"sturdy_base\", \"concept\": \"Sturdy base\"},\n    {\"id\": \"solid_support\", \"concept\": \"Solid support\"},\n    {\"id\": \"weighty_support\", \"concept\": \"Weighty support\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"textured_face\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"textured_face\", \"target\": \"raised_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"textured_face\", \"target\": \"uneven_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"raised_surface\", \"target\": \"paint_coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"paint_coating\", \"target\": \"patterned_impression\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"patterned_impression\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"sturdy_base\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sturdy_base\", \"target\": \"solid_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sturdy_base\", \"target\": \"weighty_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"solid_support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"weighty_support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

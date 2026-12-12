@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_31_20261207-031345.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Umbrella Stand Weight",
+      "explanation": "Bricks can be placed directly on the base of a patio umbrella stand to add extra weight and improve its stability. The additional weight helps keep the stand more firmly positioned on the ground, which can be particularly useful when breezy conditions cause the umbrella to shift or move.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"position\", \"concept\": \"Position on Ground\"},\n    {\"id\": \"shifting\", \"concept\": \"Shifting\"},\n    {\"id\": \"use\", \"concept\": \"Umbrella Stand Weight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"position\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"position\", \"target\": \"shifting\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"shifting\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

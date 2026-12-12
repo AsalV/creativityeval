@@ -1,0 +1,51 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Candle_03_20261118-210313.json",
+  "object": "Candle",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Ambiance",
+      "explanation": "The soft, warm glow of a candle creates a cozy atmosphere, making a space feel more relaxing and inviting.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"glow\", \"concept\": \"Soft, warm glow\"},\n    {\"id\": \"atmosphere\", \"concept\": \"Cozy atmosphere\"},\n    {\"id\": \"space_feeling\", \"concept\": \"Relaxing and inviting space\"},\n    {\"id\": \"use\", \"concept\": \"Ambiance\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"glow\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"glow\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"atmosphere\", \"target\": \"space_feeling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"space_feeling\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lighting",
+      "explanation": "A candle provides light through the combustion of wax, which releases energy in the form of heat and visible light.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"combustion_of_wax\", \"concept\": \"Combustion of wax\"},\n    {\"id\": \"release_of_energy\", \"concept\": \"Release of energy\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"visible_light\", \"concept\": \"Visible light\"},\n    {\"id\": \"lighting\", \"concept\": \"Lighting\"},\n    {\"id\": \"use\", \"concept\": \"Lighting\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"combustion_of_wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"combustion_of_wax\", \"target\": \"release_of_energy\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"release_of_energy\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"release_of_energy\", \"target\": \"visible_light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visible_light\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Aromatherapy",
+      "explanation": "Scented candles release fragrances into the air as the wax melts, potentially promoting relaxation, improving mood, or reducing stress.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"scented\", \"concept\": \"Scented\"},\n    {\"id\": \"fragrance_release\", \"concept\": \"Fragrance release\"},\n    {\"id\": \"wax_melting\", \"concept\": \"Wax melting\"},\n    {\"id\": \"aromatherapy\", \"concept\": \"Aromatherapy\"},\n    {\"id\": \"relaxation_promotion\", \"concept\": \"Relaxation promotion\"},\n    {\"id\": \"mood_improvement\", \"concept\": \"Mood improvement\"},\n    {\"id\": \"stress_reduction\", \"concept\": \"Stress reduction\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"scented\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"scented\", \"target\": \"fragrance_release\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fragrance_release\", \"target\": \"aromatherapy\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"wax_melting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_melting\", \"target\": \"fragrance_release\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"aromatherapy\", \"target\": \"relaxation_promotion\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"aromatherapy\", \"target\": \"mood_improvement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"aromatherapy\", \"target\": \"stress_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Relaxation",
+      "explanation": "The calming effect of a candle's gentle flame and soft light can help individuals unwind and reduce anxiety.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"flame\", \"concept\": \"Gentle flame\"},\n    {\"id\": \"light\", \"concept\": \"Soft light\"},\n    {\"id\": \"calming_effect\", \"concept\": \"Calming effect\"},\n    {\"id\": \"unwind\", \"concept\": \"Unwinding\"},\n    {\"id\": \"reduce_anxiety\", \"concept\": \"Reduced anxiety\"},\n    {\"id\": \"use\", \"concept\": \"Relaxation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"light\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flame\", \"target\": \"calming_effect\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"light\", \"target\": \"calming_effect\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"calming_effect\", \"target\": \"unwind\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"calming_effect\", \"target\": \"reduce_anxiety\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"unwind\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduce_anxiety\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decoration",
+      "explanation": "Candles come in a variety of shapes, sizes, and colors, making them a versatile decorative element that can enhance the aesthetic of a room.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"var_shape\", \"concept\": \"Varied shape\"},\n    {\"id\": \"var_size\", \"concept\": \"Varied size\"},\n    {\"id\": \"var_color\", \"concept\": \"Varied color\"},\n    {\"id\": \"versatility\", \"concept\": \"Versatility\"},\n    {\"id\": \"aesthetic_enhancement\", \"concept\": \"Aesthetic enhancement\"},\n    {\"id\": \"use\", \"concept\": \"Decoration\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"var_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"var_size\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"var_color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"var_shape\", \"target\": \"versatility\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"var_size\", \"target\": \"versatility\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"var_color\", \"target\": \"versatility\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"versatility\", \"target\": \"aesthetic_enhancement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"aesthetic_enhancement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency Lighting",
+      "explanation": "In the event of a power outage, a candle can serve as a reliable source of light, providing illumination until the power is restored.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Emergency Lighting\"},\n    {\"id\": \"burning\", \"concept\": \"Burning\"},\n    {\"id\": \"light_emission\", \"concept\": \"Light Emission\"},\n    {\"id\": \"illumination\", \"concept\": \"Illumination\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"burning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"burning\", \"target\": \"light_emission\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"light_emission\", \"target\": \"illumination\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"illumination\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Rituals and Ceremonies",
+      "explanation": "Candles are often used in various cultural and spiritual practices, symbolizing unity, hope, or spirituality, and adding a meaningful element to rituals and ceremonies.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"symbolism\", \"concept\": \"symbolism\"},\n    {\"id\": \"unity\", \"concept\": \"unity\"},\n    {\"id\": \"hope\", \"concept\": \"hope\"},\n    {\"id\": \"spirituality\", \"concept\": \"spirituality\"},\n    {\"id\": \"meaningful_element\", \"concept\": \"meaningful element\"},\n    {\"id\": \"use\", \"concept\": \"Rituals and Ceremonies\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"symbolism\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"symbolism\", \"target\": \"unity\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"symbolism\", \"target\": \"hope\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"symbolism\", \"target\": \"spirituality\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"unity\", \"target\": \"meaningful_element\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hope\", \"target\": \"meaningful_element\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"spirituality\", \"target\": \"meaningful_element\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"meaningful_element\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

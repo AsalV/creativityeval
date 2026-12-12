@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_16_20261207-043510.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "A pillow can be used as a simple, soft doorstop for a lightweight door. Place it firmly beneath the bottom edge of the door, or press it securely against the door in the area where it would otherwise swing closed. The pillow provides enough resistance to help hold the door open while remaining gentle on the surrounding surfaces. Because it is soft and cushioned, it can keep the door in position without scratching or damaging the floor.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"soft\", \"concept\": \"softness\"},\n    {\"id\": \"cushioned\", \"concept\": \"cushioning\"},\n    {\"id\": \"resistance\", \"concept\": \"resistance\"},\n    {\"id\": \"placement_beneath_door\", \"concept\": \"placement beneath door edge\"},\n    {\"id\": \"pressing_against_door\", \"concept\": \"pressing against door\"},\n    {\"id\": \"holding_door_open\", \"concept\": \"holding door open\"},\n    {\"id\": \"gentle_on_surfaces\", \"concept\": \"being gentle on surfaces\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"soft\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"cushioned\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"soft\", \"target\": \"gentle_on_surfaces\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cushioned\", \"target\": \"gentle_on_surfaces\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"placement_beneath_door\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"pressing_against_door\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement_beneath_door\", \"target\": \"resistance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pressing_against_door\", \"target\": \"resistance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"resistance\", \"target\": \"holding_door_open\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"gentle_on_surfaces\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"holding_door_open\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

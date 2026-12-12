@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_35_20261207-025955.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wax for Ski or Snowboard",
+      "explanation": "Wax from certain types of candles can be melted and carefully applied to the base of skis or snowboards as a substitute for snow wax. Once applied, it forms a waxed layer on the base, which can help the equipment glide more smoothly across the snow. In this way, candle wax may be used to improve the skis’ or snowboard’s performance by reducing friction as they move over the snow.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"application\", \"concept\": \"Application to base\"},\n    {\"id\": \"waxed_layer\", \"concept\": \"Waxed layer on base\"},\n    {\"id\": \"reduced_friction\", \"concept\": \"Reduced friction\"},\n    {\"id\": \"smooth_glide\", \"concept\": \"Smooth glide\"},\n    {\"id\": \"use\", \"concept\": \"Improving ski or snowboard performance\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melting\", \"target\": \"application\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"application\", \"target\": \"waxed_layer\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"waxed_layer\", \"target\": \"reduced_friction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_friction\", \"target\": \"smooth_glide\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smooth_glide\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

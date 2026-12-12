@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_34_20261207-043712.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Robot Body",
+      "explanation": "A shoe can serve as the main body or structural base for a do-it-yourself robot. It can first be decorated or modified to give the robot a particular appearance, and motors, electronic parts, and other necessary components can then be attached to it. Once these components are in place, the robot can be programmed so that the shoe-based device is able to carry out a variety of different tasks.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Robot Body\"},\n    {\"id\": \"modifiable\", \"concept\": \"Modifiable\"},\n    {\"id\": \"attachment_points\", \"concept\": \"Attachment Points\"},\n    {\"id\": \"structural_base\", \"concept\": \"Structural Base\"},\n    {\"id\": \"component_attachment\", \"concept\": \"Component Attachment\"},\n    {\"id\": \"programmability\", \"concept\": \"Programmability\"},\n    {\"id\": \"task_execution\", \"concept\": \"Task Execution\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"modifiable\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"modifiable\", \"target\": \"structural_base\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"attachment_points\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attachment_points\", \"target\": \"component_attachment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"component_attachment\", \"target\": \"structural_base\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"structural_base\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"structural_base\", \"target\": \"programmability\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"programmability\", \"target\": \"task_execution\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

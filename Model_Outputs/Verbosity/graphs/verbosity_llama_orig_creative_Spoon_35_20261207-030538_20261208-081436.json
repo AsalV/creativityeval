@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Spoon_35_20261207-030538.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "Glue multiple spoons together or to a heavy base to create a unique bookend that can hold books in place on a shelf.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Bookend\"},\n    {\"id\": \"heavy_base\", \"concept\": \"Heavy Base\"},\n    {\"id\": \"adhesion\", \"concept\": \"Adhesion\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"holding_books\", \"concept\": \"Holding Books\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"adhesion\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heavy_base\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"adhesion\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"holding_books\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_books\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

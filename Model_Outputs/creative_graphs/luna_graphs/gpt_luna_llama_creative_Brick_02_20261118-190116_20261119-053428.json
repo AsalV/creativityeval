@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "llama_creative_Brick_02_20261118-190116.json",
+  "object": "Brick",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "A brick can be used as a bookend by placing it on either side of a row of books to keep them upright and organized.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"place\",\"concept\":\"placing the brick on either side of a row of books\"},{\"id\":\"use\",\"concept\":\"keep books upright and organized\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"place\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pest control",
+      "explanation": "In some gardens, a brick can be used to deter pests like slugs and snails by creating a barrier around plants that these pests don't like to cross.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Pest control\"},{\"id\":\"n1\",\"concept\":\"Creating a barrier around plants\"},{\"id\":\"n2\",\"concept\":\"Barrier around plants\"},{\"id\":\"n3\",\"concept\":\"Pests not crossing the barrier\"},{\"id\":\"n4\",\"concept\":\"Pest deterrence\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop",
+      "explanation": "A brick can be used as a doorstop by placing it at the base of a door to prevent it from closing or to keep it open.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"n1\",\"concept\":\"placing the brick at the base of a door\"},{\"id\":\"n2\",\"concept\":\"door prevented from closing\"},{\"id\":\"use\",\"concept\":\"prevent the door from closing or keep it open\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Improvised dumbbell",
+      "explanation": "A brick can be used as a makeshift dumbbell for exercising by lifting it repeatedly to work out arm and hand muscles.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"mass\",\"concept\":\"mass\"},{\"id\":\"lifting\",\"concept\":\"repeated lifting\"},{\"id\":\"use\",\"concept\":\"exercising arm and hand muscles\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"mass\",\"target\":\"lifting\",\"relation\":\"AFFORDS\"},{\"source\":\"lifting\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Edging for gardens",
+      "explanation": "Bricks can be used to create decorative edging for gardens and flower beds by arranging them along the borders.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Edging for gardens\"},{\"id\":\"arrange\",\"concept\":\"Arranging bricks along garden borders\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pathway material",
+      "explanation": "Bricks can be used to create pathways in gardens or yards by laying them out in a pattern and filling the gaps with sand or gravel.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Pathway material\"},{\"id\":\"n1\",\"concept\":\"laying bricks in a pattern\"},{\"id\":\"n2\",\"concept\":\"patterned brick layout\"},{\"id\":\"n3\",\"concept\":\"gaps between bricks\"},{\"id\":\"n4\",\"concept\":\"filling gaps with sand or gravel\"},{\"id\":\"n5\",\"concept\":\"sand- or gravel-filled gaps\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Anchor for outdoor furniture",
+      "explanation": "A brick can be used to weigh down outdoor furniture like picnic tables or umbrellas by tying or attaching the furniture to the brick.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Anchor for outdoor furniture\"},{\"id\":\"mass\",\"concept\":\"Mass\"},{\"id\":\"weighing_down\",\"concept\":\"Weighing down outdoor furniture\"},{\"id\":\"tying_attaching\",\"concept\":\"Tying or attaching furniture to brick\"},{\"id\":\"furniture_connected\",\"concept\":\"Furniture connected to brick\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"mass\",\"target\":\"weighing_down\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"tying_attaching\",\"relation\":\"AFFORDS\"},{\"source\":\"tying_attaching\",\"target\":\"furniture_connected\",\"relation\":\"RESULTS_IN\"},{\"source\":\"furniture_connected\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY art project material",
+      "explanation": "Bricks can be used as a material for creating art projects like mosaics or sculptures by painting or arranging them in creative ways.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"DIY art project material\"},{\"id\":\"p1\",\"concept\":\"Paintable surface\"},{\"id\":\"a1\",\"concept\":\"Painting bricks\"},{\"id\":\"s1\",\"concept\":\"Painted bricks\"},{\"id\":\"p2\",\"concept\":\"Arrangeable units\"},{\"id\":\"a2\",\"concept\":\"Arranging bricks\"},{\"id\":\"s2\",\"concept\":\"Arranged bricks\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p2\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Support for plants",
+      "explanation": "A brick can be used to support plants that need staking by placing the brick near the base of the plant and tying the stem to it.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"n1\",\"concept\":\"Brick placed near plant base\"},{\"id\":\"n2\",\"concept\":\"Stem tied to brick\"},{\"id\":\"use\",\"concept\":\"Support for plants\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fire pit component",
+      "explanation": "Bricks can be used to build a fire pit by arranging them in a circle and using them to contain the fire.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"arrange\",\"concept\":\"arranging bricks in a circle\"},{\"id\":\"enclosure\",\"concept\":\"circular enclosure\"},{\"id\":\"contain\",\"concept\":\"containing fire\"},{\"id\":\"use\",\"concept\":\"Fire pit component\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange\",\"target\":\"enclosure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"enclosure\",\"target\":\"contain\",\"relation\":\"AFFORDS\"},{\"source\":\"contain\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_luna_creative_Pillow_03_20261118-210847.json",
+  "object": "Pillow",
+  "generator_model": "gpt_luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Portable laptop stand",
+      "explanation": "Place the pillow on your lap and rest the laptop on top to create a softer, slightly elevated surface for more comfortable typing or viewing.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Portable laptop stand\"},{\"id\":\"lap_placement\",\"concept\":\"placing the pillow on a lap\"},{\"id\":\"lap_supported_position\",\"concept\":\"lap-supported position\"},{\"id\":\"soft_surface\",\"concept\":\"soft surface\"},{\"id\":\"elevated_surface\",\"concept\":\"slightly elevated surface\"},{\"id\":\"laptop_placement\",\"concept\":\"resting a laptop on top of the pillow\"},{\"id\":\"laptop_support\",\"concept\":\"laptop-supported position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"lap_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"lap_placement\",\"target\":\"lap_supported_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"soft_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"lap_supported_position\",\"target\":\"elevated_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"laptop_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"laptop_placement\",\"target\":\"laptop_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soft_surface\",\"target\":\"laptop_support\",\"relation\":\"MODIFIES\"},{\"source\":\"elevated_surface\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"laptop_support\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Kneeling pad",
+      "explanation": "Fold or position the pillow under your knees while gardening, cleaning, or doing repairs to cushion pressure against hard floors.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Kneeling pad\"},{\"id\":\"n1\",\"concept\":\"folding or positioning under knees\"},{\"id\":\"n2\",\"concept\":\"cushioning pressure against hard floors\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Draft blocker",
+      "explanation": "Lay the pillow along the bottom of a door or window to help reduce cold air, dust, and noise entering through the gap.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Draft blocker\"},{\"id\":\"n1\",\"concept\":\"placement along the bottom of a door or window\"},{\"id\":\"n2\",\"concept\":\"gap coverage\"},{\"id\":\"n3\",\"concept\":\"reduced cold air entering\"},{\"id\":\"n4\",\"concept\":\"reduced dust entering\"},{\"id\":\"n5\",\"concept\":\"reduced noise entering\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary moving cushion",
+      "explanation": "Wrap fragile household items in pillowcases or place pillows around them inside boxes to absorb bumps during a move.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"pillow\"},{\"id\":\"use\",\"concept\":\"temporary moving cushion\"},{\"id\":\"pillowcase\",\"concept\":\"pillowcase fabric enclosure\"},{\"id\":\"placement\",\"concept\":\"placement around fragile household items inside boxes\"},{\"id\":\"bumps\",\"concept\":\"bumps\"},{\"id\":\"absorption\",\"concept\":\"absorption of bumps\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"pillowcase\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"pillowcase\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"absorption\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bumps\",\"target\":\"absorption\",\"relation\":\"MODIFIES\"},{\"source\":\"absorption\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Yoga or meditation support",
+      "explanation": "Sit on the pillow to raise your hips, or place it under your knees or ankles to make seated stretching and meditation more comfortable.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Yoga or meditation support\"},{\"id\":\"sit\",\"concept\":\"sitting on the pillow\"},{\"id\":\"raised_hips\",\"concept\":\"raised hips\"},{\"id\":\"place_under_legs\",\"concept\":\"placing the pillow under knees or ankles\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"sit\",\"relation\":\"AFFORDS\"},{\"source\":\"sit\",\"target\":\"raised_hips\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised_hips\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"place_under_legs\",\"relation\":\"AFFORDS\"},{\"source\":\"place_under_legs\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Improvised pet bed",
+      "explanation": "Put the pillow inside a washable cover or sturdy basket to create a soft resting place for a small pet.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Improvised pet bed\"},{\"id\":\"n1\",\"concept\":\"softness\"},{\"id\":\"n2\",\"concept\":\"placing the pillow inside a washable cover or sturdy basket\"},{\"id\":\"n3\",\"concept\":\"soft resting place\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Photography prop",
+      "explanation": "Use the pillow to add height, texture, or a relaxed pose to product photos, portraits, or still-life arrangements.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Photography prop\"},{\"id\":\"height\",\"concept\":\"height\"},{\"id\":\"texture\",\"concept\":\"surface texture\"},{\"id\":\"relaxed_pose\",\"concept\":\"relaxed pose\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"height\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"height\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"texture\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"texture\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"relaxed_pose\",\"relation\":\"AFFORDS\"},{\"source\":\"relaxed_pose\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Reading support",
+      "explanation": "Lean the pillow against a headboard, wall, or armrest to support your back while reading in bed or on a couch.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Reading support\"},{\"id\":\"leaning\",\"concept\":\"leaning pillow against headboard, wall, or armrest\"},{\"id\":\"back_support\",\"concept\":\"supporting back\"},{\"id\":\"reading_position\",\"concept\":\"back support while reading in bed or on couch\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"leaning\",\"relation\":\"AFFORDS\"},{\"source\":\"leaning\",\"target\":\"back_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"back_support\",\"target\":\"reading_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reading_position\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sound dampener",
+      "explanation": "Position pillows around a small recording area, doorway, or noisy appliance to absorb some reflected sound and reduce echoes.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Sound dampener\"},{\"id\":\"position\",\"concept\":\"positioning around a small recording area, doorway, or noisy appliance\"},{\"id\":\"absorption\",\"concept\":\"absorbing reflected sound\"},{\"id\":\"echo_reduction\",\"concept\":\"reducing echoes\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"position\",\"relation\":\"AFFORDS\"},{\"source\":\"position\",\"target\":\"absorption\",\"relation\":\"RESULTS_IN\"},{\"source\":\"absorption\",\"target\":\"echo_reduction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"echo_reduction\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency flotation aid",
+      "explanation": "A sealed, buoyant pillow can provide limited temporary support in water, though it should never replace a certified life jacket or other safety equipment.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Emergency flotation aid\"},{\"id\":\"sealed\",\"concept\":\"sealed enclosure\"},{\"id\":\"buoyant\",\"concept\":\"buoyancy\"},{\"id\":\"support\",\"concept\":\"temporary support in water\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"sealed\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"buoyant\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"buoyant\",\"target\":\"support\",\"relation\":\"AFFORDS\"},{\"source\":\"support\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

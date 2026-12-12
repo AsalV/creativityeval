@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_12_20261207-140107.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency zipper pull",
+      "explanation": "If a zipper slider has lost its pull tab or is otherwise difficult to grasp, a spoon can be used as a temporary emergency replacement. Tie a short length of cord securely around the spoon’s handle, then attach the other end of the cord to the broken zipper slider. The spoon handle can then serve as a larger, easier-to-hold pull, allowing the zipper to be moved until a more permanent repair can be made.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"emergency zipper pull\"},{\"id\":\"handle\",\"concept\":\"handle\"},{\"id\":\"cord_tied\",\"concept\":\"cord tied around the handle\"},{\"id\":\"cord_attached\",\"concept\":\"cord attached to the zipper slider\"},{\"id\":\"larger_pull\",\"concept\":\"larger pull\"},{\"id\":\"grasping\",\"concept\":\"grasping\"},{\"id\":\"zipper_movement\",\"concept\":\"zipper movement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"cord_tied\",\"relation\":\"AFFORDS\"},{\"source\":\"cord_tied\",\"target\":\"cord_attached\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cord_attached\",\"target\":\"larger_pull\",\"relation\":\"RESULTS_IN\"},{\"source\":\"larger_pull\",\"target\":\"grasping\",\"relation\":\"AFFORDS\"},{\"source\":\"grasping\",\"target\":\"zipper_movement\",\"relation\":\"AFFORDS\"},{\"source\":\"zipper_movement\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

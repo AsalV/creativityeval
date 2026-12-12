@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_17_20261207-043513.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency flotation aid",
+      "explanation": "If a pillow is sealed so that it remains buoyant and does not become waterlogged, it may offer a limited amount of temporary support to a person in the water. In an emergency, holding onto or positioning oneself against such a pillow could provide some short-term assistance with staying afloat. However, this would only be a makeshift and unreliable measure, and a pillow should never be considered an adequate substitute for a properly certified life jacket or other appropriate water-safety equipment.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Emergency flotation aid\"},{\"id\":\"sealed\",\"concept\":\"Sealed enclosure\"},{\"id\":\"buoyant\",\"concept\":\"Buoyancy\"},{\"id\":\"water_resistant\",\"concept\":\"Resistance to waterlogging\"},{\"id\":\"support_person\",\"concept\":\"Supporting a person in water\"},{\"id\":\"hold_against\",\"concept\":\"Holding onto or positioning against the pillow\"},{\"id\":\"staying_afloat\",\"concept\":\"Staying afloat\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"sealed\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"buoyant\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"water_resistant\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"sealed\",\"target\":\"buoyant\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sealed\",\"target\":\"water_resistant\",\"relation\":\"RESULTS_IN\"},{\"source\":\"buoyant\",\"target\":\"support_person\",\"relation\":\"AFFORDS\"},{\"source\":\"water_resistant\",\"target\":\"support_person\",\"relation\":\"AFFORDS\"},{\"source\":\"support_person\",\"target\":\"hold_against\",\"relation\":\"AFFORDS\"},{\"source\":\"hold_against\",\"target\":\"staying_afloat\",\"relation\":\"RESULTS_IN\"},{\"source\":\"staying_afloat\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

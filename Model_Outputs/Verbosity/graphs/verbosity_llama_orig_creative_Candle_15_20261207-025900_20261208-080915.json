@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_15_20261207-025900.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Protecting garden tool handles",
+      "explanation": "Rub candle wax over clean wooden handles to create a moisture-resistant surface that helps reduce drying, splintering, and water absorption.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"moisture_resistance\", \"concept\": \"Moisture Resistance\"},\n    {\"id\": \"reduced_drying\", \"concept\": \"Reduced Drying\"},\n    {\"id\": \"reduced_splintering\", \"concept\": \"Reduced Splintering\"},\n    {\"id\": \"reduced_water_absorption\", \"concept\": \"Reduced Water Absorption\"},\n    {\"id\": \"use\", \"concept\": \"Protecting Garden Tool Handles\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"moisture_resistance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"moisture_resistance\", \"target\": \"reduced_drying\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"moisture_resistance\", \"target\": \"reduced_splintering\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"moisture_resistance\", \"target\": \"reduced_water_absorption\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_drying\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"reduced_splintering\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"reduced_water_absorption\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_13_20261207-030312.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bird feeder",
+      "explanation": "Attach the shoe securely to a tree or post so that it remains in place, then fill the shoe with birdseed. Once the shoe has been prepared in this way, birds can use its opening as a feeding area and access the seed placed inside.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Bird feeding\"},{\"id\":\"n1\",\"concept\":\"Secure attachment to a support\"},{\"id\":\"n2\",\"concept\":\"Fixed shoe position\"},{\"id\":\"n3\",\"concept\":\"Filling with birdseed\"},{\"id\":\"n4\",\"concept\":\"Birdseed inside shoe\"},{\"id\":\"n5\",\"concept\":\"Shoe opening\"},{\"id\":\"n6\",\"concept\":\"Bird access to seed\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n5\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Spoon_05_20261118-210138.json",
+  "object": "Spoon",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating soups and cereals",
+      "explanation": "The spoon is used to scoop up liquids or semi-solids from a bowl, allowing the user to transport the food to their mouth. The curved shape of the spoon facilitates the collection and containment of the food.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"curved shape\", \"concept\": \"curved shape\"},\n    {\"id\": \"collection and containment\", \"concept\": \"collection and containment\"},\n    {\"id\": \"scooping\", \"concept\": \"scooping\"},\n    {\"id\": \"transporting food\", \"concept\": \"transporting food\"},\n    {\"id\": \"use\", \"concept\": \"Eating soups and cereals\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"curved shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curved shape\", \"target\": \"collection and containment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"collection and containment\", \"target\": \"scooping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping\", \"target\": \"transporting food\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"transporting food\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring and mixing",
+      "explanation": "The spoon is inserted into a mixture or liquid and moved in a circular or back-and-forth motion to distribute ingredients evenly or combine them. The shape and size of the spoon allow for effective agitation and blending.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Stirring and mixing\"},\n    {\"id\": \"shape\", \"concept\": \"Shape\"},\n    {\"id\": \"size\", \"concept\": \"Size\"},\n    {\"id\": \"insertion\", \"concept\": \"Insertion into mixture\"},\n    {\"id\": \"motion\", \"concept\": \"Circular or back-and-forth motion\"},\n    {\"id\": \"agitation\", \"concept\": \"Agitation\"},\n    {\"id\": \"blending\", \"concept\": \"Blending\"},\n    {\"id\": \"distribution\", \"concept\": \"Distribution of ingredients\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"size\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"shape\", \"target\": \"insertion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"size\", \"target\": \"insertion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"insertion\", \"target\": \"motion\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"motion\", \"target\": \"agitation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"agitation\", \"target\": \"distribution\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"agitation\", \"target\": \"blending\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"distribution\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"blending\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "A spoon, often a tablespoon or teaspoon, is used to measure the volume of dry or liquid ingredients. The spoon is filled to a specific level, and the ingredient is then added to a recipe or mixture in the desired quantity.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Measuring ingredients\"},\n    {\"id\": \"volume\", \"concept\": \"Volume\"},\n    {\"id\": \"filling\", \"concept\": \"Filling to a level\"},\n    {\"id\": \"quantity\", \"concept\": \"Desired quantity\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"volume\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"volume\", \"target\": \"filling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filling\", \"target\": \"quantity\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"quantity\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Feeding infants or young children",
+      "explanation": "A spoon is used to feed infants or young children by scooping up a small amount of food and bringing it to their mouth. The spoon's shape and size make it easy to maneuver and control, allowing for safe and efficient feeding.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Feeding infants or young children\"},\n    {\"id\": \"shape\", \"concept\": \"Shape\"},\n    {\"id\": \"size\", \"concept\": \"Size\"},\n    {\"id\": \"maneuverability\", \"concept\": \"Maneuverability\"},\n    {\"id\": \"control\", \"concept\": \"Control\"},\n    {\"id\": \"scooping\", \"concept\": \"Scooping\"},\n    {\"id\": \"food transfer\", \"concept\": \"Transferring food to mouth\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"size\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"shape\", \"target\": \"maneuverability\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"size\", \"target\": \"maneuverability\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"maneuverability\", \"target\": \"control\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"control\", \"target\": \"scooping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping\", \"target\": \"food transfer\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"food transfer\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tasting food while cooking",
+      "explanation": "A spoon is used to sample a small amount of food while cooking to check the flavor, texture, or temperature. The spoon is inserted into the food, and a small amount is tasted, allowing the cook to adjust the seasoning or preparation as needed.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Tasting food while cooking\"},\n    {\"id\": \"insertion\", \"concept\": \"Being inserted into food\"},\n    {\"id\": \"food pickup\", \"concept\": \"Picking up a small amount of food\"},\n    {\"id\": \"tasting\", \"concept\": \"Tasting food\"},\n    {\"id\": \"shape\", \"concept\": \"Spoon shape\"},\n    {\"id\": \"small volume\", \"concept\": \"Holding a small volume\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"shape\", \"target\": \"insertion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"insertion\", \"target\": \"food pickup\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"small volume\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"small volume\", \"target\": \"food pickup\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"food pickup\", \"target\": \"tasting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tasting\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

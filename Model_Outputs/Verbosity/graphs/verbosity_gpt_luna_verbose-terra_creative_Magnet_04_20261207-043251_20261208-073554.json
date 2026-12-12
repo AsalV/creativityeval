@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_04_20261207-043251.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Sewing needle collector",
+      "explanation": "A magnet can be moved slowly over the sewing area to pick up loose steel needles, straight pins, and similar small metal items that may have fallen onto the work surface or floor. As the magnet passes over the area, the steel needles and pins are attracted to it and collect together, making them easier to locate and remove. This can make cleanup after sewing faster and more convenient, while also reducing the risk that someone will accidentally step on a loose needle or pin.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"property1\",\"concept\":\"magnetic attraction\"},{\"id\":\"action1\",\"concept\":\"pickup of loose steel needles and straight pins\"},{\"id\":\"state1\",\"concept\":\"steel needles and straight pins attached to the magnet\"},{\"id\":\"state2\",\"concept\":\"steel needles and straight pins collected together\"},{\"id\":\"action2\",\"concept\":\"locating and removing loose needles and pins\"},{\"id\":\"use\",\"concept\":\"collect loose sewing needles and straight pins\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"property1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"property1\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"state1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state1\",\"target\":\"state2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state2\",\"target\":\"action2\",\"relation\":\"AFFORDS\"},{\"source\":\"state2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

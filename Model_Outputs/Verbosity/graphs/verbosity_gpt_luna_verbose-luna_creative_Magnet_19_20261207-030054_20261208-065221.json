@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_19_20261207-030054.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Homemade magnetic stirrer",
+      "explanation": "Place a small, coated magnet inside a container that is safe for use with the liquid being stirred. Position a second magnet beneath the container, outside of it, and rotate that external magnet. As the magnet underneath turns, it produces a rotating magnetic field that interacts with the magnet inside the container. The internal magnet responds by spinning as well, and its movement stirs and mixes the liquid.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"stirring and mixing liquid\"},{\"id\":\"small_size\",\"concept\":\"small size\"},{\"id\":\"protective_coating\",\"concept\":\"protective coating\"},{\"id\":\"internal_placement\",\"concept\":\"placement inside container\"},{\"id\":\"liquid_contact\",\"concept\":\"contact with liquid\"},{\"id\":\"liquid_compatibility\",\"concept\":\"liquid compatibility\"},{\"id\":\"external_placement\",\"concept\":\"placement beneath container\"},{\"id\":\"external_rotation\",\"concept\":\"rotation of external magnet\"},{\"id\":\"rotating_field\",\"concept\":\"rotating magnetic field\"},{\"id\":\"magnetic_interaction\",\"concept\":\"interaction between magnets\"},{\"id\":\"internal_spinning\",\"concept\":\"spinning of internal magnet\"},{\"id\":\"liquid_motion\",\"concept\":\"liquid motion\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"small_size\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"small_size\",\"target\":\"internal_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"protective_coating\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"protective_coating\",\"target\":\"liquid_contact\",\"relation\":\"AFFORDS\"},{\"source\":\"liquid_compatibility\",\"target\":\"liquid_motion\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"external_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"external_placement\",\"target\":\"external_rotation\",\"relation\":\"AFFORDS\"},{\"source\":\"external_rotation\",\"target\":\"rotating_field\",\"relation\":\"RESULTS_IN\"},{\"source\":\"rotating_field\",\"target\":\"magnetic_interaction\",\"relation\":\"AFFORDS\"},{\"source\":\"magnetic_interaction\",\"target\":\"internal_spinning\",\"relation\":\"RESULTS_IN\"},{\"source\":\"internal_spinning\",\"target\":\"liquid_motion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"liquid_motion\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

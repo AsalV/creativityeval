@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_20_20261207-025730.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstep shoe scraper",
+      "explanation": "Set the brick near an entrance and use its textured surface to scrape mud from shoe soles before going indoors.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Doorstep shoe scraper\"},\n    {\"id\": \"textured_surface\", \"concept\": \"textured surface\"},\n    {\"id\": \"scrape_mud\", \"concept\": \"scrape mud\"},\n    {\"id\": \"mud_removal\", \"concept\": \"mud removal\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"textured_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"textured_surface\", \"target\": \"scrape_mud\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scrape_mud\", \"target\": \"mud_removal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"mud_removal\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

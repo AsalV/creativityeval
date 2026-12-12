@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_04_20261207-025653.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant stand",
+      "explanation": "Arrange the bricks in stable, evenly balanced stacks to create sturdy supports at the desired height. Then place a strong, level board or tray across the tops of the brick supports, making sure it rests securely and evenly. The board or tray will provide a raised surface on which to place potted plants, allowing the plants to be elevated while the bricks support the structure beneath them.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"stable_stacks\", \"concept\": \"stability\"},\n    {\"id\": \"supports\", \"concept\": \"support\"},\n    {\"id\": \"board_or_tray\", \"concept\": \"board or tray\"},\n    {\"id\": \"raised_surface\", \"concept\": \"raised surface\"},\n    {\"id\": \"support_structure\", \"concept\": \"support structure\"},\n    {\"id\": \"use\", \"concept\": \"Plant stand\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"stable_stacks\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"stable_stacks\", \"target\": \"supports\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"supports\", \"target\": \"board_or_tray\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"board_or_tray\", \"target\": \"raised_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"support_structure\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"support_structure\", \"target\": \"board_or_tray\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"raised_surface\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

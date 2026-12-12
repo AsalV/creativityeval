@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Spoon_07_20261119-030425.json",
+  "object": "Spoon",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating food",
+      "explanation": "A spoon holds liquid, soft, or small pieces of food in its bowl so they can be lifted to the mouth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"p1\",\"concept\":\"bowl-shaped concavity\"},{\"id\":\"a1\",\"concept\":\"holding food\"},{\"id\":\"a2\",\"concept\":\"lifting food to the mouth\"},{\"id\":\"use\",\"concept\":\"Eating food\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring liquids",
+      "explanation": "Moving the spoon through a liquid mixes its ingredients by creating currents and distributing them throughout the container.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Stirring liquids\"},{\"id\":\"n1\",\"concept\":\"Moving the spoon through a liquid\"},{\"id\":\"n2\",\"concept\":\"Currents\"},{\"id\":\"n3\",\"concept\":\"Distribution of ingredients throughout the container\"},{\"id\":\"n4\",\"concept\":\"Mixed ingredients\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Serving food",
+      "explanation": "A spoon can scoop and transfer portions of food from a serving dish to a plate or bowl.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"p1\",\"concept\":\"Concave bowl\"},{\"id\":\"a1\",\"concept\":\"Scooping food\"},{\"id\":\"s1\",\"concept\":\"Food portion in spoon\"},{\"id\":\"a2\",\"concept\":\"Transferring food portion\"},{\"id\":\"s2\",\"concept\":\"Food portion on plate or bowl\"},{\"id\":\"use\",\"concept\":\"Serving food\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "Measuring spoons hold standardized amounts, such as a teaspoon or tablespoon, to help measure cooking and baking ingredients.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Measuring ingredients\"},{\"id\":\"p1\",\"concept\":\"Standardized capacity\"},{\"id\":\"a1\",\"concept\":\"Holding standardized amounts\"},{\"id\":\"o1\",\"concept\":\"Measured ingredient quantity\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"o1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"o1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scooping ingredients",
+      "explanation": "The bowl of the spoon gathers loose or semi-solid ingredients, such as sugar, flour, spices, or sauces.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"bowl\",\"concept\":\"Bowl-shaped depression\"},{\"id\":\"gather\",\"concept\":\"Gathering loose or semi-solid ingredients\"},{\"id\":\"use\",\"concept\":\"Scooping ingredients\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"gather\",\"relation\":\"AFFORDS\"},{\"source\":\"gather\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tasting food",
+      "explanation": "A small amount of food can be placed in the spoon so its flavor, texture, and temperature can be checked.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"p1\",\"concept\":\"Concave bowl\"},{\"id\":\"a1\",\"concept\":\"Holding a small amount of food\"},{\"id\":\"s1\",\"concept\":\"Food sample available for checking flavor, texture, and temperature\"},{\"id\":\"use\",\"concept\":\"Tasting food\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Feeding infants or others",
+      "explanation": "The spoon delivers small, controlled portions of soft food or liquid to another person's mouth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"p1\",\"concept\":\"Small capacity\"},{\"id\":\"a1\",\"concept\":\"Holding soft food or liquid in small portions\"},{\"id\":\"a2\",\"concept\":\"Delivering controlled portions to another person's mouth\"},{\"id\":\"use\",\"concept\":\"Feeding infants or others\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Removing foam or impurities",
+      "explanation": "A spoon can skim floating foam, fat, or unwanted particles from the surface of soups, stocks, and sauces.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"p1\",\"concept\":\"Shallow concave bowl\"},{\"id\":\"a1\",\"concept\":\"Skimming floating surface material\"},{\"id\":\"o1\",\"concept\":\"Removal of floating foam, fat, and unwanted particles\"},{\"id\":\"use\",\"concept\":\"Removing foam or impurities\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"o1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"o1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Crushing soft foods",
+      "explanation": "Pressing the back or bowl of a spoon against soft food breaks it into a smoother or smaller consistency.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"surface\",\"concept\":\"Bowl-shaped pressing surface\"},{\"id\":\"pressing\",\"concept\":\"Pressing against soft food\"},{\"id\":\"consistency\",\"concept\":\"Smoother or smaller food consistency\"},{\"id\":\"use\",\"concept\":\"Crushing soft foods\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"surface\",\"target\":\"pressing\",\"relation\":\"AFFORDS\"},{\"source\":\"pressing\",\"target\":\"consistency\",\"relation\":\"RESULTS_IN\"},{\"source\":\"consistency\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Opening or loosening items",
+      "explanation": "The handle or edge can sometimes provide leverage for loosening lids, separating stuck pieces, or scraping residue, though it may damage the spoon or item.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Opening or loosening items\"},{\"id\":\"handle\",\"concept\":\"Handle\"},{\"id\":\"edge\",\"concept\":\"Edge\"},{\"id\":\"leverage\",\"concept\":\"Leverage\"},{\"id\":\"loosening_lids\",\"concept\":\"Loosening lids\"},{\"id\":\"separating_pieces\",\"concept\":\"Separating stuck pieces\"},{\"id\":\"scraping_residue\",\"concept\":\"Scraping residue\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"edge\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"leverage\",\"relation\":\"AFFORDS\"},{\"source\":\"edge\",\"target\":\"leverage\",\"relation\":\"AFFORDS\"},{\"source\":\"leverage\",\"target\":\"loosening_lids\",\"relation\":\"AFFORDS\"},{\"source\":\"leverage\",\"target\":\"separating_pieces\",\"relation\":\"AFFORDS\"},{\"source\":\"leverage\",\"target\":\"scraping_residue\",\"relation\":\"AFFORDS\"},{\"source\":\"loosening_lids\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"separating_pieces\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"scraping_residue\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

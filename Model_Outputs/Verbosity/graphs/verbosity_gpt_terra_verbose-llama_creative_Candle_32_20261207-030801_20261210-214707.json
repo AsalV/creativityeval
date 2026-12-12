@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Candle_32_20261207-030801.json",
+  "object": "Candle",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency Signal",
+      "explanation": "In situations of utmost distress and peril, where the circumstances are dire and the need for assistance is paramount, a candle can serve as a beacon of hope, its gentle flame piercing through the darkness to convey a desperate plea for aid to potential rescuers situated at a considerable remove, thereby facilitating the provision of timely succor and relief, particularly during the nocturnal hours or in environments characterized by severely impaired visibility, where the luminosity emanating from the candle assumes a heightened significance, rendering it an invaluable asset in the quest for salvation.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Emergency Signal\"},{\"id\":\"flame\",\"concept\":\"Flame\"},{\"id\":\"luminosity\",\"concept\":\"Light emission\"},{\"id\":\"low_visibility\",\"concept\":\"Low-light visibility\"},{\"id\":\"distance_visibility\",\"concept\":\"Visibility over distance\"},{\"id\":\"signal_action\",\"concept\":\"Signaling potential rescuers\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"luminosity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"luminosity\",\"target\":\"low_visibility\",\"relation\":\"AFFORDS\"},{\"source\":\"low_visibility\",\"target\":\"distance_visibility\",\"relation\":\"RESULTS_IN\"},{\"source\":\"distance_visibility\",\"target\":\"signal_action\",\"relation\":\"AFFORDS\"},{\"source\":\"signal_action\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

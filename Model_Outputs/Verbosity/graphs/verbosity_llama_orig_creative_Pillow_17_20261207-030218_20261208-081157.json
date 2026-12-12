@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_17_20261207-030218.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency flotation aid",
+      "explanation": "A sealed, buoyant pillow can provide limited temporary support in water, though it should never replace a certified life jacket or other safety equipment.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"sealed\", \"concept\": \"sealed\"},\n    {\"id\": \"buoyant\", \"concept\": \"buoyant\"},\n    {\"id\": \"support_in_water\", \"concept\": \"support in water\"},\n    {\"id\": \"use\", \"concept\": \"Emergency flotation aid\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sealed\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"buoyant\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"buoyant\", \"target\": \"support_in_water\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sealed\", \"target\": \"support_in_water\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support_in_water\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

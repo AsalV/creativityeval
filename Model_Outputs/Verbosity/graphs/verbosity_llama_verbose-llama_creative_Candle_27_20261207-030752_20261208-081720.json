@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Candle_27_20261207-030752.json",
+  "object": "Candle",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Waterproofing for matches",
+      "explanation": "To render wooden matches more resistant to the detrimental effects of moisture, one may employ a simple yet effective technique involving the application of a protective wax coating, thereby creating a barrier that shields the matchheads from the ingress of water. This is achieved by carefully dipping the extremities of the matches, where the combustible material is concentrated, into a bath of melted wax, such as that obtained from a candle, for a brief duration, thus allowing a thin, impermeable layer to form around the vulnerable portions of the match. It is essential, however, to exercise a degree of restraint during this process, ensuring that a sufficient area of the striking surface remains uncoated, thereby preserving the match's ability to be ignited when required at a later time.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Waterproofing for matches\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"coating\", \"concept\": \"Coating\"},\n    {\"id\": \"wax_layer\", \"concept\": \"Wax layer\"},\n    {\"id\": \"impermeability\", \"concept\": \"Impermeability\"},\n    {\"id\": \"water_resistance\", \"concept\": \"Water resistance\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"coating\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"coating\", \"target\": \"wax_layer\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_layer\", \"target\": \"impermeability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"impermeability\", \"target\": \"water_resistance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"water_resistance\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

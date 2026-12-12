@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Spoon_12_20261207-031133.json",
+  "object": "Spoon",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency zipper pull",
+      "explanation": "In the event of a zipper malfunction, wherein the slider has become detached or otherwise rendered inoperable, a spoon can be repurposed as a makeshift substitute, thereby facilitating the continued functionality of the zipper. To achieve this, one must first secure a short length of cord or twine around the handle of the spoon, effectively creating a provisional attachment point. Subsequently, this cord is then affixed to the broken zipper slider, establishing a tenuous yet serviceable connection between the two. The handle of the spoon, now tethered to the zipper, serves as a temporary replacement for the original slider, allowing the user to manipulate the zipper with a degree of control, thereby restoring a measure of its original utility.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"handle\", \"concept\": \"handle\"},\n    {\"id\": \"cord\", \"concept\": \"cord\"},\n    {\"id\": \"attachment_point\", \"concept\": \"attachment point\"},\n    {\"id\": \"connection\", \"concept\": \"connection\"},\n    {\"id\": \"manipulation\", \"concept\": \"manipulation\"},\n    {\"id\": \"zipper_control\", \"concept\": \"zipper control\"},\n    {\"id\": \"use\", \"concept\": \"emergency zipper pull\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"handle\", \"target\": \"attachment_point\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"attachment_point\", \"target\": \"cord\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cord\", \"target\": \"connection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"connection\", \"target\": \"manipulation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"manipulation\", \"target\": \"zipper_control\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"zipper_control\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"manipulation\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

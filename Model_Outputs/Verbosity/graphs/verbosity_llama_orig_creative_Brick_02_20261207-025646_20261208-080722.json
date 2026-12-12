@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_02_20261207-025646.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "Place a brick upright or on its side at the end of a row of books to keep them from tipping over.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Bookend\"},\n    {\"id\": \"placement\", \"concept\": \"Being placed upright or on its side\"},\n    {\"id\": \"position\", \"concept\": \"Being at the end of a row of books\"},\n    {\"id\": \"stability\", \"concept\": \"Preventing books from tipping over\"},\n    {\"id\": \"mass\", \"concept\": \"Having mass\"},\n    {\"id\": \"friction\", \"concept\": \"Exerting friction on books\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"mass\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"mass\", \"target\": \"friction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement\", \"target\": \"position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"position\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"friction\", \"target\": \"stability\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

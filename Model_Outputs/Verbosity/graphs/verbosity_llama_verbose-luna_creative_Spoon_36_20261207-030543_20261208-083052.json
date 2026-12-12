@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_36_20261207-030543.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Jewelry Organizer",
+      "explanation": "Arrange the spoons by hanging them from a wooden dowel or securing them to a hook. Once positioned this way, the bowl of each spoon can serve as a small compartment or holder for jewelry. Place earrings, rings, or other small jewelry items in the individual spoon bowls, allowing each spoon to function as a separate space for keeping these pieces organized.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Jewelry Organizer\"},\n    {\"id\": \"hanging\", \"concept\": \"Hanging from a dowel or hook\"},\n    {\"id\": \"spoon_bowl\", \"concept\": \"Bowl of the spoon\"},\n    {\"id\": \"compartment\", \"concept\": \"Small compartment\"},\n    {\"id\": \"jewelry_placement\", \"concept\": \"Placement of jewelry in spoon bowls\"},\n    {\"id\": \"organization\", \"concept\": \"Organization of jewelry\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"hanging\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hanging\", \"target\": \"spoon_bowl\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"spoon_bowl\", \"target\": \"compartment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"compartment\", \"target\": \"jewelry_placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"jewelry_placement\", \"target\": \"organization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"organization\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_01_20261207-030010.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic cable organizer",
+      "explanation": "Attach small magnets to cable clips or to metal tabs with adhesive backing, then use the magnetic connection to hold charging cords together in an orderly, neatly gathered position. This arrangement keeps the cords organized while still allowing them to be detached easily whenever they are needed.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic cable organizer\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"magnetic_connection\", \"concept\": \"Magnetic connection\"},\n    {\"id\": \"holds_cords\", \"concept\": \"Holds cords together\"},\n    {\"id\": \"detachable\", \"concept\": \"Detachable\"},\n    {\"id\": \"adhesive_backing\", \"concept\": \"Adhesive backing\"},\n    {\"id\": \"attached_to_cable_clips\", \"concept\": \"Attached to cable clips or metal tabs\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"attracts_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attracts_metal\", \"target\": \"magnetic_connection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"adhesive_backing\", \"target\": \"attached_to_cable_clips\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attached_to_cable_clips\", \"target\": \"magnetic_connection\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"magnetic_connection\", \"target\": \"holds_cords\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetic_connection\", \"target\": \"detachable\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holds_cords\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"detachable\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

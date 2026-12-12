@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_40_20261207-030006.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Furniture polish",
+      "explanation": "Candle wax can be melted and used to polish and protect wood furniture, leaving a smooth and glossy finish.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"liquid_wax\", \"concept\": \"Liquid wax\"},\n    {\"id\": \"polishing\", \"concept\": \"Polishing\"},\n    {\"id\": \"smooth_finish\", \"concept\": \"Smooth finish\"},\n    {\"id\": \"glossy_finish\", \"concept\": \"Glossy finish\"},\n    {\"id\": \"use\", \"concept\": \"Furniture polish\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"liquid_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"liquid_wax\", \"target\": \"polishing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"polishing\", \"target\": \"smooth_finish\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"polishing\", \"target\": \"glossy_finish\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smooth_finish\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"glossy_finish\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

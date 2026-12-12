@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_26_20261207-030109.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic fishing game",
+      "explanation": "Add paperclips to cardboard or paper fish and tie a magnet to a string as a fishing hook. Players can catch the fish without using sharp hooks.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic fishing game\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal objects\"},\n    {\"id\": \"paperclip_attraction\", \"concept\": \"Attracts paperclips\"},\n    {\"id\": \"fishing_hook\", \"concept\": \"Fishing hook\"},\n    {\"id\": \"string_attachment\", \"concept\": \"Attached to string\"},\n    {\"id\": \"catching_fish\", \"concept\": \"Catching fish\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"paperclip_attraction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"string_attachment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"string_attachment\", \"target\": \"fishing_hook\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"paperclip_attraction\", \"target\": \"catching_fish\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"fishing_hook\", \"target\": \"catching_fish\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"catching_fish\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

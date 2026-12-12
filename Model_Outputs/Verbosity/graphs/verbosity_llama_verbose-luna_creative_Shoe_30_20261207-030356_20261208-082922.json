@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_30_20261207-030356.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY Drum",
+      "explanation": "A shoe can be repurposed as a simple, makeshift drum by placing beads, rice, or small pebbles inside it. Once the shoe has been filled with one of these materials, it can be shaken or tapped, causing the contents to move and produce sounds. Through varying the movement, such as shaking it or tapping it, the shoe can function as an improvised percussion instrument.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"DIY Drum\"},\n    {\"id\": \"container\", \"concept\": \"Container\"},\n    {\"id\": \"contents\", \"concept\": \"Small Objects Inside\"},\n    {\"id\": \"movement\", \"concept\": \"Movement of Contents\"},\n    {\"id\": \"sound\", \"concept\": \"Sound Production\"},\n    {\"id\": \"shaking\", \"concept\": \"Shaking\"},\n    {\"id\": \"tapping\", \"concept\": \"Tapping\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"container\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"container\", \"target\": \"contents\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"contents\", \"target\": \"movement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"shaking\", \"target\": \"movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tapping\", \"target\": \"movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"movement\", \"target\": \"sound\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sound\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

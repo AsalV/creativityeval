@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_07_20261207-030156.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Camping comfort pad",
+      "explanation": "Use the pillow as a comfort pad while camping by placing it beneath your head, lower back, or knees inside the tent, depending on which area would benefit most from added cushioning and support. It can help make resting in the tent more comfortable, provided that the pillow is kept dry and clean throughout its use.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Camping comfort pad\"},{\"id\":\"cushioning\",\"concept\":\"Cushioning\"},{\"id\":\"support\",\"concept\":\"Support\"},{\"id\":\"placement\",\"concept\":\"Placing beneath the head, lower back, or knees inside the tent\"},{\"id\":\"added_effect\",\"concept\":\"Added cushioning and support\"},{\"id\":\"resting_comfort\",\"concept\":\"More comfortable resting in the tent\"},{\"id\":\"dry_clean_state\",\"concept\":\"Dry and clean state\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"cushioning\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"support\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"cushioning\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"support\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"added_effect\",\"relation\":\"RESULTS_IN\"},{\"source\":\"added_effect\",\"target\":\"resting_comfort\",\"relation\":\"RESULTS_IN\"},{\"source\":\"resting_comfort\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"dry_clean_state\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

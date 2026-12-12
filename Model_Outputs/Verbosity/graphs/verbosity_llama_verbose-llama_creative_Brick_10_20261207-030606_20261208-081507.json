@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_10_20261207-030606.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Candle or lantern base",
+      "explanation": "By situating a candle within a holder or positioning a lantern upon the upper surface of a brick, one is able to elevate the luminous source from its otherwise ground-level placement, thereby establishing a sturdy and thermally resilient foundation that effectively supports the candle or lantern, while also providing a stable base that resists the potential for tipping or other forms of instability, owing to the brick's substantial mass and robust construction, which together serve to ensure that the elevated light source remains securely in place.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Candle or lantern base\"},\n    {\"id\": \"upper_surface\", \"concept\": \"Upper surface\"},\n    {\"id\": \"substantial_mass\", \"concept\": \"Substantial mass\"},\n    {\"id\": \"robust_construction\", \"concept\": \"Robust construction\"},\n    {\"id\": \"sturdy_foundation\", \"concept\": \"Sturdy foundation\"},\n    {\"id\": \"thermally_resilient_foundation\", \"concept\": \"Thermally resilient foundation\"},\n    {\"id\": \"stable_base\", \"concept\": \"Stable base\"},\n    {\"id\": \"elevated_light_source\", \"concept\": \"Elevated light source\"},\n    {\"id\": \"supporting_candle_or_lantern\", \"concept\": \"Supporting candle or lantern\"},\n    {\"id\": \"resisting_tipping\", \"concept\": \"Resisting tipping\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"upper_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"upper_surface\", \"target\": \"supporting_candle_or_lantern\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"supporting_candle_or_lantern\", \"target\": \"elevated_light_source\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"substantial_mass\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"robust_construction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"substantial_mass\", \"target\": \"stable_base\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"robust_construction\", \"target\": \"sturdy_foundation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"robust_construction\", \"target\": \"thermally_resilient_foundation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stable_base\", \"target\": \"resisting_tipping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sturdy_foundation\", \"target\": \"supporting_candle_or_lantern\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"resisting_tipping\", \"target\": \"elevated_light_source\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"elevated_light_source\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

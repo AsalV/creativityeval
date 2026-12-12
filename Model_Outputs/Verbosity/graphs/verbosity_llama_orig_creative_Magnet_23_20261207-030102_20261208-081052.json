@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_23_20261207-030102.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY refrigerator poetry board",
+      "explanation": "Glue small magnets to the backs of word tiles, bottle caps, or letter pieces so they can be rearranged on a refrigerator into poems, messages, or games.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"attracts metal\"},\n    {\"id\": \"refrigerator_is_metal\", \"concept\": \"refrigerator is metal\"},\n    {\"id\": \"sticks_to_refrigerator\", \"concept\": \"sticks to refrigerator\"},\n    {\"id\": \"holds_objects\", \"concept\": \"holds objects\"},\n    {\"id\": \"use\", \"concept\": \"DIY refrigerator poetry board\"},\n    {\"id\": \"glue_to_backs\", \"concept\": \"glue to backs\"},\n    {\"id\": \"word_tiles_attached\", \"concept\": \"word tiles attached to magnets\"},\n    {\"id\": \"rearranged_on_refrigerator\", \"concept\": \"rearranged on refrigerator\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"sticks_to_refrigerator\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"refrigerator_is_metal\", \"target\": \"sticks_to_refrigerator\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sticks_to_refrigerator\", \"target\": \"holds_objects\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"glue_to_backs\", \"target\": \"word_tiles_attached\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"word_tiles_attached\", \"target\": \"rearranged_on_refrigerator\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holds_objects\", \"target\": \"rearranged_on_refrigerator\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rearranged_on_refrigerator\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

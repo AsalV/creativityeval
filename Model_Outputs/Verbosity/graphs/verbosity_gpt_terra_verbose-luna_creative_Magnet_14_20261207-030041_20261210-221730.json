@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_14_20261207-030041.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary cabinet latch",
+      "explanation": "Install one magnet on the inside surface of the cabinet door and position a metal plate on the corresponding area of the cabinet frame. When the door is closed, the magnet is brought close to the metal plate, and the resulting magnetic attraction holds the door in the closed position. This provides a temporary way to keep the cabinet shut without using a mechanical catch.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Temporary cabinet latch\"},{\"id\":\"p1\",\"concept\":\"magnetic field\"},{\"id\":\"a1\",\"concept\":\"installation on the inside surface of the cabinet door\"},{\"id\":\"a2\",\"concept\":\"metal plate positioning on the cabinet frame\"},{\"id\":\"s1\",\"concept\":\"magnet-to-metal-plate proximity during door closure\"},{\"id\":\"s2\",\"concept\":\"magnetic attraction\"},{\"id\":\"s3\",\"concept\":\"door held in the closed position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"s1\",\"relation\":\"AFFORDS\"},{\"source\":\"s1\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p1\",\"target\":\"s2\",\"relation\":\"AFFORDS\"},{\"source\":\"s2\",\"target\":\"s3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

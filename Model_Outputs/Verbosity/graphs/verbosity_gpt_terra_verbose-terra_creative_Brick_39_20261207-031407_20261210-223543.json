@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_39_20261207-031407.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Ground stabilizer",
+      "explanation": "Bricks can be placed in areas where the ground is prone to erosion or where the soil tends to shift and become unstable. Because they are heavy, solid, and stable objects, they can help weigh down the surface and provide additional support to the affected area. By adding this weight and firmness to the ground, bricks may help keep loose soil in place and reduce the effects of shifting or erosion.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"brick\"},{\"id\":\"use\",\"concept\":\"ground stabilization\"},{\"id\":\"heavy\",\"concept\":\"high mass\"},{\"id\":\"solid\",\"concept\":\"solid structure\"},{\"id\":\"stable\",\"concept\":\"stable position\"},{\"id\":\"placement\",\"concept\":\"placement on ground\"},{\"id\":\"surface_weight\",\"concept\":\"surface weighting\"},{\"id\":\"ground_firmness\",\"concept\":\"ground firmness\"},{\"id\":\"soil_retention\",\"concept\":\"loose soil retention\"},{\"id\":\"shift_reduction\",\"concept\":\"soil shifting reduction\"},{\"id\":\"erosion_reduction\",\"concept\":\"erosion reduction\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heavy\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"solid\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"stable\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"heavy\",\"target\":\"surface_weight\",\"relation\":\"AFFORDS\"},{\"source\":\"solid\",\"target\":\"ground_firmness\",\"relation\":\"AFFORDS\"},{\"source\":\"stable\",\"target\":\"ground_firmness\",\"relation\":\"AFFORDS\"},{\"source\":\"surface_weight\",\"target\":\"soil_retention\",\"relation\":\"RESULTS_IN\"},{\"source\":\"ground_firmness\",\"target\":\"soil_retention\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soil_retention\",\"target\":\"shift_reduction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soil_retention\",\"target\":\"erosion_reduction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"shift_reduction\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"erosion_reduction\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_32_20261207-030125.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic whiteboard",
+      "explanation": "A metal sheet with magnets can be used as a makeshift whiteboard by attaching a white surface to it, and using magnets to hold notes or reminders.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic whiteboard\"},\n    {\"id\": \"metal sheet\", \"concept\": \"Metal sheet\"},\n    {\"id\": \"attracts metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"holding notes\", \"concept\": \"Holding notes\"},\n    {\"id\": \"white surface\", \"concept\": \"White surface\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts metal\", \"target\": \"holding notes\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal sheet\", \"target\": \"attachment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attachment\", \"target\": \"holding notes\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"white surface\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"holding notes\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

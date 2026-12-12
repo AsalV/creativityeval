@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_23_20261207-031323.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Kitchen Fermentation Weight",
+      "explanation": "A clean brick that has been securely sealed can be used as a simple fermentation weight when preparing vegetables in a crock. Place a plate over the vegetables and brine inside the crock, then set the sealed brick on top of the plate. Its weight helps hold the plate down, keeping the vegetables beneath the surface of the brine during fermentation.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"sealed\", \"concept\": \"sealed\"},\n    {\"id\": \"weight\", \"concept\": \"weight\"},\n    {\"id\": \"plate_down\", \"concept\": \"plate being held down\"},\n    {\"id\": \"veg_submerged\", \"concept\": \"vegetables being beneath brine surface\"},\n    {\"id\": \"use\", \"concept\": \"Kitchen Fermentation Weight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sealed\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sealed\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"plate_down\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"plate_down\", \"target\": \"veg_submerged\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"veg_submerged\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

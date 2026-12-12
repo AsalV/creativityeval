@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Candle_28_20261207-030754.json",
+  "object": "Candle",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pest Control",
+      "explanation": "The ingenious utilization of a candle as a means of pest control is predicated upon the clever exploitation of the smoke and heat that it generates, thereby creating an environment that is inhospitable to a variety of unwanted pests, including, but not limited to, mosquitoes and moths, which, when confronted with the thermal currents and particulate emissions emanating from the candle, are effectively deterred from inhabiting a specific locale, thus affording the area a measure of respite from the nuisance and potential harm that these pests can occasion, as the smoke and heat combine to form a synergistic deterrent that successfully repels these unwanted creatures.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Pest Control\"},\n    {\"id\": \"smoke\", \"concept\": \"Smoke\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"thermal_currents\", \"concept\": \"Thermal Currents\"},\n    {\"id\": \"particulate_emissions\", \"concept\": \"Particulate Emissions\"},\n    {\"id\": \"deterrent\", \"concept\": \"Synergistic Deterrent\"},\n    {\"id\": \"pest_repelled\", \"concept\": \"Pests Repelled\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"smoke\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smoke\", \"target\": \"particulate_emissions\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heat\", \"target\": \"thermal_currents\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"particulate_emissions\", \"target\": \"deterrent\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"thermal_currents\", \"target\": \"deterrent\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"deterrent\", \"target\": \"pest_repelled\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pest_repelled\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

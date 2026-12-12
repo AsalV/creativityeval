@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_38_20261207-025815.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Fire pit base",
+      "explanation": "Bricks can be used to create a base for a fire pit, providing a stable and heat-resistant surface for containing the fire.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"stable_surface\", \"concept\": \"stable surface\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"heat resistance\"},\n    {\"id\": \"contain_fire\", \"concept\": \"contain fire\"},\n    {\"id\": \"use\", \"concept\": \"fire pit base\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"stable_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"stable_surface\", \"target\": \"contain_fire\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"heat_resistance\", \"target\": \"contain_fire\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"contain_fire\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

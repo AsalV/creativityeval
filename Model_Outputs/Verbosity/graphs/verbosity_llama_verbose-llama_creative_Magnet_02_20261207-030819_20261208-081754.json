@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Magnet_02_20261207-030819.json",
+  "object": "Magnet",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Hidden key holder",
+      "explanation": "By positioning a robust and powerful magnet in a discreet location beneath a sturdy table, a substantial shelf, or a capacious cabinet, one can effectively utilize it as a clandestine repository for a metal key ring or a diminutive metal key container, thereby concealing it from immediate view and rendering it imperceptible to the casual observer.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Hidden key holder\"},\n    {\"id\": \"powerful\", \"concept\": \"Strong magnetic field\"},\n    {\"id\": \"discreet_location\", \"concept\": \"Hidden location\"},\n    {\"id\": \"metal_key\", \"concept\": \"Metal key or key container\"},\n    {\"id\": \"attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"concealment\", \"concept\": \"Concealment from view\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"powerful\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"powerful\", \"target\": \"attraction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attraction\", \"target\": \"metal_key\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"discreet_location\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"discreet_location\", \"target\": \"concealment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"concealment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_key\", \"target\": \"concealment\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_19_20261207-043334.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Homemade magnetic stirrer",
+      "explanation": "A simple homemade magnetic stirrer can be made by placing a small magnet with a protective coating inside a container that is safe for contact with liquids. A second magnet is positioned underneath the container and then rotated. As the magnet below turns, it produces a changing magnetic field that acts on the magnet inside the container. The internal magnet follows this rotating magnetic field by spinning in place, and its motion circulates and stirs the liquid in the container.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"coating\",\"concept\":\"protective coating\"},{\"id\":\"container\",\"concept\":\"liquid-contact-safe container\"},{\"id\":\"internalplacement\",\"concept\":\"magnet placed inside container\"},{\"id\":\"underplacement\",\"concept\":\"magnet positioned underneath container\"},{\"id\":\"rotation\",\"concept\":\"magnet rotated\"},{\"id\":\"field\",\"concept\":\"changing magnetic field\"},{\"id\":\"spinning\",\"concept\":\"internal magnet spinning in place\"},{\"id\":\"circulation\",\"concept\":\"liquid circulation\"},{\"id\":\"use\",\"concept\":\"homemade magnetic stirrer\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"coating\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"internalplacement\",\"relation\":\"AFFORDS\"},{\"source\":\"container\",\"target\":\"internalplacement\",\"relation\":\"AFFORDS\"},{\"source\":\"internalplacement\",\"target\":\"underplacement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"underplacement\",\"target\":\"rotation\",\"relation\":\"AFFORDS\"},{\"source\":\"rotation\",\"target\":\"field\",\"relation\":\"RESULTS_IN\"},{\"source\":\"field\",\"target\":\"spinning\",\"relation\":\"MODIFIES\"},{\"source\":\"spinning\",\"target\":\"circulation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"circulation\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

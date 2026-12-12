@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_13_20261207-025857.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bottle or jar stopper",
+      "explanation": "For short-term storage, melted candle wax can be used to help seal a bottle or jar. First, place a cork or cap securely over the opening. Then drip the melted wax around the outside edge where the cork or cap meets the container, allowing the wax to build up into a continuous coating. Once it cools and hardens, this layer forms a simple moisture-resistant seal around the closure, helping protect the contents during temporary storage.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"candle\"},{\"id\":\"use\",\"concept\":\"bottle or jar stopper\"},{\"id\":\"wax\",\"concept\":\"candle wax\"},{\"id\":\"melted_wax\",\"concept\":\"melted wax\"},{\"id\":\"closure_placement\",\"concept\":\"placing a cork or cap over an opening\"},{\"id\":\"closure_position\",\"concept\":\"cork or cap over container opening\"},{\"id\":\"wax_dripping\",\"concept\":\"dripping melted wax around the outside edge of a closure\"},{\"id\":\"continuous_coating\",\"concept\":\"continuous wax coating around closure\"},{\"id\":\"cooling_hardening\",\"concept\":\"cooling and hardening wax\"},{\"id\":\"moisture_resistant_seal\",\"concept\":\"moisture-resistant seal around closure\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"melted_wax\",\"relation\":\"MODIFIES\"},{\"source\":\"melted_wax\",\"target\":\"wax_dripping\",\"relation\":\"AFFORDS\"},{\"source\":\"closure_placement\",\"target\":\"closure_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_dripping\",\"target\":\"continuous_coating\",\"relation\":\"RESULTS_IN\"},{\"source\":\"continuous_coating\",\"target\":\"cooling_hardening\",\"relation\":\"AFFORDS\"},{\"source\":\"cooling_hardening\",\"target\":\"moisture_resistant_seal\",\"relation\":\"RESULTS_IN\"},{\"source\":\"moisture_resistant_seal\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

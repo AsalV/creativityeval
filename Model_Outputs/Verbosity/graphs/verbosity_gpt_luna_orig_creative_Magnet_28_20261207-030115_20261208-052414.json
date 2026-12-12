@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Magnet_28_20261207-030115.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Stud finder alternative",
+      "explanation": "Slide a small magnet slowly across a wall to locate the screws or nails fastening drywall to wooden studs, helping identify likely stud locations.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"property1\",\"concept\":\"Magnetic attraction to metal fasteners\"},{\"id\":\"action1\",\"concept\":\"Sliding across a wall\"},{\"id\":\"state1\",\"concept\":\"Detected screw or nail positions\"},{\"id\":\"state2\",\"concept\":\"Fastener positions aligned with wooden studs\"},{\"id\":\"use\",\"concept\":\"Identify likely stud locations\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"property1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"property1\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"state1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state1\",\"target\":\"state2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

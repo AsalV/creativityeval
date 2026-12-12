@@ -1,0 +1,45 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Shoe_05_20261118-210044.json",
+  "object": "Shoe",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Protecting Feet",
+      "explanation": "A shoe protects the feet from rough or sharp objects on the ground, such as rocks, glass, or thorns, by providing a barrier between the foot and the ground.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Protecting Feet\"},\n    {\"id\": \"barrier\", \"concept\": \"Barrier\"},\n    {\"id\": \"rough_objects\", \"concept\": \"Rough or Sharp Objects\"},\n    {\"id\": \"separation\", \"concept\": \"Separation Between Foot and Ground\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"barrier\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"barrier\", \"target\": \"separation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"separation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rough_objects\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"separation\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Comfort and Cushioning",
+      "explanation": "Shoes often have cushioning and supportive materials that absorb shock and distribute pressure, making it more comfortable to walk or run on various surfaces.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"supportive materials\", \"concept\": \"Supportive Materials\"},\n    {\"id\": \"absorbs shock\", \"concept\": \"Absorbs Shock\"},\n    {\"id\": \"distributes pressure\", \"concept\": \"Distributes Pressure\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"use\", \"concept\": \"Comfort and Cushioning\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"supportive materials\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"absorbs shock\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"supportive materials\", \"target\": \"distributes pressure\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"absorbs shock\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"distributes pressure\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Traction and Stability",
+      "explanation": "The soles of shoes are designed to provide traction on different surfaces, such as rubber for grip on smooth floors or cleats for grip on grass or turf, helping to prevent slipping and falling.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Traction and Stability\"},\n    {\"id\": \"sole\", \"concept\": \"Sole\"},\n    {\"id\": \"rubber\", \"concept\": \"Rubber\"},\n    {\"id\": \"cleats\", \"concept\": \"Cleats\"},\n    {\"id\": \"grip_on_smooth_floors\", \"concept\": \"Grip on smooth floors\"},\n    {\"id\": \"grip_on_grass_or_turf\", \"concept\": \"Grip on grass or turf\"},\n    {\"id\": \"prevent_slipping\", \"concept\": \"Prevent slipping\"},\n    {\"id\": \"prevent_falling\", \"concept\": \"Prevent falling\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sole\", \"target\": \"rubber\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sole\", \"target\": \"cleats\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"rubber\", \"target\": \"grip_on_smooth_floors\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cleats\", \"target\": \"grip_on_grass_or_turf\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"grip_on_smooth_floors\", \"target\": \"prevent_slipping\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"grip_on_grass_or_turf\", \"target\": \"prevent_slipping\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevent_slipping\", \"target\": \"prevent_falling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevent_falling\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fashion and Style",
+      "explanation": "Shoes come in a wide range of styles, colors, and designs, allowing individuals to express their personal taste and complement their outfits.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Fashion and Style\"},\n    {\"id\": \"style\", \"concept\": \"style\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"design\", \"concept\": \"design\"},\n    {\"id\": \"expression\", \"concept\": \"express personal taste\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"design\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"style\", \"target\": \"expression\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"color\", \"target\": \"expression\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"design\", \"target\": \"expression\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"expression\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Support for Athletic Activities",
+      "explanation": "Specialized shoes, such as running shoes or basketball shoes, provide support and stability for specific athletic activities, helping to improve performance and reduce the risk of injury.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"performance_improvement\", \"concept\": \"improve performance\"},\n    {\"id\": \"injury_reduction\", \"concept\": \"reduce injury risk\"},\n    {\"id\": \"use\", \"concept\": \"Support for Athletic Activities\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"performance_improvement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"injury_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"performance_improvement\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"injury_reduction\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Work or Occupational Safety",
+      "explanation": "Certain shoes, such as steel-toed boots or slip-resistant shoes, are designed to protect workers from hazards in their work environment, such as heavy objects or slippery surfaces.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Work or Occupational Safety\"},\n    {\"id\": \"steel-toed\", \"concept\": \"Steel Toe\"},\n    {\"id\": \"slip-resistant\", \"concept\": \"Slip Resistance\"},\n    {\"id\": \"protection\", \"concept\": \"Protection from Hazards\"},\n    {\"id\": \"heavy objects\", \"concept\": \"Heavy Objects\"},\n    {\"id\": \"slippery surfaces\", \"concept\": \"Slippery Surfaces\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"steel-toed\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"slip-resistant\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"steel-toed\", \"target\": \"protection\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"slip-resistant\", \"target\": \"protection\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"heavy objects\", \"target\": \"protection\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"slippery surfaces\", \"target\": \"protection\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"protection\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

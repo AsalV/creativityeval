@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_36_20261207-030411.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Theatrical Prop",
+      "explanation": "A shoe can serve as a theatrical prop in several straightforward yet creative ways during a performance. It may be used simply as part of a character’s costume, functioning as the character’s shoe and contributing to the visual presentation of that role. Alternatively, the shoe can be incorporated directly into a scene as an object that supports the action or adds an imaginative detail to the setting. Through either approach, an ordinary shoe can become a meaningful or visually effective element of the theatrical performance.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Theatrical Prop\"},\n    {\"id\": \"costume_part\", \"concept\": \"Part of Character's Costume\"},\n    {\"id\": \"visual_presentation\", \"concept\": \"Visual Presentation\"},\n    {\"id\": \"scene_object\", \"concept\": \"Object in Scene\"},\n    {\"id\": \"action_support\", \"concept\": \"Supports Action\"},\n    {\"id\": \"imaginative_detail\", \"concept\": \"Adds Imaginative Detail\"},\n    {\"id\": \"theatrical_element\", \"concept\": \"Element of Theatrical Performance\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"costume_part\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"costume_part\", \"target\": \"visual_presentation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visual_presentation\", \"target\": \"theatrical_element\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"scene_object\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"scene_object\", \"target\": \"action_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"scene_object\", \"target\": \"imaginative_detail\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"action_support\", \"target\": \"theatrical_element\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"imaginative_detail\", \"target\": \"theatrical_element\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"theatrical_element\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

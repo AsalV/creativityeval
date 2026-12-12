@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Brick_02_20261119-040631.json",
+  "object": "Brick",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building walls",
+      "explanation": "Bricks are stacked in interlocking patterns and bonded with mortar to create strong, durable walls for houses, buildings, and boundary structures.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Building walls\"},{\"id\":\"stacking\",\"concept\":\"stacking\"},{\"id\":\"interlocking_patterns\",\"concept\":\"interlocking patterns\"},{\"id\":\"bonding_with_mortar\",\"concept\":\"bonding with mortar\"},{\"id\":\"walls\",\"concept\":\"walls\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"stacking\",\"relation\":\"AFFORDS\"},{\"source\":\"stacking\",\"target\":\"interlocking_patterns\",\"relation\":\"RESULTS_IN\"},{\"source\":\"interlocking_patterns\",\"target\":\"bonding_with_mortar\",\"relation\":\"MODIFIES\"},{\"source\":\"bonding_with_mortar\",\"target\":\"walls\",\"relation\":\"RESULTS_IN\"},{\"source\":\"walls\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving paths and driveways",
+      "explanation": "Paving bricks are laid over a compacted base, often with sand between joints, to form hard-wearing walkways, patios, roads, and driveways.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Paving paths and driveways\"},{\"id\":\"laid\",\"concept\":\"laid over a compacted base\"},{\"id\":\"base\",\"concept\":\"compacted base\"},{\"id\":\"sand\",\"concept\":\"sand between joints\"},{\"id\":\"hard_surface\",\"concept\":\"hard-wearing surface\"},{\"id\":\"paved_areas\",\"concept\":\"walkways, patios, roads, and driveways\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"laid\",\"relation\":\"AFFORDS\"},{\"source\":\"base\",\"target\":\"laid\",\"relation\":\"MODIFIES\"},{\"source\":\"sand\",\"target\":\"laid\",\"relation\":\"MODIFIES\"},{\"source\":\"laid\",\"target\":\"hard_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hard_surface\",\"target\":\"paved_areas\",\"relation\":\"AFFORDS\"},{\"source\":\"paved_areas\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Constructing fireplaces and chimneys",
+      "explanation": "Heat-resistant bricks, especially firebricks, line fireplaces, ovens, and chimneys because they can tolerate high temperatures without cracking easily.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Constructing fireplaces and chimneys\"},{\"id\":\"n1\",\"concept\":\"heat resistance\"},{\"id\":\"n2\",\"concept\":\"high-temperature exposure\"},{\"id\":\"n3\",\"concept\":\"cracking\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Landscaping and garden edging",
+      "explanation": "Bricks can be arranged along flower beds, lawns, or paths to create borders that help separate soil, mulch, grass, and paved areas.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Landscaping and garden edging\"},{\"id\":\"arrange\",\"concept\":\"arranging along flower beds, lawns, or paths\"},{\"id\":\"border\",\"concept\":\"border\"},{\"id\":\"separation\",\"concept\":\"separation of soil, mulch, grass, and paved areas\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange\",\"target\":\"border\",\"relation\":\"RESULTS_IN\"},{\"source\":\"border\",\"target\":\"separation\",\"relation\":\"AFFORDS\"},{\"source\":\"border\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Making retaining walls",
+      "explanation": "Bricks can be used to build low walls that hold back soil on sloped ground, helping prevent erosion and creating level garden areas.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Making retaining walls\"},{\"id\":\"build_low_walls\",\"concept\":\"building low walls\"},{\"id\":\"soil_retention\",\"concept\":\"holding back soil on sloped ground\"},{\"id\":\"erosion_reduction\",\"concept\":\"reduced soil erosion\"},{\"id\":\"level_areas\",\"concept\":\"level garden areas\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"build_low_walls\",\"relation\":\"AFFORDS\"},{\"source\":\"build_low_walls\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"use\",\"target\":\"soil_retention\",\"relation\":\"AFFORDS\"},{\"source\":\"soil_retention\",\"target\":\"erosion_reduction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soil_retention\",\"target\":\"level_areas\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Weighting or anchoring objects",
+      "explanation": "A brick's weight makes it useful for holding down tarps, signs, outdoor furniture covers, or other lightweight items in windy conditions.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Weighting or anchoring objects\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"holding_down\",\"concept\":\"holding down lightweight items\"},{\"id\":\"windy_conditions\",\"concept\":\"windy conditions\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"weight\",\"target\":\"holding_down\",\"relation\":\"AFFORDS\"},{\"source\":\"holding_down\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"windy_conditions\",\"target\":\"holding_down\",\"relation\":\"MODIFIES\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop",
+      "explanation": "A brick can be placed behind an open door to prevent it from swinging shut, using its weight and friction against the floor.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"preventing an open door from swinging shut\"},{\"id\":\"action_place\",\"concept\":\"placing behind an open door\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"friction\",\"concept\":\"friction against the floor\"},{\"id\":\"blocked_motion\",\"concept\":\"door swinging motion\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"friction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"action_place\",\"relation\":\"AFFORDS\"},{\"source\":\"action_place\",\"target\":\"blocked_motion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"weight\",\"target\":\"blocked_motion\",\"relation\":\"MODIFIES\"},{\"source\":\"friction\",\"target\":\"blocked_motion\",\"relation\":\"MODIFIES\"},{\"source\":\"blocked_motion\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Thermal mass for heat storage",
+      "explanation": "Bricks absorb heat slowly and release it gradually, so they can help stabilize temperatures in masonry heaters, ovens, greenhouses, and passive-solar structures.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Thermal mass for heat storage\"},{\"id\":\"n1\",\"concept\":\"slow heat absorption\"},{\"id\":\"n2\",\"concept\":\"gradual heat release\"},{\"id\":\"n3\",\"concept\":\"stabilized temperatures\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative architectural features",
+      "explanation": "Bricks can be left exposed or arranged in patterns to add color, texture, arches, columns, and other visual details to buildings and outdoor spaces.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Decorative architectural features\"},{\"id\":\"color\",\"concept\":\"color\"},{\"id\":\"texture\",\"concept\":\"texture\"},{\"id\":\"exposure\",\"concept\":\"leaving bricks exposed\"},{\"id\":\"pattern_arrangement\",\"concept\":\"arranging bricks in patterns\"},{\"id\":\"arches\",\"concept\":\"arches\"},{\"id\":\"columns\",\"concept\":\"columns\"},{\"id\":\"visual_details\",\"concept\":\"visual details\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"color\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"texture\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"exposure\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"pattern_arrangement\",\"relation\":\"AFFORDS\"},{\"source\":\"exposure\",\"target\":\"color\",\"relation\":\"RESULTS_IN\"},{\"source\":\"exposure\",\"target\":\"texture\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pattern_arrangement\",\"target\":\"arches\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pattern_arrangement\",\"target\":\"columns\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pattern_arrangement\",\"target\":\"visual_details\",\"relation\":\"RESULTS_IN\"},{\"source\":\"color\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"texture\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"arches\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"columns\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"visual_details\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Supporting small structures or equipment",
+      "explanation": "Bricks can serve as temporary supports, spacers, or leveling blocks under items such as planters, shelves, grills, or outdoor equipment.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Supporting small structures or equipment\"},{\"id\":\"under_items\",\"concept\":\"placement under items\"},{\"id\":\"temporary_support\",\"concept\":\"temporary support\"},{\"id\":\"spacing\",\"concept\":\"spacing\"},{\"id\":\"leveling\",\"concept\":\"leveling\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"under_items\",\"relation\":\"AFFORDS\"},{\"source\":\"under_items\",\"target\":\"temporary_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"under_items\",\"target\":\"spacing\",\"relation\":\"RESULTS_IN\"},{\"source\":\"under_items\",\"target\":\"leveling\",\"relation\":\"RESULTS_IN\"},{\"source\":\"temporary_support\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

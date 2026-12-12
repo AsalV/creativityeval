@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_luna_creative_Shoe_02_20261118-210805.json",
+  "object": "Shoe",
+  "generator_model": "gpt_luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant pot",
+      "explanation": "Fill the shoe with soil and use it as a small planter for flowers, herbs, or succulents. Add drainage holes if needed.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"plant container\"},{\"id\":\"fill\",\"concept\":\"filling with soil\"},{\"id\":\"soil_state\",\"concept\":\"soil inside shoe\"},{\"id\":\"hole_addition\",\"concept\":\"adding drainage holes\"},{\"id\":\"drained_shoe\",\"concept\":\"shoe with drainage holes\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"soil_state\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soil_state\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"hole_addition\",\"relation\":\"AFFORDS\"},{\"source\":\"hole_addition\",\"target\":\"drained_shoe\",\"relation\":\"RESULTS_IN\"},{\"source\":\"drained_shoe\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop",
+      "explanation": "Place the shoe in front of a door to keep it propped open. A heavier shoe works best.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"keeping a door propped open\"},{\"id\":\"mass\",\"concept\":\"mass\"},{\"id\":\"place\",\"concept\":\"placing the shoe in front of a door\"},{\"id\":\"propped_open\",\"concept\":\"door held open\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"place\",\"target\":\"propped_open\",\"relation\":\"RESULTS_IN\"},{\"source\":\"propped_open\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bird feeder",
+      "explanation": "Attach the shoe securely to a tree or post, fill it with birdseed, and let birds use the opening as a feeding area.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Bird feeder\"},{\"id\":\"opening\",\"concept\":\"opening\"},{\"id\":\"attach\",\"concept\":\"attach shoe to tree or post\"},{\"id\":\"secured_shoe\",\"concept\":\"shoe secured to tree or post\"},{\"id\":\"fill\",\"concept\":\"fill shoe with birdseed\"},{\"id\":\"birdseed_in_shoe\",\"concept\":\"birdseed in shoe\"},{\"id\":\"feeding\",\"concept\":\"birds feed from opening\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"opening\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"attach\",\"relation\":\"AFFORDS\"},{\"source\":\"attach\",\"target\":\"secured_shoe\",\"relation\":\"RESULTS_IN\"},{\"source\":\"secured_shoe\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"birdseed_in_shoe\",\"relation\":\"RESULTS_IN\"},{\"source\":\"opening\",\"target\":\"feeding\",\"relation\":\"AFFORDS\"},{\"source\":\"birdseed_in_shoe\",\"target\":\"feeding\",\"relation\":\"AFFORDS\"},{\"source\":\"feeding\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wall-mounted organizer",
+      "explanation": "Fasten the shoe to a wall or pegboard and use it to store items such as tools, scarves, mail, or craft supplies.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"wall-mounted organizer\"},{\"id\":\"fasten\",\"concept\":\"fastening to a wall or pegboard\"},{\"id\":\"mounted\",\"concept\":\"mounted position on a wall or pegboard\"},{\"id\":\"store\",\"concept\":\"storing tools, scarves, mail, or craft supplies\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fasten\",\"relation\":\"AFFORDS\"},{\"source\":\"fasten\",\"target\":\"mounted\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mounted\",\"target\":\"store\",\"relation\":\"AFFORDS\"},{\"source\":\"store\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden kneeling pad",
+      "explanation": "Place the shoe sole-up or use it as a support beneath your knees while gardening. Its cushioning helps protect against rough ground.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"garden kneeling pad\"},{\"id\":\"sole\",\"concept\":\"sole\"},{\"id\":\"sole_up_position\",\"concept\":\"sole-up position\"},{\"id\":\"support_beneath_knees\",\"concept\":\"support beneath knees\"},{\"id\":\"cushioning\",\"concept\":\"cushioning\"},{\"id\":\"protection_from_rough_ground\",\"concept\":\"protection from rough ground\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"sole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"sole\",\"target\":\"sole_up_position\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"support_beneath_knees\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"cushioning\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"cushioning\",\"target\":\"protection_from_rough_ground\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sole_up_position\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support_beneath_knees\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"protection_from_rough_ground\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "Position the shoe at the end of a row of books to keep them upright. A boot or sturdy sneaker provides extra stability.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"keeping books upright\"},{\"id\":\"stability\",\"concept\":\"stability\"},{\"id\":\"positioning\",\"concept\":\"positioning at the end of a row of books\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"stability\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"stability\",\"target\":\"positioning\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"positioning\",\"relation\":\"AFFORDS\"},{\"source\":\"positioning\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency phone stand",
+      "explanation": "Lean a phone against the shoe's heel or opening to create a simple stand for watching videos or making video calls.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Emergency phone stand\"},{\"id\":\"heel\",\"concept\":\"heel\"},{\"id\":\"opening\",\"concept\":\"opening\"},{\"id\":\"lean_phone\",\"concept\":\"leaning a phone\"},{\"id\":\"phone_support\",\"concept\":\"phone support\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"opening\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heel\",\"target\":\"lean_phone\",\"relation\":\"AFFORDS\"},{\"source\":\"opening\",\"target\":\"lean_phone\",\"relation\":\"AFFORDS\"},{\"source\":\"lean_phone\",\"target\":\"phone_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"phone_support\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Shoe-shaped door decoration",
+      "explanation": "Decorate the shoe with paint, fabric, or seasonal materials and hang it on a door as a quirky wreath or sign.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Shoe-shaped door decoration\"},{\"id\":\"decorate\",\"concept\":\"applying paint, fabric, or seasonal materials\"},{\"id\":\"decorated_shoe\",\"concept\":\"shoe with paint, fabric, or seasonal materials\"},{\"id\":\"hang\",\"concept\":\"hanging the shoe on a door\"},{\"id\":\"door_hung_shoe\",\"concept\":\"shoe attached to a door\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"decorate\",\"relation\":\"AFFORDS\"},{\"source\":\"decorate\",\"target\":\"decorated_shoe\",\"relation\":\"RESULTS_IN\"},{\"source\":\"decorated_shoe\",\"target\":\"hang\",\"relation\":\"AFFORDS\"},{\"source\":\"hang\",\"target\":\"door_hung_shoe\",\"relation\":\"RESULTS_IN\"},{\"source\":\"door_hung_shoe\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pet toy dispenser",
+      "explanation": "Place treats inside a clean, sturdy shoe and let a pet work them out through the opening, providing supervised enrichment.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"pet toy dispenser\"},{\"id\":\"p1\",\"concept\":\"clean condition\"},{\"id\":\"p2\",\"concept\":\"sturdy structure\"},{\"id\":\"p3\",\"concept\":\"interior cavity\"},{\"id\":\"a1\",\"concept\":\"placing treats inside\"},{\"id\":\"p4\",\"concept\":\"opening\"},{\"id\":\"a2\",\"concept\":\"pet working treats out\"},{\"id\":\"s1\",\"concept\":\"treats exiting through opening\"},{\"id\":\"s2\",\"concept\":\"supervised enrichment\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p3\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"p4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p4\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Improvised dustpan",
+      "explanation": "Use the shoe's flexible sole or broad toe to push small piles of dirt, sand, or debris into a container.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"pushing small piles of dirt, sand, or debris into a container\"},{\"id\":\"flexible_sole\",\"concept\":\"flexible sole\"},{\"id\":\"broad_toe\",\"concept\":\"broad toe\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flexible_sole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"broad_toe\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flexible_sole\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"broad_toe\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

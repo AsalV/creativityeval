@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_03_20261207-031228.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "To use a brick as a doorstop, place it on the floor directly behind an open door, positioned so that the door will come into contact with the brick if it begins to swing closed. The brick acts as a solid physical barrier, helping keep the door in its open position and preventing wind, accidental movement, or other forces from causing it to close.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Doorstop\"},{\"id\":\"n1\",\"concept\":\"solid structure\"},{\"id\":\"n2\",\"concept\":\"placing brick on floor\"},{\"id\":\"n3\",\"concept\":\"brick positioned directly behind open door\"},{\"id\":\"n4\",\"concept\":\"door contact with brick during closing\"},{\"id\":\"n5\",\"concept\":\"door movement blocked\"},{\"id\":\"n6\",\"concept\":\"door remains open\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

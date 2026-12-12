@@ -1,0 +1,57 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Candle_06_20261118-210322.json",
+  "object": "Candle",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Ambiance",
+      "explanation": "A candle creates a warm and cozy atmosphere by producing a soft, flickering light that can be used to set the mood in a room.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"light\", \"concept\": \"Soft, flickering light\"},\n    {\"id\": \"atmosphere\", \"concept\": \"Warm and cozy atmosphere\"},\n    {\"id\": \"mood\", \"concept\": \"Mood in a room\"},\n    {\"id\": \"use\", \"concept\": \"Ambiance\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"light\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"atmosphere\", \"target\": \"mood\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"mood\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lighting",
+      "explanation": "A candle provides light by burning wax, which is drawn up a wick and vaporized, producing a flame that emits light.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Lighting\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"wick\", \"concept\": \"Wick\"},\n    {\"id\": \"burning_wax\", \"concept\": \"Burning Wax\"},\n    {\"id\": \"vaporized_wax\", \"concept\": \"Vaporized Wax\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"light_emission\", \"concept\": \"Light Emission\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"wick\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wick\", \"target\": \"burning_wax\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wax\", \"target\": \"burning_wax\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"burning_wax\", \"target\": \"vaporized_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"vaporized_wax\", \"target\": \"flame\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flame\", \"target\": \"light_emission\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"light_emission\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Aromatherapy",
+      "explanation": "A scented candle releases fragrances into the air as the wax is heated by the flame, which can be used to create a relaxing or uplifting atmosphere.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Aromatherapy\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"scent\", \"concept\": \"Fragrance\"},\n    {\"id\": \"flame\", \"concept\": \"Flame\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"atmosphere\", \"concept\": \"Atmosphere\"},\n    {\"id\": \"release\", \"concept\": \"Release of fragrance\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"flame\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flame\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"release\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax\", \"target\": \"release\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"release\", \"target\": \"atmosphere\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"atmosphere\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Relaxation",
+      "explanation": "The soft light and soothing scents from a candle can help to calm the mind and body, promoting relaxation and reducing stress.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"soft_light\", \"concept\": \"Soft Light\"},\n    {\"id\": \"soothing_scents\", \"concept\": \"Soothing Scents\"},\n    {\"id\": \"calm_mind_body\", \"concept\": \"Calm Mind and Body\"},\n    {\"id\": \"relaxation\", \"concept\": \"Relaxation\"},\n    {\"id\": \"use\", \"concept\": \"Relaxation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"soft_light\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"soothing_scents\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"soft_light\", \"target\": \"calm_mind_body\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soothing_scents\", \"target\": \"calm_mind_body\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"calm_mind_body\", \"target\": \"relaxation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"relaxation\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decoration",
+      "explanation": "A candle can be used as a decorative element in a room, adding visual interest and style to a table or shelf with its shape, color, and design.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Decoration\"},\n    {\"id\": \"shape\", \"concept\": \"Shape\"},\n    {\"id\": \"color\", \"concept\": \"Color\"},\n    {\"id\": \"design\", \"concept\": \"Design\"},\n    {\"id\": \"visual_interest\", \"concept\": \"Visual Interest\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"design\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"shape\", \"target\": \"visual_interest\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"color\", \"target\": \"visual_interest\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"design\", \"target\": \"visual_interest\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"visual_interest\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency Lighting",
+      "explanation": "In the event of a power outage, a candle can provide a reliable source of light, allowing individuals to navigate and perform tasks safely.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Emergency Lighting\"},\n    {\"id\": \"light_emission\", \"concept\": \"Light Emission\"},\n    {\"id\": \"power_outage\", \"concept\": \"Power Outage\"},\n    {\"id\": \"illumination\", \"concept\": \"Illumination\"},\n    {\"id\": \"safe_navigation\", \"concept\": \"Safe Navigation\"},\n    {\"id\": \"task_performance\", \"concept\": \"Task Performance\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"light_emission\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"light_emission\", \"target\": \"illumination\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"power_outage\", \"target\": \"illumination\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"illumination\", \"target\": \"safe_navigation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"illumination\", \"target\": \"task_performance\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"safe_navigation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"task_performance\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Romance",
+      "explanation": "The soft, warm light and intimate ambiance created by a candle can be used to set a romantic mood, making it a popular choice for special occasions and date nights.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"soft_light\", \"concept\": \"Soft Light\"},\n    {\"id\": \"warm_light\", \"concept\": \"Warm Light\"},\n    {\"id\": \"intimate_ambiance\", \"concept\": \"Intimate Ambiance\"},\n    {\"id\": \"romantic_mood\", \"concept\": \"Romantic Mood\"},\n    {\"id\": \"use\", \"concept\": \"Romance\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"soft_light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"warm_light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soft_light\", \"target\": \"intimate_ambiance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"warm_light\", \"target\": \"intimate_ambiance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"intimate_ambiance\", \"target\": \"romantic_mood\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"romantic_mood\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Meditation and Spirituality",
+      "explanation": "The peaceful and calming atmosphere created by a candle can be used to facilitate meditation and spiritual practices, helping individuals to focus and connect with their inner selves.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"atmosphere\", \"concept\": \"Peaceful Atmosphere\"},\n    {\"id\": \"calming_atmosphere\", \"concept\": \"Calming Atmosphere\"},\n    {\"id\": \"focus\", \"concept\": \"Focus\"},\n    {\"id\": \"inner_connection\", \"concept\": \"Inner Connection\"},\n    {\"id\": \"use\", \"concept\": \"Meditation and Spirituality\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"atmosphere\", \"target\": \"calming_atmosphere\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"calming_atmosphere\", \"target\": \"focus\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"focus\", \"target\": \"inner_connection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"inner_connection\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

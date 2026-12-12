@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_16_20261207-030318.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Shoe-shaped door decoration",
+      "explanation": "Decorate the shoe with paint, fabric, or seasonal materials and hang it on a door as a quirky wreath or sign.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"door decoration\"},\n    {\"id\": \"decoration\", \"concept\": \"decoration on shoe\"},\n    {\"id\": \"hanging\", \"concept\": \"hanging on door\"},\n    {\"id\": \"painted\", \"concept\": \"paint on shoe\"},\n    {\"id\": \"fabric\", \"concept\": \"fabric on shoe\"},\n    {\"id\": \"seasonal materials\", \"concept\": \"seasonal materials on shoe\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"painted\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"fabric\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"seasonal materials\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"painted\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"fabric\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"seasonal materials\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"decoration\", \"target\": \"hanging\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hanging\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

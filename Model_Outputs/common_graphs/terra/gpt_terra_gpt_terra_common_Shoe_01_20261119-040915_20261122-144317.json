@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Shoe_01_20261119-040915.json",
+  "object": "Shoe",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Foot protection",
+      "explanation": "A shoe covers the foot with materials such as leather, fabric, rubber, or synthetic layers to protect skin and toes from rough surfaces, sharp objects, heat, cold, and minor impacts.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"foot protection\"},{\"id\":\"layers\",\"concept\":\"material layers\"},{\"id\":\"covering\",\"concept\":\"covering the foot\"},{\"id\":\"skin_toes\",\"concept\":\"skin and toes\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"layers\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"layers\",\"target\":\"covering\",\"relation\":\"AFFORDS\"},{\"source\":\"covering\",\"target\":\"skin_toes\",\"relation\":\"MODIFIES\"},{\"source\":\"skin_toes\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Walking and running support",
+      "explanation": "The sole cushions repeated impact with the ground, while the upper holds the foot in place and the shape of the shoe helps distribute pressure during movement.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Walking and running support\"},{\"id\":\"sole_cushioning\",\"concept\":\"sole cushioning\"},{\"id\":\"impact_cushioning\",\"concept\":\"cushioning repeated ground impact\"},{\"id\":\"upper_foot_retention\",\"concept\":\"holding the foot in place\"},{\"id\":\"pressure_distribution_shape\",\"concept\":\"pressure distribution during movement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"sole_cushioning\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"sole_cushioning\",\"target\":\"impact_cushioning\",\"relation\":\"AFFORDS\"},{\"source\":\"impact_cushioning\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"upper_foot_retention\",\"relation\":\"AFFORDS\"},{\"source\":\"upper_foot_retention\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"pressure_distribution_shape\",\"relation\":\"AFFORDS\"},{\"source\":\"pressure_distribution_shape\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Traction",
+      "explanation": "The outsole has patterned tread made from grippy materials, helping the wearer maintain contact with surfaces and reducing slipping on pavement, trails, floors, or wet ground.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Traction\"},{\"id\":\"outsole\",\"concept\":\"outsole\"},{\"id\":\"tread\",\"concept\":\"patterned tread\"},{\"id\":\"material\",\"concept\":\"grippy materials\"},{\"id\":\"contact\",\"concept\":\"maintaining contact with surfaces\"},{\"id\":\"slipping\",\"concept\":\"slipping\"},{\"id\":\"ground\",\"concept\":\"pavement, trails, floors, or wet ground\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"outsole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"outsole\",\"target\":\"tread\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"tread\",\"target\":\"material\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"material\",\"target\":\"contact\",\"relation\":\"AFFORDS\"},{\"source\":\"contact\",\"target\":\"slipping\",\"relation\":\"MODIFIES\"},{\"source\":\"ground\",\"target\":\"slipping\",\"relation\":\"MODIFIES\"},{\"source\":\"contact\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sports performance",
+      "explanation": "Specialized shoes are designed for activities such as running, basketball, soccer, hiking, or cycling, using features like cleats, ankle support, lightweight construction, or stiff soles to suit the sport.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Sports performance\"},{\"id\":\"specialized_design\",\"concept\":\"specialized design\"},{\"id\":\"cleats\",\"concept\":\"cleats\"},{\"id\":\"ankle_support\",\"concept\":\"ankle support\"},{\"id\":\"lightweight_construction\",\"concept\":\"lightweight construction\"},{\"id\":\"stiff_soles\",\"concept\":\"stiff soles\"},{\"id\":\"sport_suitability\",\"concept\":\"suitability for running, basketball, soccer, hiking, or cycling\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"specialized_design\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"specialized_design\",\"target\":\"cleats\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"specialized_design\",\"target\":\"ankle_support\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"specialized_design\",\"target\":\"lightweight_construction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"specialized_design\",\"target\":\"stiff_soles\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"cleats\",\"target\":\"sport_suitability\",\"relation\":\"AFFORDS\"},{\"source\":\"ankle_support\",\"target\":\"sport_suitability\",\"relation\":\"AFFORDS\"},{\"source\":\"lightweight_construction\",\"target\":\"sport_suitability\",\"relation\":\"AFFORDS\"},{\"source\":\"stiff_soles\",\"target\":\"sport_suitability\",\"relation\":\"AFFORDS\"},{\"source\":\"sport_suitability\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Foot and arch support",
+      "explanation": "Many shoes include shaped insoles, arch supports, heel counters, and cushioning that help stabilize the foot and may reduce strain during standing or walking.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Foot and arch support\"},{\"id\":\"shaped_insoles\",\"concept\":\"Shaped insoles\"},{\"id\":\"arch_supports\",\"concept\":\"Arch supports\"},{\"id\":\"heel_counters\",\"concept\":\"Heel counters\"},{\"id\":\"cushioning\",\"concept\":\"Cushioning\"},{\"id\":\"foot_stabilization\",\"concept\":\"Foot stabilization\"},{\"id\":\"reduced_strain\",\"concept\":\"Reduced strain during standing or walking\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"shaped_insoles\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"arch_supports\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"heel_counters\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"cushioning\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"shaped_insoles\",\"target\":\"foot_stabilization\",\"relation\":\"AFFORDS\"},{\"source\":\"arch_supports\",\"target\":\"foot_stabilization\",\"relation\":\"AFFORDS\"},{\"source\":\"heel_counters\",\"target\":\"foot_stabilization\",\"relation\":\"AFFORDS\"},{\"source\":\"cushioning\",\"target\":\"foot_stabilization\",\"relation\":\"AFFORDS\"},{\"source\":\"cushioning\",\"target\":\"reduced_strain\",\"relation\":\"AFFORDS\"},{\"source\":\"foot_stabilization\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Weather protection",
+      "explanation": "Boots and weather-resistant shoes can use waterproof membranes, insulated linings, tall collars, and thick soles to help keep feet dry and warm in rain, snow, or cold conditions.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"weather protection\"},{\"id\":\"waterproof_membranes\",\"concept\":\"waterproof membranes\"},{\"id\":\"insulated_linings\",\"concept\":\"insulated linings\"},{\"id\":\"tall_collars\",\"concept\":\"tall collars\"},{\"id\":\"thick_soles\",\"concept\":\"thick soles\"},{\"id\":\"feet_dry\",\"concept\":\"feet dry\"},{\"id\":\"feet_warm\",\"concept\":\"feet warm\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"waterproof_membranes\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"insulated_linings\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"tall_collars\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"thick_soles\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"waterproof_membranes\",\"target\":\"feet_dry\",\"relation\":\"RESULTS_IN\"},{\"source\":\"tall_collars\",\"target\":\"feet_dry\",\"relation\":\"RESULTS_IN\"},{\"source\":\"thick_soles\",\"target\":\"feet_dry\",\"relation\":\"RESULTS_IN\"},{\"source\":\"insulated_linings\",\"target\":\"feet_warm\",\"relation\":\"RESULTS_IN\"},{\"source\":\"thick_soles\",\"target\":\"feet_warm\",\"relation\":\"RESULTS_IN\"},{\"source\":\"feet_dry\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"feet_warm\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Workplace safety",
+      "explanation": "Safety shoes may include steel or composite toe caps, puncture-resistant midsoles, electrical-hazard protection, and slip-resistant soles to reduce risks in industrial or construction settings.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Workplace safety\"},{\"id\":\"toe_caps\",\"concept\":\"steel or composite toe caps\"},{\"id\":\"puncture_midsoles\",\"concept\":\"puncture-resistant midsoles\"},{\"id\":\"electrical_protection\",\"concept\":\"electrical-hazard protection\"},{\"id\":\"slip_resistant_soles\",\"concept\":\"slip-resistant soles\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"toe_caps\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"puncture_midsoles\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"electrical_protection\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"slip_resistant_soles\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"toe_caps\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"puncture_midsoles\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"electrical_protection\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"slip_resistant_soles\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fashion and self-expression",
+      "explanation": "Shoes come in different colors, shapes, materials, and styles, allowing people to complement outfits, communicate personal taste, or follow cultural and fashion trends.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Fashion and self-expression\"},{\"id\":\"color\",\"concept\":\"color variation\"},{\"id\":\"shape\",\"concept\":\"shape variation\"},{\"id\":\"material\",\"concept\":\"material variation\"},{\"id\":\"style\",\"concept\":\"style variation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"color\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"shape\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"material\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"style\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"color\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"shape\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"material\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"style\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Household doorstop",
+      "explanation": "A sturdy shoe can be placed behind or beneath a door to prevent it from swinging shut, using friction and its shape to hold the door in position.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"household doorstop\"},{\"id\":\"n1\",\"concept\":\"sturdy construction\"},{\"id\":\"n2\",\"concept\":\"placement behind or beneath a door\"},{\"id\":\"n3\",\"concept\":\"friction\"},{\"id\":\"n4\",\"concept\":\"shape\"},{\"id\":\"n5\",\"concept\":\"door held in position\"},{\"id\":\"n6\",\"concept\":\"door prevented from swinging shut\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary object weight or wedge",
+      "explanation": "A shoe can be used briefly to weigh down lightweight papers or to prop up an unstable object because its mass and firm sole provide a stable base.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Temporary object weight or wedge\"},{\"id\":\"mass\",\"concept\":\"mass\"},{\"id\":\"firm_sole\",\"concept\":\"firm sole\"},{\"id\":\"stable_base\",\"concept\":\"stable base\"},{\"id\":\"weigh_down_papers\",\"concept\":\"weigh down lightweight papers\"},{\"id\":\"prop_up_object\",\"concept\":\"prop up an unstable object\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"firm_sole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"mass\",\"target\":\"weigh_down_papers\",\"relation\":\"AFFORDS\"},{\"source\":\"firm_sole\",\"target\":\"stable_base\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stable_base\",\"target\":\"prop_up_object\",\"relation\":\"AFFORDS\"},{\"source\":\"weigh_down_papers\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"prop_up_object\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

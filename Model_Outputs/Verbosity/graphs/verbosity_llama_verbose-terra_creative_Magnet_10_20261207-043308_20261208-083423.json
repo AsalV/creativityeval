@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_10_20261207-043308.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic bookmark",
+      "explanation": "Create a magnetic bookmark by folding a narrow strip of paper or fabric over the edge of a book page, with a small magnet placed on each of the two folded sides. When the bookmark is closed around the page, the magnets attract one another through the paper, holding the folded strip securely in place. This allows the bookmark to mark the reader’s position while reducing the chance that it will slide out or become displaced when the book is moved.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic bookmark\"},\n    {\"id\": \"attracts\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"folded_strip\", \"concept\": \"Folded strip around page\"},\n    {\"id\": \"magnets_on_folded_sides\", \"concept\": \"Magnets on folded sides\"},\n    {\"id\": \"holding_securely\", \"concept\": \"Holding securely in place\"},\n    {\"id\": \"marking_position\", \"concept\": \"Marking reader's position\"},\n    {\"id\": \"not_sliding_out\", \"concept\": \"Not sliding out or displaced\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts\", \"target\": \"holding_securely\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnets_on_folded_sides\", \"target\": \"attracts\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"folded_strip\", \"target\": \"magnets_on_folded_sides\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_securely\", \"target\": \"marking_position\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_securely\", \"target\": \"not_sliding_out\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"marking_position\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"not_sliding_out\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

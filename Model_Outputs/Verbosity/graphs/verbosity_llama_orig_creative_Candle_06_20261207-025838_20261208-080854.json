@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_06_20261207-025838.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary furniture scratch filler",
+      "explanation": "Rub matching-colored candle wax into a shallow scratch on finished wood furniture, then buff the area gently with a soft cloth to make the mark less noticeable.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"color\", \"concept\": \"Color\"},\n    {\"id\": \"rubbing\", \"concept\": \"Rubbing\"},\n    {\"id\": \"scratch\", \"concept\": \"Scratch\"},\n    {\"id\": \"buffing\", \"concept\": \"Buffing\"},\n    {\"id\": \"soft cloth\", \"concept\": \"Soft Cloth\"},\n    {\"id\": \"visibility\", \"concept\": \"Visibility\"},\n    {\"id\": \"use\", \"concept\": \"Temporary furniture scratch filler\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"rubbing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rubbing\", \"target\": \"scratch\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"scratch\", \"target\": \"buffing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"soft cloth\", \"target\": \"buffing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"buffing\", \"target\": \"visibility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visibility\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

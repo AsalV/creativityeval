@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_07_20261207-025843.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden label preservative",
+      "explanation": "Dip paper or wooden plant labels into melted candle wax, making sure the surfaces receive a coating, and then set the labels aside to cool. As the wax cools, it forms a protective coating over the label material. This coating helps shield the labels from exposure to rain and moisture in the soil, helping preserve them for use in the garden.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Garden label preservative\"},\n    {\"id\": \"melted_wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"coating\", \"concept\": \"Coating on label surface\"},\n    {\"id\": \"cooled_wax\", \"concept\": \"Cooled wax\"},\n    {\"id\": \"protective_coating\", \"concept\": \"Protective coating\"},\n    {\"id\": \"shielding\", \"concept\": \"Shielding from moisture\"},\n    {\"id\": \"preservation\", \"concept\": \"Preservation of labels\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"melted_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melted_wax\", \"target\": \"coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"coating\", \"target\": \"cooled_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cooled_wax\", \"target\": \"protective_coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"protective_coating\", \"target\": \"shielding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"shielding\", \"target\": \"preservation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"preservation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

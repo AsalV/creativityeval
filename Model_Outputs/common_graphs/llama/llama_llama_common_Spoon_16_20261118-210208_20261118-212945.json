@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Spoon_16_20261118-210208.json",
+  "object": "Spoon",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating soups and cereals",
+      "explanation": "The spoon is used to scoop up liquids or small particles from a bowl, allowing the user to consume them easily.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"curved_shape\", \"concept\": \"Curved Shape\"},\n    {\"id\": \"scooping_action\", \"concept\": \"Scooping Action\"},\n    {\"id\": \"lifting_liquids\", \"concept\": \"Lifting Liquids\"},\n    {\"id\": \"lifting_particles\", \"concept\": \"Lifting Small Particles\"},\n    {\"id\": \"consumption\", \"concept\": \"Consumption\"},\n    {\"id\": \"use\", \"concept\": \"Eating Soups and Cereals\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"curved_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curved_shape\", \"target\": \"scooping_action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping_action\", \"target\": \"lifting_liquids\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"scooping_action\", \"target\": \"lifting_particles\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lifting_liquids\", \"target\": \"consumption\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lifting_particles\", \"target\": \"consumption\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"consumption\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring and mixing",
+      "explanation": "The spoon is inserted into a mixture and moved around to combine ingredients or distribute heat evenly.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Stirring and mixing\"},\n    {\"id\": \"insertion\", \"concept\": \"Insertion into mixture\"},\n    {\"id\": \"movement\", \"concept\": \"Movement around mixture\"},\n    {\"id\": \"shape\", \"concept\": \"Spoon shape\"},\n    {\"id\": \"combination\", \"concept\": \"Combination of ingredients\"},\n    {\"id\": \"heat_distribution\", \"concept\": \"Even heat distribution\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"shape\", \"target\": \"insertion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"insertion\", \"target\": \"movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"movement\", \"target\": \"combination\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"movement\", \"target\": \"heat_distribution\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"combination\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"heat_distribution\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Feeding infants or toddlers",
+      "explanation": "The spoon is used to portion out small amounts of food, making it easier to feed young children who are learning to eat solid foods.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"portioning\", \"concept\": \"portioning out small amounts\"},\n    {\"id\": \"ease_feeding\", \"concept\": \"ease of feeding\"},\n    {\"id\": \"use\", \"concept\": \"feeding infants or toddlers\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"portioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"portioning\", \"target\": \"ease_feeding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"ease_feeding\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "The spoon is used as a measuring tool to accurately portion out ingredients for cooking or baking.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Measuring ingredients\"},\n    {\"id\": \"volume\", \"concept\": \"Volume\"},\n    {\"id\": \"portioning\", \"concept\": \"Portioning out\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"volume\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"volume\", \"target\": \"portioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"portioning\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tasting food while cooking",
+      "explanation": "The spoon is used to sample a small amount of food, allowing the cook to assess the flavor, texture, and temperature.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Tasting food while cooking\"},\n    {\"id\": \"small_volume\", \"concept\": \"Small volume\"},\n    {\"id\": \"sampling\", \"concept\": \"Sampling food\"},\n    {\"id\": \"flavor_assessment\", \"concept\": \"Assessing flavor\"},\n    {\"id\": \"texture_assessment\", \"concept\": \"Assessing texture\"},\n    {\"id\": \"temperature_assessment\", \"concept\": \"Assessing temperature\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sampling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sampling\", \"target\": \"flavor_assessment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sampling\", \"target\": \"texture_assessment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sampling\", \"target\": \"temperature_assessment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flavor_assessment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"texture_assessment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"temperature_assessment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"small_volume\", \"relation\": \"HAS_PROPERTY\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

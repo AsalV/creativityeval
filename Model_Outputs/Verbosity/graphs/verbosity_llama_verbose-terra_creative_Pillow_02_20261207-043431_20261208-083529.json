@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_02_20261207-043431.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Knee support during exercise",
+      "explanation": "Place the pillow beneath your knees while performing floor-based exercises, stretches, or yoga poses. The added cushioning can provide a softer surface for the knee joints, helping to reduce the direct pressure that may occur when kneeling or resting your knees against the floor.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Knee support during exercise\"},\n    {\"id\": \"placement\", \"concept\": \"Placed beneath knees\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"softer surface\", \"concept\": \"Softer surface for knee joints\"},\n    {\"id\": \"reduced pressure\", \"concept\": \"Reduced direct pressure on knee joints\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"softer surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"softer surface\", \"target\": \"reduced pressure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced pressure\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_terra_creative_Brick_02_20261118-190134.json",
+  "object": "Brick",
+  "generator_model": "gpt_terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "Place the brick behind an open door to prevent it from swinging shut in a draft.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"placement\",\"concept\":\"placement behind an open door\"},{\"id\":\"blocked_swing\",\"concept\":\"door swing blocked\"},{\"id\":\"use\",\"concept\":\"prevent door from swinging shut in a draft\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"blocked_swing\",\"relation\":\"RESULTS_IN\"},{\"source\":\"blocked_swing\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "Set one or two bricks at the ends of a row of books to keep them upright and add an industrial look.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"placement\",\"concept\":\"Brick placement at the ends of a row of books\"},{\"id\":\"books\",\"concept\":\"Row of books\"},{\"id\":\"upright\",\"concept\":\"Books in an upright position\"},{\"id\":\"industrial_appearance\",\"concept\":\"Industrial appearance\"},{\"id\":\"use\",\"concept\":\"Bookend\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"books\",\"relation\":\"MODIFIES\"},{\"source\":\"placement\",\"target\":\"upright\",\"relation\":\"RESULTS_IN\"},{\"source\":\"placement\",\"target\":\"industrial_appearance\",\"relation\":\"RESULTS_IN\"},{\"source\":\"upright\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"industrial_appearance\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden border",
+      "explanation": "Partially bury bricks along the edge of a flower bed or path to create a durable boundary that helps contain soil and mulch.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"bury\",\"concept\":\"Partially bury bricks\"},{\"id\":\"boundary\",\"concept\":\"Edge-aligned boundary\"},{\"id\":\"durability\",\"concept\":\"Resistance to displacement\"},{\"id\":\"containment\",\"concept\":\"Soil and mulch containment\"},{\"id\":\"use\",\"concept\":\"Garden border\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bury\",\"relation\":\"AFFORDS\"},{\"source\":\"bury\",\"target\":\"boundary\",\"relation\":\"RESULTS_IN\"},{\"source\":\"boundary\",\"target\":\"durability\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"durability\",\"target\":\"containment\",\"relation\":\"AFFORDS\"},{\"source\":\"containment\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant pot riser",
+      "explanation": "Rest a planter on one or more bricks to improve drainage, keep it off wet ground, and add height.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Plant pot riser\"},{\"id\":\"action1\",\"concept\":\"Rest planter on one or more bricks\"},{\"id\":\"state1\",\"concept\":\"Elevated planter\"},{\"id\":\"state2\",\"concept\":\"Planter separated from wet ground\"},{\"id\":\"state3\",\"concept\":\"Clearance beneath planter\"},{\"id\":\"outcome1\",\"concept\":\"Increased planter height\"},{\"id\":\"outcome2\",\"concept\":\"Improved drainage\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"state1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"action1\",\"target\":\"state2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"action1\",\"target\":\"state3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state1\",\"target\":\"outcome1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state3\",\"target\":\"outcome2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"outcome1\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"outcome2\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"state2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Exercise weight",
+      "explanation": "Use a clean brick as a light hand weight for controlled movements such as squats, carries, or arm raises.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Exercise weight\"},{\"id\":\"clean_surface\",\"concept\":\"Clean surface\"},{\"id\":\"low_mass\",\"concept\":\"Low mass\"},{\"id\":\"hand_held_weighting\",\"concept\":\"Hand-held weighting\"},{\"id\":\"controlled_movements\",\"concept\":\"Controlled movements\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"low_mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"low_mass\",\"target\":\"hand_held_weighting\",\"relation\":\"AFFORDS\"},{\"source\":\"hand_held_weighting\",\"target\":\"controlled_movements\",\"relation\":\"AFFORDS\"},{\"source\":\"controlled_movements\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency wheel chock",
+      "explanation": "Place a brick snugly against a parked vehicle's tire on a slope to help reduce rolling when proper wheel chocks are unavailable.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"n1\",\"concept\":\"Placing brick snugly against a parked vehicle's tire on a slope\"},{\"id\":\"use\",\"concept\":\"Reduce vehicle rolling\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY candle holder",
+      "explanation": "Use a masonry bit to make shallow holes in the top of a brick, then place small tea lights in the holes for a rustic centerpiece.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"top_surface\",\"concept\":\"Top surface\"},{\"id\":\"drilling\",\"concept\":\"Drilling with a masonry bit\"},{\"id\":\"shallow_holes\",\"concept\":\"Shallow holes\"},{\"id\":\"tea_light_placement\",\"concept\":\"Tea lights placed in holes\"},{\"id\":\"use\",\"concept\":\"DIY candle holder\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"top_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"top_surface\",\"target\":\"drilling\",\"relation\":\"AFFORDS\"},{\"source\":\"drilling\",\"target\":\"shallow_holes\",\"relation\":\"RESULTS_IN\"},{\"source\":\"shallow_holes\",\"target\":\"tea_light_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"tea_light_placement\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cooking surface stabilizer",
+      "explanation": "Place bricks under the legs of a portable grill or outdoor table on uneven ground to level and stabilize it.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"n1\",\"concept\":\"Placement under grill or table legs\"},{\"id\":\"n2\",\"concept\":\"Leg support\"},{\"id\":\"n3\",\"concept\":\"Level orientation\"},{\"id\":\"n4\",\"concept\":\"Stabilized cooking surface\"},{\"id\":\"use\",\"concept\":\"Cooking surface stabilization\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Natural pest barrier",
+      "explanation": "Arrange bricks around a garden bed to form a dry, rough edge that can make it harder for some crawling pests to reach plants.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Natural pest barrier\"},{\"id\":\"n1\",\"concept\":\"Arranging bricks around a garden bed\"},{\"id\":\"n2\",\"concept\":\"Dry edge\"},{\"id\":\"n3\",\"concept\":\"Rough edge\"},{\"id\":\"n4\",\"concept\":\"Increased crawling difficulty\"},{\"id\":\"n5\",\"concept\":\"Reduced crawling pest access to plants\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Art stamp or sculpture base",
+      "explanation": "Dip the textured face of a brick in washable paint to make repeating patterns, or use it as a sturdy base for a small outdoor sculpture.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Art stamp or sculpture base\"},{\"id\":\"textured_face\",\"concept\":\"Textured face\"},{\"id\":\"dip_in_paint\",\"concept\":\"Dip textured face in washable paint\"},{\"id\":\"repeating_patterns\",\"concept\":\"Repeating patterns\"},{\"id\":\"sturdy_structure\",\"concept\":\"Sturdy structure\"},{\"id\":\"support_sculpture\",\"concept\":\"Support small outdoor sculpture\"},{\"id\":\"sculpture_base\",\"concept\":\"Base for small outdoor sculpture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"textured_face\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"textured_face\",\"target\":\"dip_in_paint\",\"relation\":\"AFFORDS\"},{\"source\":\"dip_in_paint\",\"target\":\"repeating_patterns\",\"relation\":\"RESULTS_IN\"},{\"source\":\"repeating_patterns\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"sturdy_structure\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"sturdy_structure\",\"target\":\"support_sculpture\",\"relation\":\"AFFORDS\"},{\"source\":\"support_sculpture\",\"target\":\"sculpture_base\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sculpture_base\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

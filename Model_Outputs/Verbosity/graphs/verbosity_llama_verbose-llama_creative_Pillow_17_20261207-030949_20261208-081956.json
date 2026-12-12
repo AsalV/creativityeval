@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Pillow_17_20261207-030949.json",
+  "object": "Pillow",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency flotation aid",
+      "explanation": "In the event of an unforeseen aquatic predicament, a pillow, provided it is sufficiently sealed to prevent the ingress of water and possesses a degree of buoyancy, may serve as a makeshift flotation device, affording the individual in distress a measure of temporary support and respite, albeit one that is decidedly limited in its capacity and duration, and which ought not to be misconstrued as a viable substitute for a properly certified and purpose-designed life jacket or other safety apparatus, the utilization of which is invariably to be preferred in situations where a legitimate risk to personal safety exists.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"sealed\", \"concept\": \"sealed\"},\n    {\"id\": \"buoyancy\", \"concept\": \"buoyancy\"},\n    {\"id\": \"flotation\", \"concept\": \"flotation\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"use\", \"concept\": \"Emergency flotation aid\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sealed\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"buoyancy\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sealed\", \"target\": \"flotation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"buoyancy\", \"target\": \"flotation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"flotation\", \"target\": \"support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

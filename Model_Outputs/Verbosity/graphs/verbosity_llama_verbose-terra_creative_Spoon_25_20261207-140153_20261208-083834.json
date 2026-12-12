@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_25_20261207-140153.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Ice cream softener",
+      "explanation": "To make hard ice cream easier to serve, use a metal spoon as a simple warming tool. Hold the spoon under hot running water for a short time so that the metal becomes warm, then dry it thoroughly with a towel. Once the spoon is dry and warm, press it gently into the surface of the hard ice cream. The warmth of the metal helps soften the area where the spoon touches, allowing it to slide into the ice cream more easily and making it simpler to scoop or serve.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Ice cream softener\"},\n    {\"id\": \"metal_composition\", \"concept\": \"Metal\"},\n    {\"id\": \"warmth\", \"concept\": \"Warmth\"},\n    {\"id\": \"heat_transfer\", \"concept\": \"Heat transfer\"},\n    {\"id\": \"softening\", \"concept\": \"Softening\"},\n    {\"id\": \"ease_of_scooping\", \"concept\": \"Ease of scooping\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"metal_composition\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"metal_composition\", \"target\": \"warmth\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"warmth\", \"target\": \"heat_transfer\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"heat_transfer\", \"target\": \"softening\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"softening\", \"target\": \"ease_of_scooping\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"ease_of_scooping\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

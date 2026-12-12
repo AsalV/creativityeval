@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_27_20261207-031053.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pet Toy",
+      "explanation": "A shoe that has been rendered obsolete by the passage of time, having been thoroughly cleansed of any residual detritus, can be repurposed as a stimulating plaything for certain domesticated animals, provided that it is subjected to rigorous supervision, wherein the animal is permitted to gnaw upon or otherwise investigate the shoe with its senses, particularly when the shoe has been rendered more alluring by being filled with a comestible substance or textile that has been deemed safe for consumption or interaction by the animal in question.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Pet Toy\"},\n    {\"id\": \"obsolete\", \"concept\": \"Obsolete\"},\n    {\"id\": \"clean\", \"concept\": \"Clean\"},\n    {\"id\": \"supervision\", \"concept\": \"Supervision\"},\n    {\"id\": \"gnawing\", \"concept\": \"Gnawing\"},\n    {\"id\": \"investigation\", \"concept\": \"Investigation\"},\n    {\"id\": \"filled\", \"concept\": \"Filled\"},\n    {\"id\": \"comestible substance\", \"concept\": \"Comestible Substance\"},\n    {\"id\": \"safe textile\", \"concept\": \"Safe Textile\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"obsolete\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obsolete\", \"target\": \"clean\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"clean\", \"target\": \"supervision\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"supervision\", \"target\": \"gnawing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"supervision\", \"target\": \"investigation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"filled\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"filled\", \"target\": \"gnawing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filled\", \"target\": \"investigation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"comestible substance\", \"target\": \"filled\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"safe textile\", \"target\": \"filled\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"gnawing\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"investigation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

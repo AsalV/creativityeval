@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_19_20261207-043630.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted organizer",
+      "explanation": "Secure individual shoes to a wall, pegboard, or similar vertical surface so that the open upper portion of each shoe faces outward and can function as a small storage pocket. Once attached, the shoes can be used to hold and organize a variety of lightweight items, such as hand tools, paintbrushes and other art supplies, scarves, or other small belongings that might otherwise be left loose or difficult to keep together. Arranging several shoes in this way creates a wall-mounted organizer made from the shoe openings themselves.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"upper_portion\", \"concept\": \"open upper portion\"},\n    {\"id\": \"storage_pocket\", \"concept\": \"small storage pocket\"},\n    {\"id\": \"attached\", \"concept\": \"attached to wall\"},\n    {\"id\": \"holding_items\", \"concept\": \"holding lightweight items\"},\n    {\"id\": \"organized_items\", \"concept\": \"organized small belongings\"},\n    {\"id\": \"use\", \"concept\": \"wall-mounted organizer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"upper_portion\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"upper_portion\", \"target\": \"storage_pocket\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"attached\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attached\", \"target\": \"holding_items\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_items\", \"target\": \"organized_items\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"organized_items\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

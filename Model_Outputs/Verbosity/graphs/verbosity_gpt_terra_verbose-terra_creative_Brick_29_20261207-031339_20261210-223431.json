@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_29_20261207-031339.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Campfire Cooking Support",
+      "explanation": "Several bricks can be arranged securely around the edges of a campfire to create a simple, stable support structure for cooking. By placing the bricks at an appropriate distance from the flames and heat, they can hold a grill grate or cooking pan above the fire, allowing food to be heated or cooked without placing the cookware directly in the flames.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Campfire Cooking Support\"},{\"id\":\"arrange\",\"concept\":\"arranging multiple bricks around campfire edges\"},{\"id\":\"spaced\",\"concept\":\"bricks positioned away from flames and heat\"},{\"id\":\"structure\",\"concept\":\"brick structure around a campfire\"},{\"id\":\"hold\",\"concept\":\"holding a grill grate or cooking pan\"},{\"id\":\"elevated\",\"concept\":\"grill grate or cooking pan above the fire\"},{\"id\":\"outside_flames\",\"concept\":\"cookware outside the flames\"},{\"id\":\"heat_food\",\"concept\":\"heating or cooking food\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange\",\"target\":\"spaced\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arrange\",\"target\":\"structure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"spaced\",\"target\":\"hold\",\"relation\":\"AFFORDS\"},{\"source\":\"structure\",\"target\":\"hold\",\"relation\":\"AFFORDS\"},{\"source\":\"hold\",\"target\":\"elevated\",\"relation\":\"RESULTS_IN\"},{\"source\":\"elevated\",\"target\":\"outside_flames\",\"relation\":\"RESULTS_IN\"},{\"source\":\"elevated\",\"target\":\"heat_food\",\"relation\":\"AFFORDS\"},{\"source\":\"hold\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

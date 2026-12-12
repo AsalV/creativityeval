@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_06_20261207-030426.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency phone stand",
+      "explanation": "Place the spoon so that its curved bowl and extended handle together form a simple support for the phone. Lean the phone carefully against the inside curve of the bowl, allowing the handle to help steady it from below or behind. Adjust the phone’s position and angle as needed until the spoon holds it securely enough for hands-free viewing.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Emergency phone stand\"},{\"id\":\"bowl_curve\",\"concept\":\"curved bowl\"},{\"id\":\"handle_extension\",\"concept\":\"extended handle\"},{\"id\":\"spoon_position\",\"concept\":\"spoon placement\"},{\"id\":\"phone_support\",\"concept\":\"phone support\"},{\"id\":\"phone_lean\",\"concept\":\"phone leaning against bowl interior\"},{\"id\":\"handle_steadying\",\"concept\":\"handle steadying phone\"},{\"id\":\"phone_position_adjustment\",\"concept\":\"phone position adjustment\"},{\"id\":\"phone_angle_adjustment\",\"concept\":\"phone angle adjustment\"},{\"id\":\"phone_holding\",\"concept\":\"phone holding\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl_curve\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"handle_extension\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"spoon_position\",\"relation\":\"AFFORDS\"},{\"source\":\"bowl_curve\",\"target\":\"phone_support\",\"relation\":\"AFFORDS\"},{\"source\":\"handle_extension\",\"target\":\"phone_support\",\"relation\":\"AFFORDS\"},{\"source\":\"phone_support\",\"target\":\"phone_lean\",\"relation\":\"AFFORDS\"},{\"source\":\"handle_extension\",\"target\":\"handle_steadying\",\"relation\":\"AFFORDS\"},{\"source\":\"phone_lean\",\"target\":\"phone_position_adjustment\",\"relation\":\"MODIFIES\"},{\"source\":\"phone_lean\",\"target\":\"phone_angle_adjustment\",\"relation\":\"MODIFIES\"},{\"source\":\"phone_position_adjustment\",\"target\":\"phone_holding\",\"relation\":\"RESULTS_IN\"},{\"source\":\"phone_angle_adjustment\",\"target\":\"phone_holding\",\"relation\":\"RESULTS_IN\"},{\"source\":\"handle_steadying\",\"target\":\"phone_holding\",\"relation\":\"RESULTS_IN\"},{\"source\":\"phone_holding\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

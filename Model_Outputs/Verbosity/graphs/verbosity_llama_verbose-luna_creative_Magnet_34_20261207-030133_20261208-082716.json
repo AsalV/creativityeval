@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_34_20261207-030133.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Science experiment tool",
+      "explanation": "A magnet can serve as a useful tool in a variety of science experiments. It can help demonstrate fundamental concepts related to magnetism, provide a way to explore electromagnetic induction, and make it possible to observe the behavior of magnetic fields. Through these experiments, the magnet functions as a practical means of illustrating how these scientific ideas operate.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Science experiment tool\"},\n    {\"id\": \"magnetism\", \"concept\": \"Magnetism\"},\n    {\"id\": \"electromagnetic_induction\", \"concept\": \"Electromagnetic induction\"},\n    {\"id\": \"magnetic_fields\", \"concept\": \"Magnetic fields\"},\n    {\"id\": \"demonstrating_concepts\", \"concept\": \"Demonstrating concepts\"},\n    {\"id\": \"exploring_induction\", \"concept\": \"Exploring induction\"},\n    {\"id\": \"observing_fields\", \"concept\": \"Observing fields\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetism\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetism\", \"target\": \"demonstrating_concepts\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"electromagnetic_induction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"electromagnetic_induction\", \"target\": \"exploring_induction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"magnetic_fields\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_fields\", \"target\": \"observing_fields\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"demonstrating_concepts\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"exploring_induction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"observing_fields\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

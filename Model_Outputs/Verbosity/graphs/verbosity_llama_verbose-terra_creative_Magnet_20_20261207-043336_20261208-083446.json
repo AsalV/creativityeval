@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_20_20261207-043336.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Hidden key holder",
+      "explanation": "Attach a strong magnet securely to a spare key so that the key can adhere firmly to a metal surface. The magnetized key can then be placed in a discreet, out-of-the-way location, such as on the underside of a metal railing or within a steel utility box. By choosing a concealed metal surface, the key can remain hidden while still being held in place by the magnet.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Hidden key holder\"},\n    {\"id\": \"key\", \"concept\": \"Spare key\"},\n    {\"id\": \"magnet_strength\", \"concept\": \"Strong magnet\"},\n    {\"id\": \"adhesion\", \"concept\": \"Adhere firmly\"},\n    {\"id\": \"metal_surface\", \"concept\": \"Metal surface\"},\n    {\"id\": \"concealment\", \"concept\": \"Concealed location\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to key\"},\n    {\"id\": \"holding\", \"concept\": \"Held in place\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnet_strength\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnet_strength\", \"target\": \"adhesion\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"adhesion\", \"target\": \"holding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"key\", \"target\": \"attachment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"attachment\", \"target\": \"adhesion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"metal_surface\", \"target\": \"adhesion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding\", \"target\": \"concealment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"concealment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_25_20261207-030344.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Draft Blocker",
+      "explanation": "Place one or more shoes lengthwise along the bottom edge of a drafty door or window, positioning them over the gaps where outside air is entering. Their presence can help obstruct those openings and reduce the amount of cold air flowing through, thereby limiting the draft coming into the room.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Draft Blocker\"},\n    {\"id\": \"positioned_at_gap\", \"concept\": \"Positioned at gap\"},\n    {\"id\": \"obstructing_opening\", \"concept\": \"Obstructing opening\"},\n    {\"id\": \"reduced_air_flow\", \"concept\": \"Reduced air flow\"},\n    {\"id\": \"lengthwise_orientation\", \"concept\": \"Lengthwise orientation\"},\n    {\"id\": \"presence_at_gap\", \"concept\": \"Presence at gap\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"lengthwise_orientation\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"lengthwise_orientation\", \"target\": \"positioned_at_gap\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"positioned_at_gap\", \"target\": \"presence_at_gap\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"presence_at_gap\", \"target\": \"obstructing_opening\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obstructing_opening\", \"target\": \"reduced_air_flow\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_air_flow\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

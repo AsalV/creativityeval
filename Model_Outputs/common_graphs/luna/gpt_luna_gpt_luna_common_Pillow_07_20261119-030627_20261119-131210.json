@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Pillow_07_20261119-030627.json",
+  "object": "Pillow",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Supporting the head and neck during sleep",
+      "explanation": "A pillow fills the space between the head, neck, and mattress, helping keep the spine in a more neutral position and reducing strain on muscles and joints.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"fill_space\",\"concept\":\"Filling the space between the head, neck, and mattress\"},{\"id\":\"neutral_spine\",\"concept\":\"Spine in a more neutral position\"},{\"id\":\"reduced_strain\",\"concept\":\"Reduced strain on muscles and joints\"},{\"id\":\"use\",\"concept\":\"Supporting the head and neck during sleep\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fill_space\",\"relation\":\"AFFORDS\"},{\"source\":\"fill_space\",\"target\":\"neutral_spine\",\"relation\":\"RESULTS_IN\"},{\"source\":\"neutral_spine\",\"target\":\"reduced_strain\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_strain\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Improving sleeping comfort",
+      "explanation": "Soft or firm filling cushions pressure points around the head, shoulders, and ears, making it easier to relax and remain asleep.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Improving sleeping comfort\"},{\"id\":\"n1\",\"concept\":\"Softness or firmness of filling\"},{\"id\":\"n2\",\"concept\":\"Cushioning of pressure points around the head, shoulders, and ears\"},{\"id\":\"n3\",\"concept\":\"Reduced pressure around the head, shoulders, and ears\"},{\"id\":\"n4\",\"concept\":\"Relaxation\"},{\"id\":\"n5\",\"concept\":\"Remaining asleep\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Supporting side sleeping",
+      "explanation": "A thicker pillow keeps the head level with the spine when lying on the side, while a pillow between the knees can help align the hips and reduce twisting.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Supporting side sleeping\"},{\"id\":\"thickness\",\"concept\":\"Greater thickness\"},{\"id\":\"head_spine_level\",\"concept\":\"Head level with spine\"},{\"id\":\"knee_placement\",\"concept\":\"Placement between knees\"},{\"id\":\"hip_alignment\",\"concept\":\"Aligned hips\"},{\"id\":\"reduced_twisting\",\"concept\":\"Reduced twisting\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"thickness\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"thickness\",\"target\":\"head_spine_level\",\"relation\":\"RESULTS_IN\"},{\"source\":\"head_spine_level\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"knee_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"knee_placement\",\"target\":\"hip_alignment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hip_alignment\",\"target\":\"reduced_twisting\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_twisting\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Supporting back sleeping",
+      "explanation": "A moderately supportive pillow cradles the head and neck, and an additional pillow under the knees can reduce lower-back tension.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Supporting back sleeping\"},{\"id\":\"property1\",\"concept\":\"Moderate supportiveness\"},{\"id\":\"action1\",\"concept\":\"Cradling the head and neck\"},{\"id\":\"state1\",\"concept\":\"Head and neck support\"},{\"id\":\"affordance1\",\"concept\":\"Under-knee placement\"},{\"id\":\"action2\",\"concept\":\"Reducing lower-back tension\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"property1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"property1\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"state1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state1\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"affordance1\",\"relation\":\"AFFORDS\"},{\"source\":\"affordance1\",\"target\":\"action2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"action2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Supporting stomach sleeping",
+      "explanation": "A thin pillow, or sometimes no pillow under the head, can limit excessive neck rotation; a pillow under the hips may also reduce lower-back arching.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Supporting stomach sleeping\"},{\"id\":\"thinness\",\"concept\":\"Thinness\"},{\"id\":\"neck_rotation_limitation\",\"concept\":\"Limiting excessive neck rotation\"},{\"id\":\"under_hip_placement\",\"concept\":\"Under-hip placement\"},{\"id\":\"lower_back_arch_reduction\",\"concept\":\"Reducing lower-back arching\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"thinness\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"thinness\",\"target\":\"neck_rotation_limitation\",\"relation\":\"AFFORDS\"},{\"source\":\"neck_rotation_limitation\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"under_hip_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"under_hip_placement\",\"target\":\"lower_back_arch_reduction\",\"relation\":\"AFFORDS\"},{\"source\":\"lower_back_arch_reduction\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Elevating part of the body",
+      "explanation": "Placing a pillow under the legs, arms, or upper body raises that area, which can improve comfort and may reduce swelling or pressure.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"placement\",\"concept\":\"Placement under a body area\"},{\"id\":\"raised_area\",\"concept\":\"Raised body area\"},{\"id\":\"use\",\"concept\":\"Elevating part of the body\"},{\"id\":\"comfort\",\"concept\":\"Comfort\"},{\"id\":\"swelling\",\"concept\":\"Reduced swelling\"},{\"id\":\"pressure\",\"concept\":\"Reduced pressure\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"raised_area\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised_area\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised_area\",\"target\":\"comfort\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised_area\",\"target\":\"swelling\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised_area\",\"target\":\"pressure\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Assisting recovery or repositioning",
+      "explanation": "Pillows can support injured limbs or be placed around the body to maintain a comfortable position while resting after illness, surgery, or injury.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Assisting recovery or repositioning\"},{\"id\":\"support_injured_limbs\",\"concept\":\"Supporting injured limbs\"},{\"id\":\"placement_around_body\",\"concept\":\"Placement around the body\"},{\"id\":\"maintained_body_position\",\"concept\":\"Maintaining a body position\"},{\"id\":\"resting_position\",\"concept\":\"Resting position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"support_injured_limbs\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"placement_around_body\",\"relation\":\"AFFORDS\"},{\"source\":\"support_injured_limbs\",\"target\":\"maintained_body_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"placement_around_body\",\"target\":\"maintained_body_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"maintained_body_position\",\"target\":\"resting_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"resting_position\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Providing lumbar or seated support",
+      "explanation": "A small pillow behind the lower back fills the gap between the body and a chair, helping support the lumbar curve during sitting.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Providing lumbar or seated support\"},{\"id\":\"n1\",\"concept\":\"small size\"},{\"id\":\"n2\",\"concept\":\"placement behind the lower back\"},{\"id\":\"n3\",\"concept\":\"gap between the body and a chair\"},{\"id\":\"n4\",\"concept\":\"fills the gap\"},{\"id\":\"n5\",\"concept\":\"lumbar curve\"},{\"id\":\"n6\",\"concept\":\"support during sitting\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"MODIFIES\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorating a room",
+      "explanation": "Decorative pillows add color, texture, and visual balance to beds, sofas, and chairs while also offering occasional cushioning.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"surface_color\",\"concept\":\"surface color\"},{\"id\":\"surface_texture\",\"concept\":\"surface texture\"},{\"id\":\"placement_on_furniture\",\"concept\":\"placement on furniture\"},{\"id\":\"visual_balance\",\"concept\":\"visual balance\"},{\"id\":\"cushioning\",\"concept\":\"cushioning\"},{\"id\":\"use\",\"concept\":\"Decorating a room\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"surface_color\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"surface_color\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"surface_texture\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"surface_texture\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"placement_on_furniture\",\"relation\":\"AFFORDS\"},{\"source\":\"placement_on_furniture\",\"target\":\"visual_balance\",\"relation\":\"RESULTS_IN\"},{\"source\":\"visual_balance\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"cushioning\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Providing portable comfort",
+      "explanation": "Travel pillows cushion the head or neck in cars, airplanes, and other settings, helping prevent uncomfortable movement while seated.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"n1\",\"concept\":\"cushioning\"},{\"id\":\"n2\",\"concept\":\"cushioning the head or neck\"},{\"id\":\"n3\",\"concept\":\"reduced uncomfortable movement while seated\"},{\"id\":\"use\",\"concept\":\"Providing portable comfort\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

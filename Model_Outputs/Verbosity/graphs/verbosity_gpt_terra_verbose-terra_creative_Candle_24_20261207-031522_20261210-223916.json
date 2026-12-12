@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_24_20261207-031522.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant cutting support",
+      "explanation": "A candle can be used as a temporary aid when transporting a plant cutting by melting a small amount of wax and applying it to the freshly cut end. The wax creates a seal over the cut surface, which can help reduce the rate at which moisture escapes from the cutting while it is being moved or stored. This may be useful when the cutting cannot immediately be placed in water or another suitable medium.\n\nHowever, the wax seal should only be considered a temporary measure for preventing moisture loss during transport. It should not be used when the cutting is intended to propagate by taking up water through its cut end, since coating that surface with wax may prevent or interfere with the cutting’s ability to absorb water in that way.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Plant cutting support\"},{\"id\":\"wax\",\"concept\":\"wax\"},{\"id\":\"melted_wax\",\"concept\":\"melted wax\"},{\"id\":\"wax_application\",\"concept\":\"applying wax to a cut end\"},{\"id\":\"wax_seal\",\"concept\":\"wax seal over a cut surface\"},{\"id\":\"reduced_moisture_escape\",\"concept\":\"reduced moisture escape from a cutting\"},{\"id\":\"wax_coating\",\"concept\":\"wax coating on a cut end\"},{\"id\":\"interfered_water_absorption\",\"concept\":\"interfered water absorption through a cut end\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"melted_wax\",\"relation\":\"MODIFIES\"},{\"source\":\"melted_wax\",\"target\":\"wax_application\",\"relation\":\"AFFORDS\"},{\"source\":\"wax_application\",\"target\":\"wax_seal\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_seal\",\"target\":\"reduced_moisture_escape\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_moisture_escape\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"wax_application\",\"target\":\"wax_coating\",\"relation\":\"RESULTS_IN\"},{\"source\":\"wax_coating\",\"target\":\"interfered_water_absorption\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

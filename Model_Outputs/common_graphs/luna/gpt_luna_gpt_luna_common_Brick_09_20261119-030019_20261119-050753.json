@@ -1,0 +1,57 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Brick_09_20261119-030019.json",
+  "object": "Brick",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building walls",
+      "explanation": "Bricks are stacked in courses and bonded with mortar, creating strong, durable walls that support loads or divide spaces.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"course_stacking\",\"concept\":\"stacking in courses\"},{\"id\":\"mortar_bond\",\"concept\":\"bonding with mortar\"},{\"id\":\"walls\",\"concept\":\"walls\"},{\"id\":\"strength\",\"concept\":\"structural strength\"},{\"id\":\"durability\",\"concept\":\"durability\"},{\"id\":\"support_loads\",\"concept\":\"supporting loads\"},{\"id\":\"divide_spaces\",\"concept\":\"dividing spaces\"},{\"id\":\"use\",\"concept\":\"Building walls\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"course_stacking\",\"relation\":\"AFFORDS\"},{\"source\":\"course_stacking\",\"target\":\"mortar_bond\",\"relation\":\"MODIFIES\"},{\"source\":\"mortar_bond\",\"target\":\"walls\",\"relation\":\"RESULTS_IN\"},{\"source\":\"walls\",\"target\":\"strength\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"walls\",\"target\":\"durability\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"walls\",\"target\":\"support_loads\",\"relation\":\"AFFORDS\"},{\"source\":\"walls\",\"target\":\"divide_spaces\",\"relation\":\"AFFORDS\"},{\"source\":\"walls\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Constructing houses and other buildings",
+      "explanation": "Bricks form exterior and interior building surfaces, providing structural strength, weather resistance, and some thermal insulation.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Constructing houses and other buildings\"},{\"id\":\"action1\",\"concept\":\"Forming exterior and interior building surfaces\"},{\"id\":\"state1\",\"concept\":\"Exterior and interior building surfaces\"},{\"id\":\"prop1\",\"concept\":\"Structural strength\"},{\"id\":\"prop2\",\"concept\":\"Weather resistance\"},{\"id\":\"prop3\",\"concept\":\"Thermal insulation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"state1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"state1\",\"target\":\"prop1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"state1\",\"target\":\"prop2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"state1\",\"target\":\"prop3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"prop1\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"prop2\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"prop3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Building fireplaces and chimneys",
+      "explanation": "Firebricks or heat-resistant bricks withstand high temperatures while containing flames and directing smoke safely upward.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"heat_resistance\",\"concept\":\"High-temperature resistance\"},{\"id\":\"withstand_heat\",\"concept\":\"Withstand high temperatures\"},{\"id\":\"contain_flames\",\"concept\":\"Contain flames\"},{\"id\":\"direct_smoke\",\"concept\":\"Direct smoke upward\"},{\"id\":\"use\",\"concept\":\"Building fireplaces and chimneys\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heat_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heat_resistance\",\"target\":\"withstand_heat\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"contain_flames\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"direct_smoke\",\"relation\":\"AFFORDS\"},{\"source\":\"withstand_heat\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contain_flames\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"direct_smoke\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving paths and patios",
+      "explanation": "Bricks are laid on a prepared, level base to create hard-wearing surfaces for walking, seating, or outdoor activities.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"base\",\"concept\":\"prepared level base\"},{\"id\":\"laying\",\"concept\":\"laying bricks on a base\"},{\"id\":\"surface\",\"concept\":\"hard-wearing surface\"},{\"id\":\"use\",\"concept\":\"Paving paths and patios\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"laying\",\"relation\":\"AFFORDS\"},{\"source\":\"laying\",\"target\":\"base\",\"relation\":\"MODIFIES\"},{\"source\":\"laying\",\"target\":\"surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"surface\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Constructing retaining walls",
+      "explanation": "Bricks are arranged to hold back soil, with a stable foundation and often drainage behind the wall to reduce water pressure.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Constructing retaining walls\"},{\"id\":\"arrangement\",\"concept\":\"Bricks arranged\"},{\"id\":\"foundation\",\"concept\":\"Foundation stability\"},{\"id\":\"drainage\",\"concept\":\"Drainage behind wall\"},{\"id\":\"pressure\",\"concept\":\"Reduced water pressure\"},{\"id\":\"soil\",\"concept\":\"Holding back soil\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrangement\",\"relation\":\"AFFORDS\"},{\"source\":\"foundation\",\"target\":\"arrangement\",\"relation\":\"AFFORDS\"},{\"source\":\"drainage\",\"target\":\"pressure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arrangement\",\"target\":\"soil\",\"relation\":\"AFFORDS\"},{\"source\":\"pressure\",\"target\":\"soil\",\"relation\":\"AFFORDS\"},{\"source\":\"soil\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Building garden borders and raised beds",
+      "explanation": "Bricks are placed around planting areas to contain soil, separate spaces, and create a durable edge.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Building garden borders and raised beds\"},{\"id\":\"p1\",\"concept\":\"placed around planting areas\"},{\"id\":\"p2\",\"concept\":\"contain soil\"},{\"id\":\"p3\",\"concept\":\"separate spaces\"},{\"id\":\"p4\",\"concept\":\"durable edge\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"AFFORDS\"},{\"source\":\"p1\",\"target\":\"p2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p1\",\"target\":\"p3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"p4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Serving as a doorstop or paperweight",
+      "explanation": "The brick's weight resists movement, allowing it to hold a door open or keep papers from blowing away.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"movement_resistance\",\"concept\":\"resistance to movement\"},{\"id\":\"use\",\"concept\":\"serving as a doorstop or paperweight\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"weight\",\"target\":\"movement_resistance\",\"relation\":\"RESULTS_IN\"},{\"source\":\"movement_resistance\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Providing temporary support or ballast",
+      "explanation": "A brick can add weight or stabilize objects such as signs, outdoor equipment, or temporary structures.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"mass\",\"concept\":\"mass\"},{\"id\":\"adding_weight\",\"concept\":\"adding weight\"},{\"id\":\"stabilization\",\"concept\":\"object stabilization\"},{\"id\":\"use\",\"concept\":\"Providing temporary support or ballast\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"mass\",\"target\":\"adding_weight\",\"relation\":\"AFFORDS\"},{\"source\":\"adding_weight\",\"target\":\"stabilization\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stabilization\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

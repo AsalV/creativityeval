@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_24_20261207-043643.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Phone Amplifier",
+      "explanation": "Place the phone inside a clean shoe with the phone’s speaker end facing into the hollow interior. The empty space within the shoe can help direct the sound outward through the opening, making the audio seem slightly louder than it would when the phone is sitting uncovered on its own.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"empty_space\", \"concept\": \"Empty Space\"},\n    {\"id\": \"hollow_interior\", \"concept\": \"Hollow Interior\"},\n    {\"id\": \"opening\", \"concept\": \"Opening\"},\n    {\"id\": \"sound_direction\", \"concept\": \"Sound Direction\"},\n    {\"id\": \"amplified_sound\", \"concept\": \"Amplified Sound\"},\n    {\"id\": \"use\", \"concept\": \"Phone Amplifier\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"hollow_interior\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"hollow_interior\", \"target\": \"empty_space\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"opening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"empty_space\", \"target\": \"sound_direction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sound_direction\", \"target\": \"amplified_sound\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"amplified_sound\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

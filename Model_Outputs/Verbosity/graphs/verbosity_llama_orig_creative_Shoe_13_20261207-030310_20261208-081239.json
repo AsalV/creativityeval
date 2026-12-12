@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_13_20261207-030310.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bird feeder",
+      "explanation": "Attach the shoe securely to a tree or post, fill it with birdseed, and let birds use the opening as a feeding area.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Bird feeder\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to tree or post\"},\n    {\"id\": \"container\", \"concept\": \"Capacity to hold birdseed\"},\n    {\"id\": \"opening\", \"concept\": \"Presence of an opening\"},\n    {\"id\": \"filling\", \"concept\": \"Filling with birdseed\"},\n    {\"id\": \"feeding_area\", \"concept\": \"Use as a feeding area by birds\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attachment\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attachment\", \"target\": \"filling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"container\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"container\", \"target\": \"filling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filling\", \"target\": \"feeding_area\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"opening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"opening\", \"target\": \"feeding_area\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"feeding_area\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

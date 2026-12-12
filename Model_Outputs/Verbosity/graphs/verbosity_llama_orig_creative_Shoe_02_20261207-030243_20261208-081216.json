@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_02_20261207-030243.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "Place a sturdy shoe behind a door to keep it open or prevent it from swinging shut.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop\"},\n    {\"id\": \"sturdiness\", \"concept\": \"Sturdiness\"},\n    {\"id\": \"placement_behind_door\", \"concept\": \"Placement behind door\"},\n    {\"id\": \"door_remaining_open\", \"concept\": \"Door remaining open\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sturdiness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sturdiness\", \"target\": \"placement_behind_door\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement_behind_door\", \"target\": \"door_remaining_open\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"door_remaining_open\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_02_20261207-030143.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Knee support during exercise",
+      "explanation": "Use the pillow beneath your knees during floor exercises, stretching, or yoga to cushion joints and reduce pressure.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Knee support during exercise\"},\n    {\"id\": \"beneath_knees\", \"concept\": \"Positioned beneath knees\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"reduced_pressure\", \"concept\": \"Reduced pressure on joints\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"beneath_knees\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"beneath_knees\", \"target\": \"cushioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cushioning\", \"target\": \"reduced_pressure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_pressure\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

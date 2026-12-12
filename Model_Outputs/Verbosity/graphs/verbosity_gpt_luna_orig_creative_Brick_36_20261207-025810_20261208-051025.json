@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Brick_36_20261207-025810.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary anchor",
+      "explanation": "A brick can be used as a temporary anchor for securing ropes or lines, providing a stable and heavy object to tie to.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Temporary anchor\"},{\"id\":\"stable\",\"concept\":\"Stability\"},{\"id\":\"heavy\",\"concept\":\"High mass\"},{\"id\":\"tie\",\"concept\":\"Tying ropes or lines\"},{\"id\":\"secured\",\"concept\":\"Secured ropes or lines\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"stable\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"heavy\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"stable\",\"target\":\"tie\",\"relation\":\"AFFORDS\"},{\"source\":\"heavy\",\"target\":\"tie\",\"relation\":\"AFFORDS\"},{\"source\":\"tie\",\"target\":\"secured\",\"relation\":\"RESULTS_IN\"},{\"source\":\"secured\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

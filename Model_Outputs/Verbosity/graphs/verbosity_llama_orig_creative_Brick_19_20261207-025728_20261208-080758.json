@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_19_20261207-025728.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Furniture leveler",
+      "explanation": "Place a brick beneath a low or uneven piece of outdoor furniture to raise it and stabilize it on an irregular surface.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Furniture leveler\"},\n    {\"id\": \"mass\", \"concept\": \"Mass\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"height\", \"concept\": \"Height\"},\n    {\"id\": \"placement\", \"concept\": \"Placement beneath furniture\"},\n    {\"id\": \"support\", \"concept\": \"Support to furniture\"},\n    {\"id\": \"leveling\", \"concept\": \"Leveling of furniture\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"mass\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"height\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"mass\", \"target\": \"stability\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"height\", \"target\": \"placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement\", \"target\": \"support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"leveling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"leveling\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

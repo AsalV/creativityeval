@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_27_20261207-140200.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Small mirror substitute",
+      "explanation": "A polished spoon can serve as a simple, temporary substitute for a small mirror because its shiny surface is capable of reflecting a rough image. Although the reflection may not be as clear or accurate as the one produced by an actual mirror, it can still be useful when no mirror is available. By looking into the reflective bowl or back of the spoon, a person may be able to check details near their face, such as whether makeup appears smudged, whether there is something visible on their teeth, or whether food or another small object is stuck near the mouth or face.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Small mirror substitute\"},{\"id\":\"polished_surface\",\"concept\":\"polished surface\"},{\"id\":\"shiny_surface\",\"concept\":\"shiny surface\"},{\"id\":\"reflecting_image\",\"concept\":\"reflecting a rough image\"},{\"id\":\"rough_image\",\"concept\":\"rough image\"},{\"id\":\"looking_into_surface\",\"concept\":\"looking into the bowl or back\"},{\"id\":\"checking_facial_details\",\"concept\":\"checking details near the face\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"polished_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"polished_surface\",\"target\":\"shiny_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"shiny_surface\",\"target\":\"reflecting_image\",\"relation\":\"AFFORDS\"},{\"source\":\"reflecting_image\",\"target\":\"rough_image\",\"relation\":\"RESULTS_IN\"},{\"source\":\"rough_image\",\"target\":\"looking_into_surface\",\"relation\":\"AFFORDS\"},{\"source\":\"looking_into_surface\",\"target\":\"checking_facial_details\",\"relation\":\"RESULTS_IN\"},{\"source\":\"checking_facial_details\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

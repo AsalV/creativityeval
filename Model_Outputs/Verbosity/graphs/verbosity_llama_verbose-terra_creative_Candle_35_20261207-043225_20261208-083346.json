@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_35_20261207-043225.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wax for Ski or Snowboard",
+      "explanation": "Wax from certain types of candles can be melted and used as a coating for the bases of skis or snowboards. Once applied, this layer of wax can help the equipment move more smoothly across the surface of the snow, improving glide. By reducing resistance between the ski or snowboard base and the snow, the candle wax may also contribute to better overall performance while riding.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"liquid_wax\", \"concept\": \"Liquid Wax\"},\n    {\"id\": \"coating\", \"concept\": \"Coating\"},\n    {\"id\": \"smooth_glide\", \"concept\": \"Smooth Glide\"},\n    {\"id\": \"reduced_resistance\", \"concept\": \"Reduced Resistance\"},\n    {\"id\": \"better_performance\", \"concept\": \"Better Performance\"},\n    {\"id\": \"use\", \"concept\": \"Wax for Ski or Snowboard\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"liquid_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"liquid_wax\", \"target\": \"coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"coating\", \"target\": \"smooth_glide\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smooth_glide\", \"target\": \"reduced_resistance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_resistance\", \"target\": \"better_performance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"better_performance\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

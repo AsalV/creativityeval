@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_19_20261207-031506.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Preserving a pressed leaf",
+      "explanation": "To preserve a dry, pressed leaf, place it carefully between two sheets of wax paper, making sure the leaf lies flat and is fully covered by the paper on both sides. Then apply gentle heat over the wax paper so that the candle wax softens and bonds the two paper layers together around the leaf. This creates a sealed wax-paper layer that holds the pressed leaf in place and helps protect it.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Preserving a pressed leaf\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"wax_melting\", \"concept\": \"Candle wax softens\"},\n    {\"id\": \"bonding\", \"concept\": \"Wax bonds paper layers\"},\n    {\"id\": \"sealed_layer\", \"concept\": \"Sealed wax-paper layer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"wax_melting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_melting\", \"target\": \"bonding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"bonding\", \"target\": \"sealed_layer\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sealed_layer\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_25_20261207-030241.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Sensory Toy for Children",
+      "explanation": "Pillows can be adapted for use as sensory toys for children by filling them with a variety of textures or materials, such as beads or fabric scraps. The different contents can create varied tactile sensations when the pillow is touched, held, or gently handled. In this way, the pillow can offer children an experience that is both calming and stimulating, combining a soothing object with opportunities to explore different textures through sensory play.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Sensory Toy for Children\"},\n    {\"id\": \"varied_contents\", \"concept\": \"Variety of Textures or Materials\"},\n    {\"id\": \"tactile_sensations\", \"concept\": \"Tactile Sensations\"},\n    {\"id\": \"touching\", \"concept\": \"Touching or Handling\"},\n    {\"id\": \"calming_experience\", \"concept\": \"Calming Experience\"},\n    {\"id\": \"stimulating_experience\", \"concept\": \"Stimulating Experience\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"varied_contents\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"varied_contents\", \"target\": \"tactile_sensations\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tactile_sensations\", \"target\": \"touching\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"touching\", \"target\": \"calming_experience\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"touching\", \"target\": \"stimulating_experience\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"calming_experience\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stimulating_experience\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Shoe_16_20261207-030318.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Shoe-shaped door decoration",
+      "explanation": "Decorate the shoe with paint, fabric, or seasonal materials and hang it on a door as a quirky wreath or sign.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"shape\",\"concept\":\"shoe shape\"},{\"id\":\"decorate\",\"concept\":\"decoration with paint, fabric, or seasonal materials\"},{\"id\":\"decorated\",\"concept\":\"decorated shoe\"},{\"id\":\"hang\",\"concept\":\"hanging\"},{\"id\":\"door\",\"concept\":\"door\"},{\"id\":\"mounted\",\"concept\":\"shoe mounted on a door\"},{\"id\":\"use\",\"concept\":\"door decoration\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"shape\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"decorate\",\"relation\":\"AFFORDS\"},{\"source\":\"decorate\",\"target\":\"decorated\",\"relation\":\"RESULTS_IN\"},{\"source\":\"decorated\",\"target\":\"hang\",\"relation\":\"AFFORDS\"},{\"source\":\"hang\",\"target\":\"mounted\",\"relation\":\"RESULTS_IN\"},{\"source\":\"door\",\"target\":\"mounted\",\"relation\":\"MODIFIES\"},{\"source\":\"mounted\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

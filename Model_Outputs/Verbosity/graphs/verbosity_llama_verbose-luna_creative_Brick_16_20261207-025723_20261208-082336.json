@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_16_20261207-025723.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paperweight",
+      "explanation": "Place the brick directly on top of papers, a tablecloth, or other lightweight materials used outdoors to help hold them in place and keep them from being blown away.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Paperweight\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"placement\", \"concept\": \"Placement on top\"},\n    {\"id\": \"holding_in_place\", \"concept\": \"Holding in place\"},\n    {\"id\": \"preventing_blow_away\", \"concept\": \"Preventing being blown away\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"holding_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement\", \"target\": \"holding_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_in_place\", \"target\": \"preventing_blow_away\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"preventing_blow_away\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

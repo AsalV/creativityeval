@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_03_20261207-043726.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Seedling scoop",
+      "explanation": "Use the bowl of the spoon as a small, gentle scoop for lifting seedlings, bulbs, or compact plugs of soil. Slide it carefully beneath the plant or soil mass, then raise it slowly so that the roots and surrounding soil are supported together. This can help move small plants or bulbs while minimizing how much their roots are disturbed.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Seedling scoop\"},{\"id\":\"bowl\",\"concept\":\"bowl\"},{\"id\":\"small_size\",\"concept\":\"small size\"},{\"id\":\"slide\",\"concept\":\"sliding beneath a plant or soil mass\"},{\"id\":\"under_position\",\"concept\":\"position beneath a plant or soil mass\"},{\"id\":\"raise\",\"concept\":\"slow upward lifting\"},{\"id\":\"support\",\"concept\":\"roots and surrounding soil supported together\"},{\"id\":\"move\",\"concept\":\"moving small plants or bulbs\"},{\"id\":\"reduced_disturbance\",\"concept\":\"reduced root displacement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"small_size\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"slide\",\"relation\":\"AFFORDS\"},{\"source\":\"slide\",\"target\":\"under_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"under_position\",\"target\":\"raise\",\"relation\":\"AFFORDS\"},{\"source\":\"raise\",\"target\":\"support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support\",\"target\":\"move\",\"relation\":\"AFFORDS\"},{\"source\":\"move\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support\",\"target\":\"reduced_disturbance\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

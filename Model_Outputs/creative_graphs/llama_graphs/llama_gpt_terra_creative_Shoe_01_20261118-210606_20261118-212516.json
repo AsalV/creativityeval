@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "gpt_terra_creative_Shoe_01_20261118-210606.json",
+  "object": "Shoe",
+  "generator_model": "gpt_terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "Place the shoe snugly under the bottom edge of a door to keep it from swinging shut.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"size_and_shape\", \"concept\": \"Size and Shape\"},\n    {\"id\": \"being_placed_under_door\", \"concept\": \"Being Placed Under Door\"},\n    {\"id\": \"door_staying_open\", \"concept\": \"Door Staying Open\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"size_and_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"size_and_shape\", \"target\": \"being_placed_under_door\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"being_placed_under_door\", \"target\": \"door_staying_open\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"door_staying_open\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency Plant Pot",
+      "explanation": "Fill the shoe with soil, add a small plant or seeds, and use drainage holes or loosened seams to let excess water escape.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Emergency Plant Pot\"},\n    {\"id\": \"soil_container\", \"concept\": \"Container for soil\"},\n    {\"id\": \"soil\", \"concept\": \"Soil presence\"},\n    {\"id\": \"plant_or_seeds\", \"concept\": \"Presence of plant or seeds\"},\n    {\"id\": \"drainage_holes\", \"concept\": \"Drainage holes\"},\n    {\"id\": \"loosened_seams\", \"concept\": \"Loosened seams\"},\n    {\"id\": \"excess_water_escape\", \"concept\": \"Excess water escape\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"soil_container\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"soil_container\", \"target\": \"soil\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soil\", \"target\": \"plant_or_seeds\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"drainage_holes\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"loosened_seams\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"drainage_holes\", \"target\": \"excess_water_escape\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"loosened_seams\", \"target\": \"excess_water_escape\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"excess_water_escape\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"plant_or_seeds\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "Set a sturdy shoe at the end of a row of books; its weight and broad sole can help keep the books upright.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"weight\", \"concept\": \"weight\"},\n    {\"id\": \"broad sole\", \"concept\": \"broad sole\"},\n    {\"id\": \"keeping upright\", \"concept\": \"keeping upright\"},\n    {\"id\": \"use\", \"concept\": \"Bookend\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"broad sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"keeping upright\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"broad sole\", \"target\": \"keeping upright\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"keeping upright\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pet Toy Container",
+      "explanation": "Put a ball or treats inside a clean old shoe so a pet can sniff, paw, and investigate it as an enrichment activity.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Pet Toy Container\"},\n    {\"id\": \"is_empty\", \"concept\": \"Empty\"},\n    {\"id\": \"contains_treats\", \"concept\": \"Contains Treats\"},\n    {\"id\": \"pet_investigates\", \"concept\": \"Pet Investigates\"},\n    {\"id\": \"has_enclosure\", \"concept\": \"Has Enclosure\"},\n    {\"id\": \"pet_sniffs\", \"concept\": \"Pet Sniffs\"},\n    {\"id\": \"pet_paws\", \"concept\": \"Pet Paws\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"has_enclosure\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"has_enclosure\", \"target\": \"contains_treats\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"contains_treats\", \"target\": \"pet_sniffs\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"contains_treats\", \"target\": \"pet_paws\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pet_sniffs\", \"target\": \"pet_investigates\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pet_paws\", \"target\": \"pet_investigates\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"is_empty\", \"target\": \"contains_treats\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"is_empty\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"pet_investigates\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Makeshift Scoop",
+      "explanation": "A clean shoe can be used to scoop up loose items such as sand, dry leaves, pet food, or small toys.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Makeshift Scoop\"},\n    {\"id\": \"container_shape\", \"concept\": \"Container Shape\"},\n    {\"id\": \"scooping_action\", \"concept\": \"Scooping Action\"},\n    {\"id\": \"holding_items\", \"concept\": \"Holding Items\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"container_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"container_shape\", \"target\": \"scooping_action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping_action\", \"target\": \"holding_items\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_items\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Hidden Storage",
+      "explanation": "Store small objects inside an old shoe in a closet or under a bed, where it blends in with ordinary footwear.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Hidden Storage\"},\n    {\"id\": \"hollow_interior\", \"concept\": \"Hollow Interior\"},\n    {\"id\": \"storage_capacity\", \"concept\": \"Storage Capacity\"},\n    {\"id\": \"ordinary_appearance\", \"concept\": \"Ordinary Appearance\"},\n    {\"id\": \"blends_in\", \"concept\": \"Blends In\"},\n    {\"id\": \"concealment\", \"concept\": \"Concealment\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"hollow_interior\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"hollow_interior\", \"target\": \"storage_capacity\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"storage_capacity\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"ordinary_appearance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"ordinary_appearance\", \"target\": \"blends_in\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"blends_in\", \"target\": \"concealment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"concealment\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wall Decoration",
+      "explanation": "Paint, decorate, or preserve an interesting shoe and mount it on a wall as quirky art or a memory display.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Wall Decoration\"},\n    {\"id\": \"being_painted\", \"concept\": \"being painted\"},\n    {\"id\": \"being_decorated\", \"concept\": \"being decorated\"},\n    {\"id\": \"being_preserved\", \"concept\": \"being preserved\"},\n    {\"id\": \"mounting\", \"concept\": \"mounting on a wall\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"being_painted\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"being_decorated\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"being_preserved\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"being_painted\", \"target\": \"mounting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"being_decorated\", \"target\": \"mounting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"being_preserved\", \"target\": \"mounting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"mounting\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bird Feeder",
+      "explanation": "Attach an old shoe securely to a fence or tree branch, fill it with birdseed, and let the opening act as a small feeding tray.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Bird Feeder\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to fence or tree branch\"},\n    {\"id\": \"container\", \"concept\": \"Capacity to hold birdseed\"},\n    {\"id\": \"opening\", \"concept\": \"Opening\"},\n    {\"id\": \"filling\", \"concept\": \"Filling with birdseed\"},\n    {\"id\": \"feeding_tray\", \"concept\": \"Feeding tray\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attachment\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attachment\", \"target\": \"container\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"opening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"opening\", \"target\": \"feeding_tray\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"container\", \"target\": \"filling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filling\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"feeding_tray\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Phone Amplifier",
+      "explanation": "Place a phone speaker-first inside a clean shoe; the hollow interior can direct and slightly amplify the sound.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Phone Amplifier\"},\n    {\"id\": \"hollow_interior\", \"concept\": \"hollow interior\"},\n    {\"id\": \"directs_sound\", \"concept\": \"directs sound\"},\n    {\"id\": \"amplifies_sound\", \"concept\": \"amplifies sound\"},\n    {\"id\": \"phone_inside_shoe\", \"concept\": \"phone inside shoe\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"hollow_interior\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"hollow_interior\", \"target\": \"directs_sound\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"directs_sound\", \"target\": \"amplifies_sound\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"phone_inside_shoe\", \"target\": \"amplifies_sound\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"phone_inside_shoe\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Draft Blocker",
+      "explanation": "Lay one or more shoes along the bottom of a drafty door or window to reduce cold air flowing through gaps.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Draft Blocker\"},\n    {\"id\": \"placed_at_door\", \"concept\": \"Positioned at door or window\"},\n    {\"id\": \"blocks_gap\", \"concept\": \"Blocks gap\"},\n    {\"id\": \"reduces_air_flow\", \"concept\": \"Reduces air flow\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"placed_at_door\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placed_at_door\", \"target\": \"blocks_gap\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"blocks_gap\", \"target\": \"reduces_air_flow\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduces_air_flow\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Pillow_17_20261118-210258.json",
+  "object": "Pillow",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Sleeping",
+      "explanation": "A pillow provides support and comfort for the head and neck while sleeping, promoting a restful night's sleep by maintaining proper spinal alignment and alleviating pressure points.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Sleeping\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"head_and_neck_support\", \"concept\": \"Head and Neck Support\"},\n    {\"id\": \"spinal_alignment\", \"concept\": \"Spinal Alignment\"},\n    {\"id\": \"alleviating_pressure\", \"concept\": \"Alleviating Pressure\"},\n    {\"id\": \"restful_sleep\", \"concept\": \"Restful Sleep\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"comfort\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"head_and_neck_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"head_and_neck_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"head_and_neck_support\", \"target\": \"spinal_alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"head_and_neck_support\", \"target\": \"alleviating_pressure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"spinal_alignment\", \"target\": \"restful_sleep\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"alleviating_pressure\", \"target\": \"restful_sleep\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"restful_sleep\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative purposes",
+      "explanation": "Pillows can be used as decorative elements in a room, adding color, texture, and style to furniture such as sofas and beds, and creating a cozy and inviting atmosphere.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"texture\", \"concept\": \"texture\"},\n    {\"id\": \"style\", \"concept\": \"style\"},\n    {\"id\": \"furniture\", \"concept\": \"furniture\"},\n    {\"id\": \"atmosphere\", \"concept\": \"atmosphere\"},\n    {\"id\": \"use\", \"concept\": \"Decorative purposes\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"color\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"texture\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"style\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"furniture\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"furniture\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"atmosphere\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lumber support",
+      "explanation": "Pillows can be used to support lumber or other heavy objects, keeping them elevated and stable, and preventing damage to surrounding surfaces.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Lumber support\"},\n    {\"id\": \"elevation\", \"concept\": \"Elevation\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"supporting\", \"concept\": \"Supporting heavy objects\"},\n    {\"id\": \"damage_prevention\", \"concept\": \"Prevention of damage to surrounding surfaces\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"supporting\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"supporting\", \"target\": \"elevation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"supporting\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"elevation\", \"target\": \"damage_prevention\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"damage_prevention\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"damage_prevention\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fort or playhouse building",
+      "explanation": "Pillows can be used as building materials for forts or playhouses, providing a soft and cushioned structure that can be easily constructed and rearranged.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"soft\", \"concept\": \"softness\"},\n    {\"id\": \"cushioned\", \"concept\": \"cushioning\"},\n    {\"id\": \"building_material\", \"concept\": \"being a building material\"},\n    {\"id\": \"easily_constructed\", \"concept\": \"ease of construction\"},\n    {\"id\": \"rearranged\", \"concept\": \"rearrangement\"},\n    {\"id\": \"use\", \"concept\": \"fort or playhouse building\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"soft\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"cushioned\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"soft\", \"target\": \"building_material\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cushioned\", \"target\": \"building_material\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"building_material\", \"target\": \"easily_constructed\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"building_material\", \"target\": \"rearranged\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"easily_constructed\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rearranged\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Propping up people",
+      "explanation": "Pillows can be used to support people in a comfortable position, such as when sitting up in bed or on a couch, providing back support and alleviating strain on the body.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Propping up people\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfortable position\"},\n    {\"id\": \"back_support\", \"concept\": \"Back support\"},\n    {\"id\": \"alleviate_strain\", \"concept\": \"Alleviating strain on the body\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"back_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"back_support\", \"target\": \"alleviate_strain\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"alleviate_strain\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_common_Shoe_07_20261119-030226.json",
+  "object": "Shoe",
+  "generator_model": "gpt_luna",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Protecting the feet",
+      "explanation": "A shoe covers the foot and forms a barrier against sharp objects, rough surfaces, dirt, moisture, and extreme temperatures.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Protecting the feet\"},{\"id\":\"n1\",\"concept\":\"Foot coverage\"},{\"id\":\"n2\",\"concept\":\"Barrier formation\"},{\"id\":\"n3\",\"concept\":\"Resistance to sharp objects\"},{\"id\":\"n4\",\"concept\":\"Resistance to rough surfaces\"},{\"id\":\"n5\",\"concept\":\"Resistance to dirt\"},{\"id\":\"n6\",\"concept\":\"Resistance to moisture\"},{\"id\":\"n7\",\"concept\":\"Resistance to extreme temperatures\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n5\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n6\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n7\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"n7\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Providing traction",
+      "explanation": "The outsole has textured patterns or rubber materials that increase friction with the ground, helping prevent slipping while walking or running.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"outsole\",\"concept\":\"outsole\"},{\"id\":\"textured_patterns\",\"concept\":\"textured patterns\"},{\"id\":\"rubber_material\",\"concept\":\"rubber material\"},{\"id\":\"increased_friction\",\"concept\":\"increased friction\"},{\"id\":\"preventing_slipping\",\"concept\":\"preventing slipping\"},{\"id\":\"use\",\"concept\":\"providing traction\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"outsole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"outsole\",\"target\":\"textured_patterns\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"outsole\",\"target\":\"rubber_material\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"textured_patterns\",\"target\":\"increased_friction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"rubber_material\",\"target\":\"increased_friction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"increased_friction\",\"target\":\"preventing_slipping\",\"relation\":\"AFFORDS\"},{\"source\":\"preventing_slipping\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Supporting the feet",
+      "explanation": "The sole, midsole, heel counter, and upper help stabilize the foot and support its shape during standing and movement.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"sole\",\"concept\":\"sole structure\"},{\"id\":\"midsole\",\"concept\":\"midsole structure\"},{\"id\":\"heel_counter\",\"concept\":\"heel counter structure\"},{\"id\":\"upper\",\"concept\":\"upper structure\"},{\"id\":\"stabilize\",\"concept\":\"stabilizing the foot\"},{\"id\":\"support_shape\",\"concept\":\"supporting foot shape\"},{\"id\":\"use\",\"concept\":\"Supporting the feet\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"sole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"midsole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"heel_counter\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"upper\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"sole\",\"target\":\"stabilize\",\"relation\":\"AFFORDS\"},{\"source\":\"sole\",\"target\":\"support_shape\",\"relation\":\"AFFORDS\"},{\"source\":\"midsole\",\"target\":\"stabilize\",\"relation\":\"AFFORDS\"},{\"source\":\"midsole\",\"target\":\"support_shape\",\"relation\":\"AFFORDS\"},{\"source\":\"heel_counter\",\"target\":\"stabilize\",\"relation\":\"AFFORDS\"},{\"source\":\"heel_counter\",\"target\":\"support_shape\",\"relation\":\"AFFORDS\"},{\"source\":\"upper\",\"target\":\"stabilize\",\"relation\":\"AFFORDS\"},{\"source\":\"upper\",\"target\":\"support_shape\",\"relation\":\"AFFORDS\"},{\"source\":\"stabilize\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support_shape\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cushioning impact",
+      "explanation": "Foam, gel, air pockets, or other cushioning materials absorb and distribute some of the force created when the foot strikes the ground.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"n1\",\"concept\":\"Cushioning material\"},{\"id\":\"n2\",\"concept\":\"Force absorption and distribution\"},{\"id\":\"n3\",\"concept\":\"Partial reduction of impact force\"},{\"id\":\"use\",\"concept\":\"Cushioning impact\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Improving comfort while walking or running",
+      "explanation": "A properly fitted shoe reduces pressure and rubbing by providing a shaped interior, padding, and space for natural foot movement.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Improving comfort while walking or running\"},{\"id\":\"fit\",\"concept\":\"Proper fit\"},{\"id\":\"interior\",\"concept\":\"Shaped interior\"},{\"id\":\"padding\",\"concept\":\"Padding\"},{\"id\":\"movement_space\",\"concept\":\"Space for natural foot movement\"},{\"id\":\"pressure_reduction\",\"concept\":\"Pressure reduction\"},{\"id\":\"rubbing_reduction\",\"concept\":\"Rubbing reduction\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fit\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"interior\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"padding\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"movement_space\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"interior\",\"target\":\"pressure_reduction\",\"relation\":\"AFFORDS\"},{\"source\":\"padding\",\"target\":\"pressure_reduction\",\"relation\":\"AFFORDS\"},{\"source\":\"interior\",\"target\":\"rubbing_reduction\",\"relation\":\"AFFORDS\"},{\"source\":\"padding\",\"target\":\"rubbing_reduction\",\"relation\":\"AFFORDS\"},{\"source\":\"movement_space\",\"target\":\"pressure_reduction\",\"relation\":\"AFFORDS\"},{\"source\":\"movement_space\",\"target\":\"rubbing_reduction\",\"relation\":\"AFFORDS\"},{\"source\":\"pressure_reduction\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"rubbing_reduction\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Keeping feet warm or dry",
+      "explanation": "Insulating materials retain heat, while waterproof coatings, sealed seams, and water-resistant fabrics help keep moisture out.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Keeping feet warm or dry\"},{\"id\":\"n1\",\"concept\":\"Insulating materials\"},{\"id\":\"n2\",\"concept\":\"Retained heat\"},{\"id\":\"n3\",\"concept\":\"Waterproof coatings\"},{\"id\":\"n4\",\"concept\":\"Sealed seams\"},{\"id\":\"n5\",\"concept\":\"Water-resistant fabrics\"},{\"id\":\"n6\",\"concept\":\"Kept-out moisture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n5\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n3\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Supporting specialized activities",
+      "explanation": "Different shoes use activity-specific designs, such as flexible soles for running, stiff soles for hiking, or cleats for sports, to improve performance and control.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Supporting specialized activities\"},{\"id\":\"flexible_soles\",\"concept\":\"Flexible soles\"},{\"id\":\"running\",\"concept\":\"Running\"},{\"id\":\"stiff_soles\",\"concept\":\"Stiff soles\"},{\"id\":\"hiking\",\"concept\":\"Hiking\"},{\"id\":\"cleats\",\"concept\":\"Cleats\"},{\"id\":\"sports\",\"concept\":\"Sports\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flexible_soles\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flexible_soles\",\"target\":\"running\",\"relation\":\"AFFORDS\"},{\"source\":\"running\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"stiff_soles\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"stiff_soles\",\"target\":\"hiking\",\"relation\":\"AFFORDS\"},{\"source\":\"hiking\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"cleats\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"cleats\",\"target\":\"sports\",\"relation\":\"AFFORDS\"},{\"source\":\"sports\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Expressing style or identity",
+      "explanation": "Colors, shapes, materials, and brand designs allow people to communicate personal taste, cultural affiliation, occupation, or fashion preferences.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Expressing style or identity\"},{\"id\":\"color\",\"concept\":\"Color\"},{\"id\":\"shape\",\"concept\":\"Shape\"},{\"id\":\"material\",\"concept\":\"Material\"},{\"id\":\"brand_design\",\"concept\":\"Brand design\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"color\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"color\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"shape\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"shape\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"material\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"material\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"brand_design\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"brand_design\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Meeting workplace or safety requirements",
+      "explanation": "Protective shoes may include reinforced toe caps, puncture-resistant soles, electrical insulation, or slip-resistant surfaces to reduce job-related risks.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Meeting workplace or safety requirements\"},{\"id\":\"reinforced_toe_caps\",\"concept\":\"Reinforced toe caps\"},{\"id\":\"puncture_resistant_soles\",\"concept\":\"Puncture-resistant soles\"},{\"id\":\"electrical_insulation\",\"concept\":\"Electrical insulation\"},{\"id\":\"slip_resistant_surfaces\",\"concept\":\"Slip-resistant surfaces\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"reinforced_toe_caps\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"reinforced_toe_caps\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"puncture_resistant_soles\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"puncture_resistant_soles\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"electrical_insulation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"electrical_insulation\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"slip_resistant_surfaces\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"slip_resistant_surfaces\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_05_20261207-030019.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic screwdriver tip holder",
+      "explanation": "A magnetized screwdriver tip attracts small screws and holds them temporarily against the end of the screwdriver. This helps keep the screws in place while they are being positioned, particularly when working in tight, confined, or otherwise awkward spaces where holding the screw separately may be difficult.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic screwdriver tip holder\"},{\"id\":\"magnetized_tip\",\"concept\":\"magnetized screwdriver tip\"},{\"id\":\"magnetic_attraction\",\"concept\":\"attraction of small screws\"},{\"id\":\"temporary_holding\",\"concept\":\"temporary holding of screws against screwdriver end\"},{\"id\":\"screw_positioning\",\"concept\":\"positioning screws\"},{\"id\":\"confined_spaces\",\"concept\":\"tight confined spaces\"},{\"id\":\"separate_holding_difficulty\",\"concept\":\"difficulty holding screw separately\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetized_tip\",\"relation\":\"MODIFIES\"},{\"source\":\"magnetized_tip\",\"target\":\"magnetic_attraction\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_attraction\",\"target\":\"temporary_holding\",\"relation\":\"RESULTS_IN\"},{\"source\":\"temporary_holding\",\"target\":\"screw_positioning\",\"relation\":\"AFFORDS\"},{\"source\":\"confined_spaces\",\"target\":\"separate_holding_difficulty\",\"relation\":\"RESULTS_IN\"},{\"source\":\"temporary_holding\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

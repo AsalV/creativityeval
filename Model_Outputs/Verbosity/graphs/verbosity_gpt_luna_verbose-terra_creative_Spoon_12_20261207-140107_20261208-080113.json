@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_12_20261207-140107.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency zipper pull",
+      "explanation": "If a zipper slider has lost its pull tab or is otherwise difficult to grasp, a spoon can be used as a temporary emergency replacement. Tie a short length of cord securely around the spoon’s handle, then attach the other end of the cord to the broken zipper slider. The spoon handle can then serve as a larger, easier-to-hold pull, allowing the zipper to be moved until a more permanent repair can be made.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Emergency zipper pull\"},{\"id\":\"handle\",\"concept\":\"Spoon handle\"},{\"id\":\"cord_tying\",\"concept\":\"Tying cord around handle\"},{\"id\":\"cord_secured\",\"concept\":\"Cord secured around handle\"},{\"id\":\"slider_attachment\",\"concept\":\"Attaching cord to zipper slider\"},{\"id\":\"cord_attached\",\"concept\":\"Cord attached to zipper slider\"},{\"id\":\"larger_grip\",\"concept\":\"Larger gripping surface\"},{\"id\":\"slider_movement\",\"concept\":\"Zipper slider movement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"cord_tying\",\"relation\":\"AFFORDS\"},{\"source\":\"cord_tying\",\"target\":\"cord_secured\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cord_secured\",\"target\":\"slider_attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"slider_attachment\",\"target\":\"cord_attached\",\"relation\":\"RESULTS_IN\"},{\"source\":\"handle\",\"target\":\"larger_grip\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"larger_grip\",\"target\":\"slider_movement\",\"relation\":\"AFFORDS\"},{\"source\":\"cord_attached\",\"target\":\"slider_movement\",\"relation\":\"AFFORDS\"},{\"source\":\"slider_movement\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

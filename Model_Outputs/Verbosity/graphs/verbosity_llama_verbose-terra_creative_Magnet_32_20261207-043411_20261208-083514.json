@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_32_20261207-043411.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic whiteboard",
+      "explanation": "A metal sheet can be turned into a simple makeshift whiteboard by covering it with a white surface suitable for writing. Because the sheet is metal, magnets can be placed on it and will stay attached. These magnets can then be used to hold notes, reminders, papers, or other small items against the whiteboard surface, allowing it to function both as a writing area and as a convenient place for displaying important information.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic whiteboard\"},\n    {\"id\": \"metal_sheet\", \"concept\": \"Metal sheet\"},\n    {\"id\": \"white_surface\", \"concept\": \"White surface\"},\n    {\"id\": \"magnet_attached\", \"concept\": \"Magnets attached to sheet\"},\n    {\"id\": \"holding_items\", \"concept\": \"Holding notes and reminders\"},\n    {\"id\": \"displaying_info\", \"concept\": \"Displaying important information\"},\n    {\"id\": \"being_metal\", \"concept\": \"Being metal\"},\n    {\"id\": \"magnetic_attraction\", \"concept\": \"Magnetic attraction\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_attraction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"metal_sheet\", \"target\": \"being_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"being_metal\", \"target\": \"magnet_attached\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"magnetic_attraction\", \"target\": \"magnet_attached\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnet_attached\", \"target\": \"holding_items\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"white_surface\", \"target\": \"displaying_info\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_items\", \"target\": \"displaying_info\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"displaying_info\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_sheet\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"white_surface\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

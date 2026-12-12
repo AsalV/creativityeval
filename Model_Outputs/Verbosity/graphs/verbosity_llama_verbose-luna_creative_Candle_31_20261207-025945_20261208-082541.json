@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_31_20261207-025945.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Height Measurement",
+      "explanation": "A candle can be used as a simple measuring device in two related ways. First, markings may be placed along its length, and, if the candle burns at a consistent rate, the amount of candle that has been consumed can provide an indication of how much time has passed. The marks serve as reference points, allowing the remaining or burned portion of the candle to be compared over time. Second, if the candle’s length is already known, it can be used as a makeshift ruler for measuring the approximate length or height of another object by comparing that object with the candle.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"length\", \"concept\": \"Length\"},\n    {\"id\": \"markings\", \"concept\": \"Markings\"},\n    {\"id\": \"reference_points\", \"concept\": \"Reference Points\"},\n    {\"id\": \"burning\", \"concept\": \"Burning\"},\n    {\"id\": \"time_passage\", \"concept\": \"Time Passage\"},\n    {\"id\": \"comparison\", \"concept\": \"Comparison\"},\n    {\"id\": \"measurement\", \"concept\": \"Measurement\"},\n    {\"id\": \"use\", \"concept\": \"Height Measurement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"length\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"markings\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"markings\", \"target\": \"reference_points\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"burning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"burning\", \"target\": \"time_passage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reference_points\", \"target\": \"comparison\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"comparison\", \"target\": \"measurement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"length\", \"target\": \"comparison\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"measurement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

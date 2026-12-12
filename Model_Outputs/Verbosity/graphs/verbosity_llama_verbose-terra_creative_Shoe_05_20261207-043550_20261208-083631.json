@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_05_20261207-043550.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Cable organizer",
+      "explanation": "A shoe can be repurposed as a simple cable organizer by threading chargers, extension cords, and other loose cables through it. Once the cables have been gathered inside or passed through the shoe, they can be tied together so they remain contained in one place. This helps keep the cords from spreading out, becoming tangled with one another, or creating unnecessary clutter.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Cable organizer\"},\n    {\"id\": \"cavity\", \"concept\": \"Internal space\"},\n    {\"id\": \"threading\", \"concept\": \"Threading cables\"},\n    {\"id\": \"cables_tied\", \"concept\": \"Cables tied together\"},\n    {\"id\": \"cables_contained\", \"concept\": \"Cables contained\"},\n    {\"id\": \"reduced_clutter\", \"concept\": \"Reduced clutter\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cavity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cavity\", \"target\": \"threading\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"threading\", \"target\": \"cables_tied\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cables_tied\", \"target\": \"cables_contained\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cables_contained\", \"target\": \"reduced_clutter\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_clutter\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

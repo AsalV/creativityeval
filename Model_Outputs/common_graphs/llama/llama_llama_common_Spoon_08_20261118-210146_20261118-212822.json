@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Spoon_08_20261118-210146.json",
+  "object": "Spoon",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating soups and cereals",
+      "explanation": "The spoon is used to scoop and lift the liquid or semi-liquid food to the mouth, allowing for easy consumption.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"curvature\", \"concept\": \"Curvature\"},\n    {\"id\": \"scooping\", \"concept\": \"Scooping\"},\n    {\"id\": \"lifting\", \"concept\": \"Lifting\"},\n    {\"id\": \"food_at_mouth\", \"concept\": \"Food at mouth\"},\n    {\"id\": \"consumption\", \"concept\": \"Consumption\"},\n    {\"id\": \"use\", \"concept\": \"Eating soups and cereals\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"curvature\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"curvature\", \"target\": \"scooping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping\", \"target\": \"lifting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lifting\", \"target\": \"food_at_mouth\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"food_at_mouth\", \"target\": \"consumption\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"consumption\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring and mixing ingredients",
+      "explanation": "The spoon is inserted into the mixture and moved in a circular or back-and-forth motion to combine and blend the ingredients together.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Stirring and mixing ingredients\"},\n    {\"id\": \"shape\", \"concept\": \"Curved or rounded shape\"},\n    {\"id\": \"material\", \"concept\": \"Rigid material\"},\n    {\"id\": \"insertion\", \"concept\": \"Insertion into mixture\"},\n    {\"id\": \"motion\", \"concept\": \"Circular or back-and-forth motion\"},\n    {\"id\": \"blending\", \"concept\": \"Blending of ingredients\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"material\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"shape\", \"target\": \"insertion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"material\", \"target\": \"insertion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"insertion\", \"target\": \"motion\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"motion\", \"target\": \"blending\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"blending\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "The spoon is used to scoop and portion out a specific amount of an ingredient, often with a standardized volume (e.g., teaspoon or tablespoon).",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Measuring ingredients\"},\n    {\"id\": \"volume\", \"concept\": \"Standardized volume\"},\n    {\"id\": \"scooping\", \"concept\": \"Scooping\"},\n    {\"id\": \"portioning\", \"concept\": \"Portioning out\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"scooping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping\", \"target\": \"portioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"volume\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"volume\", \"target\": \"portioning\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"portioning\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tasting food while cooking",
+      "explanation": "The spoon is used to take a small sample of the food being prepared, allowing the cook to assess the flavor, texture, and temperature.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Tasting food while cooking\"},\n    {\"id\": \"sample\", \"concept\": \"Taking a small sample\"},\n    {\"id\": \"flavor\", \"concept\": \"Flavor assessment\"},\n    {\"id\": \"texture\", \"concept\": \"Texture assessment\"},\n    {\"id\": \"temperature\", \"concept\": \"Temperature assessment\"},\n    {\"id\": \"capacity\", \"concept\": \"Capacity to hold food\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"capacity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"capacity\", \"target\": \"sample\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sample\", \"target\": \"flavor\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sample\", \"target\": \"texture\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sample\", \"target\": \"temperature\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flavor\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"texture\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"temperature\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Feeding infants or young children",
+      "explanation": "The spoon is used to carefully feed a small amount of food to the child, often with a gentle and controlled motion to prevent spilling or choking.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Feeding infants or young children\"},\n    {\"id\": \"controlled_motion\", \"concept\": \"Controlled motion\"},\n    {\"id\": \"small_amount\", \"concept\": \"Small amount of food\"},\n    {\"id\": \"gentle_motion\", \"concept\": \"Gentle motion\"},\n    {\"id\": \"prevent_spilling\", \"concept\": \"Prevent spilling\"},\n    {\"id\": \"prevent_choking\", \"concept\": \"Prevent choking\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"controlled_motion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"controlled_motion\", \"target\": \"small_amount\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"controlled_motion\", \"target\": \"gentle_motion\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"gentle_motion\", \"target\": \"prevent_spilling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"gentle_motion\", \"target\": \"prevent_choking\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"small_amount\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevent_spilling\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevent_choking\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

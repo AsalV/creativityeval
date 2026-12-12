@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_11_20261207-043456.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Knee pad for gardening",
+      "explanation": "Place the pillow on the ground in the area where you will be working in the garden, then kneel directly on top of it while carrying out tasks such as planting, weeding, or harvesting. The pillow provides a softer, cushioned surface between your knees and the ground, helping to make kneeling more comfortable and to reduce the strain that can come from working close to the soil for extended periods.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"softness\", \"concept\": \"softness\"},\n    {\"id\": \"cushioning\", \"concept\": \"cushioning\"},\n    {\"id\": \"comfort\", \"concept\": \"comfort\"},\n    {\"id\": \"reduced_strain\", \"concept\": \"reduced strain\"},\n    {\"id\": \"use\", \"concept\": \"Knee pad for gardening\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"cushioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cushioning\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"reduced_strain\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_strain\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

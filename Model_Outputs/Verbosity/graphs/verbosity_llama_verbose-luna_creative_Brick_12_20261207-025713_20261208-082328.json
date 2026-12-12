@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_12_20261207-025713.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Picnic-table paperweight",
+      "explanation": "Place the brick on top of napkins, the corners of a tablecloth, menus, or other lightweight outdoor decorations at a picnic table. Its weight helps hold these items in place and keeps them from being blown away by the wind.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"holding_in_place\", \"concept\": \"Holding in place\"},\n    {\"id\": \"preventing_blow_away\", \"concept\": \"Preventing blow away\"},\n    {\"id\": \"use\", \"concept\": \"Picnic-table paperweight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"holding_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_in_place\", \"target\": \"preventing_blow_away\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"preventing_blow_away\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

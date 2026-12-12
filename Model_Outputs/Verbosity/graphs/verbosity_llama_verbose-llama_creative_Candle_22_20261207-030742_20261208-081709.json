@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Candle_22_20261207-030742.json",
+  "object": "Candle",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Crayon-style art medium",
+      "explanation": "The colored wax comprising the candle can be subjected to a controlled application of heat, thereby inducing a state of molten liquidity, which enables the artist to manipulate the wax with precision, carefully guiding it onto a receptive surface, such as paper or canvas, whereupon it cools and solidifies, allowing for the creation of intricate, layered artworks and textured designs through the deliberate dripping or brushing of the wax, thus affording the artist a unique means of expression and a richly tactile aesthetic experience.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Colored wax\"},\n    {\"id\": \"heat\", \"concept\": \"Controlled application of heat\"},\n    {\"id\": \"molten\", \"concept\": \"Molten liquidity\"},\n    {\"id\": \"manipulation\", \"concept\": \"Manipulation with precision\"},\n    {\"id\": \"surface\", \"concept\": \"Receptive surface\"},\n    {\"id\": \"cooling\", \"concept\": \"Cooling\"},\n    {\"id\": \"solidification\", \"concept\": \"Solidification\"},\n    {\"id\": \"artwork\", \"concept\": \"Intricate, layered artworks and textured designs\"},\n    {\"id\": \"use\", \"concept\": \"Crayon-style art medium\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"molten\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"heat\", \"target\": \"molten\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"molten\", \"target\": \"manipulation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"manipulation\", \"target\": \"artwork\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"surface\", \"target\": \"artwork\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"molten\", \"target\": \"cooling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cooling\", \"target\": \"solidification\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"artwork\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

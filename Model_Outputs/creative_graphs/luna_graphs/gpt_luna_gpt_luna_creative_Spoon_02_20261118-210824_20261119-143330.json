@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_luna_creative_Spoon_02_20261118-210824.json",
+  "object": "Spoon",
+  "generator_model": "gpt_luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant label",
+      "explanation": "Write the plant name on the bowl or handle with a waterproof marker and press the handle into the soil as a durable garden label.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Plant label\"},{\"id\":\"handle\",\"concept\":\"Handle\"},{\"id\":\"bowl\",\"concept\":\"Bowl\"},{\"id\":\"marking\",\"concept\":\"Plant name written on spoon surface\"},{\"id\":\"insertion\",\"concept\":\"Handle pressed into soil\"},{\"id\":\"embedded\",\"concept\":\"Handle embedded in soil\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"marking\",\"relation\":\"AFFORDS\"},{\"source\":\"bowl\",\"target\":\"marking\",\"relation\":\"AFFORDS\"},{\"source\":\"marking\",\"target\":\"embedded\",\"relation\":\"MODIFIES\"},{\"source\":\"handle\",\"target\":\"insertion\",\"relation\":\"AFFORDS\"},{\"source\":\"insertion\",\"target\":\"embedded\",\"relation\":\"RESULTS_IN\"},{\"source\":\"embedded\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Mini phone stand",
+      "explanation": "Rest a phone against the curved bowl while the handle lies flat behind it, creating a simple stand for viewing videos or recipes.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Mini phone stand\"},{\"id\":\"n1\",\"concept\":\"curved bowl\"},{\"id\":\"n2\",\"concept\":\"phone\"},{\"id\":\"n3\",\"concept\":\"handle lies flat behind phone\"},{\"id\":\"n4\",\"concept\":\"phone rests against bowl\"},{\"id\":\"n5\",\"concept\":\"stand for viewing videos or recipes\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Candle snuffer",
+      "explanation": "Hold the bowl over a small candle flame to block oxygen and extinguish it safely without blowing hot wax.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"bowl\",\"concept\":\"concave bowl\"},{\"id\":\"position\",\"concept\":\"positioning bowl over candle flame\"},{\"id\":\"oxygen\",\"concept\":\"blocked oxygen\"},{\"id\":\"extinguish\",\"concept\":\"extinguishing candle flame\"},{\"id\":\"use\",\"concept\":\"Candle snuffer\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"position\",\"relation\":\"AFFORDS\"},{\"source\":\"position\",\"target\":\"oxygen\",\"relation\":\"RESULTS_IN\"},{\"source\":\"oxygen\",\"target\":\"extinguish\",\"relation\":\"AFFORDS\"},{\"source\":\"extinguish\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paint-mixing tool",
+      "explanation": "Use the bowl to hold small amounts of paint and the handle to stir colors together or spread paint into narrow areas.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Paint-mixing tool\"},{\"id\":\"n1\",\"concept\":\"Bowl-shaped cavity\"},{\"id\":\"n2\",\"concept\":\"Paint containment\"},{\"id\":\"n3\",\"concept\":\"Elongated handle\"},{\"id\":\"n4\",\"concept\":\"Stirring\"},{\"id\":\"n5\",\"concept\":\"Color mixing\"},{\"id\":\"n6\",\"concept\":\"Paint spreading\"},{\"id\":\"n7\",\"concept\":\"Narrow-area paint placement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n7\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency zipper pull",
+      "explanation": "Tie a short cord around the spoon handle and attach it to a broken zipper slider, using the handle as a temporary replacement.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"handle\",\"concept\":\"handle\"},{\"id\":\"cord\",\"concept\":\"short cord\"},{\"id\":\"tie\",\"concept\":\"tying cord around handle\"},{\"id\":\"tied_cord\",\"concept\":\"cord secured around handle\"},{\"id\":\"slider\",\"concept\":\"broken zipper slider\"},{\"id\":\"attach\",\"concept\":\"attaching cord to zipper slider\"},{\"id\":\"temporary_pull\",\"concept\":\"temporary zipper pull\"},{\"id\":\"use\",\"concept\":\"emergency zipper pull\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"tie\",\"relation\":\"AFFORDS\"},{\"source\":\"cord\",\"target\":\"tie\",\"relation\":\"MODIFIES\"},{\"source\":\"tie\",\"target\":\"tied_cord\",\"relation\":\"RESULTS_IN\"},{\"source\":\"tied_cord\",\"target\":\"attach\",\"relation\":\"AFFORDS\"},{\"source\":\"slider\",\"target\":\"attach\",\"relation\":\"MODIFIES\"},{\"source\":\"attach\",\"target\":\"temporary_pull\",\"relation\":\"RESULTS_IN\"},{\"source\":\"temporary_pull\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Seed scoop",
+      "explanation": "Use the bowl to gather and pour seeds into small pots or garden furrows with more control than using your hands.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Seed scoop\"},{\"id\":\"bowl\",\"concept\":\"Concave bowl\"},{\"id\":\"gather\",\"concept\":\"Gather seeds\"},{\"id\":\"held\",\"concept\":\"Seeds held in bowl\"},{\"id\":\"pour\",\"concept\":\"Pour seeds into small pots or garden furrows\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"gather\",\"relation\":\"AFFORDS\"},{\"source\":\"gather\",\"target\":\"held\",\"relation\":\"RESULTS_IN\"},{\"source\":\"held\",\"target\":\"pour\",\"relation\":\"AFFORDS\"},{\"source\":\"pour\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Drawer or lid pry tool",
+      "explanation": "Slide the rounded edge carefully under a stuck, lightweight lid or drawer edge and use gentle leverage to loosen it without sharp metal edges.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Drawer or lid pry tool\"},{\"id\":\"n1\",\"concept\":\"rounded edge\"},{\"id\":\"n2\",\"concept\":\"sliding under a lid or drawer edge\"},{\"id\":\"n3\",\"concept\":\"rounded edge positioned under a lid or drawer edge\"},{\"id\":\"n4\",\"concept\":\"applying gentle leverage\"},{\"id\":\"n5\",\"concept\":\"loosened lid or drawer\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Musical percussion instrument",
+      "explanation": "Tap the bowl against your palm or tap two spoons together to create rhythmic metallic sounds for music or games.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Musical percussion instrument\"},{\"id\":\"p1\",\"concept\":\"Bowl-shaped end\"},{\"id\":\"p2\",\"concept\":\"Metallic material\"},{\"id\":\"a1\",\"concept\":\"Tapping bowl against palm\"},{\"id\":\"a2\",\"concept\":\"Tapping two spoons together\"},{\"id\":\"s1\",\"concept\":\"Rhythmic metallic sound\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cookie or clay imprint tool",
+      "explanation": "Press the back of the spoon into soft cookie dough, clay, or modeling material to make smooth curves, dimples, or decorative patterns.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Make smooth curves, dimples, or decorative patterns\"},{\"id\":\"n1\",\"concept\":\"Curved back surface\"},{\"id\":\"n2\",\"concept\":\"Soft deformable material\"},{\"id\":\"n3\",\"concept\":\"Pressing the curved back into soft material\"},{\"id\":\"n4\",\"concept\":\"Imprint\"},{\"id\":\"n5\",\"concept\":\"Smooth curves, dimples, or decorative patterns\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n2\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Heat shield for small repairs",
+      "explanation": "Place the spoon between a heat source and a nearby surface or component to reflect some heat and protect the area during brief, low-temperature work.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"n1\",\"concept\":\"Reflective surface\"},{\"id\":\"n2\",\"concept\":\"Placement between heat source and nearby surface or component\"},{\"id\":\"n3\",\"concept\":\"Reflected heat\"},{\"id\":\"n4\",\"concept\":\"Reduced heat exposure\"},{\"id\":\"use\",\"concept\":\"Protect nearby area from heat during small repairs\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

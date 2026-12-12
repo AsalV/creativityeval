@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_35_20261207-043421.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary Fix for a Loose Screw",
+      "explanation": "A magnet can serve as a simple temporary aid for dealing with a loose screw by using its magnetic attraction to keep the screw from moving or falling out of place. When the screw is made of a material that responds to magnets, placing a magnet close to it can help hold it against the surface or within its opening. This can make the screw easier to handle, especially when working in a confined area or when it would otherwise be difficult to keep the screw positioned manually. Although this does not replace a proper repair or tightening method, it can function as a makeshift short-term solution until the screw can be secured correctly.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Temporary Fix for a Loose Screw\"},\n    {\"id\": \"magnetic_attraction\", \"concept\": \"Magnetic Attraction\"},\n    {\"id\": \"screw_not_moving\", \"concept\": \"Screw Not Moving\"},\n    {\"id\": \"screw_held_in_place\", \"concept\": \"Screw Held in Place\"},\n    {\"id\": \"ease_of_handling\", \"concept\": \"Ease of Handling\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_attraction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_attraction\", \"target\": \"screw_held_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"screw_held_in_place\", \"target\": \"ease_of_handling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"ease_of_handling\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

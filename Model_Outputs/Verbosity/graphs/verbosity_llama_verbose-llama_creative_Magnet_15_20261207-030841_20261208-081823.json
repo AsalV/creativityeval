@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Magnet_15_20261207-030841.json",
+  "object": "Magnet",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Reusable refrigerator labels",
+      "explanation": "By affixing magnets to the rear surfaces of labeled cards or diminutive whiteboard sections, an ingenious system is created wherein notations regarding grocery items, household tasks, or reminders can be readily relocated and reutilized upon any appliance constructed from steel, thereby facilitating an adaptable and efficient means of organization.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Reusable refrigerator labels\"},\n    {\"id\": \"rear_surface\", \"concept\": \"rear surface\"},\n    {\"id\": \"magnet_affixed\", \"concept\": \"magnet affixed\"},\n    {\"id\": \"labeled_cards\", \"concept\": \"labeled cards\"},\n    {\"id\": \"whiteboard_sections\", \"concept\": \"whiteboard sections\"},\n    {\"id\": \"notations\", \"concept\": \"notations\"},\n    {\"id\": \"steel_appliances\", \"concept\": \"steel appliances\"},\n    {\"id\": \"relocatable\", \"concept\": \"relocatable\"},\n    {\"id\": \"reutilized\", \"concept\": \"reutilized\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnet_affixed\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"labeled_cards\", \"target\": \"rear_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"whiteboard_sections\", \"target\": \"rear_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"rear_surface\", \"target\": \"magnet_affixed\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"magnet_affixed\", \"target\": \"relocatable\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"relocatable\", \"target\": \"reutilized\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reutilized\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"notations\", \"target\": \"relocatable\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"steel_appliances\", \"target\": \"reutilized\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

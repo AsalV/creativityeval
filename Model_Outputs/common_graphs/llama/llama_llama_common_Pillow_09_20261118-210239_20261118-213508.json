@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Pillow_09_20261118-210239.json",
+  "object": "Pillow",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Sleeping",
+      "explanation": "A pillow provides support and comfort for the head and neck while sleeping, promoting a restful night's sleep by maintaining proper spinal alignment.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Sleeping\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"headNeckSupport\", \"concept\": \"Head and Neck Support\"},\n    {\"id\": \"spinalAlignment\", \"concept\": \"Spinal Alignment\"},\n    {\"id\": \"restfulSleep\", \"concept\": \"Restful Sleep\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"comfort\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"headNeckSupport\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"headNeckSupport\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"headNeckSupport\", \"target\": \"spinalAlignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"spinalAlignment\", \"target\": \"restfulSleep\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"restfulSleep\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative purposes",
+      "explanation": "Pillows can be used as decorative accents on beds, sofas, and chairs, adding color, texture, and style to a room's décor.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"texture\", \"concept\": \"texture\"},\n    {\"id\": \"style\", \"concept\": \"style\"},\n    {\"id\": \"decoration\", \"concept\": \"decoration\"},\n    {\"id\": \"use\", \"concept\": \"Decorative purposes\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"color\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"texture\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"style\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"decoration\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Support while sitting",
+      "explanation": "Pillows can be used to provide additional support and comfort while sitting, such as when reading or watching TV in bed, by providing lumbar support or cushioning.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Support while sitting\"},\n    {\"id\": \"lumbar_support\", \"concept\": \"Lumbar support\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"lumbar_support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"lumbar_support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cushioning\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Propping up",
+      "explanation": "Pillows can be used to prop up individuals who are recovering from illness or injury, providing support and comfort while they sit or recline.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Propping up\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"sitting\", \"concept\": \"Sitting\"},\n    {\"id\": \"reclining\", \"concept\": \"Reclining\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"comfort\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"sitting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"reclining\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sitting\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reclining\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Crying or emotional support",
+      "explanation": "Pillows can provide a comforting and secure object to cry into or hold onto during times of emotional distress, offering a sense of security and comfort.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"comforting_object\", \"concept\": \"comforting object\"},\n    {\"id\": \"secure_object\", \"concept\": \"secure object\"},\n    {\"id\": \"sense_of_security\", \"concept\": \"sense of security\"},\n    {\"id\": \"sense_of_comfort\", \"concept\": \"sense of comfort\"},\n    {\"id\": \"use\", \"concept\": \"crying or emotional support\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"comforting_object\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"secure_object\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"comforting_object\", \"target\": \"sense_of_comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"secure_object\", \"target\": \"sense_of_security\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sense_of_security\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sense_of_comfort\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

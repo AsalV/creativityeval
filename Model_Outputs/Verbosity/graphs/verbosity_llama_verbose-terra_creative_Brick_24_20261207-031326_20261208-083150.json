@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_24_20261207-031326.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden border",
+      "explanation": "Arrange the bricks in a continuous line along the outer edge of a flower bed or garden path, partially burying each one in the ground so that it remains firmly in place. This creates a sturdy, durable border that clearly defines the boundary of the area while helping keep loose soil and mulch contained within the bed or along the path.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Garden border\"},\n    {\"id\": \"arrangement\", \"concept\": \"Continuous line\"},\n    {\"id\": \"edge_location\", \"concept\": \"Outer edge of flower bed or garden path\"},\n    {\"id\": \"partial_burial\", \"concept\": \"Partially buried in ground\"},\n    {\"id\": \"firm_placement\", \"concept\": \"Firmly in place\"},\n    {\"id\": \"sturdy_border\", \"concept\": \"Sturdy border\"},\n    {\"id\": \"boundary_definition\", \"concept\": \"Clearly defined boundary\"},\n    {\"id\": \"soil_containment\", \"concept\": \"Loose soil contained\"},\n    {\"id\": \"mulch_containment\", \"concept\": \"Mulch contained\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arrangement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"arrangement\", \"target\": \"edge_location\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"arrangement\", \"target\": \"partial_burial\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"partial_burial\", \"target\": \"firm_placement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"firm_placement\", \"target\": \"sturdy_border\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sturdy_border\", \"target\": \"boundary_definition\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sturdy_border\", \"target\": \"soil_containment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sturdy_border\", \"target\": \"mulch_containment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"boundary_definition\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soil_containment\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"mulch_containment\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

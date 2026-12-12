@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_22_20261207-043527.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Costume Prop",
+      "explanation": "A pillow can be placed beneath loose clothing or incorporated into a costume to alter the wearer’s outline in a simple, exaggerated way. By stuffing it under a shirt, jacket, tunic, or other garment, it can create a deliberately comedic body shape, such as an oversized stomach or a fake belly. It may also serve as visible-looking padding for a costume that calls for bulky armor or protective layers, or help build the distinctive silhouette of a particular character.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Costume Prop\"},\n    {\"id\": \"loose_clothing\", \"concept\": \"Loose Clothing\"},\n    {\"id\": \"stuffing\", \"concept\": \"Stuffing Under Garment\"},\n    {\"id\": \"comedic_body_shape\", \"concept\": \"Comedic Body Shape\"},\n    {\"id\": \"visible_padding\", \"concept\": \"Visible Padding\"},\n    {\"id\": \"distinctive_silhouette\", \"concept\": \"Distinctive Silhouette\"},\n    {\"id\": \"bulky_appearance\", \"concept\": \"Bulky Appearance\"},\n    {\"id\": \"malleability\", \"concept\": \"Malleability\"},\n    {\"id\": \"size\", \"concept\": \"Size\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"malleability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"size\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"malleability\", \"target\": \"stuffing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"size\", \"target\": \"visible_padding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stuffing\", \"target\": \"comedic_body_shape\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visible_padding\", \"target\": \"bulky_appearance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comedic_body_shape\", \"target\": \"distinctive_silhouette\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"bulky_appearance\", \"target\": \"distinctive_silhouette\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"distinctive_silhouette\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"loose_clothing\", \"target\": \"stuffing\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"loose_clothing\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

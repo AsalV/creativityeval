@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_08_20261207-030602.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paintbrush holder",
+      "explanation": "By utilizing the numerous perforations characteristic of a perforated brick, one can create a most ingenious and practical repository for paintbrushes, thereby maintaining their upright posture and organization whilst engaged in the act of painting or allowing them to dry following a thorough cleansing, the cylindrical cavities within the brick serving as receptacles of suitable diameter to securely retain the handles of the brushes in a stable and orderly fashion.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"perforations\", \"concept\": \"perforations\"},\n    {\"id\": \"cylindrical cavities\", \"concept\": \"cylindrical cavities\"},\n    {\"id\": \"receptacles\", \"concept\": \"receptacles\"},\n    {\"id\": \"brush handle retention\", \"concept\": \"brush handle retention\"},\n    {\"id\": \"upright posture\", \"concept\": \"upright posture\"},\n    {\"id\": \"organization\", \"concept\": \"organization\"},\n    {\"id\": \"use\", \"concept\": \"Paintbrush holder\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"perforations\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"perforations\", \"target\": \"cylindrical cavities\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cylindrical cavities\", \"target\": \"receptacles\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"receptacles\", \"target\": \"brush handle retention\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"brush handle retention\", \"target\": \"upright posture\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"upright posture\", \"target\": \"organization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"organization\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

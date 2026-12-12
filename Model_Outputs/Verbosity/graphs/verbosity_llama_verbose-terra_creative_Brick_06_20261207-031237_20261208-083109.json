@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_06_20261207-031237.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Rain barrel stabilizer",
+      "explanation": "Arrange bricks around the bottom edge and base of the rain barrel to provide additional support and stability. Their weight and placement can help keep the barrel more secure in its position, making it less likely to shift or tip over.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Rain barrel stabilizer\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"placement\", \"concept\": \"Placement around the bottom edge and base\"},\n    {\"id\": \"support\", \"concept\": \"Additional support\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"secure_position\", \"concept\": \"Secure position\"},\n    {\"id\": \"shifting\", \"concept\": \"Shifting or tipping over\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"placement\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"placement\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"secure_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"secure_position\", \"target\": \"shifting\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"shifting\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_02_20261207-030245.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "A sturdy shoe can be positioned firmly behind the bottom edge of a door, where it acts as a simple physical obstruction. By wedging the shoe between the door and the floor, the door can be held in an open position or prevented from swinging shut.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"sturdiness\", \"concept\": \"Sturdiness\"},\n    {\"id\": \"positioning\", \"concept\": \"Positioning behind door edge\"},\n    {\"id\": \"obstruction\", \"concept\": \"Physical obstruction\"},\n    {\"id\": \"wedging\", \"concept\": \"Wedging between door and floor\"},\n    {\"id\": \"door_state\", \"concept\": \"Door held open or prevented from closing\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sturdiness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sturdiness\", \"target\": \"positioning\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"positioning\", \"target\": \"obstruction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obstruction\", \"target\": \"wedging\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"wedging\", \"target\": \"door_state\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"door_state\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

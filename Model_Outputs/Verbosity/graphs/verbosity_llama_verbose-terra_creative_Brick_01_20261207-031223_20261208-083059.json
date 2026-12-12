@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_01_20261207-031223.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden edging",
+      "explanation": "Arrange the bricks in a continuous line along the outer border of a flower bed, garden area, or pathway to form a clear and durable edge. This brick border creates a distinct visual boundary between the planted area and the surrounding lawn, walkway, or other surface. In addition to defining the shape of the bed or path, the solid row of bricks helps contain loose soil and mulch, reducing the likelihood that these materials will spread or wash into adjacent areas.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"arranged_bricks\", \"concept\": \"continuous line of bricks\"},\n    {\"id\": \"edge\", \"concept\": \"clear and durable edge\"},\n    {\"id\": \"visual_boundary\", \"concept\": \"distinct visual boundary\"},\n    {\"id\": \"containment\", \"concept\": \"containment of loose soil and mulch\"},\n    {\"id\": \"use\", \"concept\": \"Garden edging\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arranged_bricks\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"arranged_bricks\", \"target\": \"edge\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"edge\", \"target\": \"visual_boundary\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"arranged_bricks\", \"target\": \"containment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visual_boundary\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"containment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

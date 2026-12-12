@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_07_20261207-025658.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY phone or tablet stand",
+      "explanation": "Rest a device against a brick, optionally with a folded cloth or a shallow groove, to create a stable viewing angle.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"DIY phone or tablet stand\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"resting_surface\", \"concept\": \"flat surface\"},\n    {\"id\": \"angle_adjustment\", \"concept\": \"adjustable angle\"},\n    {\"id\": \"support\", \"concept\": \"supporting device\"},\n    {\"id\": \"groove_or_cloth\", \"concept\": \"shallow groove or folded cloth\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"resting_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"resting_surface\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"groove_or_cloth\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"groove_or_cloth\", \"target\": \"angle_adjustment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"angle_adjustment\", \"target\": \"stability\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

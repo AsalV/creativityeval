@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Spoon_02_20261207-030414.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Mini percussion instrument",
+      "explanation": "Tap the spoon against a glass, table, or another spoon to create rhythmic sounds for music or games.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Mini percussion instrument\"},\n    {\"id\": \"rigid\", \"concept\": \"Rigidity\"},\n    {\"id\": \"metallic_sound\", \"concept\": \"Metallic sound\"},\n    {\"id\": \"tapping\", \"concept\": \"Tapping\"},\n    {\"id\": \"surface\", \"concept\": \"Hard surface\"},\n    {\"id\": \"sound_production\", \"concept\": \"Sound production\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"rigid\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"rigid\", \"target\": \"tapping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"tapping\", \"target\": \"sound_production\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sound_production\", \"target\": \"metallic_sound\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"surface\", \"target\": \"sound_production\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"metallic_sound\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

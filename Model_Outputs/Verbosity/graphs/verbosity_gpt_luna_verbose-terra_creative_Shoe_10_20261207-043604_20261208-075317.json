@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_10_20261207-043604.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Percussion instrument",
+      "explanation": "A shoe can be used as a simple percussion instrument by striking different parts of it with your hands or with sticks. Tapping the sole, heel, and sides can create distinct sounds and tones, allowing you to vary the rhythm and texture of the percussion. By alternating between these areas and changing the timing of the taps, you can produce a range of rhythmic patterns.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Percussion instrument\"},{\"id\":\"sole\",\"concept\":\"Sole surface\"},{\"id\":\"heel\",\"concept\":\"Heel surface\"},{\"id\":\"sides\",\"concept\":\"Side surfaces\"},{\"id\":\"strike\",\"concept\":\"Striking shoe surfaces with hands or sticks\"},{\"id\":\"sounds\",\"concept\":\"Distinct impact sounds and tones\"},{\"id\":\"alternate\",\"concept\":\"Alternating between shoe areas\"},{\"id\":\"timing\",\"concept\":\"Changing tap timing\"},{\"id\":\"patterns\",\"concept\":\"Rhythmic patterns\"},{\"id\":\"texture\",\"concept\":\"Percussion texture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"sole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"heel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"sides\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"sole\",\"target\":\"strike\",\"relation\":\"AFFORDS\"},{\"source\":\"heel\",\"target\":\"strike\",\"relation\":\"AFFORDS\"},{\"source\":\"sides\",\"target\":\"strike\",\"relation\":\"AFFORDS\"},{\"source\":\"strike\",\"target\":\"sounds\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sounds\",\"target\":\"texture\",\"relation\":\"RESULTS_IN\"},{\"source\":\"alternate\",\"target\":\"patterns\",\"relation\":\"RESULTS_IN\"},{\"source\":\"timing\",\"target\":\"patterns\",\"relation\":\"RESULTS_IN\"},{\"source\":\"patterns\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"texture\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

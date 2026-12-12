@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_39_20261207-030006.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Protection from power surges",
+      "explanation": "Candles are sometimes kept as a backup source of light during power outages, providing a visible flame when ordinary electric lighting is unavailable. In addition to this practical role, some people may use candles in a symbolic or ritual sense, believing that the flame can help ward off negative energy or symbolically protect against electrical surges. In this use, the candle’s role is representational rather than a direct physical means of preventing or stopping a power surge.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"visible_flame\", \"concept\": \"Visible Flame\"},\n    {\"id\": \"light_during_outages\", \"concept\": \"Light During Outages\"},\n    {\"id\": \"symbolic_protection\", \"concept\": \"Symbolic Protection\"},\n    {\"id\": \"negative_energy_warding\", \"concept\": \"Negative Energy Warding\"},\n    {\"id\": \"use\", \"concept\": \"Protection from Power Surges\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"visible_flame\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"visible_flame\", \"target\": \"light_during_outages\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"symbolic_protection\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"symbolic_protection\", \"target\": \"negative_energy_warding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"negative_energy_warding\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_12_20261207-043313.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Lost-item finder",
+      "explanation": "A strong magnet can be turned into a simple lost-item finder by tying it securely to a length of string or fastening it to the end of a telescoping handle. Once attached, the magnet can be slowly swept over the floor, ground, or other areas where a small steel object may have been dropped. As it passes through the suspected area, the magnet may attract and pick up items such as screws, needles, keys, and other small steel objects that would otherwise be difficult to see or retrieve.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Lost-item finder\"},\n    {\"id\": \"string\", \"concept\": \"String\"},\n    {\"id\": \"handle\", \"concept\": \"Telescoping handle\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to object\"},\n    {\"id\": \"sweeping\", \"concept\": \"Sweeping motion\"},\n    {\"id\": \"attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"steel_object\", \"concept\": \"Small steel object\"},\n    {\"id\": \"retrieval\", \"concept\": \"Retrieval of object\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attachment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"string\", \"target\": \"attachment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"handle\", \"target\": \"attachment\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"attachment\", \"target\": \"sweeping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sweeping\", \"target\": \"attraction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attraction\", \"target\": \"retrieval\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"attraction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"steel_object\", \"target\": \"attraction\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"retrieval\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

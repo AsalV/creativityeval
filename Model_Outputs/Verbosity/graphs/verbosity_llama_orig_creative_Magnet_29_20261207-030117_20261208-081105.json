@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Magnet_29_20261207-030117.json",
+  "object": "Magnet",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic jewelry organizer",
+      "explanation": "A magnet can be attached to a wall or a board to organize jewelry by holding small metal items like earrings, necklaces, or clasps.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"attracts_metal\", \"concept\": \"Attracts metal\"},\n    {\"id\": \"holds_metal_items\", \"concept\": \"Holds metal items\"},\n    {\"id\": \"attachment_to_surface\", \"concept\": \"Attachment to surface\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic jewelry organizer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_metal\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_metal\", \"target\": \"holds_metal_items\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"attachment_to_surface\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attachment_to_surface\", \"target\": \"holds_metal_items\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holds_metal_items\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

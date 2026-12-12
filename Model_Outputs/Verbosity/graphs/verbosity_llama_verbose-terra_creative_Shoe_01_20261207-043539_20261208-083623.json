@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_01_20261207-043539.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant pot",
+      "explanation": "An old shoe can be repurposed as an unconventional plant pot by filling it with soil and using it as a container for small plants. If the shoe does not already allow excess water to escape, add a few drainage holes to the bottom so that water can drain out rather than remaining around the roots. Once it has been prepared, fill the shoe with soil and plant small flowers, herbs, or succulents inside it.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Plant pot\"},\n    {\"id\": \"container\", \"concept\": \"Container\"},\n    {\"id\": \"soil\", \"concept\": \"Soil\"},\n    {\"id\": \"drainage_holes\", \"concept\": \"Drainage holes\"},\n    {\"id\": \"excess_water\", \"concept\": \"Excess water\"},\n    {\"id\": \"water_drainage\", \"concept\": \"Water drainage\"},\n    {\"id\": \"roots\", \"concept\": \"Roots\"},\n    {\"id\": \"small_plants\", \"concept\": \"Small plants\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"container\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"container\", \"target\": \"drainage_holes\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"drainage_holes\", \"target\": \"water_drainage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"water_drainage\", \"target\": \"excess_water\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"container\", \"target\": \"soil\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"soil\", \"target\": \"small_plants\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"small_plants\", \"target\": \"roots\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"excess_water\", \"target\": \"roots\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"container\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

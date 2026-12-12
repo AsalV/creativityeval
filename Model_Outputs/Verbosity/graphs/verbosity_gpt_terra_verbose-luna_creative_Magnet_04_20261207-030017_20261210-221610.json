@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_04_20261207-030017.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Sewing needle collector",
+      "explanation": "Move a magnet slowly and carefully over the sewing area to attract and collect loose steel sewing needles and pins. This provides a quicker and more convenient way to gather scattered sharp objects during cleanup, while reducing the chance that someone might accidentally step on a needle or pin left behind.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"sewing needle collection\"},{\"id\":\"p1\",\"concept\":\"magnetic attraction\"},{\"id\":\"a1\",\"concept\":\"movement over the sewing area\"},{\"id\":\"a2\",\"concept\":\"attraction of steel needles and pins\"},{\"id\":\"s1\",\"concept\":\"collection of loose needles and pins\"},{\"id\":\"s2\",\"concept\":\"fewer sharp objects left on the floor\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

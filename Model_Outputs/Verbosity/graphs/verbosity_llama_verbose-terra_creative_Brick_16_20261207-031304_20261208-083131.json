@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_16_20261207-031304.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paperweight",
+      "explanation": "A brick can be placed directly on top of loose papers, tablecloths, or other lightweight materials, particularly when they are being used outdoors. Its weight helps hold these items in place so that wind does not lift, shift, or blow them away.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"being placed\", \"concept\": \"Being placed on top\"},\n    {\"id\": \"holding in place\", \"concept\": \"Holding in place\"},\n    {\"id\": \"use\", \"concept\": \"Paperweight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"holding in place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"being placed\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"being placed\", \"target\": \"holding in place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding in place\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

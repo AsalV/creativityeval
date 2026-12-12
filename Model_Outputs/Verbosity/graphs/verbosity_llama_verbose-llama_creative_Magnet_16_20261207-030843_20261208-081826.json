@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Magnet_16_20261207-030843.json",
+  "object": "Magnet",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic board-game pieces",
+      "explanation": "By affixing diminutive magnets to the underside of game tokens, one can create a ingenious system wherein these tokens, now imbued with magnetic properties, can be utilized in conjunction with a specially designed board featuring a metallic backing, thereby allowing the tokens to remain steadfastly in place, even when subjected to the rigors of transportation or when situated upon a playing surface that is not perfectly level, thus ensuring a stable and uninterrupted gaming experience.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic board-game pieces\"},\n    {\"id\": \"magnetic_property\", \"concept\": \"Magnetic property\"},\n    {\"id\": \"metallic_backing\", \"concept\": \"Metallic backing\"},\n    {\"id\": \"magnetic_attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"token_stability\", \"concept\": \"Token stability\"},\n    {\"id\": \"affixed_magnets\", \"concept\": \"Magnets affixed to tokens\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"affixed_magnets\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"affixed_magnets\", \"target\": \"magnetic_property\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetic_property\", \"target\": \"magnetic_attraction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"metallic_backing\", \"target\": \"magnetic_attraction\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"magnetic_attraction\", \"target\": \"token_stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"token_stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

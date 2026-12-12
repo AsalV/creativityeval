@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "gpt_luna_creative_Shoe_01_20261118-210759.json",
+  "object": "Shoe",
+  "generator_model": "gpt_luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant pot",
+      "explanation": "Fill an old shoe with soil, add drainage holes if needed, and plant small flowers, herbs, or succulents inside it.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Plant pot\"},\n    {\"id\": \"container\", \"concept\": \"Container property\"},\n    {\"id\": \"soil\", \"concept\": \"Soil inside\"},\n    {\"id\": \"drainage_hole\", \"concept\": \"Drainage hole\"},\n    {\"id\": \"plant\", \"concept\": \"Plant inside\"},\n    {\"id\": \"modification\", \"concept\": \"Adding drainage holes\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"container\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"container\", \"target\": \"soil\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soil\", \"target\": \"plant\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"modification\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"modification\", \"target\": \"drainage_hole\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"drainage_hole\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"plant\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop",
+      "explanation": "Place a sturdy shoe behind a door to keep it open or prevent it from swinging shut.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop\"},\n    {\"id\": \"sturdiness\", \"concept\": \"Sturdiness\"},\n    {\"id\": \"placement_behind_door\", \"concept\": \"Placement behind door\"},\n    {\"id\": \"door_remaining_open\", \"concept\": \"Door remaining open\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sturdiness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sturdiness\", \"target\": \"placement_behind_door\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement_behind_door\", \"target\": \"door_remaining_open\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"door_remaining_open\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bird feeder",
+      "explanation": "Attach a shoe securely to a tree or post, fill it with birdseed, and let its cavity hold the food.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Bird feeder\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to tree or post\"},\n    {\"id\": \"cavity\", \"concept\": \"Cavity\"},\n    {\"id\": \"holding seed\", \"concept\": \"Holding birdseed\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attachment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attachment\", \"target\": \"holding seed\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"cavity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cavity\", \"target\": \"holding seed\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding seed\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden kneeling pad",
+      "explanation": "Use the padded sole or upper section as a small cushion under your knees while gardening or doing low-level repairs.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Garden kneeling pad\"},\n    {\"id\": \"padded_section\", \"concept\": \"Padded section\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"knee_relief\", \"concept\": \"Knee relief\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"padded_section\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"padded_section\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"knee_relief\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"knee_relief\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cable organizer",
+      "explanation": "Thread chargers, extension cords, or other cables through the shoe and tie them together to keep them contained and untangled.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"has_holes\", \"concept\": \"has holes\"},\n    {\"id\": \"threading\", \"concept\": \"threading cables\"},\n    {\"id\": \"tying\", \"concept\": \"tying together\"},\n    {\"id\": \"containment\", \"concept\": \"cables contained\"},\n    {\"id\": \"use\", \"concept\": \"Cable organizer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"has_holes\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"has_holes\", \"target\": \"threading\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"threading\", \"target\": \"tying\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tying\", \"target\": \"containment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"containment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Improvised phone stand",
+      "explanation": "Lean a phone against the heel or place it inside the opening at an angle to create a hands-free viewing stand.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"phone stand\"},\n    {\"id\": \"heel\", \"concept\": \"heel\"},\n    {\"id\": \"opening\", \"concept\": \"opening\"},\n    {\"id\": \"angle\", \"concept\": \"angle\"},\n    {\"id\": \"lean\", \"concept\": \"leaning\"},\n    {\"id\": \"place\", \"concept\": \"placing\"},\n    {\"id\": \"hands-free\", \"concept\": \"hands-free viewing\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heel\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"opening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heel\", \"target\": \"lean\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"opening\", \"target\": \"place\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"lean\", \"target\": \"angle\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"place\", \"target\": \"angle\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"angle\", \"target\": \"hands-free\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hands-free\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Weighted bookend",
+      "explanation": "Fill the shoe with sand, pebbles, or other heavy material, then place it beside books to keep them upright.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Weighted bookend\"},\n    {\"id\": \"filled_with_heavy_material\", \"concept\": \"Filled with heavy material\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"placed_beside_books\", \"concept\": \"Placed beside books\"},\n    {\"id\": \"keeping_books_upright\", \"concept\": \"Keeping books upright\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"filled_with_heavy_material\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"filled_with_heavy_material\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"placed_beside_books\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placed_beside_books\", \"target\": \"keeping_books_upright\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"keeping_books_upright\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency rain cover",
+      "explanation": "Slip a clean plastic bag over the shoe and secure it around the ankle to create a temporary waterproof cover for footwear.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Emergency rain cover\"},\n    {\"id\": \"plastic_bag\", \"concept\": \"Plastic bag\"},\n    {\"id\": \"slip_action\", \"concept\": \"Slipping over\"},\n    {\"id\": \"cover_state\", \"concept\": \"Covering\"},\n    {\"id\": \"securing_action\", \"concept\": \"Securing around ankle\"},\n    {\"id\": \"waterproof_state\", \"concept\": \"Waterproofing\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"slip_action\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"plastic_bag\", \"target\": \"slip_action\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"slip_action\", \"target\": \"cover_state\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cover_state\", \"target\": \"securing_action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"securing_action\", \"target\": \"waterproof_state\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"waterproof_state\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wall-mounted storage pocket",
+      "explanation": "Hang a shoe by its heel or laces on a wall or pegboard and use its interior to store small tools, gloves, or accessories.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"has_heel\", \"concept\": \"has heel\"},\n    {\"id\": \"has_laces\", \"concept\": \"has laces\"},\n    {\"id\": \"has_interior\", \"concept\": \"has interior\"},\n    {\"id\": \"hanging\", \"concept\": \"hanging\"},\n    {\"id\": \"storage\", \"concept\": \"storage\"},\n    {\"id\": \"use\", \"concept\": \"wall-mounted storage pocket\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"has_heel\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"has_laces\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"has_interior\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"has_heel\", \"target\": \"hanging\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"has_laces\", \"target\": \"hanging\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hanging\", \"target\": \"storage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"has_interior\", \"target\": \"storage\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"storage\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Percussion instrument",
+      "explanation": "Tap the sole, heel, and sides with your hands or sticks to produce different rhythms and tones.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Percussion instrument\"},\n    {\"id\": \"sole\", \"concept\": \"Sole\"},\n    {\"id\": \"heel\", \"concept\": \"Heel\"},\n    {\"id\": \"sides\", \"concept\": \"Sides\"},\n    {\"id\": \"tapping\", \"concept\": \"Tapping\"},\n    {\"id\": \"rhythms\", \"concept\": \"Rhythms\"},\n    {\"id\": \"tones\", \"concept\": \"Tones\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"heel\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"sides\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sole\", \"target\": \"tapping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"heel\", \"target\": \"tapping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sides\", \"target\": \"tapping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"tapping\", \"target\": \"rhythms\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tapping\", \"target\": \"tones\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rhythms\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"tones\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

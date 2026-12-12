@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_35_20261207-043716.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Photo Display",
+      "explanation": "A shoe can be creatively repurposed into an unusual photo display by attaching photographs to either the inside or outside surfaces of the shoe with glue. The photos can be arranged across the shoe’s exterior or placed within its interior, turning the shoe itself into a distinctive frame-like decorative object. Once the photographs have been securely attached, the shoe can be hung on a wall, where it serves as an eye-catching and unconventional piece of wall décor that displays personal images in a unique way.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Photo Display\"},{\"id\":\"surfaces\",\"concept\":\"Interior and exterior surfaces\"},{\"id\":\"glue\",\"concept\":\"Glue\"},{\"id\":\"photograph_attachment\",\"concept\":\"Attaching photographs to shoe surfaces\"},{\"id\":\"attached_photographs\",\"concept\":\"Photographs securely attached to shoe surfaces\"},{\"id\":\"photograph_arrangement\",\"concept\":\"Arranging photographs across shoe surfaces\"},{\"id\":\"arranged_photographs\",\"concept\":\"Photographs arranged on or inside shoe\"},{\"id\":\"wall_hanging\",\"concept\":\"Hanging shoe on wall\"},{\"id\":\"shoe_on_wall\",\"concept\":\"Shoe hung on wall\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"surfaces\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"surfaces\",\"target\":\"photograph_attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"glue\",\"target\":\"photograph_attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"photograph_attachment\",\"target\":\"attached_photographs\",\"relation\":\"RESULTS_IN\"},{\"source\":\"attached_photographs\",\"target\":\"photograph_arrangement\",\"relation\":\"AFFORDS\"},{\"source\":\"photograph_arrangement\",\"target\":\"arranged_photographs\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arranged_photographs\",\"target\":\"wall_hanging\",\"relation\":\"AFFORDS\"},{\"source\":\"wall_hanging\",\"target\":\"shoe_on_wall\",\"relation\":\"RESULTS_IN\"},{\"source\":\"shoe_on_wall\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

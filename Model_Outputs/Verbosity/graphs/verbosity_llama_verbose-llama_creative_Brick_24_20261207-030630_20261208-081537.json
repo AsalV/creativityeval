@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_24_20261207-030630.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden border",
+      "explanation": "By judiciously situating bricks in a partially submerged configuration along the periphery of a cultivated flower bed or pedestrian pathway, one can effectively establish a robust and long-lasting demarcation that serves to retain the surrounding soil and mulch within the designated area, thereby maintaining a tidy and well-defined spatial arrangement.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"partially_submerged_configuration\", \"concept\": \"partially submerged configuration\"},\n    {\"id\": \"periphery_placement\", \"concept\": \"periphery placement\"},\n    {\"id\": \"robust_demarcation\", \"concept\": \"robust demarcation\"},\n    {\"id\": \"soil_retention\", \"concept\": \"soil retention\"},\n    {\"id\": \"tidy_spatial_arrangement\", \"concept\": \"tidy spatial arrangement\"},\n    {\"id\": \"use\", \"concept\": \"Garden border\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"partially_submerged_configuration\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"partially_submerged_configuration\", \"target\": \"periphery_placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"periphery_placement\", \"target\": \"robust_demarcation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"robust_demarcation\", \"target\": \"soil_retention\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soil_retention\", \"target\": \"tidy_spatial_arrangement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"tidy_spatial_arrangement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

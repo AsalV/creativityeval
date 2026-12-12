@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_13_20261207-043502.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Reading support",
+      "explanation": "Place the pillow behind your back or tuck it beneath your arms to provide additional cushioning and support while you read. Whether you are sitting up in bed or reading while seated on the floor, the pillow can help create a more comfortable position by supporting the areas that might otherwise become tired or strained during a longer reading session.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Reading support\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"comfortable_position\", \"concept\": \"Comfortable position\"},\n    {\"id\": \"back_support\", \"concept\": \"Back support\"},\n    {\"id\": \"arm_support\", \"concept\": \"Arm support\"},\n    {\"id\": \"tired_areas\", \"concept\": \"Tired areas\"},\n    {\"id\": \"strain_reduction\", \"concept\": \"Strain reduction\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"back_support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"arm_support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"back_support\", \"target\": \"cushioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"arm_support\", \"target\": \"cushioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cushioning\", \"target\": \"support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"comfortable_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfortable_position\", \"target\": \"strain_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"strain_reduction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

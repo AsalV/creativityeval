@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_13_20261207-025857.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bottle or jar stopper",
+      "explanation": "For short-term storage, melted candle wax can be used to help seal a bottle or jar. First, place a cork or cap securely over the opening. Then drip the melted wax around the outside edge where the cork or cap meets the container, allowing the wax to build up into a continuous coating. Once it cools and hardens, this layer forms a simple moisture-resistant seal around the closure, helping protect the contents during temporary storage.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Melted wax\"},\n    {\"id\": \"cork_or_cap\", \"concept\": \"Cork or cap\"},\n    {\"id\": \"container\", \"concept\": \"Container\"},\n    {\"id\": \"seal\", \"concept\": \"Moisture-resistant seal\"},\n    {\"id\": \"contents\", \"concept\": \"Contents\"},\n    {\"id\": \"use\", \"concept\": \"Bottle or jar stopper\"},\n    {\"id\": \"dripping\", \"concept\": \"Dripping wax\"},\n    {\"id\": \"hardening\", \"concept\": \"Hardening wax\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax\", \"target\": \"dripping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"dripping\", \"target\": \"hardening\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cork_or_cap\", \"target\": \"seal\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"hardening\", \"target\": \"seal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"seal\", \"target\": \"contents\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"cork_or_cap\", \"target\": \"container\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"container\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

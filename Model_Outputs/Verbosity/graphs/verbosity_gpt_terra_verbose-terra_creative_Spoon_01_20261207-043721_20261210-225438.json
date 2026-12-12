@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_01_20261207-043721.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant label",
+      "explanation": "Write the name of the plant clearly along the handle of the spoon, using the handle as the visible label portion. Then press the rounded bowl end of the spoon down into the soil beside the plant. With the bowl anchored in the ground and the handle remaining above the surface, the spoon serves as a sturdy, durable marker that identifies the plant in the garden.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Plant label\"},{\"id\":\"handle\",\"concept\":\"handle\"},{\"id\":\"bowl\",\"concept\":\"rounded bowl end\"},{\"id\":\"writing\",\"concept\":\"writing the plant name\"},{\"id\":\"name_on_handle\",\"concept\":\"plant name on the handle\"},{\"id\":\"pressing\",\"concept\":\"pressing the bowl into soil\"},{\"id\":\"anchored_bowl\",\"concept\":\"bowl anchored in soil\"},{\"id\":\"raised_handle\",\"concept\":\"handle above the soil surface\"},{\"id\":\"visible_handle\",\"concept\":\"visible handle\"},{\"id\":\"bend_resistance\",\"concept\":\"resistance to bending\"},{\"id\":\"wear_resistance\",\"concept\":\"resistance to wear\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"bend_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"wear_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"writing\",\"relation\":\"AFFORDS\"},{\"source\":\"writing\",\"target\":\"name_on_handle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bowl\",\"target\":\"pressing\",\"relation\":\"AFFORDS\"},{\"source\":\"pressing\",\"target\":\"anchored_bowl\",\"relation\":\"RESULTS_IN\"},{\"source\":\"anchored_bowl\",\"target\":\"raised_handle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised_handle\",\"target\":\"visible_handle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"name_on_handle\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"visible_handle\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"bend_resistance\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"wear_resistance\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

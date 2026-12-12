@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_06_20261207-031430.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Temporary furniture scratch filler",
+      "explanation": "For a shallow scratch on finished wood furniture, a candle with wax that closely matches the color of the surrounding wood can be used as a temporary way to reduce the scratch’s visibility. Gently rub the colored candle wax over and into the scratched area so that the wax fills the shallow mark. Once enough wax has been worked into the scratch, lightly buff the area with a soft cloth. This gentle buffing helps smooth the wax and blend it with the finished surface, making the scratch appear less noticeable.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Temporary furniture scratch filler\"},\n    {\"id\": \"wax_color\", \"concept\": \"Wax color\"},\n    {\"id\": \"rubbing_wax\", \"concept\": \"Rubbing wax into scratch\"},\n    {\"id\": \"wax_filling_scratch\", \"concept\": \"Wax filling scratch\"},\n    {\"id\": \"buffing_wax\", \"concept\": \"Buffing wax with cloth\"},\n    {\"id\": \"smoothed_wax\", \"concept\": \"Smoothed wax surface\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax_color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax_color\", \"target\": \"rubbing_wax\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rubbing_wax\", \"target\": \"wax_filling_scratch\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_filling_scratch\", \"target\": \"buffing_wax\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"buffing_wax\", \"target\": \"smoothed_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smoothed_wax\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

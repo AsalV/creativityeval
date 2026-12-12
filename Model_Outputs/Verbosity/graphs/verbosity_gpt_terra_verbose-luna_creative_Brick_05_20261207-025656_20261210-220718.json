@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_05_20261207-025656.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Outdoor cooking weight",
+      "explanation": "A clean brick can be repurposed as a simple outdoor cooking weight by wrapping it securely in foil or placing it inside a heat-safe container. Once prepared in this way, it can be set on top of sandwiches to press them while they cook, used to flatten other food, or placed on a grill cover to help weigh it down.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Outdoor cooking weight\"},{\"id\":\"foil_wrap\",\"concept\":\"wrapping in foil\"},{\"id\":\"foil_enclosure\",\"concept\":\"foil enclosure\"},{\"id\":\"container_place\",\"concept\":\"placement inside a container\"},{\"id\":\"container_enclosure\",\"concept\":\"container enclosure\"},{\"id\":\"sandwich_placement\",\"concept\":\"placement on sandwiches\"},{\"id\":\"sandwich_pressing\",\"concept\":\"sandwich compression\"},{\"id\":\"food_flattening\",\"concept\":\"food flattening\"},{\"id\":\"cover_placement\",\"concept\":\"placement on a grill cover\"},{\"id\":\"cover_loading\",\"concept\":\"downward loading of a grill cover\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"foil_wrap\",\"relation\":\"AFFORDS\"},{\"source\":\"foil_wrap\",\"target\":\"foil_enclosure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"container_place\",\"relation\":\"AFFORDS\"},{\"source\":\"container_place\",\"target\":\"container_enclosure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"foil_enclosure\",\"target\":\"sandwich_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"container_enclosure\",\"target\":\"sandwich_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"sandwich_placement\",\"target\":\"sandwich_pressing\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sandwich_pressing\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"foil_enclosure\",\"target\":\"food_flattening\",\"relation\":\"AFFORDS\"},{\"source\":\"container_enclosure\",\"target\":\"food_flattening\",\"relation\":\"AFFORDS\"},{\"source\":\"food_flattening\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"foil_enclosure\",\"target\":\"cover_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"container_enclosure\",\"target\":\"cover_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"cover_placement\",\"target\":\"cover_loading\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cover_loading\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_02_20261207-031419.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency zipper lubricant",
+      "explanation": "If a zipper is difficult to move or repeatedly catches along its teeth, a small amount of cooled, clean candle wax can be used as an emergency lubricant. Gently rub the wax over the zipper teeth, concentrating on the section where the zipper seems to stick most often. The wax leaves a light coating on the teeth, reducing the friction that can make the zipper hard to pull. Once applied, the zipper may slide more smoothly and with less resistance.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Emergency zipper lubricant\"},\n    {\"id\": \"wax\", \"concept\": \"Candle wax\"},\n    {\"id\": \"coating\", \"concept\": \"Light coating on teeth\"},\n    {\"id\": \"friction_reduction\", \"concept\": \"Reduced friction\"},\n    {\"id\": \"smooth_movement\", \"concept\": \"Zipper slides smoothly\"},\n    {\"id\": \"rubbing\", \"concept\": \"Rubbing wax over zipper teeth\"},\n    {\"id\": \"application\", \"concept\": \"Wax applied to zipper teeth\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"application\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"application\", \"target\": \"coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rubbing\", \"target\": \"application\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"coating\", \"target\": \"friction_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"friction_reduction\", \"target\": \"smooth_movement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smooth_movement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_23_20261207-030628.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Kitchen Fermentation Weight",
+      "explanation": "To facilitate the fermentation process in a kitchen setting, one may employ a brick, suitably prepared, as a weight to maintain the submersion of vegetables beneath the brine in a fermentation crock. The procedure involves positioning a plate over the contents of the crock, thereby creating a barrier between the vegetables and the weight, and then placing upon this plate a brick that has been thoroughly cleaned and sealed, thus providing the necessary downward pressure to keep the vegetables fully immersed in the brine, a crucial condition for successful fermentation to occur.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Kitchen Fermentation Weight\"},\n    {\"id\": \"cleaned\", \"concept\": \"Cleaned State\"},\n    {\"id\": \"sealed\", \"concept\": \"Sealed State\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"downward_pressure\", \"concept\": \"Downward Pressure\"},\n    {\"id\": \"submersion\", \"concept\": \"Submersion\"},\n    {\"id\": \"plate\", \"concept\": \"Plate\"},\n    {\"id\": \"barrier\", \"concept\": \"Barrier\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cleaned\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"sealed\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"cleaned\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sealed\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"downward_pressure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"plate\", \"target\": \"barrier\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"downward_pressure\", \"target\": \"submersion\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"barrier\", \"target\": \"submersion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"submersion\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

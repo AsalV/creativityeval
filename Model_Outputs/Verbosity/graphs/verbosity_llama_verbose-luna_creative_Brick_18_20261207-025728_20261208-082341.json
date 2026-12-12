@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Brick_18_20261207-025728.json",
+  "object": "Brick",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Outdoor cooking support",
+      "explanation": "Arrange suitable, heat-resistant bricks in a stable configuration so that they can support a grill grate or cooking pan above a small, controlled fire. The bricks should be positioned securely and evenly, with the grate or pan resting firmly on top rather than balancing precariously. Use only bricks that are appropriate for exposure to heat, and follow proper safety precautions while setting up and using the cooking support.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Outdoor cooking support\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"Heat resistance\"},\n    {\"id\": \"stable_configuration\", \"concept\": \"Stable configuration\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"grill_grate_or_cooking_pan\", \"concept\": \"Grate or pan\"},\n    {\"id\": \"controlled_fire\", \"concept\": \"Controlled fire\"},\n    {\"id\": \"secure_positioning\", \"concept\": \"Secure positioning\"},\n    {\"id\": \"even_positioning\", \"concept\": \"Even positioning\"},\n    {\"id\": \"firm_resting\", \"concept\": \"Firm resting\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heat_resistance\", \"target\": \"stable_configuration\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stable_configuration\", \"target\": \"support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"grill_grate_or_cooking_pan\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"grill_grate_or_cooking_pan\", \"target\": \"firm_resting\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"firm_resting\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"controlled_fire\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"secure_positioning\", \"target\": \"stable_configuration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"even_positioning\", \"target\": \"stable_configuration\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

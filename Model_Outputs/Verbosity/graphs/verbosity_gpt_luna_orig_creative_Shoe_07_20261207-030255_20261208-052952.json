@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Shoe_07_20261207-030255.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Weighted bookend",
+      "explanation": "Fill the shoe with sand, pebbles, or other heavy material, then place it beside books to keep them upright.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"material\",\"concept\":\"sand, pebbles, or other heavy material\"},{\"id\":\"fill\",\"concept\":\"filling the shoe with heavy material\"},{\"id\":\"weight\",\"concept\":\"increased weight\"},{\"id\":\"placement\",\"concept\":\"placing the shoe beside books\"},{\"id\":\"support\",\"concept\":\"keeping books upright\"},{\"id\":\"use\",\"concept\":\"Weighted bookend\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"material\",\"target\":\"fill\",\"relation\":\"MODIFIES\"},{\"source\":\"fill\",\"target\":\"weight\",\"relation\":\"RESULTS_IN\"},{\"source\":\"weight\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

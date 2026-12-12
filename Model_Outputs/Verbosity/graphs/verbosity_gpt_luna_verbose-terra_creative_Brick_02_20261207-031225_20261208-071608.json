@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_02_20261207-031225.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookend",
+      "explanation": "Place a brick at the end of a row of books, either standing upright or resting on one of its sides. The brick acts as a firm support that helps hold the books in place, preventing them from leaning too far or tipping over at the end of the row.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"serve as a bookend\"},{\"id\":\"n1\",\"concept\":\"rigidity\"},{\"id\":\"n2\",\"concept\":\"placement at the end of a row of books\"},{\"id\":\"n3\",\"concept\":\"upright orientation\"},{\"id\":\"n4\",\"concept\":\"side-resting orientation\"},{\"id\":\"n5\",\"concept\":\"supporting books\"},{\"id\":\"n6\",\"concept\":\"books held in place\"},{\"id\":\"n7\",\"concept\":\"preventing books from leaning or tipping\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n7\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

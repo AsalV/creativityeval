@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_06_20261207-031015.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Improvised phone stand",
+      "explanation": "By positioning a shoe in a strategic manner, an individual can effectively create a makeshift stand for their phone, thereby facilitating a hands-free viewing experience. To achieve this, one can either carefully lean their phone against the heel of the shoe, allowing it to rest at a stable angle, or alternatively, insert the phone into the shoe's opening, adjusting its position to attain the desired viewing orientation. In both instances, the shoe serves as a sturdy prop, holding the phone in place and enabling the user to peruse its screen without the need for manual support.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Improvised phone stand\"},{\"id\":\"heel\",\"concept\":\"heel\"},{\"id\":\"opening\",\"concept\":\"shoe opening\"},{\"id\":\"rigidity\",\"concept\":\"structural rigidity\"},{\"id\":\"leaning\",\"concept\":\"phone leaning against heel\"},{\"id\":\"inserting\",\"concept\":\"phone insertion into shoe opening\"},{\"id\":\"angle\",\"concept\":\"phone viewing angle\"},{\"id\":\"holding\",\"concept\":\"phone held in place\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"opening\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"rigidity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heel\",\"target\":\"leaning\",\"relation\":\"AFFORDS\"},{\"source\":\"opening\",\"target\":\"inserting\",\"relation\":\"AFFORDS\"},{\"source\":\"leaning\",\"target\":\"angle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"inserting\",\"target\":\"angle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"rigidity\",\"target\":\"holding\",\"relation\":\"AFFORDS\"},{\"source\":\"angle\",\"target\":\"holding\",\"relation\":\"RESULTS_IN\"},{\"source\":\"holding\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

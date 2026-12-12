@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_12_20261207-043500.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Moving fragile objects",
+      "explanation": "When moving fragile or delicate objects, a pillow can be used as a source of soft padding to help protect them from impacts and pressure. Small breakable items can be wrapped in or cushioned with the pillow material, while larger or multiple fragile objects can be placed in a box with pillows positioned around them. The pillows fill empty space inside the box and create a padded barrier between the items and the sides of the container, helping reduce movement during transport and lowering the risk of damage.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Moving fragile objects\"},{\"id\":\"soft_padding\",\"concept\":\"soft padding\"},{\"id\":\"wrapping\",\"concept\":\"wrapping small fragile objects in pillow material\"},{\"id\":\"cushioning\",\"concept\":\"cushioning fragile objects\"},{\"id\":\"reduced_impacts\",\"concept\":\"reduced impacts on fragile objects\"},{\"id\":\"reduced_pressure\",\"concept\":\"reduced pressure on fragile objects\"},{\"id\":\"positioning\",\"concept\":\"positioning pillows around objects inside a box\"},{\"id\":\"filled_space\",\"concept\":\"filled empty space inside a box\"},{\"id\":\"padded_barrier\",\"concept\":\"padded barrier between objects and container sides\"},{\"id\":\"reduced_movement\",\"concept\":\"reduced movement of objects during transport\"},{\"id\":\"reduced_damage\",\"concept\":\"reduced damage to fragile objects\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"soft_padding\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"soft_padding\",\"target\":\"wrapping\",\"relation\":\"AFFORDS\"},{\"source\":\"soft_padding\",\"target\":\"cushioning\",\"relation\":\"AFFORDS\"},{\"source\":\"wrapping\",\"target\":\"reduced_impacts\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cushioning\",\"target\":\"reduced_pressure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"positioning\",\"relation\":\"AFFORDS\"},{\"source\":\"positioning\",\"target\":\"filled_space\",\"relation\":\"RESULTS_IN\"},{\"source\":\"positioning\",\"target\":\"padded_barrier\",\"relation\":\"RESULTS_IN\"},{\"source\":\"filled_space\",\"target\":\"reduced_movement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"padded_barrier\",\"target\":\"reduced_impacts\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_impacts\",\"target\":\"reduced_damage\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_pressure\",\"target\":\"reduced_damage\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_movement\",\"target\":\"reduced_damage\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_damage\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

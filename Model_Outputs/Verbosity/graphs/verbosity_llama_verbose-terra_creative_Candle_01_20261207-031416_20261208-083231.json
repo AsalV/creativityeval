@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_01_20261207-031416.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wax seal maker",
+      "explanation": "Melt a small amount of wax from the candle and allow it to drip onto the area you want to decorate, such as the flap of an envelope, a gift tag, or part of a craft project. While the wax is still warm and soft, gently press a textured object or a sealing stamp into it. Once the wax cools and firms up, the impression from the stamp or textured surface will remain, creating a decorative wax seal.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax_melting\", \"concept\": \"Wax melting\"},\n    {\"id\": \"molten_wax\", \"concept\": \"Molten wax\"},\n    {\"id\": \"dripping\", \"concept\": \"Dripping\"},\n    {\"id\": \"wax_on_surface\", \"concept\": \"Wax on surface\"},\n    {\"id\": \"pressing\", \"concept\": \"Pressing\"},\n    {\"id\": \"impression_in_wax\", \"concept\": \"Impression in wax\"},\n    {\"id\": \"wax_cooling\", \"concept\": \"Wax cooling\"},\n    {\"id\": \"firm_wax\", \"concept\": \"Firm wax\"},\n    {\"id\": \"wax_seal\", \"concept\": \"Wax seal\"},\n    {\"id\": \"use\", \"concept\": \"Wax seal maker\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax_melting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_melting\", \"target\": \"molten_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"molten_wax\", \"target\": \"dripping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"dripping\", \"target\": \"wax_on_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_on_surface\", \"target\": \"pressing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pressing\", \"target\": \"impression_in_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_on_surface\", \"target\": \"wax_cooling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wax_cooling\", \"target\": \"firm_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"firm_wax\", \"target\": \"wax_seal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_seal\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

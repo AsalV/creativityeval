@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_10_20261207-043604.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Percussion instrument",
+      "explanation": "A shoe can be used as a simple percussion instrument by striking different parts of it with your hands or with sticks. Tapping the sole, heel, and sides can create distinct sounds and tones, allowing you to vary the rhythm and texture of the percussion. By alternating between these areas and changing the timing of the taps, you can produce a range of rhythmic patterns.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Percussion instrument\"},\n    {\"id\": \"sole\", \"concept\": \"Sole\"},\n    {\"id\": \"heel\", \"concept\": \"Heel\"},\n    {\"id\": \"sides\", \"concept\": \"Sides\"},\n    {\"id\": \"distinct sounds\", \"concept\": \"Distinct sounds\"},\n    {\"id\": \"tapping\", \"concept\": \"Tapping\"},\n    {\"id\": \"rhythmic patterns\", \"concept\": \"Rhythmic patterns\"},\n    {\"id\": \"alternating\", \"concept\": \"Alternating\"},\n    {\"id\": \"changing timing\", \"concept\": \"Changing timing\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"heel\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"sides\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sole\", \"target\": \"tapping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"heel\", \"target\": \"tapping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sides\", \"target\": \"tapping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"tapping\", \"target\": \"distinct sounds\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"distinct sounds\", \"target\": \"rhythmic patterns\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"alternating\", \"target\": \"rhythmic patterns\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"changing timing\", \"target\": \"rhythmic patterns\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rhythmic patterns\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_35_20261207-031356.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pathway marker",
+      "explanation": "Bricks can be placed along the edges of a garden path, walkway, or route through a yard to serve as clear visual markers. By arranging them in a line or other visible pattern, they help define where the path begins, ends, or continues, making it easier to see and follow. Because bricks are sturdy and durable, they can remain in place outdoors and continue to provide a noticeable guide for people moving through the garden or yard.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Pathway marker\"},\n    {\"id\": \"sturdiness\", \"concept\": \"sturdy\"},\n    {\"id\": \"durability\", \"concept\": \"durable\"},\n    {\"id\": \"placement\", \"concept\": \"placed along the edges\"},\n    {\"id\": \"arrangement\", \"concept\": \"arranged in a line or pattern\"},\n    {\"id\": \"visibility\", \"concept\": \"visible\"},\n    {\"id\": \"guidance\", \"concept\": \"provide a noticeable guide\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sturdiness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"durability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sturdiness\", \"target\": \"placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"durability\", \"target\": \"placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement\", \"target\": \"arrangement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"arrangement\", \"target\": \"visibility\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"visibility\", \"target\": \"guidance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"guidance\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

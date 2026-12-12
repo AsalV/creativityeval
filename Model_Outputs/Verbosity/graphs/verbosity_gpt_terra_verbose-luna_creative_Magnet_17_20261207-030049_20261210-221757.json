@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_17_20261207-030049.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY compass",
+      "explanation": "To make a simple compass, use a small magnet to stroke a sewing needle repeatedly in one direction. Keep the strokes consistent rather than rubbing the magnet back and forth, and repeat the motion several times so the needle becomes magnetized. Once this is done, place the needle on a small piece of foam or cork and gently set it on the surface of a container of water, allowing it to float freely. With as little interference as possible, the magnetized needle will turn until it aligns itself with Earth’s magnetic field. After it settles, it will point approximately along the north–south direction, allowing it to serve as a basic homemade compass.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"DIY compass\"},{\"id\":\"small\",\"concept\":\"small size\"},{\"id\":\"stroke\",\"concept\":\"stroking a sewing needle in one direction\"},{\"id\":\"repeat\",\"concept\":\"repeated strokes\"},{\"id\":\"magnetized\",\"concept\":\"needle magnetization\"},{\"id\":\"place\",\"concept\":\"placing the needle on foam or cork\"},{\"id\":\"set_water\",\"concept\":\"setting the foam-supported needle on water\"},{\"id\":\"float\",\"concept\":\"free flotation\"},{\"id\":\"low_interference\",\"concept\":\"minimal interference\"},{\"id\":\"turn\",\"concept\":\"needle rotation\"},{\"id\":\"align\",\"concept\":\"alignment with Earth's magnetic field\"},{\"id\":\"north_south\",\"concept\":\"north-south pointing\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"small\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"stroke\",\"relation\":\"AFFORDS\"},{\"source\":\"stroke\",\"target\":\"repeat\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"stroke\",\"target\":\"magnetized\",\"relation\":\"RESULTS_IN\"},{\"source\":\"place\",\"target\":\"set_water\",\"relation\":\"AFFORDS\"},{\"source\":\"set_water\",\"target\":\"float\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnetized\",\"target\":\"turn\",\"relation\":\"AFFORDS\"},{\"source\":\"float\",\"target\":\"turn\",\"relation\":\"AFFORDS\"},{\"source\":\"low_interference\",\"target\":\"turn\",\"relation\":\"AFFORDS\"},{\"source\":\"turn\",\"target\":\"align\",\"relation\":\"RESULTS_IN\"},{\"source\":\"align\",\"target\":\"north_south\",\"relation\":\"RESULTS_IN\"},{\"source\":\"north_south\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

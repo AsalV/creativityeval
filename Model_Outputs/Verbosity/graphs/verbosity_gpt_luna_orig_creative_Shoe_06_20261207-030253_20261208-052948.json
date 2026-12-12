@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Shoe_06_20261207-030253.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Improvised phone stand",
+      "explanation": "Lean a phone against the heel or place it inside the opening at an angle to create a hands-free viewing stand.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"hands-free viewing stand\"},{\"id\":\"heel\",\"concept\":\"heel\"},{\"id\":\"opening\",\"concept\":\"opening\"},{\"id\":\"lean_action\",\"concept\":\"lean phone against heel\"},{\"id\":\"place_action\",\"concept\":\"place phone inside opening\"},{\"id\":\"angled_support\",\"concept\":\"phone supported at an angle\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"opening\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heel\",\"target\":\"lean_action\",\"relation\":\"AFFORDS\"},{\"source\":\"opening\",\"target\":\"place_action\",\"relation\":\"AFFORDS\"},{\"source\":\"lean_action\",\"target\":\"angled_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"place_action\",\"target\":\"angled_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"angled_support\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

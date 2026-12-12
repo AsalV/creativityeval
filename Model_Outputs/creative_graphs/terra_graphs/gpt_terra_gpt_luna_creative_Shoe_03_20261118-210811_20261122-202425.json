@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_luna_creative_Shoe_03_20261118-210811.json",
+  "object": "Shoe",
+  "generator_model": "gpt_luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant pot",
+      "explanation": "Fill an old shoe with soil and use it as a quirky planter for small flowers, herbs, or succulents. Add drainage holes if needed.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Plant pot\"},{\"id\":\"cavity\",\"concept\":\"interior cavity\"},{\"id\":\"fill\",\"concept\":\"filling with soil\"},{\"id\":\"soil_state\",\"concept\":\"soil-filled interior\"},{\"id\":\"plant_holding\",\"concept\":\"holding small plants\"},{\"id\":\"hole_addition\",\"concept\":\"adding drainage holes\"},{\"id\":\"drainage_holes\",\"concept\":\"drainage holes\"},{\"id\":\"water_drainage\",\"concept\":\"water drainage\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"cavity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"cavity\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"soil_state\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soil_state\",\"target\":\"plant_holding\",\"relation\":\"AFFORDS\"},{\"source\":\"plant_holding\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"hole_addition\",\"relation\":\"AFFORDS\"},{\"source\":\"hole_addition\",\"target\":\"drainage_holes\",\"relation\":\"RESULTS_IN\"},{\"source\":\"drainage_holes\",\"target\":\"water_drainage\",\"relation\":\"AFFORDS\"},{\"source\":\"water_drainage\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop",
+      "explanation": "Place a sturdy shoe behind a door to keep it open or prevent it from slamming shut.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Doorstop\"},{\"id\":\"n1\",\"concept\":\"sturdy construction\"},{\"id\":\"n2\",\"concept\":\"placement behind a door\"},{\"id\":\"n3\",\"concept\":\"door movement\"},{\"id\":\"n4\",\"concept\":\"door held open\"},{\"id\":\"n5\",\"concept\":\"door prevented from slamming shut\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bird feeder",
+      "explanation": "Attach a clean, sturdy shoe to a tree or wall, fill it with birdseed, and let its shape provide a sheltered feeding spot.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"bird feeder\"},{\"id\":\"clean_surface\",\"concept\":\"clean surface\"},{\"id\":\"sturdy_structure\",\"concept\":\"sturdy structure\"},{\"id\":\"interior_shape\",\"concept\":\"interior shape\"},{\"id\":\"attachment\",\"concept\":\"attachment to a tree or wall\"},{\"id\":\"mounted_shoe\",\"concept\":\"mounted shoe\"},{\"id\":\"filling\",\"concept\":\"filling with birdseed\"},{\"id\":\"birdseed_containment\",\"concept\":\"birdseed containment\"},{\"id\":\"sheltered_spot\",\"concept\":\"sheltered feeding spot\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"sturdy_structure\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"interior_shape\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"sturdy_structure\",\"target\":\"attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"attachment\",\"target\":\"mounted_shoe\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mounted_shoe\",\"target\":\"filling\",\"relation\":\"AFFORDS\"},{\"source\":\"filling\",\"target\":\"birdseed_containment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"interior_shape\",\"target\":\"sheltered_spot\",\"relation\":\"AFFORDS\"},{\"source\":\"birdseed_containment\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"sheltered_spot\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wall-mounted organizer",
+      "explanation": "Secure shoes to a wall or pegboard and use them to hold tools, art supplies, scarves, or other small items.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Wall-mounted organizer\"},{\"id\":\"n1\",\"concept\":\"securing shoe to a wall or pegboard\"},{\"id\":\"n2\",\"concept\":\"shoe mounted to a wall or pegboard\"},{\"id\":\"n3\",\"concept\":\"holding tools, art supplies, scarves, or other small items\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden kneeling pad",
+      "explanation": "Cut away the upper portion and use the cushioned sole as a small pad for protecting your knees while gardening.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Garden kneeling pad\"},{\"id\":\"upper\",\"concept\":\"upper portion\"},{\"id\":\"cut\",\"concept\":\"cutting away\"},{\"id\":\"sole\",\"concept\":\"cushioned sole\"},{\"id\":\"pad\",\"concept\":\"small pad\"},{\"id\":\"knee_protection\",\"concept\":\"knee protection\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"upper\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"sole\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"upper\",\"target\":\"cut\",\"relation\":\"AFFORDS\"},{\"source\":\"cut\",\"target\":\"sole\",\"relation\":\"MODIFIES\"},{\"source\":\"sole\",\"target\":\"pad\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sole\",\"target\":\"knee_protection\",\"relation\":\"AFFORDS\"},{\"source\":\"pad\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"knee_protection\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency hammer",
+      "explanation": "A shoe with a firm heel can be used to tap stakes, loosen lightly stuck objects, or perform other gentle hammering tasks.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"emergency hammer\"},{\"id\":\"heel\",\"concept\":\"firm heel\"},{\"id\":\"tap_stakes\",\"concept\":\"tap stakes\"},{\"id\":\"loosen_objects\",\"concept\":\"loosen lightly stuck objects\"},{\"id\":\"gentle_hammering\",\"concept\":\"gentle hammering tasks\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heel\",\"target\":\"tap_stakes\",\"relation\":\"AFFORDS\"},{\"source\":\"heel\",\"target\":\"loosen_objects\",\"relation\":\"AFFORDS\"},{\"source\":\"heel\",\"target\":\"gentle_hammering\",\"relation\":\"AFFORDS\"},{\"source\":\"tap_stakes\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"loosen_objects\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"gentle_hammering\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cable holder",
+      "explanation": "Place coiled charging cables or extension cords inside a clean shoe to keep them contained and prevent tangling.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"cable holder\"},{\"id\":\"n1\",\"concept\":\"interior cavity\"},{\"id\":\"n2\",\"concept\":\"placing coiled charging cables or extension cords inside the shoe\"},{\"id\":\"n3\",\"concept\":\"cables contained\"},{\"id\":\"n4\",\"concept\":\"cables not tangling\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Rain gauge stand",
+      "explanation": "Use a heavy shoe as a stable base for holding a narrow container upright outdoors to collect and measure rainfall.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Rain gauge stand\"},{\"id\":\"heavy\",\"concept\":\"heavy mass\"},{\"id\":\"stable_base\",\"concept\":\"stable base\"},{\"id\":\"holding_upright\",\"concept\":\"holding a narrow container upright\"},{\"id\":\"rainfall_collection\",\"concept\":\"collecting rainfall\"},{\"id\":\"rainfall_measurement\",\"concept\":\"measuring rainfall\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heavy\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heavy\",\"target\":\"stable_base\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stable_base\",\"target\":\"holding_upright\",\"relation\":\"AFFORDS\"},{\"source\":\"holding_upright\",\"target\":\"rainfall_collection\",\"relation\":\"RESULTS_IN\"},{\"source\":\"rainfall_collection\",\"target\":\"rainfall_measurement\",\"relation\":\"AFFORDS\"},{\"source\":\"rainfall_measurement\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "Position a heavy shoe at the end of a row of books to keep them standing upright on a shelf.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Bookend\"},{\"id\":\"p1\",\"concept\":\"heavy mass\"},{\"id\":\"a1\",\"concept\":\"positioning at the end of a row of books\"},{\"id\":\"s1\",\"concept\":\"books standing upright on a shelf\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Costume or art sculpture",
+      "explanation": "Paint, decorate, stack, or reshape shoes to create a wearable costume element, display piece, or imaginative sculpture.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Costume or art sculpture\"},{\"id\":\"paint\",\"concept\":\"painting shoes\"},{\"id\":\"decorate\",\"concept\":\"decorating shoes\"},{\"id\":\"stack\",\"concept\":\"stacking shoes\"},{\"id\":\"reshape\",\"concept\":\"reshaping shoes\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"paint\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"decorate\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"stack\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"reshape\",\"relation\":\"AFFORDS\"},{\"source\":\"paint\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"decorate\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stack\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reshape\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_17_20261207-030049.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY compass",
+      "explanation": "To make a simple compass, use a small magnet to stroke a sewing needle repeatedly in one direction. Keep the strokes consistent rather than rubbing the magnet back and forth, and repeat the motion several times so the needle becomes magnetized. Once this is done, place the needle on a small piece of foam or cork and gently set it on the surface of a container of water, allowing it to float freely. With as little interference as possible, the magnetized needle will turn until it aligns itself with Earth’s magnetic field. After it settles, it will point approximately along the north–south direction, allowing it to serve as a basic homemade compass.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"DIY compass\"},\n    {\"id\": \"magnetization\", \"concept\": \"magnetization\"},\n    {\"id\": \"needle_magnetized\", \"concept\": \"needle magnetized\"},\n    {\"id\": \"floating\", \"concept\": \"floating\"},\n    {\"id\": \"alignment\", \"concept\": \"alignment with Earth's magnetic field\"},\n    {\"id\": \"direction_indication\", \"concept\": \"pointing north-south\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetization\", \"target\": \"needle_magnetized\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"needle_magnetized\", \"target\": \"alignment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"alignment\", \"target\": \"direction_indication\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"floating\", \"target\": \"alignment\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"direction_indication\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

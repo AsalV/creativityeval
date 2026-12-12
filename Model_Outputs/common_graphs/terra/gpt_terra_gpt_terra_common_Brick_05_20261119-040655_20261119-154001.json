@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Brick_05_20261119-040655.json",
+  "object": "Brick",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building walls",
+      "explanation": "Bricks are stacked in staggered rows and bonded with mortar to create strong, durable walls for houses, buildings, and boundary structures.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Building walls\"},{\"id\":\"n1\",\"concept\":\"stacking in staggered rows\"},{\"id\":\"n2\",\"concept\":\"bonding with mortar\"},{\"id\":\"n3\",\"concept\":\"wall structure\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Constructing foundations",
+      "explanation": "Dense, durable bricks can be laid below ground level to form or reinforce foundations that distribute a structure's weight into the soil.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Constructing foundations\"},{\"id\":\"dense\",\"concept\":\"high density\"},{\"id\":\"durable\",\"concept\":\"durability\"},{\"id\":\"laying\",\"concept\":\"laying below ground level\"},{\"id\":\"weight_distribution\",\"concept\":\"distributing structural weight into soil\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"dense\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"durable\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"dense\",\"target\":\"laying\",\"relation\":\"AFFORDS\"},{\"source\":\"durable\",\"target\":\"laying\",\"relation\":\"AFFORDS\"},{\"source\":\"laying\",\"target\":\"weight_distribution\",\"relation\":\"RESULTS_IN\"},{\"source\":\"weight_distribution\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving paths and driveways",
+      "explanation": "Paving bricks are placed over a compacted base in interlocking patterns, creating hard-wearing walkways, patios, roads, or driveways.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Paving paths and driveways\"},{\"id\":\"n1\",\"concept\":\"placement over a compacted base\"},{\"id\":\"n2\",\"concept\":\"interlocking pattern\"},{\"id\":\"n3\",\"concept\":\"hard-wearing surface\"},{\"id\":\"n4\",\"concept\":\"walkways, patios, roads, or driveways\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Building fireplaces and chimneys",
+      "explanation": "Heat-resistant fire bricks are used to line fireboxes, ovens, and chimneys because they can withstand repeated exposure to high temperatures.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Building fireplaces and chimneys\"},{\"id\":\"p1\",\"concept\":\"heat resistance\"},{\"id\":\"p2\",\"concept\":\"withstanding repeated high-temperature exposure\"},{\"id\":\"a1\",\"concept\":\"lining fireboxes, ovens, and chimneys\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"p2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p2\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Making retaining walls",
+      "explanation": "Bricks can be arranged into reinforced walls that hold back soil on slopes, terraces, garden beds, or raised landscapes.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Making retaining walls\"},{\"id\":\"arrange\",\"concept\":\"arranging bricks into walls\"},{\"id\":\"reinforced_wall\",\"concept\":\"reinforced wall structure\"},{\"id\":\"hold_soil\",\"concept\":\"holding back soil\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"arrange\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange\",\"target\":\"reinforced_wall\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reinforced_wall\",\"target\":\"hold_soil\",\"relation\":\"AFFORDS\"},{\"source\":\"hold_soil\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Landscaping and garden edging",
+      "explanation": "Bricks can be placed along garden borders, around trees, or beside paths to separate areas, contain soil or mulch, and add decoration.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Landscaping and garden edging\"},{\"id\":\"placement\",\"concept\":\"placement along garden borders, around trees, or beside paths\"},{\"id\":\"separation\",\"concept\":\"separation of areas\"},{\"id\":\"soil_containment\",\"concept\":\"containment of soil or mulch\"},{\"id\":\"visual_pattern\",\"concept\":\"visual pattern\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"separation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"placement\",\"target\":\"soil_containment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"placement\",\"target\":\"visual_pattern\",\"relation\":\"RESULTS_IN\"},{\"source\":\"separation\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"soil_containment\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"visual_pattern\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Creating outdoor ovens and grills",
+      "explanation": "Bricks, especially fire bricks, are assembled into enclosed structures that retain heat for baking, roasting, or grilling food.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Creating outdoor ovens and grills\"},{\"id\":\"assemble\",\"concept\":\"assembling bricks\"},{\"id\":\"enclosed_structure\",\"concept\":\"enclosed structure\"},{\"id\":\"heat_retention\",\"concept\":\"heat retention\"},{\"id\":\"baking_roasting_grilling\",\"concept\":\"baking, roasting, or grilling food\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"assemble\",\"relation\":\"AFFORDS\"},{\"source\":\"assemble\",\"target\":\"enclosed_structure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"enclosed_structure\",\"target\":\"heat_retention\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heat_retention\",\"target\":\"baking_roasting_grilling\",\"relation\":\"AFFORDS\"},{\"source\":\"assemble\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Adding weight or providing support",
+      "explanation": "A brick can serve as a simple weight to hold down tarps, signs, covers, or other objects, or as a temporary support under an item.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"adding weight or providing support\"},{\"id\":\"mass\",\"concept\":\"mass\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"hold_down\",\"concept\":\"holding down tarps, signs, covers, or other objects\"},{\"id\":\"placement_under\",\"concept\":\"placement under an item\"},{\"id\":\"support\",\"concept\":\"supporting an item\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"mass\",\"target\":\"weight\",\"relation\":\"AFFORDS\"},{\"source\":\"weight\",\"target\":\"hold_down\",\"relation\":\"AFFORDS\"},{\"source\":\"hold_down\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"placement_under\",\"relation\":\"AFFORDS\"},{\"source\":\"placement_under\",\"target\":\"support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop",
+      "explanation": "A brick placed behind an open door prevents it from swinging or closing due to wind, gravity, or movement.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Doorstop\"},{\"id\":\"n1\",\"concept\":\"placed behind an open door\"},{\"id\":\"n2\",\"concept\":\"contact with the door\"},{\"id\":\"n3\",\"concept\":\"prevention of swinging or closing\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Crafts and decoration",
+      "explanation": "Bricks can be painted, carved, engraved, or arranged decoratively to make garden markers, bookends, sculptures, or rustic home decor.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Crafts and decoration\"},{\"id\":\"painting\",\"concept\":\"painting\"},{\"id\":\"carving\",\"concept\":\"carving\"},{\"id\":\"engraving\",\"concept\":\"engraving\"},{\"id\":\"decorative_arrangement\",\"concept\":\"decorative arrangement\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"painting\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"carving\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"engraving\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"decorative_arrangement\",\"relation\":\"AFFORDS\"},{\"source\":\"painting\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"carving\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"engraving\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"decorative_arrangement\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

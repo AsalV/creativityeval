@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Spoon_28_20261207-031201.json",
+  "object": "Spoon",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Tea bag holder",
+      "explanation": "Upon completion of the steeping process, one may find it prudent to temporarily repose the utilised tea bag upon the spoon, thereby averting the potential for unsightly drips or unseemly drizzles onto the surface of the table or countertop, thus maintaining a state of fastidious cleanliness and order within the surrounding environment.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"tea bag holder\"},{\"id\":\"place_bag\",\"concept\":\"placing a tea bag on the spoon\"},{\"id\":\"bag_supported\",\"concept\":\"tea bag supported on the spoon\"},{\"id\":\"drips_avoided\",\"concept\":\"tea bag drips not reaching the table or countertop\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place_bag\",\"relation\":\"AFFORDS\"},{\"source\":\"place_bag\",\"target\":\"bag_supported\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bag_supported\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bag_supported\",\"target\":\"drips_avoided\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

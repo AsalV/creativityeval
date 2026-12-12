@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_38_20261207-030548.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bookmark",
+      "explanation": "A spoon can serve as a bookmark by being placed between the pages of a book at the point where reading has stopped. In this way, the spoon marks the reader’s current position and makes it possible to return to that place later.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Bookmark\"},{\"id\":\"placement\",\"concept\":\"Being placed between book pages\"},{\"id\":\"position\",\"concept\":\"Current reading position marked\"},{\"id\":\"return\",\"concept\":\"Returning to the marked reading position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"position\",\"target\":\"return\",\"relation\":\"AFFORDS\"},{\"source\":\"return\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

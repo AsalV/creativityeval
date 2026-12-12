@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_14_20261207-030213.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Picnic seat",
+      "explanation": "Place the pillow on the ground at your picnic spot and use it as a portable seat cushion. It provides a softer, more comfortable surface to sit on than the ground alone, while also offering some insulation from the ground beneath you. This makes it easier to remain seated and enjoy your outdoor picnic in greater comfort.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Picnic seat\"},{\"id\":\"place\",\"concept\":\"placing on the ground\"},{\"id\":\"ground_position\",\"concept\":\"position on the ground\"},{\"id\":\"soft_surface\",\"concept\":\"soft surface\"},{\"id\":\"insulation\",\"concept\":\"insulation from the ground\"},{\"id\":\"seated\",\"concept\":\"remaining seated\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"place\",\"target\":\"ground_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"soft_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"insulation\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"ground_position\",\"target\":\"seated\",\"relation\":\"AFFORDS\"},{\"source\":\"soft_surface\",\"target\":\"seated\",\"relation\":\"AFFORDS\"},{\"source\":\"insulation\",\"target\":\"seated\",\"relation\":\"AFFORDS\"},{\"source\":\"seated\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

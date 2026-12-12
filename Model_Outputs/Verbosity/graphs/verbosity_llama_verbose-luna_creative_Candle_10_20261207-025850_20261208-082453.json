@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_10_20261207-025850.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Miniature mold material",
+      "explanation": "Candle wax can be melted and used as a simple material for making small, temporary molded objects. Once the wax has been liquefied, it may be carefully poured into small molds that are designed to tolerate heat, allowing it to take on the shape of decorative figures, charms, ornaments, or other miniature forms. After the wax cools and solidifies, the resulting piece can be handled as a temporary model or decorative object. Because the material can be melted again, these shapes may also be reshaped, modified, or remade whenever desired.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"liquid_wax\", \"concept\": \"Liquid Wax\"},\n    {\"id\": \"pouring\", \"concept\": \"Pouring\"},\n    {\"id\": \"mold_shape\", \"concept\": \"Mold Shape\"},\n    {\"id\": \"solidifying\", \"concept\": \"Solidifying\"},\n    {\"id\": \"solid_wax\", \"concept\": \"Solid Wax\"},\n    {\"id\": \"reshaping\", \"concept\": \"Reshaping\"},\n    {\"id\": \"use\", \"concept\": \"Miniature mold material\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"melting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"melting\", \"target\": \"liquid_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"liquid_wax\", \"target\": \"pouring\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pouring\", \"target\": \"mold_shape\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"mold_shape\", \"target\": \"solidifying\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"solidifying\", \"target\": \"solid_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"solid_wax\", \"target\": \"reshaping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"reshaping\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

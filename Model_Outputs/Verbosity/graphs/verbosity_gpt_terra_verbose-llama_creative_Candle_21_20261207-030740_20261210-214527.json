@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Candle_21_20261207-030740.json",
+  "object": "Candle",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Scented room freshener",
+      "explanation": "The utilization of a scented candle as a means of fragrancing a room is predicated upon the liberation of its aromatic properties, which is achieved through the application of heat, either by warming or igniting the candle, thereby releasing a pleasant scent into the surrounding environment. It is essential to adhere to the intended purpose and operational guidelines of the candle to ensure a safe and enjoyable experience, and it is particularly crucial to exercise vigilance when the candle is in a state of combustion, never abandoning it without supervision to preclude any potential hazards that may arise from unattended flames.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"candle\"},{\"id\":\"use\",\"concept\":\"scented room freshener\"},{\"id\":\"aromatic_properties\",\"concept\":\"aromatic properties\"},{\"id\":\"heat_application\",\"concept\":\"application of heat\"},{\"id\":\"warming\",\"concept\":\"warming the candle\"},{\"id\":\"igniting\",\"concept\":\"igniting the candle\"},{\"id\":\"aroma_liberation\",\"concept\":\"liberation of aromatic properties\"},{\"id\":\"scent_release\",\"concept\":\"release of scent into the surrounding environment\"},{\"id\":\"combustion\",\"concept\":\"combustion\"},{\"id\":\"flame\",\"concept\":\"flame\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"aromatic_properties\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"warming\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"igniting\",\"relation\":\"AFFORDS\"},{\"source\":\"warming\",\"target\":\"heat_application\",\"relation\":\"RESULTS_IN\"},{\"source\":\"igniting\",\"target\":\"heat_application\",\"relation\":\"RESULTS_IN\"},{\"source\":\"heat_application\",\"target\":\"aroma_liberation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"aromatic_properties\",\"target\":\"aroma_liberation\",\"relation\":\"MODIFIES\"},{\"source\":\"aroma_liberation\",\"target\":\"scent_release\",\"relation\":\"RESULTS_IN\"},{\"source\":\"scent_release\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"igniting\",\"target\":\"combustion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"combustion\",\"target\":\"flame\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

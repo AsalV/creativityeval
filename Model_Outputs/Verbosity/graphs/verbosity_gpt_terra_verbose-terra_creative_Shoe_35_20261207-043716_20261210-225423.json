@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_35_20261207-043716.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Photo Display",
+      "explanation": "A shoe can be creatively repurposed into an unusual photo display by attaching photographs to either the inside or outside surfaces of the shoe with glue. The photos can be arranged across the shoe’s exterior or placed within its interior, turning the shoe itself into a distinctive frame-like decorative object. Once the photographs have been securely attached, the shoe can be hung on a wall, where it serves as an eye-catching and unconventional piece of wall décor that displays personal images in a unique way.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Photo Display\"},{\"id\":\"inside_surface\",\"concept\":\"inside surface\"},{\"id\":\"outside_surface\",\"concept\":\"outside surface\"},{\"id\":\"glue\",\"concept\":\"glue\"},{\"id\":\"attach_photographs\",\"concept\":\"attaching photographs\"},{\"id\":\"photographs_attached\",\"concept\":\"photographs attached to the shoe\"},{\"id\":\"arrange_photographs\",\"concept\":\"arranging photographs across the exterior\"},{\"id\":\"photographs_interior\",\"concept\":\"photographs placed within the interior\"},{\"id\":\"hang_shoe\",\"concept\":\"hanging the shoe on a wall\"},{\"id\":\"shoe_on_wall\",\"concept\":\"shoe suspended on a wall\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"inside_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"outside_surface\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"inside_surface\",\"target\":\"attach_photographs\",\"relation\":\"AFFORDS\"},{\"source\":\"outside_surface\",\"target\":\"attach_photographs\",\"relation\":\"AFFORDS\"},{\"source\":\"glue\",\"target\":\"attach_photographs\",\"relation\":\"AFFORDS\"},{\"source\":\"attach_photographs\",\"target\":\"photographs_attached\",\"relation\":\"RESULTS_IN\"},{\"source\":\"photographs_attached\",\"target\":\"arrange_photographs\",\"relation\":\"AFFORDS\"},{\"source\":\"arrange_photographs\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"photographs_attached\",\"target\":\"photographs_interior\",\"relation\":\"AFFORDS\"},{\"source\":\"photographs_interior\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"photographs_attached\",\"target\":\"hang_shoe\",\"relation\":\"AFFORDS\"},{\"source\":\"hang_shoe\",\"target\":\"shoe_on_wall\",\"relation\":\"RESULTS_IN\"},{\"source\":\"shoe_on_wall\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

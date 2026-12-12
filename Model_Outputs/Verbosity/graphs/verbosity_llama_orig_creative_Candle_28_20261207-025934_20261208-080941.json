@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_28_20261207-025934.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pest Control",
+      "explanation": "The smoke and heat from a candle can be used to deter pests like mosquitoes and moths, helping to keep them away from a particular area.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"smoke\", \"concept\": \"Smoke\"},\n    {\"id\": \"heat\", \"concept\": \"Heat\"},\n    {\"id\": \"deter_pests\", \"concept\": \"Deter Pests\"},\n    {\"id\": \"use\", \"concept\": \"Pest Control\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"smoke\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"heat\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smoke\", \"target\": \"deter_pests\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"heat\", \"target\": \"deter_pests\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"deter_pests\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

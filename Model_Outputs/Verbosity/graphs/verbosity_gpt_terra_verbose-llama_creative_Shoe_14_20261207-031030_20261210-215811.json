@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_14_20261207-031030.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted organizer",
+      "explanation": "By securely affixing the shoe to a wall or pegboard via a suitable fastening method, an individual can repurpose it as a versatile storage container, thereby enabling the organized retention of a diverse array of items, including, but not limited to, various tools, an assortment of scarves, incoming and outgoing mail, or an array of craft supplies, which can then be neatly arranged within the shoe's original compartmental structure.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"wall-mounted organizer\"},{\"id\":\"compartments\",\"concept\":\"original compartmental structure\"},{\"id\":\"fastening\",\"concept\":\"fastening to a wall or pegboard\"},{\"id\":\"mounted\",\"concept\":\"attachment to a wall or pegboard\"},{\"id\":\"container\",\"concept\":\"storage container\"},{\"id\":\"retention\",\"concept\":\"retention of items\"},{\"id\":\"arrangement\",\"concept\":\"arrangement of items within compartments\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"compartments\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"fastening\",\"relation\":\"AFFORDS\"},{\"source\":\"fastening\",\"target\":\"mounted\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mounted\",\"target\":\"container\",\"relation\":\"RESULTS_IN\"},{\"source\":\"container\",\"target\":\"retention\",\"relation\":\"AFFORDS\"},{\"source\":\"compartments\",\"target\":\"arrangement\",\"relation\":\"AFFORDS\"},{\"source\":\"retention\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"arrangement\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

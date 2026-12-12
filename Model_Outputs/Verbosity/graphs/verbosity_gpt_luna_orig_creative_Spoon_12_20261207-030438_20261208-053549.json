@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Spoon_12_20261207-030438.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency zipper pull",
+      "explanation": "Tie a short cord around the spoon handle and attach it to a broken zipper slider, using the handle as a temporary replacement.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"handle\",\"concept\":\"handle\"},{\"id\":\"cord\",\"concept\":\"short cord\"},{\"id\":\"tie_action\",\"concept\":\"tie cord around handle\"},{\"id\":\"cord_around_handle\",\"concept\":\"cord secured around handle\"},{\"id\":\"slider\",\"concept\":\"broken zipper slider\"},{\"id\":\"attach_action\",\"concept\":\"attach cord to zipper slider\"},{\"id\":\"connected_handle\",\"concept\":\"handle connected to zipper slider\"},{\"id\":\"use\",\"concept\":\"Emergency zipper pull\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"tie_action\",\"relation\":\"AFFORDS\"},{\"source\":\"tie_action\",\"target\":\"cord_around_handle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cord_around_handle\",\"target\":\"attach_action\",\"relation\":\"AFFORDS\"},{\"source\":\"slider\",\"target\":\"attach_action\",\"relation\":\"AFFORDS\"},{\"source\":\"attach_action\",\"target\":\"connected_handle\",\"relation\":\"RESULTS_IN\"},{\"source\":\"connected_handle\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

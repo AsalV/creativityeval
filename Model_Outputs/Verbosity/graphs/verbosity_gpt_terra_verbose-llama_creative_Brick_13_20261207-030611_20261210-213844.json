@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_13_20261207-030611.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden tool holder",
+      "explanation": "By utilizing a brick, either by drilling additional perforations or leveraging the existing cavities, one can create a clever and practical storage solution for an assortment of small gardening implements, whereby the handles of said tools are inserted into the holes, thus maintaining their upright posture and facilitating a tidy and accessible arrangement in close proximity to a designated work area, thereby streamlining one's gardening endeavors and enhancing overall efficiency.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"brick\"},{\"id\":\"use\",\"concept\":\"garden tool holder\"},{\"id\":\"cavities\",\"concept\":\"existing cavities\"},{\"id\":\"drilling\",\"concept\":\"drilling additional perforations\"},{\"id\":\"perforations\",\"concept\":\"additional perforations\"},{\"id\":\"insertion\",\"concept\":\"inserting tool handles into holes\"},{\"id\":\"upright\",\"concept\":\"upright tool posture\"},{\"id\":\"accessible\",\"concept\":\"accessible tool arrangement\"},{\"id\":\"proximity\",\"concept\":\"tools near a designated work area\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"cavities\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"drilling\",\"relation\":\"AFFORDS\"},{\"source\":\"drilling\",\"target\":\"perforations\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cavities\",\"target\":\"insertion\",\"relation\":\"AFFORDS\"},{\"source\":\"perforations\",\"target\":\"insertion\",\"relation\":\"AFFORDS\"},{\"source\":\"insertion\",\"target\":\"upright\",\"relation\":\"RESULTS_IN\"},{\"source\":\"insertion\",\"target\":\"accessible\",\"relation\":\"RESULTS_IN\"},{\"source\":\"accessible\",\"target\":\"proximity\",\"relation\":\"RESULTS_IN\"},{\"source\":\"upright\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"accessible\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

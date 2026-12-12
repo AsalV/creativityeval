@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_15_20261207-031301.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden doorstop",
+      "explanation": "Place the brick firmly on the ground against the base of a garden gate or shed door so that it acts as a simple doorstop. Its weight can help hold the door in an open position while you move through the area or work nearby, and it can also keep the door from swinging or shifting when it is caught by the wind.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Garden doorstop\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"placement\",\"concept\":\"placement on the ground against the base of a garden gate or shed door\"},{\"id\":\"door_open\",\"concept\":\"door held in an open position\"},{\"id\":\"door_stable\",\"concept\":\"door prevented from swinging or shifting\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"weight\",\"target\":\"door_open\",\"relation\":\"AFFORDS\"},{\"source\":\"weight\",\"target\":\"door_stable\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"door_open\",\"relation\":\"RESULTS_IN\"},{\"source\":\"placement\",\"target\":\"door_stable\",\"relation\":\"RESULTS_IN\"},{\"source\":\"door_open\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"door_stable\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

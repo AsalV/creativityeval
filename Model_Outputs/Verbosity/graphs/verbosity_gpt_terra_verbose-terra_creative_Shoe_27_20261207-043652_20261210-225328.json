@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_27_20261207-043652.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pet Toy",
+      "explanation": "A clean old shoe can sometimes be repurposed as a supervised toy for certain pets, particularly pets that enjoy chewing, investigating familiar scents, or interacting with objects that can hold treats. Because a shoe often carries familiar household smells, it may provide an interesting scent-based activity for a pet. Placing a pet-safe treat or a piece of cloth inside the shoe can make the object more engaging by giving the pet something to sniff for, explore, or work to retrieve. This use should be limited to supervised play, so the pet can be monitored while interacting with the shoe.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"pet toy\"},{\"id\":\"clean\",\"concept\":\"clean surface\"},{\"id\":\"scent\",\"concept\":\"familiar household smells\"},{\"id\":\"sniffing\",\"concept\":\"sniffing\"},{\"id\":\"treat_holding\",\"concept\":\"treat holding\"},{\"id\":\"treat_placement\",\"concept\":\"treat placement inside shoe\"},{\"id\":\"cloth_placement\",\"concept\":\"cloth placement inside shoe\"},{\"id\":\"exploration\",\"concept\":\"object exploration\"},{\"id\":\"retrieval\",\"concept\":\"treat retrieval\"},{\"id\":\"supervised_interaction\",\"concept\":\"supervised pet interaction\"},{\"id\":\"monitoring\",\"concept\":\"pet monitoring\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"scent\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"scent\",\"target\":\"sniffing\",\"relation\":\"AFFORDS\"},{\"source\":\"sniffing\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"treat_holding\",\"relation\":\"AFFORDS\"},{\"source\":\"treat_holding\",\"target\":\"treat_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"treat_holding\",\"target\":\"cloth_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"treat_placement\",\"target\":\"exploration\",\"relation\":\"AFFORDS\"},{\"source\":\"cloth_placement\",\"target\":\"exploration\",\"relation\":\"AFFORDS\"},{\"source\":\"treat_placement\",\"target\":\"retrieval\",\"relation\":\"AFFORDS\"},{\"source\":\"exploration\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"retrieval\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"supervised_interaction\",\"relation\":\"AFFORDS\"},{\"source\":\"supervised_interaction\",\"target\":\"monitoring\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

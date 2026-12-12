@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_36_20261207-043423.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY Magnetic Hooks",
+      "explanation": "A strong magnet can be used to make a simple DIY hook by attaching the magnet to a metal object or securing it with a screw. Once assembled, the magnetic hook can be placed on an appropriate metal surface and used as a convenient hanging point for everyday belongings. Items such as keys, lightweight bags, or utensils can then be hung from the hook, providing an easy way to keep them accessible and organized.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"DIY Magnetic Hooks\"},\n    {\"id\": \"strong_magnetic_field\", \"concept\": \"Strong Magnetic Field\"},\n    {\"id\": \"attaching_to_metal\", \"concept\": \"Attaching to Metal\"},\n    {\"id\": \"securing_with_screw\", \"concept\": \"Securing with Screw\"},\n    {\"id\": \"assembly\", \"concept\": \"Assembly\"},\n    {\"id\": \"magnetic_attraction\", \"concept\": \"Magnetic Attraction\"},\n    {\"id\": \"hanging_items\", \"concept\": \"Hanging Items\"},\n    {\"id\": \"organization\", \"concept\": \"Organization\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"strong_magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"strong_magnetic_field\", \"target\": \"attaching_to_metal\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"attaching_to_metal\", \"target\": \"assembly\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"securing_with_screw\", \"target\": \"assembly\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"assembly\", \"target\": \"magnetic_attraction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetic_attraction\", \"target\": \"hanging_items\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hanging_items\", \"target\": \"organization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"organization\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

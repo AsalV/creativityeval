@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_09_20261207-025848.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Thread conditioner",
+      "explanation": "Lightly draw the sewing thread across the surface of a piece of candle wax that has cooled and hardened. This leaves a thin coating of wax on the thread. The coating helps reduce tangling, gives the thread added strength, and allows it to pass through fabric more smoothly as you sew.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Thread conditioner\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"coating\", \"concept\": \"Thin coating of wax\"},\n    {\"id\": \"reduced_tangling\", \"concept\": \"Reduced tangling\"},\n    {\"id\": \"added_strength\", \"concept\": \"Added strength\"},\n    {\"id\": \"smooth_passage\", \"concept\": \"Smooth passage through fabric\"},\n    {\"id\": \"drawing_thread\", \"concept\": \"Drawing thread across wax surface\"},\n    {\"id\": \"hardened_wax\", \"concept\": \"Hardened wax surface\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"hardened_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hardened_wax\", \"target\": \"drawing_thread\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"drawing_thread\", \"target\": \"coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"coating\", \"target\": \"reduced_tangling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"coating\", \"target\": \"added_strength\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"coating\", \"target\": \"smooth_passage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_tangling\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"added_strength\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"smooth_passage\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

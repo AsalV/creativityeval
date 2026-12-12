@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_04_20261207-030248.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden kneeling pad",
+      "explanation": "Use the padded sole or upper section as a small cushion under your knees while gardening or doing low-level repairs.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Garden kneeling pad\"},\n    {\"id\": \"padded_section\", \"concept\": \"Padded section\"},\n    {\"id\": \"cushioning\", \"concept\": \"Cushioning\"},\n    {\"id\": \"knee_cushioning\", \"concept\": \"Knee cushioning\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"padded_section\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"padded_section\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"knee_cushioning\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"knee_cushioning\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_09_20261207-030604.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Workout step",
+      "explanation": "To utilize a brick as a functional component in a workout regimen, specifically as a low-level stepping apparatus, it is essential to first ensure that the brick in question is positioned in a secure and stable manner, thereby preventing any potential movement or shifting during its intended use. Provided that the brick remains intact, without any significant damage or deterioration that could compromise its structural integrity, it can be effectively employed as a stepping platform for a variety of gentle balance or step-up exercises, allowing individuals to engage in a controlled and measured physical activity that promotes stability, coordination, and overall physical fitness.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Workout step\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"intactness\", \"concept\": \"Intactness\"},\n    {\"id\": \"structural_integrity\", \"concept\": \"Structural integrity\"},\n    {\"id\": \"stepping_platform\", \"concept\": \"Stepping platform\"},\n    {\"id\": \"stepping\", \"concept\": \"Stepping\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"stability\", \"target\": \"stepping_platform\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"intactness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"intactness\", \"target\": \"structural_integrity\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"structural_integrity\", \"target\": \"stepping_platform\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stepping_platform\", \"target\": \"stepping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stepping\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

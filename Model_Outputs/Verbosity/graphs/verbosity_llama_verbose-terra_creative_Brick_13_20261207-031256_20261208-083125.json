@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_13_20261207-031256.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden tool holder",
+      "explanation": "A brick can be repurposed as a simple, sturdy holder for small garden tools by using its existing holes, if it has them, or by carefully drilling suitable openings into it. The holes can be used to support the handles of tools in an upright position, helping prevent them from being left scattered around the garden or work area. Placing the brick near where gardening tasks are usually performed creates a convenient storage point, keeping frequently used small tools organized, easy to reach, and standing neatly in one place.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Garden tool holder\"},\n    {\"id\": \"holes\", \"concept\": \"Holes\"},\n    {\"id\": \"drilling\", \"concept\": \"Drilling\"},\n    {\"id\": \"openings\", \"concept\": \"Openings\"},\n    {\"id\": \"support\", \"concept\": \"Supporting tool handles\"},\n    {\"id\": \"upright_position\", \"concept\": \"Upright position\"},\n    {\"id\": \"organization\", \"concept\": \"Tool organization\"},\n    {\"id\": \"convenient_storage\", \"concept\": \"Convenient storage\"},\n    {\"id\": \"placement\", \"concept\": \"Placing near gardening area\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"holes\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"drilling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"drilling\", \"target\": \"openings\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holes\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"openings\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"upright_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"upright_position\", \"target\": \"organization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"placement\", \"target\": \"convenient_storage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"organization\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"convenient_storage\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

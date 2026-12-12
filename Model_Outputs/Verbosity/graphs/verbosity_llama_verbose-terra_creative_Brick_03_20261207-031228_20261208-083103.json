@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_03_20261207-031228.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "To use a brick as a doorstop, place it on the floor directly behind an open door, positioned so that the door will come into contact with the brick if it begins to swing closed. The brick acts as a solid physical barrier, helping keep the door in its open position and preventing wind, accidental movement, or other forces from causing it to close.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop\"},\n    {\"id\": \"solid_barrier\", \"concept\": \"Solid Physical Barrier\"},\n    {\"id\": \"on_floor\", \"concept\": \"On Floor\"},\n    {\"id\": \"behind_door\", \"concept\": \"Behind Open Door\"},\n    {\"id\": \"contact_with_door\", \"concept\": \"Contact with Door\"},\n    {\"id\": \"door_stays_open\", \"concept\": \"Door Stays Open\"},\n    {\"id\": \"prevent_closing\", \"concept\": \"Prevent Door Closing\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"on_floor\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"on_floor\", \"target\": \"behind_door\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"behind_door\", \"target\": \"contact_with_door\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"solid_barrier\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"solid_barrier\", \"target\": \"door_stays_open\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"door_stays_open\", \"target\": \"prevent_closing\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"prevent_closing\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

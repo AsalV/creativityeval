@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Candle_13_20261119-041848.json",
+  "object": "Candle",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Lighting",
+      "explanation": "A candle produces light when its wick draws melted wax upward. The wax vapor burns in the flame, creating visible light.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Lighting\"},{\"id\":\"n1\",\"concept\":\"wick draws melted wax upward\"},{\"id\":\"n2\",\"concept\":\"wax vapor burns in flame\"},{\"id\":\"n3\",\"concept\":\"visible light\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency illumination",
+      "explanation": "During power outages or when electric lighting is unavailable, a candle can provide temporary local light as long as it is placed securely and supervised.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Emergency illumination\"},{\"id\":\"secure_placement\",\"concept\":\"secure placement\"},{\"id\":\"supervision\",\"concept\":\"supervision\"},{\"id\":\"local_light\",\"concept\":\"temporary local light\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"secure_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"secure_placement\",\"target\":\"local_light\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"supervision\",\"relation\":\"AFFORDS\"},{\"source\":\"supervision\",\"target\":\"local_light\",\"relation\":\"AFFORDS\"},{\"source\":\"local_light\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Ambiance and decoration",
+      "explanation": "The warm, flickering flame creates a soft visual atmosphere that is often used for dinners, events, relaxation, and home decor.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Ambiance and decoration\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"warmth\",\"concept\":\"warmth\"},{\"id\":\"flickering\",\"concept\":\"flickering\"},{\"id\":\"soft_visual_atmosphere\",\"concept\":\"soft visual atmosphere\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"warmth\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"flickering\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"warmth\",\"target\":\"soft_visual_atmosphere\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flickering\",\"target\":\"soft_visual_atmosphere\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soft_visual_atmosphere\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scenting a room",
+      "explanation": "Scented candles contain fragrance oils that are warmed by the melting wax and released gradually into the surrounding air.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"candle\"},{\"id\":\"use\",\"concept\":\"scenting a room\"},{\"id\":\"n1\",\"concept\":\"fragrance oils\"},{\"id\":\"n2\",\"concept\":\"melting wax\"},{\"id\":\"n3\",\"concept\":\"warming fragrance oils\"},{\"id\":\"n4\",\"concept\":\"release into surrounding air\"},{\"id\":\"n5\",\"concept\":\"fragrance in surrounding air\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Religious or ceremonial practice",
+      "explanation": "Candles are used in many religious services, memorials, rituals, and ceremonies as symbols of remembrance, prayer, celebration, or spiritual presence.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Religious or ceremonial practice\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Birthday celebrations",
+      "explanation": "Small candles placed on a cake represent the celebrant's age or wishes. They are lit briefly and traditionally blown out after making a wish.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Birthday celebrations\"},{\"id\":\"small\",\"concept\":\"small dimensions\"},{\"id\":\"placement\",\"concept\":\"placement on a cake\"},{\"id\":\"lighting\",\"concept\":\"lighting\"},{\"id\":\"flame\",\"concept\":\"brief flame\"},{\"id\":\"blowing\",\"concept\":\"blowing out\"},{\"id\":\"extinguished\",\"concept\":\"extinguished flame\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"small\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"small\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"lighting\",\"relation\":\"AFFORDS\"},{\"source\":\"lighting\",\"target\":\"flame\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flame\",\"target\":\"blowing\",\"relation\":\"AFFORDS\"},{\"source\":\"blowing\",\"target\":\"extinguished\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wax sealing",
+      "explanation": "A candle flame can melt sealing wax, which is dripped onto an envelope or document and pressed with a seal to create a decorative closure.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Wax sealing\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"melt\",\"concept\":\"melting sealing wax\"},{\"id\":\"molten_wax\",\"concept\":\"molten sealing wax\"},{\"id\":\"drip\",\"concept\":\"dripping molten sealing wax onto an envelope or document\"},{\"id\":\"press\",\"concept\":\"pressing a seal into molten sealing wax\"},{\"id\":\"closure\",\"concept\":\"wax closure\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"melt\",\"relation\":\"AFFORDS\"},{\"source\":\"melt\",\"target\":\"molten_wax\",\"relation\":\"RESULTS_IN\"},{\"source\":\"molten_wax\",\"target\":\"drip\",\"relation\":\"AFFORDS\"},{\"source\":\"drip\",\"target\":\"press\",\"relation\":\"AFFORDS\"},{\"source\":\"press\",\"target\":\"closure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"closure\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Starting another fire",
+      "explanation": "A candle provides a sustained flame that can be used to ignite tinder, kindling, or another fuel source when building a fire.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"candle\"},{\"id\":\"use\",\"concept\":\"starting another fire\"},{\"id\":\"flame\",\"concept\":\"sustained flame\"},{\"id\":\"ignite\",\"concept\":\"igniting tinder, kindling, or another fuel source\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"ignite\",\"relation\":\"AFFORDS\"},{\"source\":\"ignite\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Insect deterrence",
+      "explanation": "Some outdoor candles contain citronella or similar ingredients. When burned, they release scented smoke or vapor that may help discourage mosquitoes nearby.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Insect deterrence\"},{\"id\":\"n1\",\"concept\":\"citronella or similar ingredients\"},{\"id\":\"n2\",\"concept\":\"burning\"},{\"id\":\"n3\",\"concept\":\"scented smoke or vapor\"},{\"id\":\"n4\",\"concept\":\"mosquitoes discouraged nearby\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Historical timekeeping",
+      "explanation": "Candle clocks used marked candles that burned at a roughly predictable rate. As the flame reached each mark, it indicated that a period of time had passed.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Historical timekeeping\"},{\"id\":\"marks\",\"concept\":\"surface marks\"},{\"id\":\"burn_rate\",\"concept\":\"burn rate\"},{\"id\":\"burning\",\"concept\":\"candle burning\"},{\"id\":\"flame_marks\",\"concept\":\"flame reaching surface marks\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"marks\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"burn_rate\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"burn_rate\",\"target\":\"burning\",\"relation\":\"AFFORDS\"},{\"source\":\"burning\",\"target\":\"flame_marks\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flame_marks\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

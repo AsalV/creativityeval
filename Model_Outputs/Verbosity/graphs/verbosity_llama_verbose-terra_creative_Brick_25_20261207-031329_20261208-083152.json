@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_25_20261207-031329.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency wheel chock",
+      "explanation": "If proper wheel chocks are not available, a brick can be placed firmly and snugly against a parked vehicle’s tire as a temporary emergency measure. Positioning the brick so that it rests securely against the tire, particularly when the vehicle is parked on a slope, may help reduce the likelihood of the vehicle rolling.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Emergency wheel chock\"},\n    {\"id\": \"firm_placement\", \"concept\": \"Firm placement\"},\n    {\"id\": \"snug_fit\", \"concept\": \"Snug fit against tire\"},\n    {\"id\": \"reduced_rolling\", \"concept\": \"Reduced likelihood of rolling\"},\n    {\"id\": \"slope\", \"concept\": \"Slope\"},\n    {\"id\": \"secure_rest\", \"concept\": \"Resting securely against tire\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"firm_placement\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"firm_placement\", \"target\": \"snug_fit\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"snug_fit\", \"target\": \"secure_rest\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"slope\", \"target\": \"reduced_rolling\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"secure_rest\", \"target\": \"reduced_rolling\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_rolling\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

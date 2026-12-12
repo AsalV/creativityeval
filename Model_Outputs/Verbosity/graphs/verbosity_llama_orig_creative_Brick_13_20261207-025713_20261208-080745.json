@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_13_20261207-025713.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden tool holder",
+      "explanation": "Drill or use existing holes in a brick to hold tool handles upright, keeping small garden tools organized near a work area.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Garden tool holder\"},\n    {\"id\": \"holes\", \"concept\": \"Holes\"},\n    {\"id\": \"existing_holes\", \"concept\": \"Existing holes\"},\n    {\"id\": \"drilling\", \"concept\": \"Drilling\"},\n    {\"id\": \"tool_handles\", \"concept\": \"Tool handles\"},\n    {\"id\": \"upright_position\", \"concept\": \"Upright position\"},\n    {\"id\": \"organization\", \"concept\": \"Organization of tools\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"existing_holes\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"drilling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"drilling\", \"target\": \"holes\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"existing_holes\", \"target\": \"tool_handles\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holes\", \"target\": \"tool_handles\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"tool_handles\", \"target\": \"upright_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"upright_position\", \"target\": \"organization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"organization\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

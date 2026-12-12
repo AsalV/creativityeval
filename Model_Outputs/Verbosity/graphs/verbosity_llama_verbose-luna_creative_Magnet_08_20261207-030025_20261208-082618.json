@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Magnet_08_20261207-030025.json",
+  "object": "Magnet",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Magnetic board-game token storage",
+      "explanation": "Attach small magnets to the underside of the game pieces, then keep those pieces on a metal sheet or inside a magnetic container. The magnets will help hold the pieces in place, reducing the likelihood that they will scatter while being stored or moved.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic board-game token storage\"},\n    {\"id\": \"magnetic_force\", \"concept\": \"Magnetic force\"},\n    {\"id\": \"attraction_to_metal\", \"concept\": \"Attraction to metal\"},\n    {\"id\": \"holding_pieces_in_place\", \"concept\": \"Holding pieces in place\"},\n    {\"id\": \"reducing_scattering\", \"concept\": \"Reducing scattering\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_force\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_force\", \"target\": \"attraction_to_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attraction_to_metal\", \"target\": \"holding_pieces_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_pieces_in_place\", \"target\": \"reducing_scattering\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reducing_scattering\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

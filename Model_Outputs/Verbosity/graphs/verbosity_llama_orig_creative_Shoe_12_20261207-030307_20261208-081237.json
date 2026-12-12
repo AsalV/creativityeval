@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_12_20261207-030307.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "Place the shoe in front of a door to keep it propped open. A heavier shoe works best.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"being_heavy\", \"concept\": \"Being heavy\"},\n    {\"id\": \"resisting_movement\", \"concept\": \"Resisting movement\"},\n    {\"id\": \"door_remaining_open\", \"concept\": \"Door remaining open\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"being_heavy\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"being_heavy\", \"target\": \"resisting_movement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"resisting_movement\", \"target\": \"door_remaining_open\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"door_remaining_open\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

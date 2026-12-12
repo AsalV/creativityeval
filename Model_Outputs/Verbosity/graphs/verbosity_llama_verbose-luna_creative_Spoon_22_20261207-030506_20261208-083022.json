@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_22_20261207-030506.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Cookie dough portioner",
+      "explanation": "Use the spoon as a simple portioning tool by scooping out similarly sized amounts of cookie dough or batter. Repeating this process for each portion helps create cookies or muffins that are more uniform in size, and it can likewise be used to shape similarly sized portions of meatball mixture.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Cookie dough portioner\"},\n    {\"id\": \"scooping\", \"concept\": \"Scooping\"},\n    {\"id\": \"similar_size\", \"concept\": \"Similar size portions\"},\n    {\"id\": \"uniform_size\", \"concept\": \"Uniform size cookies or muffins\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"scooping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping\", \"target\": \"similar_size\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"similar_size\", \"target\": \"uniform_size\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"uniform_size\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

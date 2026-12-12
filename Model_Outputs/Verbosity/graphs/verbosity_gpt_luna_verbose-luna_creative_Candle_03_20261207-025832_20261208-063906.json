@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_03_20261207-025832.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Drawer and window track smoother",
+      "explanation": "Apply a thin, even layer of wax from the candle to the wooden runners of a drawer or to the tracks along which a sliding window moves. Once the wax hardens, it forms a dry lubricating layer on the surface. This reduces the friction between the wooden parts as they move against one another, allowing the drawer or window to slide more easily.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Drawer and window track smoother\"},{\"id\":\"wax\",\"concept\":\"Wax\"},{\"id\":\"drawer_runners\",\"concept\":\"Wooden drawer runners\"},{\"id\":\"window_tracks\",\"concept\":\"Window tracks\"},{\"id\":\"wax_layer\",\"concept\":\"Thin even wax layer\"},{\"id\":\"dry_layer\",\"concept\":\"Dry lubricating layer\"},{\"id\":\"friction\",\"concept\":\"Friction between wooden parts\"},{\"id\":\"reduced_friction\",\"concept\":\"Reduced friction\"},{\"id\":\"sliding\",\"concept\":\"Drawer or window sliding\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"wax_layer\",\"relation\":\"MODIFIES\"},{\"source\":\"wax_layer\",\"target\":\"drawer_runners\",\"relation\":\"MODIFIES\"},{\"source\":\"wax_layer\",\"target\":\"window_tracks\",\"relation\":\"MODIFIES\"},{\"source\":\"wax_layer\",\"target\":\"dry_layer\",\"relation\":\"RESULTS_IN\"},{\"source\":\"dry_layer\",\"target\":\"friction\",\"relation\":\"MODIFIES\"},{\"source\":\"friction\",\"target\":\"reduced_friction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_friction\",\"target\":\"sliding\",\"relation\":\"AFFORDS\"},{\"source\":\"sliding\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

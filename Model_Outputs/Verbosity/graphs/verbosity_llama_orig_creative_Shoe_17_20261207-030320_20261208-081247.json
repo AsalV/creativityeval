@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_17_20261207-030320.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pet toy dispenser",
+      "explanation": "Place treats inside a clean, sturdy shoe and let a pet work them out through the opening, providing supervised enrichment.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Pet toy dispenser\"},\n    {\"id\": \"clean\", \"concept\": \"Cleanliness\"},\n    {\"id\": \"sturdy\", \"concept\": \"Sturdiness\"},\n    {\"id\": \"opening\", \"concept\": \"Opening\"},\n    {\"id\": \"treats inside\", \"concept\": \"Treats inside\"},\n    {\"id\": \"pet works out treats\", \"concept\": \"Pet extracting treats\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"clean\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"sturdy\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"opening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"clean\", \"target\": \"treats inside\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sturdy\", \"target\": \"treats inside\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"treats inside\", \"target\": \"pet works out treats\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"opening\", \"target\": \"pet works out treats\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pet works out treats\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_25_20261207-030632.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency wheel chock",
+      "explanation": "In situations where a vehicle is required to be stationed on an incline and the requisite wheel chocks are not readily available, a brick can be employed as a makeshift substitute to serve as an emergency wheel chock, thereby providing a supplementary measure of safety and stability. To effectively utilize a brick in this capacity, it should be carefully positioned in close proximity to the tire of the parked vehicle, snugly abutting against it in such a manner as to create a substantial barrier that helps to mitigate the risk of the vehicle rolling or moving unintentionally down the slope, thus providing a degree of stability and security in the absence of the proper equipment.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Emergency wheel chock\"},\n    {\"id\": \"positioned_near_tire\", \"concept\": \"Positioned near tire\"},\n    {\"id\": \"abutting_tire\", \"concept\": \"Abutting tire\"},\n    {\"id\": \"barrier\", \"concept\": \"Barrier\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"mitigating_roll\", \"concept\": \"Mitigating roll\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"positioned_near_tire\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"positioned_near_tire\", \"target\": \"abutting_tire\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"abutting_tire\", \"target\": \"barrier\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"barrier\", \"target\": \"mitigating_roll\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"mitigating_roll\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

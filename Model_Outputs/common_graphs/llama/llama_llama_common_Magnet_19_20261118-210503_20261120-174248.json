@@ -1,0 +1,57 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Magnet_19_20261118-210503.json",
+  "object": "Magnet",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Holding and lifting objects",
+      "explanation": "Magnets are used to hold and lift metal objects due to the attractive force between the magnet and the metal. The strength of the magnet determines the weight and type of object it can lift.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"attractive_force\", \"concept\": \"attractive force\"},\n    {\"id\": \"metal\", \"concept\": \"metal\"},\n    {\"id\": \"lifting\", \"concept\": \"lifting\"},\n    {\"id\": \"magnet_strength\", \"concept\": \"strength of the magnet\"},\n    {\"id\": \"weight\", \"concept\": \"weight\"},\n    {\"id\": \"use\", \"concept\": \"Holding and lifting objects\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attractive_force\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attractive_force\", \"target\": \"lifting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lifting\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attractive_force\", \"target\": \"metal\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"magnet_strength\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnet_strength\", \"target\": \"weight\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic separation",
+      "explanation": "Magnets are used to separate magnetic materials from non-magnetic materials. The magnetic material is attracted to the magnet, allowing it to be separated from the non-magnetic material.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"attracts_magnetic_material\", \"concept\": \"attracts magnetic material\"},\n    {\"id\": \"magnetic_material_attracted\", \"concept\": \"magnetic material is attracted\"},\n    {\"id\": \"separation_occurs\", \"concept\": \"separation occurs\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic separation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attracts_magnetic_material\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attracts_magnetic_material\", \"target\": \"magnetic_material_attracted\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetic_material_attracted\", \"target\": \"separation_occurs\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"separation_occurs\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic resonance imaging (MRI)",
+      "explanation": "Magnets are used in MRI machines to create a strong magnetic field that aligns hydrogen atoms in the body. Radio waves are then used to detect the signals emitted by these atoms, creating detailed images of the body's internal structures.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"strong_magnetic_field\", \"concept\": \"strong magnetic field\"},\n    {\"id\": \"aligned_hydrogen_atoms\", \"concept\": \"aligned hydrogen atoms\"},\n    {\"id\": \"signals_emitted\", \"concept\": \"signals emitted\"},\n    {\"id\": \"detailed_images\", \"concept\": \"detailed images\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic resonance imaging (MRI)\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"strong_magnetic_field\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"strong_magnetic_field\", \"target\": \"aligned_hydrogen_atoms\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"aligned_hydrogen_atoms\", \"target\": \"signals_emitted\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"signals_emitted\", \"target\": \"detailed_images\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"detailed_images\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Electric motors",
+      "explanation": "Magnets are used in electric motors to convert electrical energy into mechanical energy. The interaction between the magnetic field and the current-carrying conductor produces a force that drives the motor.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Electric motors\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"current-carrying_conductor\", \"concept\": \"Current-carrying conductor\"},\n    {\"id\": \"force\", \"concept\": \"Force\"},\n    {\"id\": \"mechanical_energy\", \"concept\": \"Mechanical energy\"},\n    {\"id\": \"electrical_energy\", \"concept\": \"Electrical energy\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"force\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"current-carrying_conductor\", \"target\": \"force\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"force\", \"target\": \"mechanical_energy\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"electrical_energy\", \"target\": \"mechanical_energy\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"current-carrying_conductor\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Generators",
+      "explanation": "Magnets are used in generators to convert mechanical energy into electrical energy. The rotation of the magnet within a coil induces an electromotive force, producing electricity.",
+      "reply": "{\"nodes\": [\n  {\"id\": \"obj\", \"concept\": \"Magnet\"},\n  {\"id\": \"rotation\", \"concept\": \"rotation\"},\n  {\"id\": \"coil\", \"concept\": \"coil\"},\n  {\"id\": \"electromotive_force\", \"concept\": \"electromotive force\"},\n  {\"id\": \"electricity\", \"concept\": \"electricity\"},\n  {\"id\": \"use\", \"concept\": \"Generators\"}\n],\n\"edges\": [\n  {\"source\": \"obj\", \"target\": \"rotation\", \"relation\": \"HAS_PROPERTY\"},\n  {\"source\": \"rotation\", \"target\": \"electromotive_force\", \"relation\": \"RESULTS_IN\"},\n  {\"source\": \"coil\", \"target\": \"electromotive_force\", \"relation\": \"MODIFIES\"},\n  {\"source\": \"electromotive_force\", \"target\": \"electricity\", \"relation\": \"RESULTS_IN\"},\n  {\"source\": \"obj\", \"target\": \"coil\", \"relation\": \"MODIFIES\"},\n  {\"source\": \"electricity\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic storage",
+      "explanation": "Magnets are used in magnetic storage devices such as hard drives to store data. The magnetic field is used to magnetize tiny areas on the disk, representing binary data.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic storage\"},\n    {\"id\": \"magnetic_field\", \"concept\": \"Magnetic field\"},\n    {\"id\": \"magnetize\", \"concept\": \"Magnetize tiny areas\"},\n    {\"id\": \"represent_data\", \"concept\": \"Represent binary data\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_field\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_field\", \"target\": \"magnetize\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"magnetize\", \"target\": \"represent_data\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"represent_data\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lifting and moving scrap metal",
+      "explanation": "Electromagnets are used to lift and move scrap metal. The electromagnet is turned on, attracting the metal, and then turned off, releasing the metal, allowing it to be moved and sorted.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Lifting and moving scrap metal\"},\n    {\"id\": \"is_electromagnet\", \"concept\": \"is Electromagnet\"},\n    {\"id\": \"being_turned_on\", \"concept\": \"being turned on\"},\n    {\"id\": \"attracting_metal\", \"concept\": \"attracting metal\"},\n    {\"id\": \"being_turned_off\", \"concept\": \"being turned off\"},\n    {\"id\": \"releasing_metal\", \"concept\": \"releasing metal\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"is_electromagnet\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"is_electromagnet\", \"target\": \"being_turned_on\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"being_turned_on\", \"target\": \"attracting_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attracting_metal\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"is_electromagnet\", \"target\": \"being_turned_off\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"being_turned_off\", \"target\": \"releasing_metal\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"releasing_metal\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic hooks and clasps",
+      "explanation": "Magnets are used in hooks and clasps to provide a convenient and secure way to hang and fasten objects. The magnetic force holds the object in place, making it easy to attach and detach.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Magnetic hooks and clasps\"},\n    {\"id\": \"magnetic_force\", \"concept\": \"magnetic force\"},\n    {\"id\": \"holding_object\", \"concept\": \"holding object in place\"},\n    {\"id\": \"easy_attachment\", \"concept\": \"easy attachment and detachment\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_force\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_force\", \"target\": \"holding_object\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding_object\", \"target\": \"easy_attachment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"easy_attachment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

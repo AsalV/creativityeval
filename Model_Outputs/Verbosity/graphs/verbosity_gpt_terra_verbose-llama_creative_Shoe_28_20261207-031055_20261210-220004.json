@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_28_20261207-031055.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Water Scoop",
+      "explanation": "In a situation where the need arises to transport or redirect water from a particular location, such as a puddle, a bucket, or an area that has been subjected to a minor inundation, a shoe or boot that has been rendered impervious to water by virtue of its material composition or treatment can be employed as a makeshift tool to facilitate this task. By carefully positioning the shoe or boot in such a manner as to allow it to contain a quantity of water, and subsequently lifting or tilting it, the water can be conveyed to a different location, thereby achieving the desired objective of relocating the water. This unorthodox utilization of a shoe or boot as a water-scooping device can prove to be a practical and effective solution in certain circumstances.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Water Scoop\"},{\"id\":\"p1\",\"concept\":\"impervious to water\"},{\"id\":\"a1\",\"concept\":\"positioning the shoe\"},{\"id\":\"s1\",\"concept\":\"containing a quantity of water\"},{\"id\":\"a2\",\"concept\":\"lifting or tilting the shoe\"},{\"id\":\"s2\",\"concept\":\"conveying water to a different location\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p1\",\"target\":\"s1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

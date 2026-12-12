@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_08_20261207-030430.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Jewelry holder",
+      "explanation": "A spoon can be repurposed as a simple jewelry holder while you are getting ready. Earrings, rings, or bracelets can be hung from its handle, allowing them to remain visible and easy to reach. The bowl of the spoon can also serve as a small space for placing loose or delicate jewelry pieces temporarily, helping keep them together while you prepare.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Jewelry holder\"},{\"id\":\"handle\",\"concept\":\"Handle\"},{\"id\":\"bowl\",\"concept\":\"Bowl-shaped cavity\"},{\"id\":\"hanging\",\"concept\":\"Hanging jewelry from the handle\"},{\"id\":\"visible\",\"concept\":\"Jewelry remaining visible\"},{\"id\":\"reachable\",\"concept\":\"Jewelry within reach\"},{\"id\":\"placing\",\"concept\":\"Placing loose jewelry in the bowl\"},{\"id\":\"together\",\"concept\":\"Jewelry pieces kept together\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"hanging\",\"relation\":\"AFFORDS\"},{\"source\":\"hanging\",\"target\":\"visible\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hanging\",\"target\":\"reachable\",\"relation\":\"RESULTS_IN\"},{\"source\":\"visible\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"reachable\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"placing\",\"relation\":\"AFFORDS\"},{\"source\":\"placing\",\"target\":\"together\",\"relation\":\"RESULTS_IN\"},{\"source\":\"together\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

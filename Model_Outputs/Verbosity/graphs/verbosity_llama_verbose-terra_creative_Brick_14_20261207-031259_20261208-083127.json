@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_14_20261207-031259.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY solar oven support",
+      "explanation": "Bricks can be used as sturdy, heat-resistant supports in a simple do-it-yourself solar oven. Arrange them beneath or around a dark-colored cooking container to raise and hold the container at an appropriate height, while also using them to prop reflective panels into the desired position and angle. By adjusting the placement of the bricks, the cooking container and panels can be kept securely oriented to make use of available sunlight.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"DIY solar oven support\"},\n    {\"id\": \"sturdiness\", \"concept\": \"sturdiness\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"heat resistance\"},\n    {\"id\": \"supporting_container\", \"concept\": \"supporting container\"},\n    {\"id\": \"propping_panels\", \"concept\": \"propping panels\"},\n    {\"id\": \"adjustable_placement\", \"concept\": \"adjustable placement\"},\n    {\"id\": \"securing_orientation\", \"concept\": \"securing orientation\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sturdiness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sturdiness\", \"target\": \"supporting_container\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sturdiness\", \"target\": \"propping_panels\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"supporting_container\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"propping_panels\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"adjustable_placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"adjustable_placement\", \"target\": \"securing_orientation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"securing_orientation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

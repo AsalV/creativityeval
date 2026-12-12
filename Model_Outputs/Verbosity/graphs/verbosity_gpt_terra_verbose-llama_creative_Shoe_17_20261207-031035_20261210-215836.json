@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_17_20261207-031035.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pet toy dispenser",
+      "explanation": "By situating a selection of treats within the hollow interior of a shoe that has been thoroughly cleaned and verified to be sufficiently robust, one can create a stimulating and challenging diversion for a pet, as the animal is permitted to extract the edible rewards through the existing aperture, thereby necessitating a degree of problem-solving and manual dexterity on the part of the creature, all under the watchful eye of a supervising individual, who can ensure the safe and enjoyable progression of this enriching activity.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"dispensing treats to a pet\"},{\"id\":\"hollow_interior\",\"concept\":\"hollow interior\"},{\"id\":\"aperture\",\"concept\":\"aperture\"},{\"id\":\"cleaned_state\",\"concept\":\"cleaned surface\"},{\"id\":\"robust_structure\",\"concept\":\"robust structure\"},{\"id\":\"treat_placement\",\"concept\":\"placing treats\"},{\"id\":\"treats_interior\",\"concept\":\"treats inside hollow interior\"},{\"id\":\"treat_extraction\",\"concept\":\"extracting treats\"},{\"id\":\"treat_exit\",\"concept\":\"treats passing through aperture\"},{\"id\":\"manual_dexterity\",\"concept\":\"manual dexterity\"},{\"id\":\"problem_solving\",\"concept\":\"problem-solving\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"hollow_interior\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"aperture\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"cleaned_state\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"robust_structure\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"hollow_interior\",\"target\":\"treat_placement\",\"relation\":\"AFFORDS\"},{\"source\":\"treat_placement\",\"target\":\"treats_interior\",\"relation\":\"RESULTS_IN\"},{\"source\":\"aperture\",\"target\":\"treat_extraction\",\"relation\":\"AFFORDS\"},{\"source\":\"treat_extraction\",\"target\":\"treat_exit\",\"relation\":\"RESULTS_IN\"},{\"source\":\"treat_extraction\",\"target\":\"manual_dexterity\",\"relation\":\"AFFORDS\"},{\"source\":\"treat_extraction\",\"target\":\"problem_solving\",\"relation\":\"AFFORDS\"},{\"source\":\"treat_exit\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

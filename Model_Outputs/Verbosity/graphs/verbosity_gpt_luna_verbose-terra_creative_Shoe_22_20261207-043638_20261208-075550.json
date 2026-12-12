@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_22_20261207-043638.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Makeshift Scoop",
+      "explanation": "If the shoe is clean, it can serve as a simple makeshift scoop for gathering loose materials or small scattered objects. By using the open interior of the shoe as a container, it can be used to pick up things such as sand, dry leaves, pet food, or small toys and move them from one place to another.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Serve as a makeshift scoop\"},{\"id\":\"clean\",\"concept\":\"Clean\"},{\"id\":\"open_interior\",\"concept\":\"Open interior\"},{\"id\":\"contain\",\"concept\":\"Contain loose materials or small scattered objects\"},{\"id\":\"pick_up\",\"concept\":\"Pick up loose materials or small scattered objects\"},{\"id\":\"move\",\"concept\":\"Move loose materials or small scattered objects from one place to another\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"clean\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"open_interior\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"open_interior\",\"target\":\"contain\",\"relation\":\"AFFORDS\"},{\"source\":\"contain\",\"target\":\"pick_up\",\"relation\":\"AFFORDS\"},{\"source\":\"pick_up\",\"target\":\"move\",\"relation\":\"RESULTS_IN\"},{\"source\":\"move\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"clean\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

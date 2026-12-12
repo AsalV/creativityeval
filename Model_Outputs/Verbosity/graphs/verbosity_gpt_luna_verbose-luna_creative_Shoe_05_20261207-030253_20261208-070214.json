@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_05_20261207-030253.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Cable organizer",
+      "explanation": "Use the shoe as a simple cable organizer by threading chargers, extension cords, or other cables through the opening and interior of the shoe. Once the cables have been passed through, gather them together and tie them as a group so they remain contained in one place rather than being left loose and scattered. This helps keep the cables together and reduces the likelihood of their becoming tangled.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Cable organization\"},{\"id\":\"opening\",\"concept\":\"Opening\"},{\"id\":\"interior\",\"concept\":\"Interior\"},{\"id\":\"threading\",\"concept\":\"Threading cables through the shoe\"},{\"id\":\"cables_through\",\"concept\":\"Cables positioned through the shoe\"},{\"id\":\"gathering\",\"concept\":\"Gathering cables together\"},{\"id\":\"grouped_cables\",\"concept\":\"Cables gathered as a group\"},{\"id\":\"tying\",\"concept\":\"Tying cables as a group\"},{\"id\":\"contained_cables\",\"concept\":\"Cables contained in one place\"},{\"id\":\"reduced_tangling\",\"concept\":\"Reduced cable tangling\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"opening\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"interior\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"opening\",\"target\":\"threading\",\"relation\":\"AFFORDS\"},{\"source\":\"interior\",\"target\":\"threading\",\"relation\":\"AFFORDS\"},{\"source\":\"threading\",\"target\":\"cables_through\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cables_through\",\"target\":\"gathering\",\"relation\":\"AFFORDS\"},{\"source\":\"gathering\",\"target\":\"grouped_cables\",\"relation\":\"RESULTS_IN\"},{\"source\":\"grouped_cables\",\"target\":\"tying\",\"relation\":\"AFFORDS\"},{\"source\":\"tying\",\"target\":\"contained_cables\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contained_cables\",\"target\":\"reduced_tangling\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contained_cables\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"reduced_tangling\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

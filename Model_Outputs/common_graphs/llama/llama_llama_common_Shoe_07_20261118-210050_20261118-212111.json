@@ -1,0 +1,45 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Shoe_07_20261118-210050.json",
+  "object": "Shoe",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Protecting feet from rough or sharp objects",
+      "explanation": "A shoe provides a barrier between the foot and the ground, shielding it from potential hazards such as rocks, glass, or thorns.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Protecting feet from rough or sharp objects\"},\n    {\"id\": \"barrier\", \"concept\": \"Barrier between foot and ground\"},\n    {\"id\": \"shielding\", \"concept\": \"Shielding from potential hazards\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"barrier\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"barrier\", \"target\": \"shielding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"shielding\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Providing traction and preventing slipping",
+      "explanation": "The sole of a shoe is designed with tread patterns and materials that increase friction, reducing the likelihood of slipping on various surfaces.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Providing traction and preventing slipping\"},\n    {\"id\": \"sole\", \"concept\": \"Sole\"},\n    {\"id\": \"tread_patterns\", \"concept\": \"Tread patterns\"},\n    {\"id\": \"materials\", \"concept\": \"Materials\"},\n    {\"id\": \"friction\", \"concept\": \"Friction\"},\n    {\"id\": \"slipping\", \"concept\": \"Slipping\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sole\", \"target\": \"tread_patterns\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"sole\", \"target\": \"materials\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"tread_patterns\", \"target\": \"friction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"materials\", \"target\": \"friction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"friction\", \"target\": \"slipping\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"slipping\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Supporting the foot and ankle",
+      "explanation": "A shoe can offer arch support and stability, helping to maintain proper foot alignment and reduce strain on the ankle.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"arch_support\", \"concept\": \"arch support\"},\n    {\"id\": \"stability\", \"concept\": \"stability\"},\n    {\"id\": \"proper_alignment\", \"concept\": \"proper foot alignment\"},\n    {\"id\": \"reduced_strain\", \"concept\": \"reduced strain on the ankle\"},\n    {\"id\": \"use\", \"concept\": \"Supporting the foot and ankle\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arch_support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"stability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"arch_support\", \"target\": \"proper_alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"proper_alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"proper_alignment\", \"target\": \"reduced_strain\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reduced_strain\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Enhancing athletic performance",
+      "explanation": "Specialized shoes for sports and activities are designed to optimize performance by providing features such as cushioning, support, and traction tailored to specific movements and demands.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"cushioning\", \"concept\": \"cushioning\"},\n    {\"id\": \"support\", \"concept\": \"support\"},\n    {\"id\": \"traction\", \"concept\": \"traction\"},\n    {\"id\": \"optimized_performance\", \"concept\": \"optimized performance\"},\n    {\"id\": \"use\", \"concept\": \"Enhancing athletic performance\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"traction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"optimized_performance\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"optimized_performance\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"traction\", \"target\": \"optimized_performance\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"optimized_performance\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Making a fashion statement",
+      "explanation": "Shoes come in a wide range of styles, colors, and designs, allowing wearers to express their personal taste and complement their outfits.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"style\", \"concept\": \"style\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"design\", \"concept\": \"design\"},\n    {\"id\": \"expression\", \"concept\": \"express personal taste\"},\n    {\"id\": \"complement\", \"concept\": \"complement outfits\"},\n    {\"id\": \"use\", \"concept\": \"Making a fashion statement\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"design\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"style\", \"target\": \"expression\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"color\", \"target\": \"expression\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"design\", \"target\": \"expression\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"expression\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"style\", \"target\": \"complement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"color\", \"target\": \"complement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"design\", \"target\": \"complement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"complement\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Providing comfort and cushioning",
+      "explanation": "Shoes with adequate cushioning and padding can absorb shock and reduce pressure on the feet, enhancing overall comfort during wear.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"cushioning\", \"concept\": \"cushioning\"},\n    {\"id\": \"padding\", \"concept\": \"padding\"},\n    {\"id\": \"shock_absorption\", \"concept\": \"shock absorption\"},\n    {\"id\": \"pressure_reduction\", \"concept\": \"pressure reduction\"},\n    {\"id\": \"comfort\", \"concept\": \"comfort\"},\n    {\"id\": \"use\", \"concept\": \"Providing comfort and cushioning\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cushioning\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"padding\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioning\", \"target\": \"shock_absorption\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"padding\", \"target\": \"pressure_reduction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"shock_absorption\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"pressure_reduction\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

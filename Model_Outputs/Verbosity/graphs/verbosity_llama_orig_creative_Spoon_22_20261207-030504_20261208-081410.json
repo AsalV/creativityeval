@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Spoon_22_20261207-030504.json",
+  "object": "Spoon",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Cookie dough portioner",
+      "explanation": "Use the spoon to scoop similarly sized portions of dough or batter for evenly sized cookies, muffins, or meatballs.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Cookie dough portioner\"},\n    {\"id\": \"scooping_action\", \"concept\": \"Scooping\"},\n    {\"id\": \"dough_portion\", \"concept\": \"Portion of dough\"},\n    {\"id\": \"similar_size\", \"concept\": \"Similar size\"},\n    {\"id\": \"evenly_sized_cookies\", \"concept\": \"Evenly sized cookies\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"scooping_action\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping_action\", \"target\": \"dough_portion\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"dough_portion\", \"target\": \"similar_size\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"similar_size\", \"target\": \"evenly_sized_cookies\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"evenly_sized_cookies\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

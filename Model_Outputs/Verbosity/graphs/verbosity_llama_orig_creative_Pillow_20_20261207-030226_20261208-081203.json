@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Pillow_20_20261207-030226.json",
+  "object": "Pillow",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Indoor fort building block",
+      "explanation": "Use pillows as walls, roofs, and soft floor padding when building a blanket fort or play area.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Indoor fort building block\"},\n    {\"id\": \"softness\", \"concept\": \"Softness\"},\n    {\"id\": \"padding\", \"concept\": \"Floor padding\"},\n    {\"id\": \"wall_support\", \"concept\": \"Wall support\"},\n    {\"id\": \"roof_support\", \"concept\": \"Roof support\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"softness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"softness\", \"target\": \"padding\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"wall_support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"roof_support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"padding\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wall_support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"roof_support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

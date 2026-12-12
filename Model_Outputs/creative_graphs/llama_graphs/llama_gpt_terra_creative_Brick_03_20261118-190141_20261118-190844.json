@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "gpt_terra_creative_Brick_03_20261118-190141.json",
+  "object": "Brick",
+  "generator_model": "gpt_terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "Place the brick behind a door to keep it from swinging shut or opening too far.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"friction\", \"concept\": \"Friction\"},\n    {\"id\": \"stops door\", \"concept\": \"Stops door movement\"},\n    {\"id\": \"use\", \"concept\": \"Doorstop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"friction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"friction\", \"target\": \"stops door\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stops door\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bookend",
+      "explanation": "Set a brick at each end of a row of books to keep them upright on a shelf.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Bookend\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"upright_position\", \"concept\": \"Upright Position\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"upright_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"upright_position\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Garden Edging",
+      "explanation": "Partially bury bricks along a flower bed or path to create a durable border that separates soil, mulch, and grass.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Garden Edging\"},\n    {\"id\": \"buried_state\", \"concept\": \"Partially buried\"},\n    {\"id\": \"alignment\", \"concept\": \"Along a flower bed or path\"},\n    {\"id\": \"border_creation\", \"concept\": \"Create a border\"},\n    {\"id\": \"separation\", \"concept\": \"Separates soil, mulch, and grass\"},\n    {\"id\": \"durability\", \"concept\": \"Durable border\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"buried_state\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"buried_state\", \"target\": \"border_creation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"alignment\", \"target\": \"border_creation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"border_creation\", \"target\": \"separation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"border_creation\", \"target\": \"durability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"durability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant Pot Riser",
+      "explanation": "Put bricks beneath outdoor pots to raise them off the ground, improving drainage and reducing surface stains.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"height\", \"concept\": \"Height\"},\n    {\"id\": \"raised\", \"concept\": \"Raised Position\"},\n    {\"id\": \"drainage\", \"concept\": \"Improved Drainage\"},\n    {\"id\": \"stains\", \"concept\": \"Reduced Surface Stains\"},\n    {\"id\": \"use\", \"concept\": \"Plant Pot Riser\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"height\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"height\", \"target\": \"raised\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"raised\", \"target\": \"drainage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"raised\", \"target\": \"stains\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"drainage\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"stains\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Exercise Weight",
+      "explanation": "A brick can be held during squats, lunges, or twisting exercises to add resistance, provided it is clean and handled securely.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"mass\", \"concept\": \"Mass\"},\n    {\"id\": \"resistance\", \"concept\": \"Resistance\"},\n    {\"id\": \"grip\", \"concept\": \"Grip\"},\n    {\"id\": \"cleanliness\", \"concept\": \"Cleanliness\"},\n    {\"id\": \"secure_handling\", \"concept\": \"Secure Handling\"},\n    {\"id\": \"exercise\", \"concept\": \"Exercise\"},\n    {\"id\": \"use\", \"concept\": \"Exercise Weight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"mass\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"mass\", \"target\": \"resistance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"resistance\", \"target\": \"exercise\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"grip\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"cleanliness\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cleanliness\", \"target\": \"secure_handling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"grip\", \"target\": \"secure_handling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"secure_handling\", \"target\": \"exercise\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"exercise\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Campfire Cooking Support",
+      "explanation": "Arrange several bricks around a fire to support a grill grate or cooking pan above the heat.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Campfire Cooking Support\"},\n    {\"id\": \"arrangement\", \"concept\": \"Arrangement around a fire\"},\n    {\"id\": \"support\", \"concept\": \"Support for objects\"},\n    {\"id\": \"height\", \"concept\": \"Elevation above the heat\"},\n    {\"id\": \"grate_or_pan\", \"concept\": \"Grill grate or cooking pan\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"arrangement\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"arrangement\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"height\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"height\", \"target\": \"grate_or_pan\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"grate_or_pan\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY Phone Stand",
+      "explanation": "Cut or use an existing groove in a brick to hold a phone upright for watching videos or making calls.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"groove\", \"concept\": \"groove\"},\n    {\"id\": \"holding_phone\", \"concept\": \"holding phone\"},\n    {\"id\": \"phone_upright\", \"concept\": \"phone upright\"},\n    {\"id\": \"use\", \"concept\": \"DIY Phone Stand\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"groove\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"groove\", \"target\": \"holding_phone\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_phone\", \"target\": \"phone_upright\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"phone_upright\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Painted Garden Marker",
+      "explanation": "Paint the names of herbs, flowers, or vegetables onto bricks and place them near the corresponding plants.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"painted\", \"concept\": \"Painted surface\"},\n    {\"id\": \"names_on_surface\", \"concept\": \"Names on surface\"},\n    {\"id\": \"identification\", \"concept\": \"Plant identification\"},\n    {\"id\": \"use\", \"concept\": \"Painted Garden Marker\"},\n    {\"id\": \"placement_near_plants\", \"concept\": \"Placement near plants\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"painted\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"painted\", \"target\": \"names_on_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"names_on_surface\", \"target\": \"identification\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"identification\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"placement_near_plants\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement_near_plants\", \"target\": \"identification\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Umbrella Stand Weight",
+      "explanation": "Place bricks on the base of a patio umbrella stand to add stability in breezy conditions.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Umbrella Stand Weight\"},\n    {\"id\": \"mass\", \"concept\": \"Mass\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"base\", \"concept\": \"Base of Umbrella Stand\"},\n    {\"id\": \"placement\", \"concept\": \"Placement on Base\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"mass\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"mass\", \"target\": \"placement\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement\", \"target\": \"base\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"base\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Rustic Candle Display",
+      "explanation": "Use a brick as a heat-resistant base for candles, small lanterns, or decorative outdoor lighting.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"heat_resistance\", \"concept\": \"heat resistance\"},\n    {\"id\": \"base\", \"concept\": \"base\"},\n    {\"id\": \"use\", \"concept\": \"Rustic Candle Display\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"heat_resistance\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"heat_resistance\", \"target\": \"base\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"base\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

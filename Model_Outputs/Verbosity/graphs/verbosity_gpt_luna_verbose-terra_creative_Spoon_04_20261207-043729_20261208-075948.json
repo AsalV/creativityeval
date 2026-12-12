@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_04_20261207-043729.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paint-mixing tool",
+      "explanation": "A spoon can be used as a simple tool for mixing small quantities of paint. The rounded bowl of the spoon can be moved through the paint to stir different colors together, helping blend them into a more even mixture. Its shape also makes it useful for gathering and working the paint within a small container. In addition, the handle can be used to reach along the inner sides of the container and scrape off paint that has collected there, bringing it back into the mixture so the colors can be blended more thoroughly.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"mixing small quantities of paint\"},{\"id\":\"bowl\",\"concept\":\"rounded bowl\"},{\"id\":\"move_bowl\",\"concept\":\"moving the bowl through paint\"},{\"id\":\"stir_colors\",\"concept\":\"stirring different colors together\"},{\"id\":\"even_mixture\",\"concept\":\"even paint mixture\"},{\"id\":\"gather_paint\",\"concept\":\"gathering paint within a small container\"},{\"id\":\"work_paint\",\"concept\":\"working paint within a small container\"},{\"id\":\"handle\",\"concept\":\"handle\"},{\"id\":\"reach_sides\",\"concept\":\"reaching along the inner sides of the container\"},{\"id\":\"scrape_paint\",\"concept\":\"scraping paint from the inner sides\"},{\"id\":\"return_paint\",\"concept\":\"bringing paint back into the mixture\"},{\"id\":\"thorough_blend\",\"concept\":\"thoroughly blended paint\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"move_bowl\",\"relation\":\"AFFORDS\"},{\"source\":\"move_bowl\",\"target\":\"stir_colors\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stir_colors\",\"target\":\"even_mixture\",\"relation\":\"RESULTS_IN\"},{\"source\":\"even_mixture\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"bowl\",\"target\":\"gather_paint\",\"relation\":\"AFFORDS\"},{\"source\":\"bowl\",\"target\":\"work_paint\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"handle\",\"target\":\"reach_sides\",\"relation\":\"AFFORDS\"},{\"source\":\"reach_sides\",\"target\":\"scrape_paint\",\"relation\":\"RESULTS_IN\"},{\"source\":\"scrape_paint\",\"target\":\"return_paint\",\"relation\":\"RESULTS_IN\"},{\"source\":\"return_paint\",\"target\":\"thorough_blend\",\"relation\":\"RESULTS_IN\"},{\"source\":\"thorough_blend\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

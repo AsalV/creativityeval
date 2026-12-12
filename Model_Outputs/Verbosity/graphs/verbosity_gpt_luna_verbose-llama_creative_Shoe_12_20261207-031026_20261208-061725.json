@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-llama_creative_Shoe_12_20261207-031026.json",
+  "object": "Shoe",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Doorstop",
+      "explanation": "To effectively utilize a shoe as a doorstop, one must first position the shoe in a strategic location, namely, directly in front of the door in question, thereby creating a barrier that prevents the door from closing completely. By doing so, the door is propped open, allowing for unobstructed passage and facilitating the free flow of individuals or objects through the doorway. The efficacy of this method is significantly enhanced when a shoe of substantial weight is employed, as the added mass provides increased resistance against the door's natural tendency to swing shut, thus ensuring that the door remains in the desired open position with greater stability and reliability.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Doorstop\"},{\"id\":\"position\",\"concept\":\"Shoe positioned directly in front of door\"},{\"id\":\"barrier\",\"concept\":\"Barrier between shoe and door closure\"},{\"id\":\"blocked_closure\",\"concept\":\"Door prevented from closing completely\"},{\"id\":\"open_door\",\"concept\":\"Door propped open\"},{\"id\":\"passage\",\"concept\":\"Unobstructed passage through doorway\"},{\"id\":\"flow\",\"concept\":\"Free flow of individuals or objects\"},{\"id\":\"mass\",\"concept\":\"High mass\"},{\"id\":\"resistance\",\"concept\":\"Resistance to door swinging shut\"},{\"id\":\"open_position\",\"concept\":\"Door remaining in open position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"position\",\"relation\":\"AFFORDS\"},{\"source\":\"position\",\"target\":\"barrier\",\"relation\":\"RESULTS_IN\"},{\"source\":\"barrier\",\"target\":\"blocked_closure\",\"relation\":\"RESULTS_IN\"},{\"source\":\"blocked_closure\",\"target\":\"open_door\",\"relation\":\"RESULTS_IN\"},{\"source\":\"open_door\",\"target\":\"passage\",\"relation\":\"AFFORDS\"},{\"source\":\"passage\",\"target\":\"flow\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"mass\",\"target\":\"resistance\",\"relation\":\"RESULTS_IN\"},{\"source\":\"resistance\",\"target\":\"open_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"open_position\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_23_20261207-031518.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Shoe polish substitute",
+      "explanation": "A small amount of clear candle wax, or wax chosen to closely match the color of the leather, can be gently rubbed over scuffed areas of a leather shoe as a simple substitute for conventional shoe polish. Once a thin layer of wax has been applied, the surface can be buffed with a soft cloth to smooth and polish the wax. This can improve the shoe’s appearance by adding a noticeable shine, while also providing a limited degree of resistance to moisture.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"color_match\", \"concept\": \"Color match\"},\n    {\"id\": \"rubbing\", \"concept\": \"Rubbing\"},\n    {\"id\": \"thin_layer\", \"concept\": \"Thin layer\"},\n    {\"id\": \"buffing\", \"concept\": \"Buffing\"},\n    {\"id\": \"smooth_surface\", \"concept\": \"Smooth surface\"},\n    {\"id\": \"shine\", \"concept\": \"Shine\"},\n    {\"id\": \"moisture_resistance\", \"concept\": \"Moisture resistance\"},\n    {\"id\": \"use\", \"concept\": \"Shoe polish substitute\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"color_match\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"color_match\", \"target\": \"rubbing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rubbing\", \"target\": \"thin_layer\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"thin_layer\", \"target\": \"buffing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"buffing\", \"target\": \"smooth_surface\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"smooth_surface\", \"target\": \"shine\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"thin_layer\", \"target\": \"moisture_resistance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"shine\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"moisture_resistance\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

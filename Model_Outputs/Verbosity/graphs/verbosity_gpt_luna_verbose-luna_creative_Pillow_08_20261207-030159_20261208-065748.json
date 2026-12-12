@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Pillow_08_20261207-030159.json",
+  "object": "Pillow",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Makeshift meditation cushion",
+      "explanation": "Fold the pillow or stack it as needed to create a raised surface beneath your hips while you sit cross-legged. This added elevation can make the seated position more comfortable and help you maintain a more comfortable posture during meditation.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Makeshift meditation cushion\"},{\"id\":\"fold\",\"concept\":\"Folding the pillow\"},{\"id\":\"stack\",\"concept\":\"Stacking the pillow\"},{\"id\":\"raised_surface\",\"concept\":\"Raised surface beneath the hips\"},{\"id\":\"hip_elevation\",\"concept\":\"Hip elevation\"},{\"id\":\"cross_legged_position\",\"concept\":\"Cross-legged seated position\"},{\"id\":\"posture_maintenance\",\"concept\":\"Maintained seated posture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fold\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"stack\",\"relation\":\"AFFORDS\"},{\"source\":\"fold\",\"target\":\"raised_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stack\",\"target\":\"raised_surface\",\"relation\":\"RESULTS_IN\"},{\"source\":\"raised_surface\",\"target\":\"hip_elevation\",\"relation\":\"MODIFIES\"},{\"source\":\"hip_elevation\",\"target\":\"cross_legged_position\",\"relation\":\"AFFORDS\"},{\"source\":\"cross_legged_position\",\"target\":\"posture_maintenance\",\"relation\":\"AFFORDS\"},{\"source\":\"posture_maintenance\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

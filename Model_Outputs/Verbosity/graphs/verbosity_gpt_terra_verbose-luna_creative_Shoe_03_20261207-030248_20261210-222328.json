@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_03_20261207-030248.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bird feeder",
+      "explanation": "Securely attach the shoe to the side of a tree or to a post, positioning it so that it remains firmly in place. Once it has been fastened, fill the shoe’s existing cavity with birdseed. The hollow interior of the shoe will then serve as a small container, holding the food so it can function as a bird feeder.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"bird feeder\"},{\"id\":\"attachment\",\"concept\":\"attachment to a tree or post\"},{\"id\":\"fixed_position\",\"concept\":\"fixed position\"},{\"id\":\"cavity\",\"concept\":\"hollow interior cavity\"},{\"id\":\"filling\",\"concept\":\"filling cavity with birdseed\"},{\"id\":\"birdseed_containment\",\"concept\":\"birdseed containment\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"attachment\",\"target\":\"fixed_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"cavity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"cavity\",\"target\":\"filling\",\"relation\":\"AFFORDS\"},{\"source\":\"filling\",\"target\":\"birdseed_containment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"birdseed_containment\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

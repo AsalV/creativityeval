@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_30_20261207-043701.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY Drum",
+      "explanation": "A shoe can be turned into a simple makeshift drum or percussion instrument by placing small loose materials, such as beads, grains of rice, or small pebbles, inside it. Once the shoe has been filled, it can be shaken to produce a rattling sound as the contents move around inside. It can also be tapped or struck to create additional percussive noises, with the sound changing depending on the material placed inside and the way the shoe is handled.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"DIY Drum\"},\n    {\"id\": \"container\", \"concept\": \"Container\"},\n    {\"id\": \"loose materials\", \"concept\": \"Loose Materials\"},\n    {\"id\": \"being shaken\", \"concept\": \"Being Shaken\"},\n    {\"id\": \"rattling sound\", \"concept\": \"Rattling Sound\"},\n    {\"id\": \"being tapped\", \"concept\": \"Being Tapped\"},\n    {\"id\": \"percussive noises\", \"concept\": \"Percussive Noises\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"container\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"container\", \"target\": \"loose materials\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"loose materials\", \"target\": \"being shaken\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"being shaken\", \"target\": \"rattling sound\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"being tapped\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"being tapped\", \"target\": \"percussive noises\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rattling sound\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"percussive noises\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

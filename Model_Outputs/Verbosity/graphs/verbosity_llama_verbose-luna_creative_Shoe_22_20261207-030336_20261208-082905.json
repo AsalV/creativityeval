@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_22_20261207-030336.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Makeshift Scoop",
+      "explanation": "A clean shoe can serve as a makeshift scoop for gathering and moving loose items when a proper scoop is not available. Its open shape can be used to collect materials such as sand, dry leaves, pet food, or small toys, allowing them to be lifted and carried from one place to another.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Makeshift Scoop\"},\n    {\"id\": \"open_shape\", \"concept\": \"Open Shape\"},\n    {\"id\": \"collect_materials\", \"concept\": \"Collect Materials\"},\n    {\"id\": \"lift_materials\", \"concept\": \"Lift Materials\"},\n    {\"id\": \"carry_materials\", \"concept\": \"Carry Materials\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"open_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"open_shape\", \"target\": \"collect_materials\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"collect_materials\", \"target\": \"lift_materials\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"lift_materials\", \"target\": \"carry_materials\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"carry_materials\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

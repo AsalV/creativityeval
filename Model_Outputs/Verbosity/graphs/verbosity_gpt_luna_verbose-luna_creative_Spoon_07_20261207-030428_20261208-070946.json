@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_07_20261207-030428.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Ice scraper for small surfaces",
+      "explanation": "A sturdy spoon can serve as a simple ice scraper when you need to clear frost from a small, limited surface. Hold the spoon firmly and use the edge of the bowl to gently loosen the frost, working across a small section of a windshield, along a freezer shelf, or around an outdoor lock.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Clear frost from small surfaces\"},{\"id\":\"sturdy\",\"concept\":\"Sturdiness\"},{\"id\":\"bowl_edge\",\"concept\":\"Edge of bowl\"},{\"id\":\"firm_holding\",\"concept\":\"Firm holding\"},{\"id\":\"loosen_frost\",\"concept\":\"Loosening frost\"},{\"id\":\"remove_frost\",\"concept\":\"Frost removal\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"sturdy\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"bowl_edge\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"sturdy\",\"target\":\"firm_holding\",\"relation\":\"AFFORDS\"},{\"source\":\"bowl_edge\",\"target\":\"loosen_frost\",\"relation\":\"AFFORDS\"},{\"source\":\"loosen_frost\",\"target\":\"remove_frost\",\"relation\":\"RESULTS_IN\"},{\"source\":\"remove_frost\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

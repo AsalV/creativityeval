@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_17_20261207-043328.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY compass",
+      "explanation": "To make a simple DIY compass, repeatedly stroke a small magnet along the length of a sewing needle, always moving the magnet in the same direction rather than back and forth. After several strokes, the needle becomes magnetized. Place the magnetized needle on a small piece of foam or cork so that it can float freely on the surface of a container of water. Because the floating needle is able to turn with little resistance, it will align itself with Earth’s magnetic field, causing it to point in an approximate north-to-south direction.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"DIY compass\"},\n    {\"id\": \"magnetization\", \"concept\": \"magnetization\"},\n    {\"id\": \"magnetized needle\", \"concept\": \"magnetized needle\"},\n    {\"id\": \"floatation\", \"concept\": \"floatation\"},\n    {\"id\": \"low friction rotation\", \"concept\": \"low friction rotation\"},\n    {\"id\": \"alignment with Earth's field\", \"concept\": \"alignment with Earth's magnetic field\"},\n    {\"id\": \"direction indication\", \"concept\": \"north-to-south direction indication\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetization\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetization\", \"target\": \"magnetized needle\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"magnetized needle\", \"target\": \"floatation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"floatation\", \"target\": \"low friction rotation\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"low friction rotation\", \"target\": \"alignment with Earth's field\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"alignment with Earth's field\", \"target\": \"direction indication\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"direction indication\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

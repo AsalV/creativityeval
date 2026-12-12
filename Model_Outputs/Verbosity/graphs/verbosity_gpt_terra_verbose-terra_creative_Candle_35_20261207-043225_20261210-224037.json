@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_35_20261207-043225.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wax for Ski or Snowboard",
+      "explanation": "Wax from certain types of candles can be melted and used as a coating for the bases of skis or snowboards. Once applied, this layer of wax can help the equipment move more smoothly across the surface of the snow, improving glide. By reducing resistance between the ski or snowboard base and the snow, the candle wax may also contribute to better overall performance while riding.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Wax for Ski or Snowboard\"},{\"id\":\"wax\",\"concept\":\"wax material\"},{\"id\":\"melting\",\"concept\":\"melting\"},{\"id\":\"melted_wax\",\"concept\":\"melted wax\"},{\"id\":\"application\",\"concept\":\"coating application\"},{\"id\":\"base_coating\",\"concept\":\"wax layer on ski or snowboard base\"},{\"id\":\"reduced_resistance\",\"concept\":\"reduced resistance between base and snow\"},{\"id\":\"smooth_movement\",\"concept\":\"smooth movement across snow\"},{\"id\":\"glide\",\"concept\":\"glide\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"melting\",\"relation\":\"AFFORDS\"},{\"source\":\"melting\",\"target\":\"melted_wax\",\"relation\":\"RESULTS_IN\"},{\"source\":\"melted_wax\",\"target\":\"application\",\"relation\":\"AFFORDS\"},{\"source\":\"application\",\"target\":\"base_coating\",\"relation\":\"RESULTS_IN\"},{\"source\":\"base_coating\",\"target\":\"reduced_resistance\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_resistance\",\"target\":\"smooth_movement\",\"relation\":\"AFFORDS\"},{\"source\":\"smooth_movement\",\"target\":\"glide\",\"relation\":\"RESULTS_IN\"},{\"source\":\"glide\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

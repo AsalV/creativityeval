@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Brick_35_20261207-030649.json",
+  "object": "Brick",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pathway marker",
+      "explanation": "The humble brick, a stalwart and dependable component of various architectural and landscaping endeavors, can be repurposed to serve as a pathway marker, thereby furnishing a garden or yard with a clear and enduring visual indicator that delineates the path with unmistakable clarity, its durability ensuring that it remains an effective guide for an extended period, weathering the elements and withstanding the rigors of foot traffic with equanimity, thus providing a reliable and long-lasting means of navigation through the landscaped terrain.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"use\", \"concept\": \"Pathway marker\"},\n    {\"id\": \"durability\", \"concept\": \"Durability\"},\n    {\"id\": \"visual indicator\", \"concept\": \"Visual indicator\"},\n    {\"id\": \"withstanding foot traffic\", \"concept\": \"withstanding foot traffic\"},\n    {\"id\": \"weathering elements\", \"concept\": \"weathering elements\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"durability\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"durability\", \"target\": \"withstanding foot traffic\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"durability\", \"target\": \"weathering elements\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"withstanding foot traffic\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"weathering elements\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"visual indicator\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"visual indicator\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

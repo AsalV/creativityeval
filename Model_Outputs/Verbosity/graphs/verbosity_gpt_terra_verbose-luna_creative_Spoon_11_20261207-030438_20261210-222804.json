@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_11_20261207-030438.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Candle snuffer",
+      "explanation": "Place the bowl of the spoon directly over the small candle flame, using it to cover and block the flame’s access to oxygen. Keep the bowl positioned over the flame until the flame is extinguished, allowing the candle to go out without blowing on it and potentially scattering hot wax.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"snuffing a candle flame\"},{\"id\":\"bowl\",\"concept\":\"concave bowl\"},{\"id\":\"position\",\"concept\":\"positioning the bowl over a flame\"},{\"id\":\"cover\",\"concept\":\"covering the flame\"},{\"id\":\"oxygen_block\",\"concept\":\"blocked oxygen access\"},{\"id\":\"extinguish\",\"concept\":\"flame extinguishment\"},{\"id\":\"no_blowing\",\"concept\":\"not blowing on the flame\"},{\"id\":\"wax_scatter\",\"concept\":\"hot wax scattering\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"position\",\"relation\":\"AFFORDS\"},{\"source\":\"position\",\"target\":\"cover\",\"relation\":\"RESULTS_IN\"},{\"source\":\"cover\",\"target\":\"oxygen_block\",\"relation\":\"RESULTS_IN\"},{\"source\":\"oxygen_block\",\"target\":\"extinguish\",\"relation\":\"RESULTS_IN\"},{\"source\":\"extinguish\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"extinguish\",\"target\":\"no_blowing\",\"relation\":\"RESULTS_IN\"},{\"source\":\"no_blowing\",\"target\":\"wax_scatter\",\"relation\":\"MODIFIES\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

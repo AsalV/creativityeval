@@ -1,0 +1,69 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_creative_Spoon_02_20261118-210523.json",
+  "object": "Spoon",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden Marker",
+      "explanation": "Write the name of a plant on a spoon and stick it into the soil next to the corresponding plant to keep track of what you've planted.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Garden Marker\"},\n    {\"id\": \"flat_surface\", \"concept\": \"Flat Surface\"},\n    {\"id\": \"writing\", \"concept\": \"Writing\"},\n    {\"id\": \"plant_name\", \"concept\": \"Plant Name\"},\n    {\"id\": \"soil\", \"concept\": \"Soil\"},\n    {\"id\": \"insertion\", \"concept\": \"Insertion\"},\n    {\"id\": \"identification\", \"concept\": \"Identification\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flat_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flat_surface\", \"target\": \"writing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"writing\", \"target\": \"plant_name\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"insertion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"soil\", \"target\": \"insertion\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"insertion\", \"target\": \"identification\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"plant_name\", \"target\": \"identification\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"identification\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "DIY Wind Chime",
+      "explanation": "Use multiple spoons of different sizes to create a unique sound when hung from a metal ring or a piece of driftwood.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"DIY Wind Chime\"},\n    {\"id\": \"size_variation\", \"concept\": \"different sizes\"},\n    {\"id\": \"unique_sound\", \"concept\": \"unique sound\"},\n    {\"id\": \"hung_from_object\", \"concept\": \"hung from a metal ring or a piece of driftwood\"},\n    {\"id\": \"multiple_spoons\", \"concept\": \"multiple spoons\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"multiple_spoons\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"multiple_spoons\", \"target\": \"size_variation\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"size_variation\", \"target\": \"unique_sound\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"hung_from_object\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"hung_from_object\", \"target\": \"use\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"unique_sound\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Puppet Prop",
+      "explanation": "Attach a spoon to a hand puppet or a finger puppet to create a fun and interactive character.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Puppet Prop\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to puppet\"},\n    {\"id\": \"character\", \"concept\": \"Interactive character\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attachment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment\", \"target\": \"character\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"character\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Bird Feeder Tool",
+      "explanation": "Use a spoon to fill a bird feeder or to spread birdseed on the ground for the birds to eat.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Bird Feeder Tool\"},\n    {\"id\": \"capacity\", \"concept\": \"Capacity to Hold Material\"},\n    {\"id\": \"filling\", \"concept\": \"Filling a Container\"},\n    {\"id\": \"spreading\", \"concept\": \"Spreading Material on a Surface\"},\n    {\"id\": \"birdseed\", \"concept\": \"Birdseed\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"capacity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"capacity\", \"target\": \"filling\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filling\", \"target\": \"birdseed\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"spreading\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"spreading\", \"target\": \"birdseed\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Cable Organizer",
+      "explanation": "Use a spoon to manage cables by wrapping them around the handle or using it as a makeshift cable tie.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"handle\", \"concept\": \"handle\"},\n    {\"id\": \"wrap\", \"concept\": \"wrapping\"},\n    {\"id\": \"cable_tie\", \"concept\": \"cable tie\"},\n    {\"id\": \"use\", \"concept\": \"Cable Organizer\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"handle\", \"target\": \"wrap\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"wrap\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"cable_tie\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"cable_tie\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Painting Tool",
+      "explanation": "Use a spoon to create unique textures and patterns in paint by scraping or dragging it across a canvas.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"edge_shape\", \"concept\": \"edge\"},\n    {\"id\": \"scraping\", \"concept\": \"scraping\"},\n    {\"id\": \"dragging\", \"concept\": \"dragging\"},\n    {\"id\": \"texture_creation\", \"concept\": \"texture creation\"},\n    {\"id\": \"pattern_creation\", \"concept\": \"pattern creation\"},\n    {\"id\": \"use\", \"concept\": \"Painting Tool\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"edge_shape\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"edge_shape\", \"target\": \"scraping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"edge_shape\", \"target\": \"dragging\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scraping\", \"target\": \"texture_creation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"dragging\", \"target\": \"pattern_creation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"texture_creation\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"pattern_creation\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Plant Label Holder",
+      "explanation": "Attach a spoon to a stake or a stick and write the plant's name on it to keep track of your plants.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Plant Label Holder\"},\n    {\"id\": \"attachable\", \"concept\": \"Attachability\"},\n    {\"id\": \"stake\", \"concept\": \"Stake\"},\n    {\"id\": \"attached_to_stake\", \"concept\": \"Attachment to Stake\"},\n    {\"id\": \"writable\", \"concept\": \"Writability\"},\n    {\"id\": \"written_name\", \"concept\": \"Written Name\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attachable\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attachable\", \"target\": \"attached_to_stake\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attached_to_stake\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"writable\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"writable\", \"target\": \"written_name\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"written_name\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Musical Instrument",
+      "explanation": "Use a spoon as a percussion instrument by tapping it against a surface or using it as a shaker instrument filled with beads or rice.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Musical Instrument\"},\n    {\"id\": \"rigidity\", \"concept\": \"Rigidity\"},\n    {\"id\": \"sound_production\", \"concept\": \"Sound Production\"},\n    {\"id\": \"hollow_space\", \"concept\": \"Hollow Space\"},\n    {\"id\": \"containing_beads\", \"concept\": \"Containing Beads\"},\n    {\"id\": \"containing_rice\", \"concept\": \"Containing Rice\"},\n    {\"id\": \"shaking\", \"concept\": \"Shaking\"},\n    {\"id\": \"percussive_sound\", \"concept\": \"Percussive Sound\"},\n    {\"id\": \"rattling_sound\", \"concept\": \"Rattling Sound\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"rigidity\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"rigidity\", \"target\": \"sound_production\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sound_production\", \"target\": \"percussive_sound\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"percussive_sound\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"hollow_space\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"hollow_space\", \"target\": \"containing_beads\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"hollow_space\", \"target\": \"containing_rice\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"containing_beads\", \"target\": \"shaking\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"containing_rice\", \"target\": \"shaking\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"shaking\", \"target\": \"rattling_sound\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"rattling_sound\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Zipper Pull",
+      "explanation": "Attach a spoon to a zipper to create a unique and easy-to-grip pull tab.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Zipper Pull\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to Zipper\"},\n    {\"id\": \"grip\", \"concept\": \"Easy-to-Grip Tab\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attachment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attachment\", \"target\": \"grip\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"grip\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Photography Prop",
+      "explanation": "Use a spoon as a prop in a still life or food photography setup to add a touch of rustic charm or whimsy.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Photography Prop\"},\n    {\"id\": \"rustic_charm\", \"concept\": \"Rustic Charm\"},\n    {\"id\": \"whimsy\", \"concept\": \"Whimsy\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"rustic_charm\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"whimsy\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"rustic_charm\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"whimsy\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

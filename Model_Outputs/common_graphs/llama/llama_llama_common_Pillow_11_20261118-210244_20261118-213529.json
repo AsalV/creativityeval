@@ -1,0 +1,45 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Pillow_11_20261118-210244.json",
+  "object": "Pillow",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Sleeping Support",
+      "explanation": "A pillow provides support for the head and neck while sleeping, maintaining proper spinal alignment and promoting comfortable rest.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Sleeping Support\"},\n    {\"id\": \"head_support\", \"concept\": \"Head Support\"},\n    {\"id\": \"neck_support\", \"concept\": \"Neck Support\"},\n    {\"id\": \"spinal_alignment\", \"concept\": \"Spinal Alignment\"},\n    {\"id\": \"comfortable_rest\", \"concept\": \"Comfortable Rest\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"head_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"neck_support\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"head_support\", \"target\": \"spinal_alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"neck_support\", \"target\": \"spinal_alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"spinal_alignment\", \"target\": \"comfortable_rest\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfortable_rest\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative Accent",
+      "explanation": "Pillows can be used as decorative accents on beds, couches, and chairs, adding color, texture, and style to a room's décor.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"texture\", \"concept\": \"texture\"},\n    {\"id\": \"style\", \"concept\": \"style\"},\n    {\"id\": \"decoration\", \"concept\": \"decoration\"},\n    {\"id\": \"use\", \"concept\": \"Decorative Accent\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"color\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"texture\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"style\", \"target\": \"decoration\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"decoration\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lumbar Support",
+      "explanation": "Some pillows are designed to provide lumbar support while sitting, helping to maintain proper posture and reduce strain on the lower back.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Lumbar Support\"},\n    {\"id\": \"design\", \"concept\": \"Specialized Design\"},\n    {\"id\": \"posture\", \"concept\": \"Proper Posture\"},\n    {\"id\": \"strain_reduction\", \"concept\": \"Reduced Strain\"},\n    {\"id\": \"sitting\", \"concept\": \"Sitting Position\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"design\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"design\", \"target\": \"sitting\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"sitting\", \"target\": \"posture\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"posture\", \"target\": \"strain_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"strain_reduction\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pregnancy Support",
+      "explanation": "Specialized pillows can provide support for pregnant women, alleviating discomfort and pressure on the back and joints.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Pregnancy Support\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"alleviating_discomfort\", \"concept\": \"Alleviating Discomfort\"},\n    {\"id\": \"alleviating_pressure\", \"concept\": \"Alleviating Pressure\"},\n    {\"id\": \"discomfort\", \"concept\": \"Discomfort\"},\n    {\"id\": \"pressure_on_back\", \"concept\": \"Pressure on Back\"},\n    {\"id\": \"pressure_on_joints\", \"concept\": \"Pressure on Joints\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"alleviating_discomfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"support\", \"target\": \"alleviating_pressure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"alleviating_discomfort\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"alleviating_pressure\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"pressure_on_back\", \"target\": \"alleviating_pressure\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"pressure_on_joints\", \"target\": \"alleviating_pressure\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"discomfort\", \"target\": \"alleviating_discomfort\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Travel Comfort",
+      "explanation": "Travel pillows can be used to provide support and comfort during long trips, helping to reduce fatigue and promote relaxation.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"relaxation\", \"concept\": \"Relaxation\"},\n    {\"id\": \"fatigue_reduction\", \"concept\": \"Fatigue Reduction\"},\n    {\"id\": \"use\", \"concept\": \"Travel Comfort\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"comfort\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"relaxation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"fatigue_reduction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"relaxation\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"fatigue_reduction\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Propping Up",
+      "explanation": "Pillows can be used to prop up individuals while sitting or lying down, providing support and comfort for reading, watching TV, or relaxing.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Propping Up\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"sitting\", \"concept\": \"Sitting Position\"},\n    {\"id\": \"lying\", \"concept\": \"Lying Position\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"comfort\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"sitting\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"lying\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

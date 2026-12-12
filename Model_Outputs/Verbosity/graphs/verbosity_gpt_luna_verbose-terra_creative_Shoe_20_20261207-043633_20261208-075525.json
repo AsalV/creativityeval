@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Shoe_20_20261207-043633.json",
+  "object": "Shoe",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency hammer",
+      "explanation": "A shoe with a sufficiently firm, solid heel can serve as a makeshift tool for light hammering in situations where no actual hammer is available. By holding the shoe securely and using the heel as the striking surface, it may be possible to tap small stakes into place, help loosen objects that are only lightly stuck, or carry out other gentle tasks that require a modest amount of impact. This use is best suited to careful, controlled tapping rather than forceful striking, since the shoe is not designed to replace a proper hammer.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"heel\",\"concept\":\"heel\"},{\"id\":\"firm_heel\",\"concept\":\"firm heel\"},{\"id\":\"solid_heel\",\"concept\":\"solid heel\"},{\"id\":\"secure_holding\",\"concept\":\"holding shoe securely\"},{\"id\":\"striking_surface\",\"concept\":\"using heel as striking surface\"},{\"id\":\"light_hammering\",\"concept\":\"light hammering\"},{\"id\":\"tap_stakes\",\"concept\":\"tapping small stakes into place\"},{\"id\":\"loosen_objects\",\"concept\":\"loosening lightly stuck objects\"},{\"id\":\"gentle_tasks\",\"concept\":\"performing gentle impact tasks\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"firm_heel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"solid_heel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"firm_heel\",\"target\":\"striking_surface\",\"relation\":\"AFFORDS\"},{\"source\":\"solid_heel\",\"target\":\"striking_surface\",\"relation\":\"AFFORDS\"},{\"source\":\"secure_holding\",\"target\":\"striking_surface\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"secure_holding\",\"relation\":\"MODIFIES\"},{\"source\":\"striking_surface\",\"target\":\"tap_stakes\",\"relation\":\"RESULTS_IN\"},{\"source\":\"striking_surface\",\"target\":\"loosen_objects\",\"relation\":\"RESULTS_IN\"},{\"source\":\"striking_surface\",\"target\":\"gentle_tasks\",\"relation\":\"RESULTS_IN\"},{\"source\":\"striking_surface\",\"target\":\"light_hammering\",\"relation\":\"AFFORDS\"},{\"source\":\"tap_stakes\",\"target\":\"light_hammering\",\"relation\":\"AFFORDS\"},{\"source\":\"loosen_objects\",\"target\":\"light_hammering\",\"relation\":\"AFFORDS\"},{\"source\":\"gentle_tasks\",\"target\":\"light_hammering\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

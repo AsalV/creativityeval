@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Shoe_11_20261207-030305.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant pot",
+      "explanation": "Fill the shoe with soil and use it as a small planter for flowers, herbs, or succulents. Add drainage holes if needed.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Plant pot\"},\n    {\"id\": \"container\", \"concept\": \"Container shape\"},\n    {\"id\": \"soil\", \"concept\": \"Soil containment\"},\n    {\"id\": \"drainage\", \"concept\": \"Drainage holes\"},\n    {\"id\": \"planting\", \"concept\": \"Plant growth\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"container\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"container\", \"target\": \"soil\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soil\", \"target\": \"planting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"drainage\", \"target\": \"planting\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"obj\", \"target\": \"drainage\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"planting\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

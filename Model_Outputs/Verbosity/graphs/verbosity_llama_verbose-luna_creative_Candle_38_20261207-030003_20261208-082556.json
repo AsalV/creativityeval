@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_38_20261207-030003.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Mood lighting for photography",
+      "explanation": "The warm, gentle light produced by a candle can serve as an effective source of mood lighting in photography, creating a soft and atmospheric visual effect. Its subdued illumination can be used to give photographs a flattering quality, particularly in portrait photography, while also contributing a sense of warmth and atmosphere to still-life images.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Mood lighting for photography\"},\n    {\"id\": \"light\", \"concept\": \"Warm light\"},\n    {\"id\": \"gentle_illumination\", \"concept\": \"Gentle illumination\"},\n    {\"id\": \"soft_visual_effect\", \"concept\": \"Soft visual effect\"},\n    {\"id\": \"atmospheric_effect\", \"concept\": \"Atmospheric effect\"},\n    {\"id\": \"subdued_illumination\", \"concept\": \"Subdued illumination\"},\n    {\"id\": \"flattering_quality\", \"concept\": \"Flattering quality\"},\n    {\"id\": \"warmth\", \"concept\": \"Warmth\"},\n    {\"id\": \"atmosphere\", \"concept\": \"Atmosphere\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"light\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"light\", \"target\": \"gentle_illumination\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"gentle_illumination\", \"target\": \"soft_visual_effect\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"soft_visual_effect\", \"target\": \"atmospheric_effect\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"gentle_illumination\", \"target\": \"subdued_illumination\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"subdued_illumination\", \"target\": \"flattering_quality\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"subdued_illumination\", \"target\": \"warmth\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"subdued_illumination\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"flattering_quality\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"warmth\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"atmosphere\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

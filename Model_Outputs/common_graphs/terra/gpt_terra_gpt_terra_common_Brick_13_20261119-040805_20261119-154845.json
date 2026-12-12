@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Brick_13_20261119-040805.json",
+  "object": "Brick",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Building walls",
+      "explanation": "Bricks are stacked in overlapping courses and bonded with mortar. Their compressive strength allows the wall to support loads and enclose a structure.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Building walls\"},{\"id\":\"stacking\",\"concept\":\"stacking in overlapping courses\"},{\"id\":\"bonding\",\"concept\":\"bonding with mortar\"},{\"id\":\"compressive_strength\",\"concept\":\"compressive strength\"},{\"id\":\"supporting_loads\",\"concept\":\"supporting loads\"},{\"id\":\"enclosing_structure\",\"concept\":\"enclosing a structure\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"stacking\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"bonding\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"compressive_strength\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"compressive_strength\",\"target\":\"supporting_loads\",\"relation\":\"AFFORDS\"},{\"source\":\"stacking\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"bonding\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"supporting_loads\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"enclosing_structure\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Paving patios and walkways",
+      "explanation": "Pavers or bricks are placed over a compacted base, often with sand-filled joints. The interlocking pattern spreads foot traffic and light vehicle loads across the surface.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"brick\"},{\"id\":\"use\",\"concept\":\"paving patios and walkways\"},{\"id\":\"placement\",\"concept\":\"placement over a compacted base\"},{\"id\":\"sand_joints\",\"concept\":\"sand-filled joints\"},{\"id\":\"interlocking_pattern\",\"concept\":\"interlocking pattern\"},{\"id\":\"load_spreading\",\"concept\":\"spreading foot traffic and light vehicle loads across the surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"sand_joints\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sand_joints\",\"target\":\"interlocking_pattern\",\"relation\":\"RESULTS_IN\"},{\"source\":\"interlocking_pattern\",\"target\":\"load_spreading\",\"relation\":\"AFFORDS\"},{\"source\":\"load_spreading\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Constructing chimneys and fireplaces",
+      "explanation": "Fire-rated bricks withstand high temperatures and repeated heating cycles. They form a durable channel that contains heat, smoke, and combustion gases.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Constructing chimneys and fireplaces\"},{\"id\":\"n1\",\"concept\":\"fire-rated material\"},{\"id\":\"n2\",\"concept\":\"resistance to high temperatures\"},{\"id\":\"n3\",\"concept\":\"resistance to repeated heating cycles\"},{\"id\":\"n4\",\"concept\":\"channel-forming\"},{\"id\":\"n5\",\"concept\":\"containment of heat, smoke, and combustion gases\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Landscaping borders",
+      "explanation": "Bricks can be set along garden beds, lawns, and paths to create a physical edge. The edge helps retain soil or mulch and separates different landscape areas.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Landscaping borders\"},{\"id\":\"n1\",\"concept\":\"placement along garden beds, lawns, and paths\"},{\"id\":\"n2\",\"concept\":\"physical edge\"},{\"id\":\"n3\",\"concept\":\"soil or mulch retention\"},{\"id\":\"n4\",\"concept\":\"separation of landscape areas\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Retaining small garden beds",
+      "explanation": "Stacked bricks create a low retaining wall that holds back raised soil. Their weight and layered arrangement resist the outward pressure of the soil.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Retaining small garden beds\"},{\"id\":\"stacking\",\"concept\":\"stacking\"},{\"id\":\"layered_arrangement\",\"concept\":\"layered arrangement\"},{\"id\":\"low_wall\",\"concept\":\"low retaining wall\"},{\"id\":\"soil_holding\",\"concept\":\"holding back raised soil\"},{\"id\":\"weight\",\"concept\":\"weight\"},{\"id\":\"outward_soil_pressure\",\"concept\":\"outward pressure of soil\"},{\"id\":\"pressure_resistance\",\"concept\":\"resisting outward pressure\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"stacking\",\"relation\":\"AFFORDS\"},{\"source\":\"stacking\",\"target\":\"layered_arrangement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"layered_arrangement\",\"target\":\"low_wall\",\"relation\":\"RESULTS_IN\"},{\"source\":\"low_wall\",\"target\":\"soil_holding\",\"relation\":\"AFFORDS\"},{\"source\":\"soil_holding\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"weight\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"weight\",\"target\":\"pressure_resistance\",\"relation\":\"AFFORDS\"},{\"source\":\"layered_arrangement\",\"target\":\"pressure_resistance\",\"relation\":\"AFFORDS\"},{\"source\":\"outward_soil_pressure\",\"target\":\"pressure_resistance\",\"relation\":\"MODIFIES\"},{\"source\":\"pressure_resistance\",\"target\":\"soil_holding\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Thermal mass in buildings",
+      "explanation": "Brick absorbs heat slowly during warm periods and releases it gradually as temperatures fall. This can help moderate indoor temperature swings.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Thermal mass in buildings\"},{\"id\":\"n1\",\"concept\":\"slow heat absorption\"},{\"id\":\"n2\",\"concept\":\"gradual heat release\"},{\"id\":\"n3\",\"concept\":\"moderated indoor temperature swings\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Weight or ballast",
+      "explanation": "A brick's dense mass can hold down lightweight objects such as tarps, signs, or outdoor covers. Its weight resists movement caused by wind or shifting.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Weight or ballast\"},{\"id\":\"dense_mass\",\"concept\":\"dense mass\"},{\"id\":\"hold_down\",\"concept\":\"holding down lightweight objects\"},{\"id\":\"resist_movement\",\"concept\":\"resisting movement caused by wind or shifting\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"dense_mass\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"dense_mass\",\"target\":\"hold_down\",\"relation\":\"AFFORDS\"},{\"source\":\"hold_down\",\"target\":\"resist_movement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"resist_movement\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Doorstop",
+      "explanation": "A brick can be placed against a door to prevent it from closing or opening. Friction between the brick, floor, and door helps keep the door in position.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Doorstop\"},{\"id\":\"place\",\"concept\":\"placing against a door\"},{\"id\":\"contact\",\"concept\":\"contact with the floor and door\"},{\"id\":\"friction\",\"concept\":\"friction between the brick, floor, and door\"},{\"id\":\"position\",\"concept\":\"door held in position\"},{\"id\":\"movement\",\"concept\":\"preventing door closing or opening\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"place\",\"target\":\"contact\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contact\",\"target\":\"friction\",\"relation\":\"RESULTS_IN\"},{\"source\":\"friction\",\"target\":\"position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"position\",\"target\":\"movement\",\"relation\":\"RESULTS_IN\"},{\"source\":\"movement\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Leveling or supporting objects temporarily",
+      "explanation": "Bricks can be used as sturdy spacers beneath furniture, planters, or equipment. They raise an object off the ground and can compensate for uneven surfaces.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Leveling or supporting objects temporarily\"},{\"id\":\"n1\",\"concept\":\"rigidity\"},{\"id\":\"n2\",\"concept\":\"placement beneath an object\"},{\"id\":\"n3\",\"concept\":\"raised object above the ground\"},{\"id\":\"n4\",\"concept\":\"compensation for uneven surfaces\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Outdoor cooking supports",
+      "explanation": "Bricks can form a simple base or surround for a grill or fire pit. Heat-resistant bricks provide stable support while keeping hot equipment off the ground.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"Outdoor cooking supports\"},{\"id\":\"heat_resistance\",\"concept\":\"heat resistance\"},{\"id\":\"base_or_surround\",\"concept\":\"base or surround formation\"},{\"id\":\"stable_support\",\"concept\":\"stable support\"},{\"id\":\"hot_equipment_off_ground\",\"concept\":\"hot equipment off the ground\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heat_resistance\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"base_or_surround\",\"relation\":\"AFFORDS\"},{\"source\":\"heat_resistance\",\"target\":\"stable_support\",\"relation\":\"AFFORDS\"},{\"source\":\"base_or_surround\",\"target\":\"stable_support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stable_support\",\"target\":\"hot_equipment_off_ground\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stable_support\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

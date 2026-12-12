@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_10_20261207-030435.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Tiny measuring scoop",
+      "explanation": "Use the spoon as a small, convenient scoop for portioning birdseed, fertilizer, pet treats, or craft materials in situations where an exact measuring spoon is not available. It can help you gather and distribute these materials in manageable amounts, making it useful for simple measuring and portioning tasks.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"tiny measuring scoop\"},{\"id\":\"p1\",\"concept\":\"small size\"},{\"id\":\"p2\",\"concept\":\"scoop shape\"},{\"id\":\"a1\",\"concept\":\"gathering materials\"},{\"id\":\"a2\",\"concept\":\"distributing materials\"},{\"id\":\"o1\",\"concept\":\"manageable amounts\"},{\"id\":\"a3\",\"concept\":\"portioning materials\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p2\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"o1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"o1\",\"target\":\"a3\",\"relation\":\"AFFORDS\"},{\"source\":\"a3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

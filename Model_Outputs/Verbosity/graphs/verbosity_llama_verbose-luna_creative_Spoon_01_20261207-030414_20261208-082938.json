@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_01_20261207-030414.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant label",
+      "explanation": "Write the name of the plant on the handle of the spoon, then place the spoon in the soil with its bowl end pushed downward. The exposed handle will display the plant name, allowing the spoon to serve as a durable marker for identifying the plant in the garden.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"handle\", \"concept\": \"handle\"},\n    {\"id\": \"writeable surface\", \"concept\": \"writeable surface\"},\n    {\"id\": \"name written\", \"concept\": \"name written\"},\n    {\"id\": \"bowl end\", \"concept\": \"bowl end\"},\n    {\"id\": \"placement in soil\", \"concept\": \"placement in soil\"},\n    {\"id\": \"exposed handle\", \"concept\": \"exposed handle\"},\n    {\"id\": \"display of name\", \"concept\": \"display of name\"},\n    {\"id\": \"use\", \"concept\": \"plant label\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"handle\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"handle\", \"target\": \"writeable surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"writeable surface\", \"target\": \"name written\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"bowl end\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"bowl end\", \"target\": \"placement in soil\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"placement in soil\", \"target\": \"exposed handle\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"exposed handle\", \"target\": \"display of name\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"name written\", \"target\": \"display of name\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"display of name\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

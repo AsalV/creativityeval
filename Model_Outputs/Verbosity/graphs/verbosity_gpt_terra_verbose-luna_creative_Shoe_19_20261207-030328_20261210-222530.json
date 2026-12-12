@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_19_20261207-030328.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Wall-mounted organizer",
+      "explanation": "A shoe can be secured to a wall or attached to a pegboard and repurposed as a convenient wall-mounted organizer. Once in place, its interior space can be used to hold and contain a variety of small items, including tools, art supplies, scarves, or other similar belongings. This arrangement makes use of the shoe as a simple storage compartment while keeping those items gathered in one accessible location.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"shoe\"},{\"id\":\"use\",\"concept\":\"wall-mounted organizer\"},{\"id\":\"n1\",\"concept\":\"attachment to wall or pegboard\"},{\"id\":\"n2\",\"concept\":\"interior space\"},{\"id\":\"n3\",\"concept\":\"holding small items\"},{\"id\":\"n4\",\"concept\":\"containing small items\"},{\"id\":\"n5\",\"concept\":\"small items gathered in one location\"},{\"id\":\"n6\",\"concept\":\"small items accessible\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

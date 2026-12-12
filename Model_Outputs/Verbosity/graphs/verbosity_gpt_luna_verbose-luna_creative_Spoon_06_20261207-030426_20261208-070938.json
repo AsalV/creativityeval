@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Spoon_06_20261207-030426.json",
+  "object": "Spoon",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency phone stand",
+      "explanation": "Place the spoon so that its curved bowl and extended handle together form a simple support for the phone. Lean the phone carefully against the inside curve of the bowl, allowing the handle to help steady it from below or behind. Adjust the phone’s position and angle as needed until the spoon holds it securely enough for hands-free viewing.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Hands-free phone viewing\"},{\"id\":\"bowl\",\"concept\":\"Curved bowl\"},{\"id\":\"handle\",\"concept\":\"Extended handle\"},{\"id\":\"support\",\"concept\":\"Bowl-and-handle support arrangement\"},{\"id\":\"lean\",\"concept\":\"Lean phone against bowl interior\"},{\"id\":\"steady\",\"concept\":\"Steady phone from below or behind\"},{\"id\":\"adjust\",\"concept\":\"Adjust phone position and angle\"},{\"id\":\"held\",\"concept\":\"Phone held in viewing position\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"bowl\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"handle\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"bowl\",\"target\":\"support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"handle\",\"target\":\"support\",\"relation\":\"RESULTS_IN\"},{\"source\":\"support\",\"target\":\"lean\",\"relation\":\"AFFORDS\"},{\"source\":\"support\",\"target\":\"steady\",\"relation\":\"AFFORDS\"},{\"source\":\"lean\",\"target\":\"held\",\"relation\":\"RESULTS_IN\"},{\"source\":\"steady\",\"target\":\"held\",\"relation\":\"RESULTS_IN\"},{\"source\":\"held\",\"target\":\"adjust\",\"relation\":\"AFFORDS\"},{\"source\":\"adjust\",\"target\":\"held\",\"relation\":\"MODIFIES\"},{\"source\":\"held\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_13_20261207-030312.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Bird feeder",
+      "explanation": "Attach the shoe securely to a tree or post so that it remains in place, then fill the shoe with birdseed. Once the shoe has been prepared in this way, birds can use its opening as a feeding area and access the seed placed inside.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Bird feeder\"},\n    {\"id\": \"attachment\", \"concept\": \"Attachment to tree or post\"},\n    {\"id\": \"stability\", \"concept\": \"Remaining in place\"},\n    {\"id\": \"fillable\", \"concept\": \"Capacity to be filled\"},\n    {\"id\": \"filled\", \"concept\": \"Being filled with birdseed\"},\n    {\"id\": \"opening\", \"concept\": \"Shoe opening\"},\n    {\"id\": \"access\", \"concept\": \"Access to seed inside\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"attachment\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"attachment\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"fillable\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"fillable\", \"target\": \"filled\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"opening\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"opening\", \"target\": \"access\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"filled\", \"target\": \"access\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"access\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

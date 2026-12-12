@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Candle_12_20261207-025853.json",
+  "object": "Candle",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Waterproofing for paper",
+      "explanation": "Rub cooled candle wax over the surface or edges of labels, notes, or handmade paper crafts to make them more resistant to splashes.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"cooled_wax\", \"concept\": \"Cooled wax\"},\n    {\"id\": \"rubbing\", \"concept\": \"Rubbing\"},\n    {\"id\": \"surface_coverage\", \"concept\": \"Surface coverage\"},\n    {\"id\": \"water_resistance\", \"concept\": \"Water resistance\"},\n    {\"id\": \"use\", \"concept\": \"Waterproofing for paper\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"cooled_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cooled_wax\", \"target\": \"rubbing\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rubbing\", \"target\": \"surface_coverage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"surface_coverage\", \"target\": \"water_resistance\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"water_resistance\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

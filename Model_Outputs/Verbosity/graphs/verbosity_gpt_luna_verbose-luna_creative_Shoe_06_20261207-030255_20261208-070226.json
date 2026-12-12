@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_06_20261207-030255.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Improvised phone stand",
+      "explanation": "A shoe can be used as a simple improvised stand for a phone by positioning the device against the shoe’s heel, which can provide support and help keep it upright. Alternatively, the phone may be placed inside the shoe’s opening and angled so that the shoe holds it in a stable viewing position. This allows the screen to remain visible without requiring someone to hold the phone continuously, creating a basic hands-free setup for viewing.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Hands-free phone viewing\"},{\"id\":\"heel\",\"concept\":\"Shoe heel\"},{\"id\":\"opening\",\"concept\":\"Shoe opening\"},{\"id\":\"position_against_heel\",\"concept\":\"Positioning phone against heel\"},{\"id\":\"heel_supported_phone\",\"concept\":\"Phone supported by heel\"},{\"id\":\"upright_phone\",\"concept\":\"Upright phone\"},{\"id\":\"place_inside_opening\",\"concept\":\"Placing phone inside shoe opening\"},{\"id\":\"phone_inside_shoe\",\"concept\":\"Phone inside shoe\"},{\"id\":\"angled_phone\",\"concept\":\"Angled phone\"},{\"id\":\"stable_viewing_position\",\"concept\":\"Stable viewing position\"},{\"id\":\"visible_screen\",\"concept\":\"Visible screen\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heel\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"opening\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heel\",\"target\":\"position_against_heel\",\"relation\":\"AFFORDS\"},{\"source\":\"position_against_heel\",\"target\":\"heel_supported_phone\",\"relation\":\"RESULTS_IN\"},{\"source\":\"heel_supported_phone\",\"target\":\"upright_phone\",\"relation\":\"RESULTS_IN\"},{\"source\":\"opening\",\"target\":\"place_inside_opening\",\"relation\":\"AFFORDS\"},{\"source\":\"place_inside_opening\",\"target\":\"phone_inside_shoe\",\"relation\":\"RESULTS_IN\"},{\"source\":\"phone_inside_shoe\",\"target\":\"angled_phone\",\"relation\":\"MODIFIES\"},{\"source\":\"angled_phone\",\"target\":\"stable_viewing_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"upright_phone\",\"target\":\"stable_viewing_position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stable_viewing_position\",\"target\":\"visible_screen\",\"relation\":\"RESULTS_IN\"},{\"source\":\"visible_screen\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

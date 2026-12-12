@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_27_20261207-140200.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Small mirror substitute",
+      "explanation": "A polished spoon can serve as a simple, temporary substitute for a small mirror because its shiny surface is capable of reflecting a rough image. Although the reflection may not be as clear or accurate as the one produced by an actual mirror, it can still be useful when no mirror is available. By looking into the reflective bowl or back of the spoon, a person may be able to check details near their face, such as whether makeup appears smudged, whether there is something visible on their teeth, or whether food or another small object is stuck near the mouth or face.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Small mirror substitute\"},\n    {\"id\": \"shiny surface\", \"concept\": \"Shiny surface\"},\n    {\"id\": \"reflection\", \"concept\": \"Reflection\"},\n    {\"id\": \"rough image\", \"concept\": \"Rough image\"},\n    {\"id\": \"reflective bowl or back\", \"concept\": \"Reflective bowl or back\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"shiny surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"shiny surface\", \"target\": \"reflection\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"reflection\", \"target\": \"rough image\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"reflective bowl or back\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"reflective bowl or back\", \"target\": \"rough image\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"rough image\", \"target\": \"use\", \"relation\": \"AFFORDS\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

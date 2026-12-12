@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Pillow_25_20261207-043536.json",
+  "object": "Pillow",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Sensory Toy for Children",
+      "explanation": "A pillow can be adapted into a sensory toy for children by filling it with a variety of textures or materials, such as small beads, soft fabric scraps, or other tactile fillings. The different contents can change how the pillow feels when it is squeezed, pressed, held, or moved around, giving children opportunities to explore a range of physical sensations. Using a pillow in this way can create an experience that is both stimulating and calming, depending on the textures and materials included.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Sensory Toy for Children\"},\n    {\"id\": \"variety_of_textures\", \"concept\": \"Variety of Textures\"},\n    {\"id\": \"tactile_fillings\", \"concept\": \"Tactile Fillings\"},\n    {\"id\": \"different_contents\", \"concept\": \"Different Contents\"},\n    {\"id\": \"physical_sensations\", \"concept\": \"Physical Sensations\"},\n    {\"id\": \"being_squeezed\", \"concept\": \"Being Squeezed\"},\n    {\"id\": \"being_pressed\", \"concept\": \"Being Pressed\"},\n    {\"id\": \"being_held\", \"concept\": \"Being Held\"},\n    {\"id\": \"being_moved\", \"concept\": \"Being Moved\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"variety_of_textures\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"variety_of_textures\", \"target\": \"tactile_fillings\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"different_contents\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"different_contents\", \"target\": \"being_squeezed\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"different_contents\", \"target\": \"being_pressed\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"different_contents\", \"target\": \"being_held\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"different_contents\", \"target\": \"being_moved\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"being_squeezed\", \"target\": \"physical_sensations\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"being_pressed\", \"target\": \"physical_sensations\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"being_held\", \"target\": \"physical_sensations\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"being_moved\", \"target\": \"physical_sensations\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"physical_sensations\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

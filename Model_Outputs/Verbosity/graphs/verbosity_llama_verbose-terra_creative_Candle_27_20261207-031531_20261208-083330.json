@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Candle_27_20261207-031531.json",
+  "object": "Candle",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Waterproofing for matches",
+      "explanation": "Melt a small amount of candle wax and briefly dip the heads of wooden matches into the liquid wax. Once the wax cools and hardens, it forms a protective coating around the match heads that helps keep moisture from reaching them. Be careful not to cover the entire match head or any area needed to strike it effectively; leave enough of the striking surface exposed so that the matches can still be lit later.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax_melting\", \"concept\": \"Melting\"},\n    {\"id\": \"liquid_wax\", \"concept\": \"Liquid state\"},\n    {\"id\": \"dipping\", \"concept\": \"Dipping\"},\n    {\"id\": \"wax_coating\", \"concept\": \"Coating\"},\n    {\"id\": \"hardening\", \"concept\": \"Hardening\"},\n    {\"id\": \"protective_layer\", \"concept\": \"Protective layer\"},\n    {\"id\": \"moisture_blockage\", \"concept\": \"Moisture blockage\"},\n    {\"id\": \"use\", \"concept\": \"Waterproofing for matches\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax_melting\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax_melting\", \"target\": \"liquid_wax\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"liquid_wax\", \"target\": \"dipping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"dipping\", \"target\": \"wax_coating\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_coating\", \"target\": \"hardening\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"hardening\", \"target\": \"protective_layer\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"protective_layer\", \"target\": \"moisture_blockage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"moisture_blockage\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

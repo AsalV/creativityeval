@@ -1,0 +1,57 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Spoon_10_20261119-041311.json",
+  "object": "Spoon",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Eating soup or cereal",
+      "explanation": "The bowl-shaped end holds liquid or small pieces of food so they can be lifted from a bowl to the mouth.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Eating soup or cereal\"},{\"id\":\"n1\",\"concept\":\"bowl-shaped end\"},{\"id\":\"n2\",\"concept\":\"holding liquid or small pieces of food\"},{\"id\":\"n3\",\"concept\":\"lifting liquid or small pieces of food from a bowl to the mouth\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stirring drinks",
+      "explanation": "A spoon can be moved around inside a cup or glass to mix ingredients such as sugar, milk, or flavoring into a drink.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"stirring drinks\"},{\"id\":\"move\",\"concept\":\"movement around inside a cup or glass\"},{\"id\":\"mix\",\"concept\":\"mixing ingredients into a drink\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"move\",\"relation\":\"AFFORDS\"},{\"source\":\"move\",\"target\":\"mix\",\"relation\":\"RESULTS_IN\"},{\"source\":\"mix\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Measuring ingredients",
+      "explanation": "Measuring spoons hold standardized amounts, such as teaspoons or tablespoons, for adding ingredients accurately while cooking or baking.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Measuring ingredients\"},{\"id\":\"p1\",\"concept\":\"standardized volume capacity\"},{\"id\":\"a1\",\"concept\":\"holding a measured amount of an ingredient\"},{\"id\":\"o1\",\"concept\":\"adding an ingredient amount\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"o1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"o1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Serving food",
+      "explanation": "Larger serving spoons scoop portions of foods such as rice, vegetables, sauces, or mashed potatoes from a shared dish.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Serving food\"},{\"id\":\"p1\",\"concept\":\"larger size\"},{\"id\":\"a1\",\"concept\":\"scooping portions of food\"},{\"id\":\"s1\",\"concept\":\"food portions removed from a shared dish\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scooping soft foods",
+      "explanation": "A spoon can cut into and lift soft foods such as ice cream, yogurt, pudding, or applesauce.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"scooping soft foods\"},{\"id\":\"action_cut\",\"concept\":\"cutting into soft foods\"},{\"id\":\"action_lift\",\"concept\":\"lifting soft foods\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"action_cut\",\"relation\":\"AFFORDS\"},{\"source\":\"action_cut\",\"target\":\"action_lift\",\"relation\":\"RESULTS_IN\"},{\"source\":\"action_lift\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Tasting food while cooking",
+      "explanation": "A small spoon can collect a sample of a dish so the cook can check its flavor, temperature, or texture.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Tasting food while cooking\"},{\"id\":\"prop1\",\"concept\":\"small size\"},{\"id\":\"action1\",\"concept\":\"collecting a sample of a dish\"},{\"id\":\"action2\",\"concept\":\"checking flavor, temperature, or texture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"prop1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"prop1\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"action2\",\"relation\":\"AFFORDS\"},{\"source\":\"action2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Removing foam or fat from liquids",
+      "explanation": "A spoon can skim floating foam, oil, or fat from the surface of soups, broths, or sauces.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"removing foam or fat from liquids\"},{\"id\":\"p1\",\"concept\":\"concave bowl\"},{\"id\":\"a1\",\"concept\":\"skimming floating foam, oil, or fat\"},{\"id\":\"s1\",\"concept\":\"surface of soups, broths, or sauces\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"MODIFIES\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Mixing small amounts of food",
+      "explanation": "A spoon can combine small portions of ingredients, such as mixing seasonings into a sauce or mashing ingredients in a bowl.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"use\",\"concept\":\"Mixing small amounts of food\"},{\"id\":\"p1\",\"concept\":\"small portions of ingredients\"},{\"id\":\"a1\",\"concept\":\"combining ingredients\"},{\"id\":\"a2\",\"concept\":\"mashing ingredients\"},{\"id\":\"p2\",\"concept\":\"ingredients in a bowl\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"p2\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

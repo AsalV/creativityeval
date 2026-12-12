@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_04_20261207-030250.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden kneeling pad",
+      "explanation": "Use the padded sole or cushioned upper portion of the shoe as a small, convenient support beneath your knees while gardening, planting, weeding, or carrying out low-level repairs. Position the shoe on the ground with the padded section facing upward, then kneel on it to provide a modest layer of cushioning between your knees and the hard or uneven surface.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"use\", \"concept\": \"Garden kneeling pad\"},\n    {\"id\": \"padded_sole_or_upper\", \"concept\": \"Padded section\"},\n    {\"id\": \"position_on_ground\", \"concept\": \"Positioned on ground\"},\n    {\"id\": \"padded_section_facing_upward\", \"concept\": \"Padded section facing upward\"},\n    {\"id\": \"kneeling_on_it\", \"concept\": \"Kneeling on it\"},\n    {\"id\": \"cushioning_between_knees_and_ground\", \"concept\": \"Cushioning between knees and ground\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"padded_sole_or_upper\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"position_on_ground\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"position_on_ground\", \"target\": \"padded_section_facing_upward\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"padded_section_facing_upward\", \"target\": \"kneeling_on_it\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"kneeling_on_it\", \"target\": \"cushioning_between_knees_and_ground\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"cushioning_between_knees_and_ground\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

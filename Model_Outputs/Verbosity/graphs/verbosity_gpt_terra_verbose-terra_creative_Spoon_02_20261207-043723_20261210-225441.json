@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_02_20261207-043723.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Mini percussion instrument",
+      "explanation": "A spoon can be used as a simple miniature percussion instrument by tapping it against objects such as a glass, a table, or another spoon. Each surface can produce a different kind of rhythmic sound, allowing the spoon to be used to create beats, accents, and simple patterns for music, games, or playful rhythm activities.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"spoon\"},{\"id\":\"use\",\"concept\":\"mini percussion instrument\"},{\"id\":\"tap\",\"concept\":\"tapping spoon against objects\"},{\"id\":\"contact_surfaces\",\"concept\":\"glass table or another spoon\"},{\"id\":\"rhythmic_sound\",\"concept\":\"rhythmic sound\"},{\"id\":\"surface_difference\",\"concept\":\"different contact surfaces\"},{\"id\":\"different_sound\",\"concept\":\"different kinds of sound\"},{\"id\":\"beats_patterns\",\"concept\":\"beats accents and simple patterns\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"tap\",\"relation\":\"AFFORDS\"},{\"source\":\"tap\",\"target\":\"contact_surfaces\",\"relation\":\"MODIFIES\"},{\"source\":\"tap\",\"target\":\"rhythmic_sound\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contact_surfaces\",\"target\":\"surface_difference\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"surface_difference\",\"target\":\"different_sound\",\"relation\":\"RESULTS_IN\"},{\"source\":\"rhythmic_sound\",\"target\":\"beats_patterns\",\"relation\":\"AFFORDS\"},{\"source\":\"different_sound\",\"target\":\"beats_patterns\",\"relation\":\"AFFORDS\"},{\"source\":\"beats_patterns\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

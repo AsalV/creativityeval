@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "gpt_terra_creative_Pillow_02_20261118-210656.json",
+  "object": "Pillow",
+  "generator_model": "gpt_terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Laptop lap desk",
+      "explanation": "Place a firm pillow on your lap and rest a laptop tray or book on top to create a more comfortable, elevated workspace.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Laptop lap desk\"},{\"id\":\"n1\",\"concept\":\"Firmness\"},{\"id\":\"n2\",\"concept\":\"Pillow placed on lap\"},{\"id\":\"n3\",\"concept\":\"Laptop tray or book resting on pillow\"},{\"id\":\"n4\",\"concept\":\"Elevated workspace\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"MODIFIES\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Reading prop",
+      "explanation": "Use the pillow behind your lower back, under your arms, or beneath a book to reduce strain while reading in bed or on a couch.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"pos_back\",\"concept\":\"Position behind lower back\"},{\"id\":\"pos_arms\",\"concept\":\"Position under arms\"},{\"id\":\"pos_book\",\"concept\":\"Position beneath a book\"},{\"id\":\"reduced_strain\",\"concept\":\"Reduced strain\"},{\"id\":\"use\",\"concept\":\"Reading prop\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"pos_back\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"pos_arms\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"pos_book\",\"relation\":\"AFFORDS\"},{\"source\":\"pos_back\",\"target\":\"reduced_strain\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pos_arms\",\"target\":\"reduced_strain\",\"relation\":\"RESULTS_IN\"},{\"source\":\"pos_book\",\"target\":\"reduced_strain\",\"relation\":\"RESULTS_IN\"},{\"source\":\"reduced_strain\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Door draft blocker",
+      "explanation": "Lay a pillow along the bottom of a drafty door to help reduce cold air, light, and noise entering the room.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"n1\",\"concept\":\"pillow laid along the bottom of the door\"},{\"id\":\"n2\",\"concept\":\"opening beneath the door covered\"},{\"id\":\"n3\",\"concept\":\"cold air passage reduced\"},{\"id\":\"n4\",\"concept\":\"light passage reduced\"},{\"id\":\"n5\",\"concept\":\"noise passage reduced\"},{\"id\":\"use\",\"concept\":\"reducing cold air, light, and noise entering the room\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Pet bed",
+      "explanation": "Cover an old pillow with a washable case or blanket to make a soft resting spot for a cat or small dog.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"cover\",\"concept\":\"covering pillow with washable case or blanket\"},{\"id\":\"soft\",\"concept\":\"soft resting surface\"},{\"id\":\"washable\",\"concept\":\"washable outer surface\"},{\"id\":\"use\",\"concept\":\"Pet bed\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"soft\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"cover\",\"relation\":\"AFFORDS\"},{\"source\":\"cover\",\"target\":\"washable\",\"relation\":\"RESULTS_IN\"},{\"source\":\"soft\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"washable\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Knee support during sleep",
+      "explanation": "Place a pillow between your knees when sleeping on your side, or under your knees when sleeping on your back, to improve alignment and comfort.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Knee support during sleep\"},{\"id\":\"place_between_knees\",\"concept\":\"Placing pillow between knees\"},{\"id\":\"place_under_knees\",\"concept\":\"Placing pillow under knees\"},{\"id\":\"knee_alignment\",\"concept\":\"Knee alignment\"},{\"id\":\"sleep_comfort\",\"concept\":\"Sleep comfort\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"place_between_knees\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"place_under_knees\",\"relation\":\"AFFORDS\"},{\"source\":\"place_between_knees\",\"target\":\"knee_alignment\",\"relation\":\"MODIFIES\"},{\"source\":\"place_under_knees\",\"target\":\"knee_alignment\",\"relation\":\"MODIFIES\"},{\"source\":\"place_between_knees\",\"target\":\"sleep_comfort\",\"relation\":\"RESULTS_IN\"},{\"source\":\"place_under_knees\",\"target\":\"sleep_comfort\",\"relation\":\"RESULTS_IN\"},{\"source\":\"knee_alignment\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"sleep_comfort\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Floor meditation seat",
+      "explanation": "Fold or stack a pillow under your hips while sitting on the floor to raise your pelvis and make cross-legged sitting more comfortable.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Floor meditation seat\"},{\"id\":\"n1\",\"concept\":\"Foldability\"},{\"id\":\"n2\",\"concept\":\"Folding or stacking pillow\"},{\"id\":\"n3\",\"concept\":\"Folded or stacked pillow\"},{\"id\":\"n4\",\"concept\":\"Placing pillow under hips\"},{\"id\":\"n5\",\"concept\":\"Raised pelvis\"},{\"id\":\"n6\",\"concept\":\"Cross-legged sitting\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Sound dampener",
+      "explanation": "Place pillows around a noisy appliance, near a window, or behind a speaker to soften echoes and reduce some reflected sound.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"prop1\",\"concept\":\"soft porous material\"},{\"id\":\"action1\",\"concept\":\"placement around a noisy appliance, near a window, or behind a speaker\"},{\"id\":\"action2\",\"concept\":\"absorb reflected sound\"},{\"id\":\"action3\",\"concept\":\"reduce reflected sound\"},{\"id\":\"action4\",\"concept\":\"soften echoes\"},{\"id\":\"use\",\"concept\":\"Sound dampener\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"prop1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"prop1\",\"target\":\"action2\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"action3\",\"relation\":\"MODIFIES\"},{\"source\":\"action2\",\"target\":\"action3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"action3\",\"target\":\"action4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"action4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Photography reflector",
+      "explanation": "A white pillowcase or light-colored pillow can bounce soft light onto a subject's face when taking photos indoors.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"p1\",\"concept\":\"white or light-colored surface\"},{\"id\":\"a1\",\"concept\":\"bouncing light onto a subject's face\"},{\"id\":\"s1\",\"concept\":\"soft light on a subject's face\"},{\"id\":\"use\",\"concept\":\"Photography reflector\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Emergency padding",
+      "explanation": "Use a pillow to cushion fragile items inside a box, protect furniture edges during a move, or pad a hard surface temporarily.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Emergency padding\"},{\"id\":\"action1\",\"concept\":\"Cushion fragile items inside a box\"},{\"id\":\"action2\",\"concept\":\"Protect furniture edges during a move\"},{\"id\":\"action3\",\"concept\":\"Pad a hard surface temporarily\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"action1\",\"relation\":\"AFFORDS\"},{\"source\":\"action1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"action2\",\"relation\":\"AFFORDS\"},{\"source\":\"action2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"action3\",\"relation\":\"AFFORDS\"},{\"source\":\"action3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Indoor fort building block",
+      "explanation": "Use pillows as walls, roofs, and soft floor padding when building a blanket fort or play area.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Pillow\"},{\"id\":\"use\",\"concept\":\"Indoor fort building block\"},{\"id\":\"p1\",\"concept\":\"Soft cushioning\"},{\"id\":\"a1\",\"concept\":\"Forming fort walls\"},{\"id\":\"s1\",\"concept\":\"Fort walls\"},{\"id\":\"a2\",\"concept\":\"Forming fort roof\"},{\"id\":\"s2\",\"concept\":\"Fort roof\"},{\"id\":\"a3\",\"concept\":\"Padding floor\"},{\"id\":\"s3\",\"concept\":\"Soft floor padding\"},{\"id\":\"a4\",\"concept\":\"Building a blanket fort or play area\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"a4\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s2\",\"target\":\"a4\",\"relation\":\"AFFORDS\"},{\"source\":\"p1\",\"target\":\"a3\",\"relation\":\"AFFORDS\"},{\"source\":\"a3\",\"target\":\"s3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s3\",\"target\":\"a4\",\"relation\":\"AFFORDS\"},{\"source\":\"a4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

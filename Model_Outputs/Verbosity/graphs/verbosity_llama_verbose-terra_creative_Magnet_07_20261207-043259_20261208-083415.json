@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_07_20261207-043259.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Plant-support attachment",
+      "explanation": "A magnet can be used together with a small metal clip to create a simple, adjustable attachment for supporting a plant stem. The clip can hold the stem gently against a metal shelf, frame, or other metal support, while the magnet keeps the clip in place. Because the clip is held by magnetic attraction rather than being permanently fixed, it can be moved and repositioned as needed to accommodate the plant’s growth or to change the stem’s placement.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Plant-support attachment\"},\n    {\"id\": \"magnetic_attraction\", \"concept\": \"Magnetic attraction\"},\n    {\"id\": \"clip_position\", \"concept\": \"Clip position\"},\n    {\"id\": \"adjustability\", \"concept\": \"Adjustability\"},\n    {\"id\": \"stem_held\", \"concept\": \"Stem being held\"},\n    {\"id\": \"metal_clip\", \"concept\": \"Small metal clip\"},\n    {\"id\": \"metal_support\", \"concept\": \"Metal support\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_attraction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_attraction\", \"target\": \"clip_position\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"clip_position\", \"target\": \"adjustability\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"metal_clip\", \"target\": \"stem_held\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stem_held\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"metal_clip\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"metal_clip\", \"target\": \"metal_support\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"adjustability\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

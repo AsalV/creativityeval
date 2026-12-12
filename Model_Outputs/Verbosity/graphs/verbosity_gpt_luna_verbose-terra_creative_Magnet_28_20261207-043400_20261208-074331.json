@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_28_20261207-043400.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Stud finder alternative",
+      "explanation": "A small magnet can be used as a simple alternative to a dedicated stud finder by moving it slowly and carefully across the surface of a wall. As the magnet passes over areas where drywall screws or nails are present, it may be attracted to the metal fasteners concealed beneath the drywall. Because these screws or nails are used to secure the drywall to the wooden studs behind it, finding their locations can help indicate where the studs are likely positioned. By checking for multiple fasteners aligned in a vertical pattern, it may be possible to identify the approximate location of a stud.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"identify approximate location of a wooden stud\"},{\"id\":\"n1\",\"concept\":\"magnetic attraction to metal\"},{\"id\":\"n2\",\"concept\":\"moving across wall surface\"},{\"id\":\"n3\",\"concept\":\"concealment beneath drywall\"},{\"id\":\"n4\",\"concept\":\"attraction to concealed metal fasteners\"},{\"id\":\"n5\",\"concept\":\"detected fastener locations\"},{\"id\":\"n6\",\"concept\":\"fastener-to-stud attachment\"},{\"id\":\"n7\",\"concept\":\"drywall secured to wooden studs\"},{\"id\":\"n8\",\"concept\":\"multiple fastener locations aligned vertically\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n8\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n8\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

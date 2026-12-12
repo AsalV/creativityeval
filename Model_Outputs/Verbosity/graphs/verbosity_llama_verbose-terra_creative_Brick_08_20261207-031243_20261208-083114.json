@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_08_20261207-031243.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Paintbrush holder",
+      "explanation": "A perforated brick can serve as a simple, sturdy holder for paintbrushes because its existing holes provide separate spaces for individual brushes. Place the brick on a stable, level surface and insert the handles of the paintbrushes into the openings so that the brushes remain upright. This can be useful while painting, since it keeps the brushes organized and readily accessible, and it can also be used after painting to hold the brushes upright while they dry.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"perforated\", \"concept\": \"has holes\"},\n    {\"id\": \"holes\", \"concept\": \"separate spaces\"},\n    {\"id\": \"stable surface\", \"concept\": \"stable, level surface\"},\n    {\"id\": \"brushes upright\", \"concept\": \"brushes remain upright\"},\n    {\"id\": \"organized\", \"concept\": \"brushes organized\"},\n    {\"id\": \"accessible\", \"concept\": \"brushes readily accessible\"},\n    {\"id\": \"drying\", \"concept\": \"brushes drying\"},\n    {\"id\": \"use\", \"concept\": \"paintbrush holder\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"perforated\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"perforated\", \"target\": \"holes\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holes\", \"target\": \"brushes upright\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"stable surface\", \"target\": \"brushes upright\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"brushes upright\", \"target\": \"organized\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"brushes upright\", \"target\": \"drying\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"organized\", \"target\": \"accessible\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

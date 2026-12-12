@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_25_20261207-025929.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Squeaky hinge treatment",
+      "explanation": "Rub the candle wax directly onto the hinge pin or another moving metal contact point where the squeaking occurs. Applying the wax to these surfaces can temporarily reduce the friction between them, which may quiet mild squeaks while the hinge is being moved.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"wax\", \"concept\": \"Wax\"},\n    {\"id\": \"friction_reduction\", \"concept\": \"Friction reduction\"},\n    {\"id\": \"quiet_squeak\", \"concept\": \"Quiet squeak\"},\n    {\"id\": \"use\", \"concept\": \"Squeaky hinge treatment\"},\n    {\"id\": \"hinge_pin\", \"concept\": \"Hinge pin\"},\n    {\"id\": \"moving_metal_contact\", \"concept\": \"Moving metal contact\"},\n    {\"id\": \"wax_application\", \"concept\": \"Wax application\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"wax\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"wax\", \"target\": \"wax_application\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"wax_application\", \"target\": \"hinge_pin\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"wax_application\", \"target\": \"moving_metal_contact\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"hinge_pin\", \"target\": \"friction_reduction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"moving_metal_contact\", \"target\": \"friction_reduction\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"friction_reduction\", \"target\": \"quiet_squeak\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"quiet_squeak\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

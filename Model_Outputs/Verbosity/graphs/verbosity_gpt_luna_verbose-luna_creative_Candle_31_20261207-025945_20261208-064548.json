@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Candle_31_20261207-025945.json",
+  "object": "Candle",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Height Measurement",
+      "explanation": "A candle can be used as a simple measuring device in two related ways. First, markings may be placed along its length, and, if the candle burns at a consistent rate, the amount of candle that has been consumed can provide an indication of how much time has passed. The marks serve as reference points, allowing the remaining or burned portion of the candle to be compared over time. Second, if the candle’s length is already known, it can be used as a makeshift ruler for measuring the approximate length or height of another object by comparing that object with the candle.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Height Measurement\"},{\"id\":\"n1\",\"concept\":\"Placing markings along length\"},{\"id\":\"n2\",\"concept\":\"Reference marks\"},{\"id\":\"n3\",\"concept\":\"Consistent burn rate\"},{\"id\":\"n4\",\"concept\":\"Burning candle\"},{\"id\":\"n5\",\"concept\":\"Consumed portion\"},{\"id\":\"n6\",\"concept\":\"Remaining portion\"},{\"id\":\"n7\",\"concept\":\"Comparison of portions with reference marks\"},{\"id\":\"n8\",\"concept\":\"Elapsed time\"},{\"id\":\"n9\",\"concept\":\"Candle length\"},{\"id\":\"n10\",\"concept\":\"Comparison of candle length with object height\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n3\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n6\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n2\",\"target\":\"n7\",\"relation\":\"AFFORDS\"},{\"source\":\"n5\",\"target\":\"n7\",\"relation\":\"AFFORDS\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n7\",\"relation\":\"AFFORDS\"},{\"source\":\"n7\",\"target\":\"n8\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"n9\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n9\",\"target\":\"n10\",\"relation\":\"AFFORDS\"},{\"source\":\"n10\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

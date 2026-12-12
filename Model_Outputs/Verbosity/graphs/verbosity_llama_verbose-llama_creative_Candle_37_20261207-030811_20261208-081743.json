@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Candle_37_20261207-030811.json",
+  "object": "Candle",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Heat for craft projects",
+      "explanation": "The gentle warmth emanating from a candle can be harnessed to facilitate a variety of creative endeavors, particularly those involving the manipulation of materials that are susceptible to thermal transformation, such as wax or adhesive substances, thereby enabling artisans to engage in a range of craft projects that rely on the application of heat to achieve the desired outcome, including the venerable technique of encaustic painting, wherein wax is melted and blended with pigment to create rich, textured artworks, or the crafting of intricate wax sculptures, which require the careful melting and shaping of wax to produce the desired form.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Candle\"},\n    {\"id\": \"use\", \"concept\": \"Heat for craft projects\"},\n    {\"id\": \"warmth\", \"concept\": \"Warmth\"},\n    {\"id\": \"thermal_transformation\", \"concept\": \"Thermal transformation\"},\n    {\"id\": \"melting\", \"concept\": \"Melting\"},\n    {\"id\": \"wax_melting\", \"concept\": \"Wax melting\"},\n    {\"id\": \"shaping\", \"concept\": \"Shaping\"},\n    {\"id\": \"encaustic_painting\", \"concept\": \"Encaustic painting\"},\n    {\"id\": \"wax_sculptures\", \"concept\": \"Wax sculptures\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"warmth\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"warmth\", \"target\": \"thermal_transformation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"thermal_transformation\", \"target\": \"melting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"melting\", \"target\": \"wax_melting\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"wax_melting\", \"target\": \"shaping\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"shaping\", \"target\": \"encaustic_painting\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"shaping\", \"target\": \"wax_sculptures\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"encaustic_painting\", \"target\": \"use\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"wax_sculptures\", \"target\": \"use\", \"relation\": \"MODIFIES\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

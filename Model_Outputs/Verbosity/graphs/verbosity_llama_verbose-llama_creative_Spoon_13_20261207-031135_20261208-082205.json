@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-llama_creative_Spoon_13_20261207-031135.json",
+  "object": "Spoon",
+  "generator_model": "verbose-llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Drawer or lid pry tool",
+      "explanation": "By carefully maneuvering the spoon's rounded edge into the narrow aperture between the stuck, lightweight lid or drawer edge and its adjacent surface, one can effectively utilize the implement as a makeshift pry tool, thereby applying a gentle, controlled leverage that serves to loosen the recalcitrant lid or drawer without the risk of damage or disfigurement that might otherwise be occasioned by the use of a more conventional, sharp-edged instrument.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Spoon\"},\n    {\"id\": \"use\", \"concept\": \"Drawer or lid pry tool\"},\n    {\"id\": \"rounded_edge\", \"concept\": \"Rounded edge\"},\n    {\"id\": \"narrow_aperture\", \"concept\": \"Narrow aperture\"},\n    {\"id\": \"leveraging\", \"concept\": \"Leverage\"},\n    {\"id\": \"gentle_leverage\", \"concept\": \"Gentle leverage\"},\n    {\"id\": \"loosening\", \"concept\": \"Loosening\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"rounded_edge\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"rounded_edge\", \"target\": \"narrow_aperture\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"narrow_aperture\", \"target\": \"leveraging\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"leveraging\", \"target\": \"gentle_leverage\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"gentle_leverage\", \"target\": \"loosening\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"loosening\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

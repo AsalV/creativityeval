@@ -1,0 +1,39 @@
+{
+  "parser_model": "llama",
+  "raw_file": "llama_common_Pillow_13_20261118-210249.json",
+  "object": "Pillow",
+  "generator_model": "llama",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Sleeping",
+      "explanation": "A pillow provides support and comfort for the head and neck during sleep, promoting a restful and rejuvenating experience by maintaining proper spinal alignment and reducing pressure on the body.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Sleeping\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"},\n    {\"id\": \"spinal_alignment\", \"concept\": \"Spinal Alignment\"},\n    {\"id\": \"reduced_pressure\", \"concept\": \"Reduced Pressure\"},\n    {\"id\": \"restful_experience\", \"concept\": \"Restful Experience\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"comfort\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"spinal_alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"restful_experience\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"spinal_alignment\", \"target\": \"restful_experience\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"reduced_pressure\", \"target\": \"restful_experience\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"reduced_pressure\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"restful_experience\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Decorative purposes",
+      "explanation": "Pillows can be used as decorative elements in a room, adding color, texture, and style to furniture such as sofas, beds, and chairs, and creating a cozy and inviting atmosphere.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"color\", \"concept\": \"color\"},\n    {\"id\": \"texture\", \"concept\": \"texture\"},\n    {\"id\": \"style\", \"concept\": \"style\"},\n    {\"id\": \"furniture\", \"concept\": \"furniture\"},\n    {\"id\": \"atmosphere\", \"concept\": \"atmosphere\"},\n    {\"id\": \"use\", \"concept\": \"Decorative purposes\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"color\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"texture\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"style\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"color\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"texture\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"style\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"furniture\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"furniture\", \"target\": \"atmosphere\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"atmosphere\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lumber support",
+      "explanation": "Pillows can be used to support the body while sitting or lying on the floor, providing a comfortable and cushioned surface, or as a prop to maintain a specific position or posture.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Lumber support\"},\n    {\"id\": \"cushioned_surface\", \"concept\": \"Cushioned surface\"},\n    {\"id\": \"support_body\", \"concept\": \"Support body\"},\n    {\"id\": \"prop_posture\", \"concept\": \"Prop posture\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"cushioned_surface\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"cushioned_surface\", \"target\": \"support_body\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support_body\", \"target\": \"prop_posture\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Therapeutic purposes",
+      "explanation": "Pillows can be used to alleviate symptoms of certain medical conditions, such as neck or back pain, by providing targeted support and maintaining proper alignment, or as a body pillow to provide comfort during pregnancy or recovery.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Therapeutic purposes\"},\n    {\"id\": \"support\", \"concept\": \"Targeted support\"},\n    {\"id\": \"alignment\", \"concept\": \"Proper alignment\"},\n    {\"id\": \"comfort\", \"concept\": \"Comfort\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"alignment\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"comfort\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"alignment\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"comfort\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Propping up",
+      "explanation": "Pillows can be used to prop up a person in a comfortable position while reading, watching TV, or relaxing in bed, providing support and elevation for the back or legs.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Pillow\"},\n    {\"id\": \"use\", \"concept\": \"Propping up\"},\n    {\"id\": \"support\", \"concept\": \"Support\"},\n    {\"id\": \"elevation\", \"concept\": \"Elevation\"},\n    {\"id\": \"back_support\", \"concept\": \"Back support\"},\n    {\"id\": \"leg_support\", \"concept\": \"Leg support\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"support\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"support\", \"target\": \"back_support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"support\", \"target\": \"leg_support\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"back_support\", \"target\": \"elevation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"leg_support\", \"target\": \"elevation\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"elevation\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

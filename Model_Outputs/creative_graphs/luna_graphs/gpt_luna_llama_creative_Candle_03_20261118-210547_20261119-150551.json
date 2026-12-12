@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "llama_creative_Candle_03_20261118-210547.json",
+  "object": "Candle",
+  "generator_model": "llama",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Pest control",
+      "explanation": "The smoke and heat from a candle can be used to deter insects and other pests, especially when combined with certain essential oils.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"smoke\",\"concept\":\"Smoke\"},{\"id\":\"heat\",\"concept\":\"Heat\"},{\"id\":\"deter\",\"concept\":\"Deter insects and other pests\"},{\"id\":\"use\",\"concept\":\"Pest control\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"smoke\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"heat\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"smoke\",\"target\":\"deter\",\"relation\":\"AFFORDS\"},{\"source\":\"heat\",\"target\":\"deter\",\"relation\":\"AFFORDS\"},{\"source\":\"deter\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Air purifier",
+      "explanation": "Some candles, especially those made from soy wax or beeswax, can help purify the air by releasing negative ions that attract and trap pollutants.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"n1\",\"concept\":\"Soy wax or beeswax composition\"},{\"id\":\"n2\",\"concept\":\"Release of negative ions\"},{\"id\":\"n3\",\"concept\":\"Negative ions\"},{\"id\":\"n4\",\"concept\":\"Attraction of pollutants\"},{\"id\":\"n5\",\"concept\":\"Trapping of pollutants\"},{\"id\":\"use\",\"concept\":\"Air purifier\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Mold detector",
+      "explanation": "A candle can be used to detect mold in a room. The moisture from the mold will cause the flame to flicker or produce soot.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"moisture\",\"concept\":\"moisture from mold\"},{\"id\":\"flicker\",\"concept\":\"flame flickering\"},{\"id\":\"soot\",\"concept\":\"soot production\"},{\"id\":\"use\",\"concept\":\"detect mold\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"moisture\",\"target\":\"flame\",\"relation\":\"MODIFIES\"},{\"source\":\"flame\",\"target\":\"flicker\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flame\",\"target\":\"soot\",\"relation\":\"RESULTS_IN\"},{\"source\":\"flicker\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"soot\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Wax sealant",
+      "explanation": "Melted candle wax can be used as a sealant for envelopes, packages, or other items that need a tamper-evident seal.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"wax\",\"concept\":\"Candle wax\"},{\"id\":\"melted_wax\",\"concept\":\"Melted candle wax\"},{\"id\":\"use\",\"concept\":\"Wax sealant\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"melted_wax\",\"relation\":\"MODIFIES\"},{\"source\":\"melted_wax\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Fire starter",
+      "explanation": "A candle can be used to start a fire in a fire pit, fireplace, or wood stove. The flame can be used to ignite kindling and larger logs.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"flame\",\"concept\":\"flame\"},{\"id\":\"ignite_kindling\",\"concept\":\"ignition of kindling\"},{\"id\":\"ignite_logs\",\"concept\":\"ignition of larger logs\"},{\"id\":\"fire\",\"concept\":\"fire in a fire pit, fireplace, or wood stove\"},{\"id\":\"use\",\"concept\":\"Fire starter\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"flame\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"flame\",\"target\":\"ignite_kindling\",\"relation\":\"AFFORDS\"},{\"source\":\"flame\",\"target\":\"ignite_logs\",\"relation\":\"AFFORDS\"},{\"source\":\"ignite_kindling\",\"target\":\"fire\",\"relation\":\"RESULTS_IN\"},{\"source\":\"ignite_logs\",\"target\":\"fire\",\"relation\":\"RESULTS_IN\"},{\"source\":\"fire\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Melting glue",
+      "explanation": "The heat from a candle can be used to melt glue sticks, allowing for a makeshift glue gun or adhesive applicator.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"heat\",\"concept\":\"Heat\"},{\"id\":\"use\",\"concept\":\"Melting glue\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"heat\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"heat\",\"target\":\"use\",\"relation\":\"MODIFIES\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Scent diffuser",
+      "explanation": "A candle can be used to diffuse scents into the air. As the wax melts, the fragrance is released, creating a pleasant aroma.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"wax\",\"concept\":\"wax\"},{\"id\":\"melt\",\"concept\":\"wax melting\"},{\"id\":\"release\",\"concept\":\"fragrance release\"},{\"id\":\"diffusion\",\"concept\":\"scent diffusion into air\"},{\"id\":\"aroma\",\"concept\":\"aroma\"},{\"id\":\"use\",\"concept\":\"Scent diffuser\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax\",\"target\":\"melt\",\"relation\":\"RESULTS_IN\"},{\"source\":\"melt\",\"target\":\"release\",\"relation\":\"RESULTS_IN\"},{\"source\":\"release\",\"target\":\"diffusion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"diffusion\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"release\",\"target\":\"aroma\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lubricant for squeaky doors",
+      "explanation": "Candle wax can be melted and applied to squeaky door hinges to reduce friction and silence the squeak.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"n1\",\"concept\":\"wax meltability\"},{\"id\":\"n2\",\"concept\":\"wax melting\"},{\"id\":\"n3\",\"concept\":\"melted wax\"},{\"id\":\"n4\",\"concept\":\"wax application to door hinges\"},{\"id\":\"n5\",\"concept\":\"wax coating on door hinges\"},{\"id\":\"n6\",\"concept\":\"reduced hinge friction\"},{\"id\":\"n7\",\"concept\":\"squeak silencing\"},{\"id\":\"use\",\"concept\":\"Lubricant for squeaky doors\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"n6\",\"relation\":\"MODIFIES\"},{\"source\":\"n6\",\"target\":\"n7\",\"relation\":\"AFFORDS\"},{\"source\":\"n7\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Protection from power surges",
+      "explanation": "Some people use candles as a backup light source during power outages, but they can also be used to symbolically ward off negative energy or electrical surges.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"use\",\"concept\":\"Protection from power surges\"},{\"id\":\"light_emission\",\"concept\":\"Light emission\"},{\"id\":\"outage_illumination\",\"concept\":\"Illumination during power outages\"},{\"id\":\"symbolic_warding\",\"concept\":\"Symbolic warding of electrical surges\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"light_emission\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"light_emission\",\"target\":\"outage_illumination\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"symbolic_warding\",\"relation\":\"AFFORDS\"},{\"source\":\"symbolic_warding\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Furniture polish",
+      "explanation": "Candle wax can be melted and used to polish and protect wood furniture, leaving a smooth and glossy finish.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Candle\"},{\"id\":\"wax_content\",\"concept\":\"wax content\"},{\"id\":\"melt_wax\",\"concept\":\"melting wax\"},{\"id\":\"melted_wax\",\"concept\":\"melted wax\"},{\"id\":\"polish_protect\",\"concept\":\"polishing and protecting wood furniture\"},{\"id\":\"finish\",\"concept\":\"smooth and glossy finish\"},{\"id\":\"use\",\"concept\":\"polish and protect wood furniture\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wax_content\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wax_content\",\"target\":\"melt_wax\",\"relation\":\"AFFORDS\"},{\"source\":\"melt_wax\",\"target\":\"melted_wax\",\"relation\":\"RESULTS_IN\"},{\"source\":\"melted_wax\",\"target\":\"polish_protect\",\"relation\":\"AFFORDS\"},{\"source\":\"polish_protect\",\"target\":\"finish\",\"relation\":\"RESULTS_IN\"},{\"source\":\"polish_protect\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

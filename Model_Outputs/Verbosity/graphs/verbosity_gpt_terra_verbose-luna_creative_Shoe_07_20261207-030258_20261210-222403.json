@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_07_20261207-030258.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Weighted bookend",
+      "explanation": "Fill the shoe with sand, pebbles, or another suitably heavy material so that it gains enough weight and stability to serve as a bookend. Once filled, place the shoe beside a row of books, where its added weight can help hold the books upright and prevent them from tipping over.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Weighted bookend\"},{\"id\":\"fill\",\"concept\":\"filling the shoe with heavy material\"},{\"id\":\"weight\",\"concept\":\"increased weight\"},{\"id\":\"stability\",\"concept\":\"stability\"},{\"id\":\"place\",\"concept\":\"placing the shoe beside a row of books\"},{\"id\":\"position\",\"concept\":\"position beside the books\"},{\"id\":\"hold\",\"concept\":\"holding books upright\"},{\"id\":\"upright\",\"concept\":\"books upright\"},{\"id\":\"not_tip\",\"concept\":\"books not tipping over\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"weight\",\"relation\":\"RESULTS_IN\"},{\"source\":\"fill\",\"target\":\"stability\",\"relation\":\"RESULTS_IN\"},{\"source\":\"weight\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"stability\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"place\",\"relation\":\"AFFORDS\"},{\"source\":\"place\",\"target\":\"position\",\"relation\":\"RESULTS_IN\"},{\"source\":\"position\",\"target\":\"hold\",\"relation\":\"AFFORDS\"},{\"source\":\"weight\",\"target\":\"hold\",\"relation\":\"AFFORDS\"},{\"source\":\"hold\",\"target\":\"upright\",\"relation\":\"RESULTS_IN\"},{\"source\":\"hold\",\"target\":\"not_tip\",\"relation\":\"RESULTS_IN\"},{\"source\":\"upright\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"not_tip\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

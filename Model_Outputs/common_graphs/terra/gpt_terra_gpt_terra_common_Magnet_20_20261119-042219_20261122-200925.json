@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_terra_common_Magnet_20_20261119-042219.json",
+  "object": "Magnet",
+  "generator_model": "gpt_terra",
+  "kind": "common",
+  "graphs": [
+    {
+      "use": "Holding objects in place",
+      "explanation": "Magnets attract ferromagnetic materials such as iron and steel, allowing them to hold notes on refrigerators, keep cabinet doors closed, or secure tools.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Holding objects in place\"},{\"id\":\"p1\",\"concept\":\"magnetic attraction to ferromagnetic materials\"},{\"id\":\"a1\",\"concept\":\"attracting iron and steel objects\"},{\"id\":\"s1\",\"concept\":\"objects held against a surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Compasses",
+      "explanation": "A freely rotating magnet aligns with Earth's magnetic field, causing the compass needle to point roughly north and south for navigation.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"navigation\"},{\"id\":\"n1\",\"concept\":\"free rotation\"},{\"id\":\"n2\",\"concept\":\"alignment with Earth's magnetic field\"},{\"id\":\"n3\",\"concept\":\"north-south needle orientation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Electric motors",
+      "explanation": "Motors use magnetic fields from permanent magnets and electromagnets to create forces that spin a rotor, converting electrical energy into motion.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Electric motors\"},{\"id\":\"magnetic_field\",\"concept\":\"magnetic field\"},{\"id\":\"magnetic_force\",\"concept\":\"magnetic force\"},{\"id\":\"rotor_rotation\",\"concept\":\"rotor rotation\"},{\"id\":\"electrical_energy_conversion\",\"concept\":\"electrical energy conversion into motion\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_field\",\"target\":\"magnetic_force\",\"relation\":\"AFFORDS\"},{\"source\":\"magnetic_force\",\"target\":\"rotor_rotation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"rotor_rotation\",\"target\":\"electrical_energy_conversion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"electrical_energy_conversion\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Electric generators",
+      "explanation": "Generators move coils of wire through magnetic fields, or magnets past coils, which induces an electric current and converts mechanical motion into electricity.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Electric generators\"},{\"id\":\"n1\",\"concept\":\"magnetic field\"},{\"id\":\"n2\",\"concept\":\"magnets moving past coils of wire\"},{\"id\":\"n3\",\"concept\":\"electric current\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Speakers and headphones",
+      "explanation": "An electrical audio signal flows through a coil near a magnet, creating changing magnetic forces that move a diaphragm and produce sound waves.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"speakers and headphones\"},{\"id\":\"n1\",\"concept\":\"magnetic field\"},{\"id\":\"n2\",\"concept\":\"electrical audio signal through a coil\"},{\"id\":\"n3\",\"concept\":\"changing magnetic forces\"},{\"id\":\"n4\",\"concept\":\"diaphragm motion\"},{\"id\":\"n5\",\"concept\":\"sound waves\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic locks and latches",
+      "explanation": "Magnets can pull a metal plate or another magnet into position, keeping doors, cases, and bags closed without a mechanical hook.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic locks and latches\"},{\"id\":\"n1\",\"concept\":\"magnetic attraction\"},{\"id\":\"n2\",\"concept\":\"metal plate or another magnet\"},{\"id\":\"n3\",\"concept\":\"pulling into position\"},{\"id\":\"n4\",\"concept\":\"closed doors, cases, and bags\"},{\"id\":\"n5\",\"concept\":\"absence of a mechanical hook\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"},{\"source\":\"use\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Separating metal materials",
+      "explanation": "Magnets attract iron and steel from mixed waste or raw materials, helping recycling facilities and factories separate ferrous metals from nonmagnetic materials.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Separating metal materials\"},{\"id\":\"p1\",\"concept\":\"magnetic field\"},{\"id\":\"a1\",\"concept\":\"attracting iron and steel\"},{\"id\":\"s1\",\"concept\":\"iron and steel separated from mixed waste or raw materials\"},{\"id\":\"s2\",\"concept\":\"ferrous metals separated from nonmagnetic materials\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Data storage",
+      "explanation": "Hard drives and magnetic stripe cards store information by arranging tiny magnetic regions in different directions, which can later be read by magnetic sensors.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Data storage\"},{\"id\":\"magnetic_regions\",\"concept\":\"tiny magnetic regions\"},{\"id\":\"arranging\",\"concept\":\"arranging magnetic regions\"},{\"id\":\"different_directions\",\"concept\":\"different magnetic directions\"},{\"id\":\"stored_information\",\"concept\":\"stored information\"},{\"id\":\"magnetic_sensors\",\"concept\":\"magnetic sensors\"},{\"id\":\"reading\",\"concept\":\"reading magnetic directions\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_regions\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_regions\",\"target\":\"arranging\",\"relation\":\"AFFORDS\"},{\"source\":\"arranging\",\"target\":\"different_directions\",\"relation\":\"RESULTS_IN\"},{\"source\":\"different_directions\",\"target\":\"stored_information\",\"relation\":\"RESULTS_IN\"},{\"source\":\"stored_information\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"different_directions\",\"target\":\"reading\",\"relation\":\"AFFORDS\"},{\"source\":\"magnetic_sensors\",\"target\":\"reading\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Medical imaging",
+      "explanation": "MRI machines use powerful magnets to align atoms in the body, then measure signals from them to create detailed images of internal tissues.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Medical imaging\"},{\"id\":\"n1\",\"concept\":\"powerful magnetic field\"},{\"id\":\"n2\",\"concept\":\"atom alignment\"},{\"id\":\"n3\",\"concept\":\"signal measurement\"},{\"id\":\"n4\",\"concept\":\"internal tissue images\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"AFFORDS\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Lifting heavy steel objects",
+      "explanation": "Industrial electromagnets create strong magnetic fields when electricity flows through them, allowing cranes to lift and release scrap metal or steel sheets.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Lifting heavy steel objects\"},{\"id\":\"current\",\"concept\":\"Electricity flowing through the electromagnet\"},{\"id\":\"field\",\"concept\":\"Strong magnetic field\"},{\"id\":\"crane_lift\",\"concept\":\"Crane lifting steel objects\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"current\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"current\",\"target\":\"field\",\"relation\":\"RESULTS_IN\"},{\"source\":\"field\",\"target\":\"crane_lift\",\"relation\":\"AFFORDS\"},{\"source\":\"crane_lift\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

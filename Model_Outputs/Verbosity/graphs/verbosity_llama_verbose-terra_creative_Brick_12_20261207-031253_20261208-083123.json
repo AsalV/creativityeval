@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_12_20261207-031253.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Picnic-table paperweight",
+      "explanation": "A brick can serve as a simple, sturdy paperweight for a picnic table by placing it directly on top of items that might otherwise be carried away by the wind. For example, it can be set on a stack of napkins, positioned over the corner of a tablecloth, placed on menus, or used to hold down lightweight outdoor decorations. Its weight helps keep these items in place and prevents them from blowing off the table during an outdoor meal or gathering.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"being_on_top\", \"concept\": \"Being on top\"},\n    {\"id\": \"holding_in_place\", \"concept\": \"Holding in place\"},\n    {\"id\": \"preventing_blowing_away\", \"concept\": \"Preventing blowing away\"},\n    {\"id\": \"use\", \"concept\": \"Picnic-table paperweight\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"holding_in_place\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"being_on_top\", \"target\": \"holding_in_place\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"obj\", \"target\": \"being_on_top\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"holding_in_place\", \"target\": \"preventing_blowing_away\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"preventing_blowing_away\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

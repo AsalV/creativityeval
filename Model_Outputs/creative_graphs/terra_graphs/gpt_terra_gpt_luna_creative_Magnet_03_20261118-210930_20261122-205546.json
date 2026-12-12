@@ -1,0 +1,69 @@
+{
+  "parser_model": "gpt_terra",
+  "raw_file": "gpt_luna_creative_Magnet_03_20261118-210930.json",
+  "object": "Magnet",
+  "generator_model": "gpt_luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY compass",
+      "explanation": "Stroke a small magnet along a sewing needle in one direction several times, then float the needle on a bit of foam or cork in water. The magnetized needle aligns with Earth's magnetic field and points approximately north-south.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"DIY compass\"},{\"id\":\"magnetic_field\",\"concept\":\"magnetic field\"},{\"id\":\"unidirectional_stroking\",\"concept\":\"unidirectional stroking\"},{\"id\":\"needle_magnetization\",\"concept\":\"needle magnetization\"},{\"id\":\"foam_or_cork_buoyancy\",\"concept\":\"foam or cork buoyancy\"},{\"id\":\"needle_flotation\",\"concept\":\"needle flotation on water\"},{\"id\":\"earth_magnetic_field\",\"concept\":\"Earth's magnetic field\"},{\"id\":\"needle_alignment\",\"concept\":\"needle alignment with Earth's magnetic field\"},{\"id\":\"north_south_orientation\",\"concept\":\"north-south orientation\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_field\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_field\",\"target\":\"unidirectional_stroking\",\"relation\":\"AFFORDS\"},{\"source\":\"unidirectional_stroking\",\"target\":\"needle_magnetization\",\"relation\":\"RESULTS_IN\"},{\"source\":\"foam_or_cork_buoyancy\",\"target\":\"needle_flotation\",\"relation\":\"AFFORDS\"},{\"source\":\"needle_magnetization\",\"target\":\"needle_alignment\",\"relation\":\"AFFORDS\"},{\"source\":\"needle_flotation\",\"target\":\"needle_alignment\",\"relation\":\"AFFORDS\"},{\"source\":\"earth_magnetic_field\",\"target\":\"needle_alignment\",\"relation\":\"AFFORDS\"},{\"source\":\"needle_alignment\",\"target\":\"north_south_orientation\",\"relation\":\"RESULTS_IN\"},{\"source\":\"north_south_orientation\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Finding hidden metal objects",
+      "explanation": "Move a magnet over soil, sand, or fabric to attract iron and steel items such as lost screws, pins, or small tools that might otherwise be difficult to see.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Finding hidden metal objects\"},{\"id\":\"p1\",\"concept\":\"magnetic attraction to iron and steel\"},{\"id\":\"a1\",\"concept\":\"moving over soil, sand, or fabric\"},{\"id\":\"a2\",\"concept\":\"attracting iron and steel items\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic cable organizer",
+      "explanation": "Attach small magnets to removable clips or cable ties so charging cables can be gathered and held against a metal desk leg, filing cabinet, or mounted metal plate.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic cable organizer\"},{\"id\":\"n1\",\"concept\":\"magnetic attraction to metal\"},{\"id\":\"n2\",\"concept\":\"attachment to removable clips or cable ties\"},{\"id\":\"n3\",\"concept\":\"holding clips or cable ties against a metal desk leg, filing cabinet, or mounted metal plate\"},{\"id\":\"n4\",\"concept\":\"gathering charging cables\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Temporary picture hanger",
+      "explanation": "Place a magnet on one side of a thin metal surface, such as a locker or refrigerator door, to hold a photograph, note, or lightweight artwork without tape or nails.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Temporary picture hanger\"},{\"id\":\"p1\",\"concept\":\"magnetic attraction\"},{\"id\":\"a1\",\"concept\":\"attachment to a thin metal surface\"},{\"id\":\"s1\",\"concept\":\"photograph, note, or lightweight artwork held against the metal surface\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Retrieving dropped metal items",
+      "explanation": "Tie a magnet to a string or stick and lower it into narrow spaces, drains, or gaps to pick up ferrous objects such as keys, bolts, or tools.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"retrieving dropped metal items\"},{\"id\":\"p1\",\"concept\":\"magnetic attraction to ferrous objects\"},{\"id\":\"a1\",\"concept\":\"tie magnet to a string or stick\"},{\"id\":\"a2\",\"concept\":\"lower magnet into narrow spaces, drains, or gaps\"},{\"id\":\"s1\",\"concept\":\"magnet contacting ferrous objects\"},{\"id\":\"a3\",\"concept\":\"pick up ferrous objects\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p1\",\"target\":\"a3\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"a2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a2\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s1\",\"target\":\"a3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic bookmark",
+      "explanation": "Put two small magnets on opposite sides of a page so they attract through the paper and mark the reading location without folding or damaging the page.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic bookmark\"},{\"id\":\"p1\",\"concept\":\"magnetic attraction\"},{\"id\":\"a1\",\"concept\":\"placing two magnets on opposite sides of a page\"},{\"id\":\"s1\",\"concept\":\"magnets positioned across paper\"},{\"id\":\"s2\",\"concept\":\"magnets held against the page\"},{\"id\":\"s3\",\"concept\":\"marked reading location\"},{\"id\":\"s4\",\"concept\":\"unfolded page\"},{\"id\":\"s5\",\"concept\":\"undamaged page\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"p1\",\"target\":\"s2\",\"relation\":\"AFFORDS\"},{\"source\":\"s1\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s2\",\"target\":\"s3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s3\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a1\",\"target\":\"s4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"a1\",\"target\":\"s5\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Stabilizing a craft or model",
+      "explanation": "Embed magnets in a model's base and its removable parts so the pieces stay aligned while remaining detachable for storage or rearrangement.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Stabilizing a craft or model\"},{\"id\":\"base_embedding\",\"concept\":\"embedding magnets in a model base\"},{\"id\":\"part_embedding\",\"concept\":\"embedding magnets in removable parts\"},{\"id\":\"magnetic_alignment\",\"concept\":\"magnetic alignment between base and removable parts\"},{\"id\":\"detachment\",\"concept\":\"detachment of removable parts\"},{\"id\":\"storage_rearrangement\",\"concept\":\"storage or rearrangement of removable parts\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"base_embedding\",\"relation\":\"AFFORDS\"},{\"source\":\"obj\",\"target\":\"part_embedding\",\"relation\":\"AFFORDS\"},{\"source\":\"base_embedding\",\"target\":\"magnetic_alignment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"part_embedding\",\"target\":\"magnetic_alignment\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnetic_alignment\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"magnetic_alignment\",\"target\":\"detachment\",\"relation\":\"AFFORDS\"},{\"source\":\"detachment\",\"target\":\"storage_rearrangement\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Magnetic spice or tool rack",
+      "explanation": "Attach magnets to the backs of lightweight containers or tools and place them on a steel surface, allowing items to be stored vertically and accessed easily.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Magnetic spice or tool rack\"},{\"id\":\"magnetic_force\",\"concept\":\"magnetic force\"},{\"id\":\"attachment\",\"concept\":\"attachment to container or tool backs\"},{\"id\":\"steel_surface\",\"concept\":\"steel surface\"},{\"id\":\"placement\",\"concept\":\"placement on steel surface\"},{\"id\":\"vertical_storage\",\"concept\":\"vertical storage\"},{\"id\":\"item_access\",\"concept\":\"item access\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"magnetic_force\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"magnetic_force\",\"target\":\"attachment\",\"relation\":\"AFFORDS\"},{\"source\":\"attachment\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"steel_surface\",\"target\":\"placement\",\"relation\":\"AFFORDS\"},{\"source\":\"placement\",\"target\":\"vertical_storage\",\"relation\":\"RESULTS_IN\"},{\"source\":\"vertical_storage\",\"target\":\"item_access\",\"relation\":\"AFFORDS\"},{\"source\":\"item_access\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Homemade magnetic stirrer",
+      "explanation": "Place a small coated magnet inside a liquid-safe container and rotate another magnet beneath the container. The rotating magnetic field makes the internal magnet spin and stir the liquid.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"magnet\"},{\"id\":\"use\",\"concept\":\"stir liquid\"},{\"id\":\"external_rotation\",\"concept\":\"rotation beneath container\"},{\"id\":\"rotating_field\",\"concept\":\"rotating magnetic field\"},{\"id\":\"internal_spin\",\"concept\":\"internal magnet spinning\"},{\"id\":\"liquid_motion\",\"concept\":\"liquid motion\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"external_rotation\",\"relation\":\"AFFORDS\"},{\"source\":\"external_rotation\",\"target\":\"rotating_field\",\"relation\":\"RESULTS_IN\"},{\"source\":\"rotating_field\",\"target\":\"internal_spin\",\"relation\":\"MODIFIES\"},{\"source\":\"internal_spin\",\"target\":\"liquid_motion\",\"relation\":\"RESULTS_IN\"},{\"source\":\"liquid_motion\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    },
+    {
+      "use": "Door or cabinet closure aid",
+      "explanation": "Mount a magnet and a metal plate on opposing sides of a lightweight door or cabinet so magnetic attraction keeps it closed while still allowing it to be opened by hand.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Magnet\"},{\"id\":\"use\",\"concept\":\"Door or cabinet closure aid\"},{\"id\":\"n1\",\"concept\":\"magnetic field\"},{\"id\":\"n2\",\"concept\":\"opposing-side mounting\"},{\"id\":\"n3\",\"concept\":\"ferromagnetic surface\"},{\"id\":\"n4\",\"concept\":\"magnetic attraction\"},{\"id\":\"n5\",\"concept\":\"closed position\"},{\"id\":\"n6\",\"concept\":\"hand-applied opening force\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"MODIFIES\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"AFFORDS\"},{\"source\":\"n4\",\"target\":\"n5\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n5\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n6\",\"target\":\"n5\",\"relation\":\"MODIFIES\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

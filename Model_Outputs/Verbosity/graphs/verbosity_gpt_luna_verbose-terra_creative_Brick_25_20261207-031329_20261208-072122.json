@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Brick_25_20261207-031329.json",
+  "object": "Brick",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Emergency wheel chock",
+      "explanation": "If proper wheel chocks are not available, a brick can be placed firmly and snugly against a parked vehicle’s tire as a temporary emergency measure. Positioning the brick so that it rests securely against the tire, particularly when the vehicle is parked on a slope, may help reduce the likelihood of the vehicle rolling.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Brick\"},{\"id\":\"use\",\"concept\":\"reduce vehicle rolling\"},{\"id\":\"n1\",\"concept\":\"parked vehicle on slope\"},{\"id\":\"n2\",\"concept\":\"placing brick against vehicle tire\"},{\"id\":\"n3\",\"concept\":\"firm contact with tire\"},{\"id\":\"n4\",\"concept\":\"secure rest against tire\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n1\",\"target\":\"n2\",\"relation\":\"AFFORDS\"},{\"source\":\"n2\",\"target\":\"n3\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n3\",\"target\":\"n4\",\"relation\":\"RESULTS_IN\"},{\"source\":\"n4\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

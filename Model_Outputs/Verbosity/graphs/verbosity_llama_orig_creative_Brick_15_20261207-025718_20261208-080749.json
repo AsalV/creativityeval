@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_orig_creative_Brick_15_20261207-025718.json",
+  "object": "Brick",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Garden doorstop",
+      "explanation": "Set the brick against a gate or shed door to hold it open or keep it from moving in the wind.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Brick\"},\n    {\"id\": \"weight\", \"concept\": \"Weight\"},\n    {\"id\": \"friction\", \"concept\": \"Friction\"},\n    {\"id\": \"stability\", \"concept\": \"Stability\"},\n    {\"id\": \"holding door\", \"concept\": \"Holding door in place\"},\n    {\"id\": \"use\", \"concept\": \"Garden doorstop\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"weight\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"weight\", \"target\": \"stability\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"stability\", \"target\": \"holding door\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"obj\", \"target\": \"friction\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"friction\", \"target\": \"holding door\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"holding door\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

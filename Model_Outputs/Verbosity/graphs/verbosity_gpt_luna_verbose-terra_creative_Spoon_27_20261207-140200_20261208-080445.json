@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-terra_creative_Spoon_27_20261207-140200.json",
+  "object": "Spoon",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Small mirror substitute",
+      "explanation": "A polished spoon can serve as a simple, temporary substitute for a small mirror because its shiny surface is capable of reflecting a rough image. Although the reflection may not be as clear or accurate as the one produced by an actual mirror, it can still be useful when no mirror is available. By looking into the reflective bowl or back of the spoon, a person may be able to check details near their face, such as whether makeup appears smudged, whether there is something visible on their teeth, or whether food or another small object is stuck near the mouth or face.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Spoon\"},{\"id\":\"p1\",\"concept\":\"polished surface\"},{\"id\":\"p2\",\"concept\":\"surface reflectivity\"},{\"id\":\"a1\",\"concept\":\"reflecting light\"},{\"id\":\"s1\",\"concept\":\"rough image reflection\"},{\"id\":\"g1\",\"concept\":\"bowl or back surface\"},{\"id\":\"a2\",\"concept\":\"looking into the spoon\"},{\"id\":\"s2\",\"concept\":\"viewing facial details\"},{\"id\":\"use\",\"concept\":\"small mirror substitute\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"p1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"obj\",\"target\":\"p2\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"p2\",\"target\":\"a1\",\"relation\":\"AFFORDS\"},{\"source\":\"a1\",\"target\":\"s1\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"g1\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"g1\",\"target\":\"a2\",\"relation\":\"AFFORDS\"},{\"source\":\"s1\",\"target\":\"s2\",\"relation\":\"AFFORDS\"},{\"source\":\"a2\",\"target\":\"s2\",\"relation\":\"RESULTS_IN\"},{\"source\":\"s2\",\"target\":\"use\",\"relation\":\"AFFORDS\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

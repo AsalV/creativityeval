@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-terra_creative_Magnet_02_20261207-043246.json",
+  "object": "Magnet",
+  "generator_model": "verbose-terra",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Hidden key holder",
+      "explanation": "A strong magnet can be attached beneath a table, shelf, cabinet, or similar piece of furniture to create a concealed storage spot for keys. By placing a metal key ring or a small metal key box against the magnet, the magnetic force holds it securely underneath the surface, keeping it out of normal view while still allowing it to be retrieved when needed.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Magnet\"},\n    {\"id\": \"use\", \"concept\": \"Hidden key holder\"},\n    {\"id\": \"magnetic_force\", \"concept\": \"Magnetic force\"},\n    {\"id\": \"metal_key_ring\", \"concept\": \"Metal key ring\"},\n    {\"id\": \"attraction\", \"concept\": \"Attraction\"},\n    {\"id\": \"secure_holding\", \"concept\": \"Secure holding\"},\n    {\"id\": \"concealed_storage\", \"concept\": \"Concealed storage\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"magnetic_force\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"magnetic_force\", \"target\": \"attraction\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"attraction\", \"target\": \"secure_holding\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"metal_key_ring\", \"target\": \"secure_holding\", \"relation\": \"MODIFIES\"},\n    {\"source\": \"secure_holding\", \"target\": \"concealed_storage\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"concealed_storage\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

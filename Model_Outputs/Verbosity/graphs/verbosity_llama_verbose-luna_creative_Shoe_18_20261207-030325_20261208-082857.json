@@ -1,0 +1,15 @@
+{
+  "parser_model": "llama",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_18_20261207-030325.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Improvised dustpan",
+      "explanation": "Turn the shoe into an improvised dustpan by using its flexible sole or its broader toe section as a small scooping and guiding surface. Press the edge of the sole or toe gently against the floor, then push small piles of dirt, sand, or other loose debris along the surface and toward a container. The shoe can help gather the scattered material and direct it into the container, much as a dustpan would, although its usefulness is best suited to relatively small amounts of debris.",
+      "reply": "```json\n{\n  \"nodes\": [\n    {\"id\": \"obj\", \"concept\": \"Shoe\"},\n    {\"id\": \"flexible_sole\", \"concept\": \"flexible sole\"},\n    {\"id\": \"broader_toe_section\", \"concept\": \"broader toe section\"},\n    {\"id\": \"scooping_surface\", \"concept\": \"scooping surface\"},\n    {\"id\": \"edge_against_floor\", \"concept\": \"edge against floor\"},\n    {\"id\": \"pushing_debris\", \"concept\": \"pushing debris\"},\n    {\"id\": \"gathering_debris\", \"concept\": \"gathering debris\"},\n    {\"id\": \"directing_debris\", \"concept\": \"directing debris\"},\n    {\"id\": \"use\", \"concept\": \"improvised dustpan\"}\n  ],\n  \"edges\": [\n    {\"source\": \"obj\", \"target\": \"flexible_sole\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"obj\", \"target\": \"broader_toe_section\", \"relation\": \"HAS_PROPERTY\"},\n    {\"source\": \"flexible_sole\", \"target\": \"scooping_surface\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"broader_toe_section\", \"target\": \"scooping_surface\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"scooping_surface\", \"target\": \"edge_against_floor\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"edge_against_floor\", \"target\": \"pushing_debris\", \"relation\": \"AFFORDS\"},\n    {\"source\": \"pushing_debris\", \"target\": \"gathering_debris\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"gathering_debris\", \"target\": \"directing_debris\", \"relation\": \"RESULTS_IN\"},\n    {\"source\": \"directing_debris\", \"target\": \"use\", \"relation\": \"RESULTS_IN\"}\n  ]\n}\n```",
+      "finish_reason": "stop"
+    }
+  ]
+}

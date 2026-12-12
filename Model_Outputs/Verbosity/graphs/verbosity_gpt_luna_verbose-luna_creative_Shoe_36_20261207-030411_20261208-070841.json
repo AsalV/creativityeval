@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_verbose-luna_creative_Shoe_36_20261207-030411.json",
+  "object": "Shoe",
+  "generator_model": "verbose-luna",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "Theatrical Prop",
+      "explanation": "A shoe can serve as a theatrical prop in several straightforward yet creative ways during a performance. It may be used simply as part of a character’s costume, functioning as the character’s shoe and contributing to the visual presentation of that role. Alternatively, the shoe can be incorporated directly into a scene as an object that supports the action or adds an imaginative detail to the setting. Through either approach, an ordinary shoe can become a meaningful or visually effective element of the theatrical performance.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Theatrical Prop\"},{\"id\":\"wearable\",\"concept\":\"Wearable\"},{\"id\":\"costume_wearing\",\"concept\":\"Wearing as a costume\"},{\"id\":\"character_shoe\",\"concept\":\"Shoe worn by a character\"},{\"id\":\"visual_costume_element\",\"concept\":\"Visual costume element\"},{\"id\":\"scene_incorporation\",\"concept\":\"Incorporation into a scene\"},{\"id\":\"scene_object\",\"concept\":\"Object in a scene\"},{\"id\":\"action_support\",\"concept\":\"Action support\"},{\"id\":\"setting_detail\",\"concept\":\"Setting detail\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"wearable\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"wearable\",\"target\":\"costume_wearing\",\"relation\":\"AFFORDS\"},{\"source\":\"costume_wearing\",\"target\":\"character_shoe\",\"relation\":\"RESULTS_IN\"},{\"source\":\"character_shoe\",\"target\":\"visual_costume_element\",\"relation\":\"RESULTS_IN\"},{\"source\":\"visual_costume_element\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"obj\",\"target\":\"scene_incorporation\",\"relation\":\"AFFORDS\"},{\"source\":\"scene_incorporation\",\"target\":\"scene_object\",\"relation\":\"RESULTS_IN\"},{\"source\":\"scene_object\",\"target\":\"action_support\",\"relation\":\"AFFORDS\"},{\"source\":\"action_support\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"},{\"source\":\"scene_object\",\"target\":\"setting_detail\",\"relation\":\"RESULTS_IN\"},{\"source\":\"setting_detail\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}

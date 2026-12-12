@@ -1,0 +1,15 @@
+{
+  "parser_model": "gpt_luna",
+  "raw_file": "verbosity_orig_creative_Shoe_30_20261207-030354.json",
+  "object": "Shoe",
+  "generator_model": "orig",
+  "kind": "creative",
+  "graphs": [
+    {
+      "use": "DIY Drum",
+      "explanation": "A shoe can be used as a makeshift drum by filling it with beads, rice, or small pebbles and shaking or tapping it to create sounds.",
+      "reply": "{\"nodes\":[{\"id\":\"obj\",\"concept\":\"Shoe\"},{\"id\":\"use\",\"concept\":\"Create sounds\"},{\"id\":\"cavity\",\"concept\":\"Interior cavity\"},{\"id\":\"fill\",\"concept\":\"Filling with beads, rice, or small pebbles\"},{\"id\":\"contained\",\"concept\":\"Beads, rice, or small pebbles inside the shoe\"},{\"id\":\"shake\",\"concept\":\"Shaking\"},{\"id\":\"tap\",\"concept\":\"Tapping\"},{\"id\":\"sounds\",\"concept\":\"Audible sounds\"}],\"edges\":[{\"source\":\"obj\",\"target\":\"cavity\",\"relation\":\"HAS_PROPERTY\"},{\"source\":\"cavity\",\"target\":\"fill\",\"relation\":\"AFFORDS\"},{\"source\":\"fill\",\"target\":\"contained\",\"relation\":\"RESULTS_IN\"},{\"source\":\"contained\",\"target\":\"shake\",\"relation\":\"AFFORDS\"},{\"source\":\"contained\",\"target\":\"tap\",\"relation\":\"AFFORDS\"},{\"source\":\"shake\",\"target\":\"sounds\",\"relation\":\"RESULTS_IN\"},{\"source\":\"tap\",\"target\":\"sounds\",\"relation\":\"RESULTS_IN\"},{\"source\":\"sounds\",\"target\":\"use\",\"relation\":\"RESULTS_IN\"}]}",
+      "finish_reason": "stop"
+    }
+  ]
+}
